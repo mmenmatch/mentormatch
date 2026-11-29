@@ -339,3 +339,8 @@ border-bottom: 1px solid black;
   height: auto !important;
 }
 
+.view-wrapper{
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+}

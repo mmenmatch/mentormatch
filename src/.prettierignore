@@ -3,3 +3,5 @@ node_modules
 dist
 build
 devlink
+# Large generated data files
+src/data/**

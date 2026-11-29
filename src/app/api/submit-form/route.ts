@@ -369,9 +369,6 @@ export async function POST(req: NextRequest) {
   const ipAddress = getClientIp(req)
   const userAgent = getUserAgent(req)
 
-  console.log('ipAddress', ipAddress)
-  console.log('userAgent', userAgent)
-
   const {
     parentName,
     subject,
