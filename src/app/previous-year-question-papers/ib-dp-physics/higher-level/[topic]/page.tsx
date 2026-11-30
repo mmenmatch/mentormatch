@@ -69,7 +69,7 @@ export default async function Page({ params }: PageProps) {
 
   return (
     <div className="">
-      <NavBar />
+      <NavBar whatsapp />
       <div className="w-full min-h-screen flex flex-col overflow-x-hidden">
         <main className="w-full flex flex-col flex-1 overflow-x-clip">
           <PhysicsTopicQuestionSection data={PHYSICS_HL_PYQ} subject="ib-dp-physics" />

@@ -80,7 +80,7 @@ export default function page() {
 
   return (
     <div className="w-full min-h-screen flex flex-col overflow-x-hidden">
-      <NavBar />
+      <NavBar whatsapp />
       <main className="w-full flex flex-col flex-1 overflow-x-clip">
         {/* <PastPaperHeroBannner data={IB_DP_PYHSICS} /> */}
         <TopicsHero data={physicsHeader} />

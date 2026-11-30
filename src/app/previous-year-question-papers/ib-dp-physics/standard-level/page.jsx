@@ -67,7 +67,7 @@ const page = () => {
   ]
   return (
     <div className="w-full min-h-screen flex flex-col overflow-x-hidden">
-      <NavBar />
+      <NavBar whatsapp />
       <main className="w-full flex flex-col flex-1 overflow-x-clip">
         <TopicsHero data={physicsSlHeader} />
         <TopicsCardSection data={physicsSlTopics} type={'standard-level'} />
