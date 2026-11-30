@@ -1,17 +1,22 @@
 'use client'
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
-import { useState } from 'react'
-import { PHYSICS_PYQ } from '../../../data/ib-dp-physics'
+import { useMemo, useState } from 'react'
 import { MathText } from '../MathText/MathText'
 
-const SUBJECT = 'ib-dp-physics'
-
-const PAPERS = [
-  { label: 'All', value: 'all' },
-  { label: 'Paper 1', value: 'paper1' },
-  { label: 'Paper 2', value: 'paper2' },
-]
+/**
+ * Reusable past-paper question section.
+ *
+ * Props
+ *  - data     The subject's generated PYQ object, e.g. PHYSICS_PYQ, CHEMISTRY_PYQ
+ *  - subject  The URL segment for the subject, e.g. 'ib-dp-physics', 'ib-dp-chemistry'
+ *
+ * Expects URLs shaped like  .../<subject>/<level>/<topic>
+ * where <level> is a key of data (e.g. 'standard-level', 'higher-level')
+ * and <topic> is a topic slug inside that level.
+ *
+ * Paper filters (Paper 1 / 2 / 3 …) are built from the data automatically.
+ */
 
 // Diagram images (one or several)
 const QuestionDiagrams = ({ images, onOpen }) => {
@@ -72,9 +77,32 @@ const PartRow = ({ part, onOpen }) => (
   </div>
 )
 
-const PhysicsTopicQuestionSection = () => {
-  // Paper filter: 'all' | 'paper1' | 'paper2'
+const TopicList = ({ topics, topic, sectionPath }) => (
+  <>
+    <p className="font-bold text-[1rem]">Topics</p>
+    <div className="flex flex-col gap-6 mt-6">
+      {topics.map((t) => (
+        <Link
+          key={t.slug}
+          href={`${sectionPath}/${t.slug}`}
+          scroll={false}
+          className={`flex justify-between items-center gap-4 cursor-pointer rounded-xl px-3 py-2 -mx-3 ${
+            topic === t.slug ? 'bg-blue-500 text-white' : ''
+          }`}
+        >
+          <p className="text-[1rem]">{t.name}</p>
+          <p className="text-[1rem] font-bold">{t.count}</p>
+        </Link>
+      ))}
+    </div>
+  </>
+)
+
+const PyqQuestionSection = ({ data, subject }) => {
+  // Paper filter: 'all' | 'paper1' | 'paper2' | …
   const [selectedPaper, setSelectedPaper] = useState('all')
+  // Difficulty filter: 'all' | 'Easy' | 'Medium' | 'Hard' …
+  const [selectedDifficulty, setSelectedDifficulty] = useState('all')
   // Ids of the questions whose mark scheme is open
   const [openIds, setOpenIds] = useState([])
   // Diagram shown full-size (null = closed)
@@ -83,23 +111,51 @@ const PhysicsTopicQuestionSection = () => {
   const pathname = usePathname()
   const router = useRouter()
   const segments = pathname?.split('/') ?? []
-  const subjectIdx = segments.indexOf(SUBJECT)
-  const level = segments[subjectIdx + 1] // 'sl'
-  const topic = segments[subjectIdx + 2] // 'wave-behaviour'
-  const basePath = segments.slice(0, subjectIdx + 2).join('/') // .../ib-dp-physics/sl
+  const subjectIdx = segments.indexOf(subject)
+  const level = segments[subjectIdx + 1] // e.g. 'standard-level'
+  const topic = segments[subjectIdx + 2] // e.g. 'wave-behaviour'
+  // URL up to and including the level, used to build topic links
+  const sectionPath = segments.slice(0, subjectIdx + 2).join('/')
 
-  const levelData = PHYSICS_PYQ?.[level]
+  const levelData = subjectIdx === -1 ? undefined : data?.[level]
   const topics = levelData?.topics ?? []
   const currentTopic = topics.find((t) => t.slug === topic)
   const questionSection = levelData?.questions?.[topic] ?? []
-  console.log('topics', topics)
 
+  // Paper pills built from the data, so Paper 3 etc. appear automatically
+  const papers = useMemo(() => {
+    const found = new Map()
+    Object.values(levelData?.questions ?? {}).forEach((qs) =>
+      qs.forEach(
+        (q) => q.paper && !found.has(q.paper) && found.set(q.paper, q.paperLabel || q.paper),
+      ),
+    )
+    const list = [...found].sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true }))
+    return [{ label: 'All', value: 'all' }, ...list.map(([value, label]) => ({ label, value }))]
+  }, [levelData])
+
+  // Difficulty options built from the data, in Easy → Medium → Hard order
+  const difficulties = useMemo(() => {
+    const ORDER = ['Easy', 'Medium', 'Hard']
+    const found = new Set()
+    Object.values(levelData?.questions ?? {}).forEach((qs) =>
+      qs.forEach((q) => q.difficulty && found.add(q.difficulty)),
+    )
+    const rank = (d) => (ORDER.includes(d) ? ORDER.indexOf(d) : ORDER.length)
+    return ['all', ...[...found].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b))]
+  }, [levelData])
+
+  const matchesPaper = (q, paper = selectedPaper) => paper === 'all' || q.paper === paper
+  const matchesDifficulty = (q, difficulty = selectedDifficulty) =>
+    difficulty === 'all' || q.difficulty === difficulty
+
+  // Counts respect the other filter, so the numbers match what you'll see
   const paperCount = (value) =>
-    value === 'all' ? (currentTopic?.count ?? 0) : (currentTopic?.[value] ?? 0)
+    questionSection.filter((q) => matchesPaper(q, value) && matchesDifficulty(q)).length
+  const difficultyCount = (value) =>
+    questionSection.filter((q) => matchesPaper(q) && matchesDifficulty(q, value)).length
 
-  const filteredQuestions = questionSection.filter(
-    (q) => selectedPaper === 'all' || q.paper === selectedPaper,
-  )
+  const filteredQuestions = questionSection.filter((q) => matchesPaper(q) && matchesDifficulty(q))
 
   const toggleAnswer = (id) => {
     setOpenIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]))
@@ -110,26 +166,12 @@ const PhysicsTopicQuestionSection = () => {
     setOpenIds([])
   }
 
-  const TopicList = () => (
-    <>
-      <p className="font-bold text-[1rem]">Topics</p>
-      <div className="flex flex-col gap-6 mt-6">
-        {topics.map((t) => (
-          <Link
-            key={t.slug}
-            href={`${basePath}/${t.slug}`}
-            scroll={false}
-            className={`flex justify-between items-center gap-4 cursor-pointer rounded-xl px-3 py-2 -mx-3 ${
-              topic === t.slug ? 'bg-blue-500 text-white' : ''
-            }`}
-          >
-            <p className="text-[1rem]">{t.name}</p>
-            <p className="text-[1rem] font-bold">{t.count}</p>
-          </Link>
-        ))}
-      </div>
-    </>
-  )
+  const handleDifficulty = (value) => {
+    setSelectedDifficulty(value)
+    setOpenIds([])
+  }
+
+  const difficultyLabel = (d) => (d === 'all' ? 'All difficulties' : d)
 
   return (
     <div className="w-full bg-white py-8 lg:py-16">
@@ -137,7 +179,7 @@ const PhysicsTopicQuestionSection = () => {
         <div className="w-full flex flex-col lg:flex-row justify-between items-baseline gap-0 lg:gap-8">
           {/* Desktop: topic list */}
           <div className="hidden w-full lg:block lg:w-[30%] border-2 border-[var(--softblue)] rounded-2xl p-8">
-            <TopicList />
+            <TopicList topics={topics} topic={topic} sectionPath={sectionPath} />
           </div>
 
           {/* Mobile: dropdowns */}
@@ -149,7 +191,7 @@ const PhysicsTopicQuestionSection = () => {
               <select
                 id="topic"
                 value={topic}
-                onChange={(e) => router.push(`${basePath}/${e.target.value}`, { scroll: false })}
+                onChange={(e) => router.push(`${sectionPath}/${e.target.value}`, { scroll: false })}
                 className="w-full rounded-md border border-gray-300 bg-white px-3 py-4 text-sm shadow-sm focus:border-blue-500 focus:outline-none"
               >
                 {topics.map((t) => (
@@ -169,20 +211,39 @@ const PhysicsTopicQuestionSection = () => {
                 onChange={(e) => handlePaper(e.target.value)}
                 className="w-full rounded-md border border-gray-300 bg-white px-3 py-4 text-sm shadow-sm focus:border-blue-500 focus:outline-none"
               >
-                {PAPERS.map((p) => (
+                {papers.map((p) => (
                   <option key={p.value} value={p.value}>
                     {p.label} ({paperCount(p.value)})
                   </option>
                 ))}
               </select>
             </div>
+            {difficulties.length > 1 && (
+              <div className="flex flex-col gap-4">
+                <label htmlFor="difficulty" className="text-[4vw]">
+                  Select difficulty
+                </label>
+                <select
+                  id="difficulty"
+                  value={selectedDifficulty}
+                  onChange={(e) => handleDifficulty(e.target.value)}
+                  className="w-full rounded-md border border-gray-300 bg-white px-3 py-4 text-sm shadow-sm focus:border-blue-500 focus:outline-none"
+                >
+                  {difficulties.map((d) => (
+                    <option key={d} value={d}>
+                      {difficultyLabel(d)} ({difficultyCount(d)})
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
           </div>
 
           <div className="w-full lg:w-[70%] p-2">
             {/* Desktop: paper pills + count */}
             <div className="flex justify-between items-center gap-4">
               <div className=" gap-4 hidden lg:flex">
-                {PAPERS.map((p) => (
+                {papers.map((p) => (
                   <p
                     key={p.value}
                     onClick={() => handlePaper(p.value)}
@@ -194,9 +255,25 @@ const PhysicsTopicQuestionSection = () => {
                   </p>
                 ))}
               </div>
-              <p className="text-[1rem] hidden lg:block ">
-                Showing {filteredQuestions.length} questions of {currentTopic?.count ?? 0}
-              </p>
+              <div className="hidden lg:flex items-center gap-4">
+                {difficulties.length > 1 && (
+                  <select
+                    aria-label="Difficulty"
+                    value={selectedDifficulty}
+                    onChange={(e) => handleDifficulty(e.target.value)}
+                    className="rounded-4xl border-2 border-(--softblue) bg-white px-4 py-2 text-[1rem] font-semibold cursor-pointer focus:border-blue-500 focus:outline-none"
+                  >
+                    {difficulties.map((d) => (
+                      <option key={d} value={d}>
+                        {difficultyLabel(d)} ({difficultyCount(d)})
+                      </option>
+                    ))}
+                  </select>
+                )}
+                <p className="text-[1rem] whitespace-nowrap">
+                  Showing {filteredQuestions.length} of {questionSection.length}
+                </p>
+              </div>
             </div>
 
             <div className="w-full mt-4 lg:mt-8 flex flex-col gap-8">
@@ -325,4 +402,4 @@ const PhysicsTopicQuestionSection = () => {
   )
 }
 
-export default PhysicsTopicQuestionSection
+export default PyqQuestionSection

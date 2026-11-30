@@ -5,3 +5,4 @@ build
 devlink
 # Large generated data files
 src/data/**
+src/data.ib-dp-physics
