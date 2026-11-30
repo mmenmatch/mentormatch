@@ -33,7 +33,7 @@ const HL_TOPICS = PHYSICS_HL_PYQ['higher-level'].topics
 const getTopic = (slug: string) => HL_TOPICS.find((t) => t.slug === slug)
 
 // Pre-render one page per topic; any other slug returns 404
-export const dynamicParams = false
+// export const dynamicParams = false
 
 export function generateStaticParams() {
   return HL_TOPICS.map((t) => ({ topic: t.slug }))
