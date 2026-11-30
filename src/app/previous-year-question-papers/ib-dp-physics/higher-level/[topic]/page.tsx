@@ -9,21 +9,40 @@ type PageProps = {
   params: Promise<{ topic: string }>
 }
 
-const HL_TOPICS = PHYSICS_HL_PYQ['higher-level'].topics
+const HL_TOPICS = PHYSICS_HL_PYQ?.['higher-level']?.topics ?? []
 
-const getTopic = (slug: string) => HL_TOPICS.find((t) => t.slug === slug)
+// Normalise any string into a URL-style slug: "Thermal Energy" -> "thermal-energy"
+const normalise = (value?: string) =>
+  decodeURIComponent(String(value ?? ''))
+    .trim()
+    .toLowerCase()
+    .replace(/[\s_]+/g, '-')
+    .replace(/[^a-z0-9-]/g, '')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '')
 
-// Pre-render one page per topic; any other slug returns 404
-// export const dynamicParams = false
+const getTopic = (slug: string) => {
+  const target = normalise(slug)
+  return HL_TOPICS.find(
+    (t: any) =>
+      normalise(t.slug) === target ||
+      normalise(t.id) === target ||
+      normalise(t.name ?? t.title) === target,
+  )
+}
+
+// Keep true so slugs not pre-rendered at build still render on demand
+export const dynamicParams = true
 
 export function generateStaticParams() {
-  return HL_TOPICS.map((t) => ({ topic: t.slug }))
+  return HL_TOPICS.filter((t: any) => t.slug).map((t: any) => ({
+    topic: normalise(t.slug),
+  }))
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { topic } = await params
   const current = getTopic(topic)
-
   if (!current) return {}
 
   return {
@@ -46,10 +65,16 @@ export default async function Page({ params }: PageProps) {
   const { topic } = await params
   const current = getTopic(topic)
 
-  if (!current) notFound()
+  if (!current) {
+    console.error('[HL topic 404]', {
+      requested: topic,
+      available: HL_TOPICS.map((t: any) => t.slug),
+    })
+    notFound()
+  }
 
   return (
-    <div className="">
+    <div>
       <NavBar whatsapp />
       <div className="w-full min-h-screen flex flex-col overflow-x-hidden">
         <main className="w-full flex flex-col flex-1 overflow-x-clip">
