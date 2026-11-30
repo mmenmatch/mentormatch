@@ -1,48 +1,77 @@
 import React from 'react'
 import NavBar from '@/app/components/NavBar/NavBar'
 import { MMFooter } from '@/app/components/MMFooter/MMFooter'
+import TopicsHero from '../../../components/TopicsHero/TopicsHero'
+import TopicsCardSection from '../../../components/TopicsCardSection/TopicsCardSection'
 const page = () => {
-  const physicsSlTopics = [
+  const physicsHlHeader = {
+    chip: 'HIGHER LEVEL',
+    header: 'IB DP Physics HL past paper questions by topic',
+    subheader: 'Choose a topic, then practise Paper 1 or Paper 2 questions with full mark schemes.',
+    questionCount: '727',
+    topic: '5',
+    paper: '2',
+  }
+
+  const physicsHlTopics = [
     {
       id: 'A',
       title: 'Space, time and motion',
       slug: 'space-time-and-motion',
-      total: 488,
-      papers: { 'paper-1': 177, 'paper-2': 311 },
+      total: 133,
+      papers: [
+        { id: 1, title: 'paper-1', papercount: 60 },
+        { id: 2, title: 'paper-2', papercount: 73 },
+      ],
     },
     {
       id: 'B',
       title: 'The particulate nature of matter',
       slug: 'the-particulate-nature-of-matter',
-      total: 405,
-      papers: { 'paper-1': 153, 'paper-2': 252 },
+      total: 126,
+      papers: [
+        { id: 1, title: 'paper-1', papercount: 69 },
+        { id: 2, title: 'paper-2', papercount: 57 },
+      ],
     },
     {
       id: 'C',
       title: 'Wave behaviour',
       slug: 'wave-behaviour',
-      total: 319,
-      papers: { 'paper-1': 111, 'paper-2': 208 },
+      total: 172,
+      papers: [
+        { id: 1, title: 'paper-1', papercount: 90 },
+        { id: 2, title: 'paper-2', papercount: 82 },
+      ],
     },
     {
       id: 'D',
       title: 'Fields',
       slug: 'fields',
-      total: 140,
-      papers: { 'paper-1': 50, 'paper-2': 90 },
+      total: 148,
+      papers: [
+        { id: 1, title: 'paper-1', papercount: 95 },
+        { id: 2, title: 'paper-2', papercount: 53 },
+      ],
     },
     {
       id: 'E',
       title: 'Nuclear and quantum physics',
       slug: 'nuclear-and-quantum-physics',
-      total: 272,
-      papers: { 'paper-1': 68, 'paper-2': 204 },
+      total: 148,
+      papers: [
+        { id: 1, title: 'paper-1', papercount: 75 },
+        { id: 2, title: 'paper-2', papercount: 73 },
+      ],
     },
   ]
   return (
     <div className="w-full min-h-screen flex flex-col overflow-x-hidden">
       <NavBar />
-      <main className="w-full flex flex-col flex-1 overflow-x-clip"></main>
+      <main className="w-full flex flex-col flex-1 overflow-x-clip">
+        <TopicsHero data={physicsHlHeader} />
+        <TopicsCardSection data={physicsHlTopics} type={'higher-level'} />
+      </main>
       <MMFooter />
     </div>
   )
