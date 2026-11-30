@@ -10,13 +10,13 @@ const TopicsCardSection = ({ data = {}, type }) => {
   const path = pathname?.split('/')[2]
 
   return (
-    <div className="py-16 bg-[#eff7ff]">
+    <div className="py-8 lg:py-16 lg:px-2 px-4 bg-[#eff7ff]">
       <div className="max-w-7xl mx-auto">
         <h1 className="font-bold"> Select a topic</h1>
         <div className="mt-8 flex gap-4 flex-wrap">
           {cardsData?.map((ele) => (
             <Link
-              className="bg-white min-w-[32%] border p-6 shadow rounded-2xl border-(--softblue)"
+              className="bg-white w-full lg:w-[32%] border  p-6 shadow rounded-2xl border-(--softblue)"
               href={`/previous-year-question-papers/ib-dp-physics/${type}/${ele?.slug}`}
             >
               <div className="flex gap-2 items-center ">

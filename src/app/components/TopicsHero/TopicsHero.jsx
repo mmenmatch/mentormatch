@@ -7,28 +7,35 @@ const TopicsHero = ({ data = {} }) => {
             <p className="bg-(--green) py-2 px-4 rounded-4xl text-white font-semibold tracking-[2px]">
               {data?.chip}
             </p>
-            <h1 className="text-[2.75rem] leading-[120%]">{data?.header}</h1>
-            <p className="text-[1.25rem] font-semibold leading-[150%]">{data?.subheader}</p>
+            <h1 className=" text-[5vw] lg:text-[2.75rem] leading-[120%]">{data?.header}</h1>
+            <p className="text-[4vw] lg:text-[1.25rem] font-semibold leading-[150%]">
+              {data?.subheader}
+            </p>
 
-            <div className="flex gap-6 mt-4">
-              <div>
-                <p className="text-[2rem] font-bold leading-[150%]">{data?.questionCount}</p>
-                <p className="text-[1rem] font-semibold leading-[150%]">Questions</p>
+            {data?.questionCount && (
+              <div className="flex gap-6 mt-4">
+                <div>
+                  <p className="text-[2rem] font-bold leading-[150%]">{data?.questionCount}</p>
+                  <p className="text-[1rem] font-semibold leading-[150%]">Questions</p>
+                </div>
+                <div>
+                  <p className="text-[2rem] font-bold leading-[150%]">{data?.topic}</p>
+                  <p className="text-[1rem] font-semibold leading-[150%]">Topics</p>
+                </div>
+                <div>
+                  <p className="text-[2rem] font-bold leading-[150%]">{data?.paper}</p>
+                  <p className="text-[1rem] font-semibold leading-[150%]">papers</p>
+                </div>
               </div>
-              <div>
-                <p className="text-[2rem] font-bold leading-[150%]">{data?.topic}</p>
-                <p className="text-[1rem] font-semibold leading-[150%]">Topics</p>
-              </div>
-              <div>
-                <p className="text-[2rem] font-bold leading-[150%]">{data?.paper}</p>
-                <p className="text-[1rem] font-semibold leading-[150%]">papers</p>
-              </div>
-            </div>
+            )}
           </div>
 
           <div className="w-full md:w-1/2 flex items-center justify-center">
             <img
-              src="https://dev.mentormatch.com/mentormatch-physics-hero-transparent.webp"
+              src={
+                data?.heroImage?.src ??
+                'https://dev.mentormatch.com/mentormatch-physics-hero-transparent.webp'
+              }
               alt="Physics hero illustration"
               className="w-[80%] h-auto object-contain"
               fetchPriority="high"
