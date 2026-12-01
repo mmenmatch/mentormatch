@@ -33342,43 +33342,6 @@ export const PHYSICS_PYQ = {
 export const PHYSICS_HL_PYQ = {
   'higher-level': {
     total: 727,
-    // topics: [
-    //   {
-    //     name: 'Space, time and motion',
-    //     slug: 'space-time-and-motion',
-    //     count: 133,
-    //     paper1: 60,
-    //     paper2: 73,
-    //   },
-    //   {
-    //     name: 'The particulate nature of matter',
-    //     slug: 'the-particulate-nature-of-matter',
-    //     count: 126,
-    //     paper1: 69,
-    //     paper2: 57,
-    //   },
-    //   {
-    //     name: 'Wave behaviour',
-    //     slug: 'wave-behaviour',
-    //     count: 172,
-    //     paper1: 90,
-    //     paper2: 82,
-    //   },
-    //   {
-    //     name: 'Fields',
-    //     slug: 'fields',
-    //     count: 148,
-    //     paper1: 95,
-    //     paper2: 53,
-    //   },
-    //   {
-    //     name: 'Nuclear and quantum physics',
-    //     slug: 'nuclear-and-quantum-physics',
-    //     count: 148,
-    //     paper1: 75,
-    //     paper2: 73,
-    //   },
-    // ],
     topics: [
       {
         name: 'Space, time and motion',

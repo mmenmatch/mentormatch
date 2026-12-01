@@ -11,6 +11,7 @@ const page = () => {
     questionCount: '1,624',
     topic: '5',
     paper: '2',
+    heroImage: 'https://dev.mentormatch.com/mentormatch-physics-hero-transparent.webp',
   }
 
   const physicsSlTopics = [

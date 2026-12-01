@@ -32,10 +32,7 @@ const TopicsHero = ({ data = {} }) => {
 
           <div className="w-full md:w-1/2 flex items-center justify-center">
             <img
-              src={
-                data?.heroImage?.src ??
-                'https://dev.mentormatch.com/mentormatch-physics-hero-transparent.webp'
-              }
+              src={data?.heroImage?.src ? data?.heroImage?.src : data?.heroImage}
               alt="Physics hero illustration"
               className="w-[80%] h-auto object-contain"
               fetchPriority="high"
