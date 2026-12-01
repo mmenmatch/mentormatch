@@ -50,7 +50,7 @@ export const JoinUsForm = () => {
     'Cambridge/British/IGCSE',
     'American/Common Core',
     'ICSE/CBSE',
-    'Others',
+    // 'Others',
   ]
   const SUBJECTS = [
     'Mathematics',
@@ -411,6 +411,10 @@ export const JoinUsForm = () => {
                 >
                   Back
                 </button>
+
+                <p className="text-[0.8rem] text-gray-500 text-center font-semibold">
+                  Note: We cater only to the curriculums listed above
+                </p>
               </div>
             ) : (
               <>
