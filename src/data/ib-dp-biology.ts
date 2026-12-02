@@ -86,7 +86,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The electron micrograph shows a thin section through a plant mesophyll cell. What is the magnification of the image? A. $$\\times 75$$ B. $$\\times 300$$ C. $$\\times 3000$$ D. $$\\times 7500$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-2-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -140,7 +140,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Using the nomogram, what is the minimum mass at which a woman of height $$165\\,\\mathrm{cm}$$ would be considered overweight? A. $$72$$ B. $$67$$ C. $$64$$ D. $$61$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-4-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -167,7 +167,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Beavers are large rodents that live in waterways throughout the northern hemisphere. Dams made by beavers change the temperature of the streams and affect the mayfly, Baetis bicaudatus. In the summer of $$2008$$, beaver ponds in West Brush Creek and Cement Creek, Colorado, were studied to evaluate their impacts on mayflies. The study sites included streams flowing into (upstream) and out of (downstream) each beaver pond. Mayflies, including the species B. bicaudatus, are aquatic insects that hatch and spend their larval stages in water emerging from the water as adults. Larger females produce an increased number of better quality eggs. The table shows the mean temperature differences (downstream – upstream) and mean dry mass for female and male mayflies. The bat, Pipistrellus nathusii, feeds on insects including mayflies. A study was undertaken in Poland to see the effect of European beavers (Castor fiber) on the activity of bats. Beaver activity can affect forests that are covered by trees and meadows that are covered by grasses and have no trees. The following habitats were studied: forest (F) flooded forest with canopy gaps created by beavers and flooding due to the presence of beaver dams (FFG) forest with canopy gaps created by beavers but no flooding (FG) meadow (M) meadow with flooding due to the presence of beaver dams (MF). As bats feed they fly through the air catching insects. The number of feeding passes made by bats was counted. The graph shows differences in the bat activity between particular habitats.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-5-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -198,7 +198,7 @@ export const BIOLOGY_PYQ = {
               text: 'The graph shows the mean dry mass of mayflies relative to the water temperature in their habitats. Using the graph, discuss evidence for the hypothesis that mayflies grow to greater dry mass in cooler water.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-5-c-q-1.webp'],
               answer:
                 'a. trend lines support «the hypothesis»\nOR\ntrend shows a negative correlation shown «between increased temperature and\nsize»\nDo not credit answers with just numbers.\nAccept “line of best fit” wtte.\nb. the trend line is shallow / small slope\nOR\nthere is a large amount of scatter at higher temperatures (reducing the certainty)\nOR\nwide/overlapping ranges so no significant difference «(at» $$9$$ C )\no\nNote that it is only the trend line that indicates support.\nc. (hypothesis not supported because) females in water over $$10$$ C have the\no\nhighest «mean dry» mass\nWords other than “hypothesis not supported” may be used: “as opposed to”,\n“whereas”, to express deviation from support.',
               markScheme:
@@ -272,12 +272,14 @@ export const BIOLOGY_PYQ = {
               text: 'Living organisms have been placed in three domains: archaea, eubacteria and eukaryote. Distinguish archaea from eubacteria.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-6-a-q-1.webp'],
               answer:
                 'Award [$$1$$] for each correct row.\nAward reasonable distinctions even if not strictly contrasted.',
               markScheme:
                 'Award [$$1$$] for each correct row.\nAward reasonable distinctions even if not strictly contrasted.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-6-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -306,7 +308,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The number of plants in two fields of approximately the same size was counted.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-7-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -325,7 +327,7 @@ export const BIOLOGY_PYQ = {
               text: 'A calculation of Simpson’s reciprocal index was undertaken on each field with the following results. Evaluate these results.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-7-b-q-1.webp'],
               answer:
                 'a. the higher the number the more diverse/biodiverse is the field\nOR\n𝐷=\n𝑁(𝑁−$$1$$)\n∑𝑛(𝑛−$$1$$)\nb. field $$1$$ shows greater diversity/biodiversity (as it has a higher value)',
               markScheme:
@@ -428,7 +430,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagrams show various wings. Which statement describes the relationship between the structures of the wings? A. The bat wing and the insect wing are homologous because they have the same function. B. The limbs of the bird and bat wings are homologous due to convergent evolution. C. The wings of the pterodactyl and the bat are analogous due to divergent evolution. D. The bones of the wings of the pterodactyl, bird and bat are homologous as they have a common ancestor.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-11-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -455,7 +457,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which is a valid comparison between prokaryotic and eukaryotic DNA?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-12-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -631,7 +633,9 @@ export const BIOLOGY_PYQ = {
                 'a. description of apparatus\nOR\ndrawing\nOR\nmeasured with a calorimeter\nAllow other correct described method.\nb. measure the initial mass/volume of water\nc. measure the initial temperature of the water\nd. measure the mass of the food\ne. ignite the food and place under the container of water\nf. measure the final temperature of the water\nOR\ncalculate the change in temperature of the water\ng. heat gained by the water=heat lost by the food\nOR\nenergy=mass of water temperature rise in water x specific heat capacity of\nwater/mass of food',
               markScheme:
                 'a. description of apparatus\nOR\ndrawing\nOR\nmeasured with a calorimeter\nAllow other correct described method.\nb. measure the initial mass/volume of water\nc. measure the initial temperature of the water\nd. measure the mass of the food\ne. ignite the food and place under the container of water\nf. measure the final temperature of the water\nOR\ncalculate the change in temperature of the water\ng. heat gained by the water=heat lost by the food\nOR\nenergy=mass of water temperature rise in water x specific heat capacity of\nwater/mass of food',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-18-q-ms-1.webp',
+              ],
             },
           ],
         },
@@ -675,7 +679,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The scientific name of the Wakatobi flowerpecker is Dicaeum kuehni. Which species is most closely related? A. Amerila kuehni B. Wakatobi white-eye C. Kuehneon duchyense D. Dicaeum celebicum',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-20-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -755,7 +759,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which conditions are correct for inspiration?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-23-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -809,7 +813,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'To test hearing, sounds are played at very low volume levels and gradually increased g, p y y g y until the patient can hear the sound. This is repeated with different frequencies which correspond to low or high pitch sounds. The results are marked on an audiogram. This audiogram is from a $$60$$-year-old woman.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-25-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -862,7 +866,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Sugar solution in a fermenter was inoculated with a culture of fungus, incubated at $$30\\,^\\circ\\mathrm{C}$$ and left for $$10$$ days to produce citric acid. The mass of sugar consumed and the mass of citric acid produced was measured daily.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-26-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -903,7 +907,7 @@ export const BIOLOGY_PYQ = {
               text: 'State two uses of the citric acid produced.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-26-d-q-1.webp'],
               answer:
                 'a. add a sour/acidic flavour to food/drink / change flavor / enhance taste\nb. can act as a preservative in food/drink/cosmetics\nc. controls pH in food/drink/cosmetics\nDo not accept “food additive”.',
               markScheme:
@@ -924,7 +928,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which hormone is matched with its site of production and its role?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-27-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1058,7 +1062,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Where could genes be located in a prokaryotic cell?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-32-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1085,7 +1089,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The following electron micrograph shows part of a palisade mesophyll cell. Which of the labelled structures controls the exchange of substances to and from the cell?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-33-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1139,7 +1143,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram represents a cladogram of the family Procyonidae. What would justify classifying these organisms into four different genera? A. They live in different habitats. B. They do not share any common ancestors. C. There are enough differences between them. D. The number of times that the species have split.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-35-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1172,7 +1176,7 @@ export const BIOLOGY_PYQ = {
               text: 'The cortex of the brain consists of several regions. State whether this view of the brain shows the left side or the right side.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-36-a-q-1.webp'],
               answer: 'left «side»',
               markScheme: 'left «side»',
               markSchemeDiagrams: [],
@@ -1230,7 +1234,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which is a process occurring in the small intestine?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-38-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1257,7 +1261,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'HindIII is an endonuclease that recognizes the sequence A A G C T T, cutting between the two adenines. Into how many DNA fragments would the strand shown be cut by HindIII? A. $$2$$ B. $$3$$ C. $$4$$ D. $$5$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-39-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1284,7 +1288,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'In an area of forest measuring $$100\\,\\mathrm{m}$$ by $$100\\,\\mathrm{m}$$, samples were taken to estimate the number of silver maple (Acer saccharinum) trees in the forest. The number of trees counted in each of five areas of $$400\\,\\mathrm{m}$$ was recorded. $$2$$ Approximately how many silver maple trees are in the $$10000\\,\\mathrm{m}$$ area of forest? $$2$$ A. $$5$$ B. $$25$$ C. $$125$$ D. $$625$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-40-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1311,7 +1315,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'An experiment was set up so that each test tube contained water at a pH of $$6.3$$ and a pH indicator. Test tubes $$1$$ and $$2$$ also contained a common pond autotroph. Carbon dioxide dissolves in water and forms carbonic acid. After three days the four test tubes were found to have these results. What conclusion can be drawn from test tube $$1$$ and test tube $$2$$?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-41-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1337,7 +1341,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which of these structures is not homologous?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-42-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1364,7 +1368,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows the number of differences between humans and other selected organisms for the protein cytochrome c oxidase. This protein, consisting of $$104$$ amino acids, is located in the mitochondria and functions as an enzyme during cell respiration. If the data were used to draw a cladogram, which chordates would be furthest apart from humans? A. Chimpanzee because it has zero differences B. Fruit fly because it has the most differences C. Tuna fish because it is the chordate with the most differences D. Horse because it is in the same class',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-43-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1391,7 +1395,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Cladograms can be created by comparing DNA or protein sequences. The cladogram on the left is based on DNA sequences and the cladogram on the right is based on comparing protein sequences. What is the reason that cladograms based on DNA sequences are more reliable predictors of the phylogenetic relationship of species than cladograms based on protein sequences? A. Amino acids are not as chemically stable as DNA nucleotides. B. DNA mutates but amino acids do not. C. Several different triplets of bases can code for the same amino acid. D. There are $$20$$ different amino acids but only $$4$$ nucleotides.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-44-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1472,7 +1476,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Below is a phylogenetic tree of the three domains. There are important differences between the three domains. Which of these domains have organelles? A. Eubacteria and archaea B. Archaea only C. Eukaryotes and archaea D. Eukaryotes only',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-47-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1499,7 +1503,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Benzene is a cancer-causing component of crude oil. Some halophilic bacteria degrade benzene. Using a culture of bacteria obtained from an oil fi eld in the US, degradation of benzene was studied by microbiologists. The microbiologists cultured the bacteria at different concentrations of sodium chloride (NaCl) and measured the amount of benzene left at different times.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-48-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -1536,7 +1540,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The following cladogram shows three possible evolutionary routes for the turtle (Turtles $$1$$, Turtles $$2$$ and Turtles $$3$$). The taxa in italics are extinct.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-49-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -1611,7 +1615,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'After their introduction cane toads (Rhinella marina) have become a serious pest in many parts of Australia. In an attempt to control them scientists set traps to which they added toxins produced by native species of toad to capture cane toad tadpoles. The toad toxin attracts the cane toad tadpoles without killing them.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-50-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -1662,7 +1666,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Freshwater invertebrates were sampled by students at three sites along a river in central France. The animals were identified and counted. The diversity of each site can be compared using Simpson’s reciprocal index. Simpson’s reciprocal index is given by the following formula:',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-51-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -1672,7 +1676,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'b. = $$3.56$$ «allow $$3.55$$»',
               markScheme: 'b. = $$3.56$$ «allow $$3.55$$»',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-51-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -1740,7 +1746,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows an electron micrograph of mesophyll cells. What is the name of the structure labelled X? A. Cytoplasm B. Mitochondrion C. Nucleus D. Chloroplast',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-53-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1794,7 +1800,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the survival probabilities for current smokers and for those who never smoked among women $$30$$ to $$80$$ years of age. What can be deduced from this graph? A. There is a correlation between smoking and cancer. B. Smoking reduces life expectancy. C. Smoking causes cancer. D. $$70\\%$$ of smokers survive to $$80$$ years old.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-55-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1820,7 +1826,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which molecule diagram corresponds to the name?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-56-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1874,7 +1880,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A sequence of DNA is translated in a continuous reading frame without spaces. Each triplet of nucleotides corresponds to successive amino acids in a polypeptide. The sequence given shows part of one strand of a DNA molecule.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-58-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -1912,7 +1918,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What helps make the genome of each human unique?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-59-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1938,7 +1944,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which conditions favour peat formation?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-60-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -1965,7 +1971,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The table shows the number of crabs found in two rockpools by the coast. There were $$16$$ crabs in total in each rockpool.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-61-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -1992,7 +1998,7 @@ export const BIOLOGY_PYQ = {
               text: 'Calculation of Simpson’s reciprocal diversity index for both rockpools gives the following results. Outline what conclusion can be drawn from the results.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-61-b-q-1.webp'],
               answer:
                 'B is more diverse/biodiverse than A;\nAccept vice-versa. Do not accept greater Simpson’s reciprocal diversity index.',
               markScheme:
@@ -2004,7 +2010,7 @@ export const BIOLOGY_PYQ = {
               text: 'The graph shows how the number of ant species found on isolated islands near New Guinea depends on the size of the island. Explain the relationship between island size and number of ant species.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-61-c-q-1.webp'],
               answer: '(the larger islands contain) more species as there are more habitats;',
               markScheme: '(the larger islands contain) more species as there are more habitats;',
               markSchemeDiagrams: [],
@@ -2024,7 +2030,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Balkan green lizards, Lacerta trilineata, living in mainland Greece eat mostly insects but also small amounts of plants. The same species living on Greek islands (where insects are scarce) show a greater percentage of those physical traits useful for eating plants than the mainland lizards. What is the biological explanation for these observations? A. Variation in each lizard population allowed adaptation to occur. B. Lizards migrated to areas where they were better adapted. C. Lizards on the islands diverged due to lack of interbreeding with the mainland population. D. Homologous structures have prevented separate species from evolving.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-62-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -2079,7 +2085,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The cladogram was constructed using DNA base sequences from six species. Which node indicates the greatest difference in base sequences?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-64-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -2106,7 +2112,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The cladogram shows where mutations probably occurred in ancestral lines resulting in some animal species being unable to produce ascorbic acid (vitamin C).',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-65-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -2116,7 +2122,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-65-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -2133,7 +2141,7 @@ export const BIOLOGY_PYQ = {
               text: 'A small box of orange juice contains these details on the side of the package: Calculate the volume of juice needed to obtain the recommended daily requirement of vitamin C. . . . . . . . . . . . . . . . . . . .mL',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-65-c-q-1.webp'],
               answer: '$$250$$ (mL)',
               markScheme: '$$250$$ (mL)',
               markSchemeDiagrams: [],
@@ -2165,7 +2173,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The images show the early stages and completed outcome of the process of neurulation.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-66-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -2212,7 +2220,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'I i t t d t i th ff t f di t t l ti i f d In an experiment to determine the effect of diet on response to leptin, mice were fed a control diet or a high fructose diet for six months and then either injected with a saline (salt) solution or injected with leptin. The food intake of both groups was then monitored over a $$24$$ hour period. Leptin is a hormone. Hormones are chemicals produced in one part of the body that have an effect in another part of the body.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-67-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -2273,7 +2281,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image is of a Paramecium What evidence from the image of Paramecium indicates whether the organism is a prokaryote or a eukaryote? A. Compartments in the cell indicate that it is a eukaryote. B. No nucleus indicates that the cell is a prokaryote. C. Lack of a cell wall indicates that the cell is a eukaryote. D. It is a unicellular organism, so it must be a prokaryote.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-68-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -2360,12 +2368,14 @@ export const BIOLOGY_PYQ = {
               text: 'The figure represents a water molecule. Draw a second water molecule to show how bonds can form between water molecules, including the name of the bond.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-71-a-q-1.webp'],
               answer:
                 'a. similar water molecule drawn with oxygen on one molecule facing hydrogen on\nthe other water molecule\nb. one hydrogen bond drawn as a dotted/dashed line between the two water\nmolecules and labelled\nO and H do not have to be labelled but must be positioned correctly\neg :\nCan get this mark even if atoms incorrect',
               markScheme:
                 'a. similar water molecule drawn with oxygen on one molecule facing hydrogen on\nthe other water molecule\nb. one hydrogen bond drawn as a dotted/dashed line between the two water\nmolecules and labelled\nO and H do not have to be labelled but must be positioned correctly\neg :\nCan get this mark even if atoms incorrect',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-71-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -2448,7 +2458,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'To investigate the thermal properties of water, students placed hot water in two thin plastic cups and measured their rate of cooling. The sides of one cup were covered with tissue paper soaked in hot water; the other cup was left uncovered. The temperature was recorded with a thermometer every $$4$$ minutes for $$20$$ minutes. The temperature in the laboratory was $$18\\,^\\circ\\mathrm{C}$$.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-74-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -2512,7 +2522,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows part of a retina.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-75-d-i-q-1.webp'],
           parts: [
             {
               label: '(d)(i)',
@@ -2549,7 +2559,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Data from the International Union for Conservation of Nature (IUCN) indicates that the population numbers of many mammal species are decreasing. The chart shows reasons for the decrease and the number of species in each category of danger.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-76-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -2612,7 +2622,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'After $$8$$ hours of sleep and before eating, which hormone will be secreted and what cells secrete it?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-77-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -2880,7 +2890,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Three-toed sloths (Bradypus variegatus) are placental mammals that live in trees in Central and South America. They eat leaves and fruit and get almost all their water from succulent plants. Three-toed sloths change their body posture in response to the temperature of their environment (ambient temperature). Researchers assessed posture on a scale from $$1$$ to $$6$$, with $$1$$ being when the sloth was curled into a tight ball and $$6$$ when it had all limbs spread. The percentage of time the sloths were observed in each position was recorded at ambient temperatures from $$22\\,^\\circ\\mathrm{C}$$ to $$34\\,^\\circ\\mathrm{C}$$. The researchers also measured the body temperature of the sloths over the same range of ambient temperatures. The daily food intake of three-toed sloths and daily ambient temperatures were monitored over a $$160$$-day period from February to early July. The graphs show the mean results.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-86-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -2997,7 +3007,7 @@ export const BIOLOGY_PYQ = {
               text: 'Label the parts of the DNA diagram indicated by I, II, III and IV.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-87-a-q-1.webp'],
               answer:
                 'a. I. cytosine\nb. II. sugar-phosphate/covalent/phosphodiester bond\nc. III. phosphate\nd. IV. deoxyribose\nAward [$$1$$] for any two correct responses.',
               markScheme:
@@ -3065,7 +3075,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The image is a transmission electron micrograph of part of two adjacent pancreatic cells.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-88-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -3113,7 +3123,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The table gives common names and binomial names for some mammals.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-89-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -3163,7 +3173,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'White sage (Salvia apiana) is a native Californian shrub. Slender oat (Avena barbata) is a grass, originally from the Mediterranean, which was introduced to California. The map shows the distribution of the two species in relation to one another in an area near Santa Ynez, California.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-90-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -3204,7 +3214,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A build-up of salt (NaCl) in soil is known as salinization. This can make the soil unsuitable for agriculture. One strategy that has been used to address this problem is to add compost mixed with salt-metabolizing bacteria to this soil. The bacteria loosen the association of the Na with the soil and allow it to be washed out by rain + more effectively. The graph shows the effect of bacteria over time on the amount of salt in the soil. Another strategy for addressing soil salinization is to use genetically modified plants. A gene from Arabidopsis thaliana that codes for a vacuole membrane protein (AtNHX1) known as the Na /H antiport was inserted into tomato plants. The + transgenic plants increased storage of salt in their leaves yet the tomato fruit grew normally compared to unmodified plants.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-91-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -3265,7 +3275,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'One challenge associated with establishing nature reserves is concerns about edge effects. The graph shows that some edge effects in the Amazon rainforest are detected quite far in from the edge.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-92-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -3316,7 +3326,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The images are microscopic views of two similar cells. What is a reason for the differences between the two micrographs? A. The lower image has a higher magnification. B. The lower image has greater resolution. C. A nucleus can only be seen in the upper image. D. The upper image is an electron micrograph.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-93-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3370,7 +3380,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Limpets are molluscs with conical shells that cling tightly to rocks on seashores. In a study of two species of limpets found on rocks along the Oregon coast, $$30$$ randomly placed quadrats were used to determine how often the two species occurred together. The table shows the data that were collected. Which statistical method will determine whether these two species occur together by chance or by some kind of interaction? A. Chi-squared test B. t-test C. Standard deviation D. Means and ranges',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-95-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3478,7 +3488,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The images of the radiolarian, a single-celled marine organism, were produced using a light microscope (left) and a scanning electron microscope (right). What is a reason for the difference in quality of these images? A. Light cannot pass through the specimen. B. Higher magnification can be achieved with the electron microscope. C. The resolution of the electron microscope is higher. D. Samples are stained with methylene blue when viewed with the light microscope.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-99-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3504,7 +3514,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which encircled area shows a clade?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-100-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3531,7 +3541,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows features of three plant phyla. Which phyla are represented by R, S and T?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-101-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3558,7 +3568,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the amounts of two substances present in food ingested by a healthy person as it moves along the gut. Which substances could X and Y be?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-102-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3585,7 +3595,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows the results of Griffith’s experiment with S and R strains of Streptococcus pneumoniae in mice (Mus musculus). What is an explanation for the results? A. Mice vary in their resistance to bacteria. B. The R strain and S strain mated. C. R strain bacteria are more heat-stable than S strain. D. DNA was transferred from heat-killed S cells to R cells.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-103-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3645,7 +3655,7 @@ export const BIOLOGY_PYQ = {
               text: 'The images show parts of plants belonging to two different phyla. State the phylum of plant X and of plant Y. X: Y:',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-105-a-q-1.webp'],
               answer: 'X: Filicinophyta\nY: Coniferophyta/Conifera/Gymnosperms',
               markScheme: 'X: Filicinophyta\nY: Coniferophyta/Conifera/Gymnosperms',
               markSchemeDiagrams: [],
@@ -3658,7 +3668,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'Not chromosomal.',
               markScheme: 'Not chromosomal.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-105-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -3677,7 +3689,7 @@ export const BIOLOGY_PYQ = {
               text: 'The cladogram includes four marsupial (non-placental mammal) families. Deduce the family that is most closely related to the Diprotodontoidea.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-105-d-q-1.webp'],
               answer: 'Vombatidae/wombats',
               markScheme: 'Vombatidae/wombats',
               markSchemeDiagrams: [],
@@ -3697,7 +3709,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The images show a guinea pig, a mouse, a horse and a whale. Which features support the classification of these four species in the same class? A. All are warm-blooded and breathe air. B. All have evolved from primates. C. All have hair or fur and feed their young with milk. D. All have a notochord, vertebrae and give birth to live young.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-106-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3724,7 +3736,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The cladogram shows the relationships of five species I to V. Which species is/are most closely related to IV? A. V only B. II and III C. III and V D. II, III and V',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-107-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3751,7 +3763,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The micrograph shows a T4 bacteriophage. Discuss the use of bacteriophages in water systems.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-108-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -3780,7 +3792,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The food conversion ratio (FCR) is the ratio between the mass of food given to a farmed animal and its corresponding increase in mass. The first bar chart shows the FCR for four farmed animals. The second bar chart shows the percentage yield of edible meat provided by each whole animal.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-109-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -3797,7 +3809,7 @@ export const BIOLOGY_PYQ = {
               text: 'Calculate how much food would be required to produce $$20\\,\\mathrm{kg}$$ of boar meat.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-109-b-q-1.webp'],
               answer: '$$120\\,\\mathrm{kg}$$',
               markScheme: '$$120\\,\\mathrm{kg}$$\nWorking not required',
               markSchemeDiagrams: [],
@@ -3829,7 +3841,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A biotic index allows water pollution to be monitored without the need for a large number of chemical tests. Aquatic invertebrates are assigned pollution tolerance levels and these are used to assess water quality. The amount of each invertebrate species in the water is measured and this is used to calculate the index. The tolerance level of three invertebrate species is shown.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-110-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -3889,7 +3901,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Cairns’ technique was used in an experiment to measure the length of DNA in the Chinese hamster (Cricetulus griseus). Fibroblast cells were grown with radioactive nucleotides. The DNA autoradiogram obtained is shown.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-111-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -3980,7 +3992,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The DNA base sequences in a gene coding for a particular protein in four different species are shown. Locations where mutations have occurred resulting in changes to the base sequences are outlined in boxes. Which cladogram shows the most likely phylogenetic relationship between the four species, based on the data provided?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-114-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4088,7 +4100,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The magnification of the micrograph is $$2000$$×. What is the maximum diameter of the nucleus in the cell labelled X? A. $$10\\,\\mathrm{\\mu m}$$ B. $$10\\,\\mathrm{nm}$$ C. $$20\\,\\mathrm{\\mu m}$$ D. $$20\\,\\mathrm{nm}$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-118-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4121,7 +4133,7 @@ export const BIOLOGY_PYQ = {
               text: 'Identify which electron micrograph shows a mitochondrion, providing one observation to support your choice.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-119-a-q-1.webp'],
               answer:
                 '«micrograph» C cristae/double membrane is visible/«folds of» membranes inside\nMust state observation',
               markScheme:
@@ -4292,7 +4304,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A survey was made of the intertidal zone at Butter Lump Bay, Great Cumbrae, Scotland. The three species of barnacle found were Elminius modestus (EM), Chthamalus montagui (CM) and Semibalanus balanoides (SB). The kite diagram shows the vertical distribution of these three species from the low tide mark at $$0\\,\\mathrm{m}$$ to $$2.25\\,\\mathrm{m}$$ above low tide.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-125-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -4462,10 +4474,12 @@ export const BIOLOGY_PYQ = {
               text: 'Using the following table, compare and contrast anaerobic cell respiration in yeasts and in humans. The first row has been completed as an example.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-127-d-q-1.webp'],
               answer: 'Award [$$1$$] per correct row.',
               markScheme: 'Award [$$1$$] per correct row.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-127-d-ms-1.webp',
+              ],
             },
           ],
         },
@@ -4482,7 +4496,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Three groups of human volunteers were given different amounts of almond nuts added to a controlled diet for a period of $$68$$ days. During that period the amount of energy released in their feces was measured.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-128-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -4533,7 +4547,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The stomach secretes hydrochloric acid into its lumen. The electron micrograph below shows part of an epithelial cell from the digestive system.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-129-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -4594,7 +4608,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which pentadactyl limb is adapted for flight?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-130-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4621,7 +4635,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A dichotomous key can be used to distinguish four types of plant. Which of the plants could be a bryophyte?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-131-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4648,7 +4662,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'On the islands of the St Kilda chain, off the coast of Scotland, there are small birds called St Kilda wrens (Troglodytes troglodytes hirtensis). They look similar to wrens on the mainland of Scotland (Troglodytes troglodytes indigenus), but they are larger and there are differences in the colour of their feathers. What is the most likely explanation for these differences? A. Convergent evolution B. Stabilizing natural selection C. Gradual divergence D. Exposure to similar selection pressure',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-132-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4675,7 +4689,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The electron micrograph shows a section through a cell. What is the name of the cell component labelled Y? A. Golgi apparatus B. Nucleus C. Cytoplasm D. Vacuole',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-133-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4702,7 +4716,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The electron micrograph shows a section through a cell. Which feature of the cell in the micrograph is consistent with the endosymbiotic theory? A. X has a single membrane. B. Y has a double membrane. C. X contains 70S ribosomes. D. Y contains 80S ribosomes.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-134-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4782,7 +4796,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What are the type of reaction and the product(s) shown in this reaction?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-137-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4863,7 +4877,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The cladogram shows some of the groups in the three domains. What domains do X, Y and Z represent?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-140-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4917,7 +4931,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows the range and classification of body mass index (BMI) values, as shown in the nomogram. What is the approximate reduction in body mass that a person of height $$155\\,\\mathrm{cm}$$ and mass $$95\\,\\mathrm{kg}$$ would have to lose to reach normal body mass? A. $$10\\,\\mathrm{kg}$$ B. $$22\\,\\mathrm{kg}$$ C. $$36\\,\\mathrm{kg}$$ D. $$54\\,\\mathrm{kg}$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-142-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -4970,7 +4984,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The image shows the wings of an insect, bird and bat.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-144-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -5018,7 +5032,9 @@ export const BIOLOGY_PYQ = {
                 'What is important is that the proper relationships are shown not the style used.',
               markScheme:
                 'What is important is that the proper relationships are shown not the style used.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-144-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -5034,7 +5050,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The photomicrograph below shows the protozoan Paramecium caudatum.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-145-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -5107,7 +5123,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'What function is performed by the part of the cell shown in the electron micrograph? A. Locomotion B. Synthesis of proteins C. Movement of chromosomes D. Breakdown of cellular organelles',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-146-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5215,7 +5231,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Bacteria cultured in a medium containing only N were transferred to a medium $$15$$ containing only N and allowed to complete one round of replication. The DNA in $$14$$ bacteria produced as a result of replication on the N medium was extracted and $$14$$ subjected to caesium chloride centrifugation which separates DNA molecules according to their density. Which centrifuge tube shows the arrangement of bands observed after one round of replication? A. Tube $$3$$ B. Tube $$4$$ C. Tube $$5$$ D. Tube $$6$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-150-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5269,7 +5285,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The electron micrograph shows a section through a plant cell. In which structure(s) is the genome of the cell contained? A. Z only B. X, Y and Z only C. W and X only D. X and Y only',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-152-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5351,7 +5367,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which evolutionary pathway is most likely to result in the evolution of analogous structures in Species W and Z?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-155-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5432,7 +5448,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows changes in pressure in the left atrium, left ventricle and aorta during a single cardiac cycle. At what point during the cycle does the atrioventricular valve close?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-158-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5459,7 +5475,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows part of a mammalian cell. What is the specialized function of this mammalian cell? A. Locomotion B. Absorption C. Reception of stimuli D. Gas exchange',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-159-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5486,7 +5502,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The cladogram shows one theory of how species of hominin evolved. What can be deduced using the information in the cladogram? A. The closest species to K. platyops is A. africanus. B. A. afarensis is extinct. C. The DNA of H. sapiens is the same as that of H. ergaster. D. H. sapiens and P. robustus shared a common ancestor.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-160-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5513,7 +5529,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'What is the correct arrangement for the components of one strand in a DNA molecule?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-161-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5540,7 +5556,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows the result of DNA profiling of a mother, a child and four men. Which man is most probably the father of the child?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-162-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5595,7 +5611,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'John Cairns used the technique of autoradiography to produce photographs of DNA from the bacterium E. coli. Which conclusion was drawn from his experiments? A. The DNA in all organisms is circular. B. DNA in E. coli naturally contains thymidine. C. DNA replication is conservative. D. The DNA in E. coli is $$900\\,\\mathrm{\\mu m}$$ in length.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-164-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5648,7 +5664,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What occurs during inhalation?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-166-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5702,7 +5718,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows the northern sea nettle (Chrysaora melanaster). To which phylum does C. melanaster belong? A. Porifera B. Cnidaria C. Platyhelmintha D. Annelida',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-168-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5916,7 +5932,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Data regarding the presence (+) or absence (–) of five traits in several different species are shown in the table. Which cladogram best represents the relationship between the five species?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-175-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -5943,7 +5959,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The micrograph of a section through a plant stem shows at least ten different types of cells. What explains the differences between these cells? A. Only one gene is expressed in each cell type. B. Different genes are expressed in each cell type. C. Only useful genes remain in the DNA of each cell type. D. Changes in the DNA sequence take place when these cells develop.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-176-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -6260,7 +6276,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-unity-and-diversity-183-b-ms-1.webp',
+              ],
             },
           ],
         },
@@ -7022,7 +7040,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Vitamin D is converted from an inactive form to an active form by exposure to sunlight. The graph shows the mortality (death rate) from falls in women over $$75$$ as a function of latitude (distance from the equator). Vitamin D deficiency can cause low blood calcium concentrations (hypocalcemia). Very low blood calcium can have an impact on heart function. The first ECG is for a patient with normal blood calcium concentrations. The second ECG is for a patient who has very low blood calcium concentrations.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-2-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -7115,7 +7133,7 @@ export const BIOLOGY_PYQ = {
               text: 'The micrograph shows cardiac muscle. The structure labelled X in the micrograph is a junction between two cardiac muscle cells. Identify the structure labelled X.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-3-b-q-1.webp'],
               answer: 'intercalated disc',
               markScheme: 'intercalated disc',
               markSchemeDiagrams: [],
@@ -7134,7 +7152,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram is of a liver sinusoid.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-4-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -7181,7 +7199,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Two models of plasma membrane structure are shown. Phospholipase C is an enzyme that digests the polar heads of phospholipids. Scientists used phospholipase C to test these models of membrane structure. They found that the enzyme could digest the heads of phospholipids in the plasma membranes of red blood cells.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-5-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -7201,7 +7219,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'Accept label to top protein.',
               markScheme: 'Accept label to top protein.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-5-b-i-ms-1.webp',
+              ],
             },
             {
               label: '(b)(ii)',
@@ -7213,7 +7233,9 @@ export const BIOLOGY_PYQ = {
                 'Accept a label to any part of any phospholipid\nAccept different form of labelling that clearly indicate the phospholipids.',
               markScheme:
                 'Accept a label to any part of any phospholipid\nAccept different form of labelling that clearly indicate the phospholipids.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-5-b-ii-ms-1.webp',
+              ],
             },
             {
               label: '(c)(i)',
@@ -7289,7 +7311,9 @@ export const BIOLOGY_PYQ = {
                 'a. «first set of» gametes/parental genotype I , i\nb. «other set of» gametes/parental genotype I , i\nc. «genotypes of offspring are respectively» I I , I i, I i, ii All four correct\nd. «phenotypes of offspring are respectively» AB, B, A, O All four correct',
               markScheme:
                 'a. «first set of» gametes/parental genotype I , i\nA\nb. «other set of» gametes/parental genotype I , i\nB\nc. «genotypes of offspring are respectively» I I , I i, I i, ii All four correct\nA B\nB\nA\nrequired.\nd. «phenotypes of offspring are respectively» AB, B, A, O All four correct\nrequired linked to genotypes\nAward marks only for the first grid if more than one drawn;\ne.g. of Punnett grid\nAnswers can be given in a Punnett grid or in prose.\nAccept the four possible blood groups of the offspring anywhere in the answer.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-6-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -7426,7 +7450,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Chthamalus and Balanus are two species of barnacles that live attached to rocks between the low and high tide level of the sea. The distribution of each species is influenced by the presence of their own species and different species.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-10-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -7477,7 +7501,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The QT interval corresponds to the time it takes for the ventricles of the heart to contract and then start to refill with blood before beginning the next contraction. Measures of QT interval were taken from $$15$$-year-old female patients with anorexia nervosa and compared to healthy females of the same age. The body mass, heart rate and the mass of the left ventricle were also measured and the mean values are shown in the table.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-11-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -7508,7 +7532,7 @@ export const BIOLOGY_PYQ = {
               text: 'State the two causes of normal heart sounds.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-11-c-q-1.webp'],
               answer:
                 'atriaventricular/AV valve closing and semilunar/SV valves closing\nBoth valves need to be addressed for the mark.',
               markScheme:
@@ -7530,7 +7554,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The table shows the nutritional information for two different types of milk as it is displayed on the carton. The information in both tables is based on a $$250\\,\\mathrm{g}$$ serving and shows the recommended daily allowance (RDA) for each nutrient.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-12-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -7591,7 +7615,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Edible insects have been a part of traditional human diets in many countries. For example, crickets are insects commonly eaten in Asia and Africa. Many studies have looked at the prospects of raising insects on a commercial scale for direct human consumption as food or indirectly by feeding insects to farm animals. One factor to consider is which organisms are most efficient at converting the feed they eat into animal protein that can be consumed. A study compared the percentage of mass that was edible in two common farm animals and in crickets. The yellow mealworm (Tenebrio molitor) is native to temperate regions of the world and has been studied as a possible means of producing food in countries with that type of climate. The amino acid content of yellow mealworms and cattle was analysed. The table shows the results for seven amino acids that are required in the human diet. The environmental impact of producing protein from mealworms was compared with the impact of producing traditional protein sources. The graphs show the greenhouse gas production (global warming potential) and land use due to the production of $$1\\,\\mathrm{kg}$$ of protein from mealworms, chickens and cattle.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-13-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -7699,7 +7723,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The micrograph shows a section through the human liver.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-14-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -7794,7 +7818,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a molecular structure. Which type of molecule is shown? A. Amino acid B. Lipid C. Carbohydrate D. Nucleotide',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-17-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -7821,7 +7845,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the human digestive system. Which organ is responsible for the majority of the absorption of digested food?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-18-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -7847,7 +7871,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows a cell in the lining of the stomach.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-19-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -7888,7 +7912,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Rats were injected with antibodies that induced phagocytosis of red blood cells (erythrocytes) leading to their breakdown. The graph shows the percentage of intact and partially digested erythrocytes in cells of the liver as observed under the microscope.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-20-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -7945,7 +7969,7 @@ export const BIOLOGY_PYQ = {
               text: 'The diagram shows the use of a sphygmomanometer in the measurement of blood pressure. Identify the systolic pressure and diastolic pressure for this adult male. Systolic pressure (mm Hg): Diastolic pressure (mm Hg):',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-21-a-q-1.webp'],
               answer: 'systolic: $$115$$\ndiastolic: $$77$$ «mmHg»\nBoth needed for the mark.',
               markScheme: 'systolic: $$115$$\ndiastolic: $$77$$ «mmHg»\nBoth needed for the mark.',
               markSchemeDiagrams: [],
@@ -7967,7 +7991,7 @@ export const BIOLOGY_PYQ = {
               text: 'The photomicrograph shows cardiac muscle. Label the structures I and II.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-21-c-q-1.webp'],
               answer: 'I: nucleus\nII: intercalated disc',
               markScheme: 'I: nucleus\nII: intercalated disc',
               markSchemeDiagrams: [],
@@ -8014,7 +8038,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'What is the position of heart valves when blood pressure is highest in the aorta?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-23-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -8040,7 +8064,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Data-based / experimental',
           question: 'The micrograph shows a section of an organ in the human body.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-24-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -8067,7 +8091,7 @@ export const BIOLOGY_PYQ = {
               text: 'The actual length of the structure labelled Y is $$0.8\\,\\mathrm{mm}$$ between the two black lines. Calculate the magnification of the micrograph. Working should be shown.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-24-c-q-1.webp'],
               answer:
                 'a. calculation shown with accurate measurement of length of villus\nOR\n$$53$$\n$$0.8$$ or\n$$54$$\n$$0.8$$ or\n$$55$$\n$$0.8$$ «mm»\nFor the first marking point to be awarded, the measurement must be between\n$$53$$ and $$55\\,\\mathrm{mm}$$.\nb. $$67$$ or $$68$$ or $$68$$\nAllow any value between $$67$$ and $$69$$ inclusive.\nAccept decimals e.g. $$68.75$$.\nAllow ECF from first marking point.',
               markScheme:
@@ -8089,7 +8113,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image is of a Paramecium Which function is accomplished by structures X and Y in the Paramecium?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-25-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -8305,7 +8329,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'A spirometer was used to measure the ventilation rate of a person at rest and pedaling at $$22\\,\\mathrm{km}$$ per hour on an exercise bike.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-33-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -8379,7 +8403,7 @@ export const BIOLOGY_PYQ = {
               text: 'In a study of brain organization, several factors were investigated. The relationship between the volumes of grey and white matter across mammalian species was compared. Describe the relationship between the volume of white matter and grey matter.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-35-a-q-1.webp'],
               answer:
                 'a. positive correlation «between grey matter volume and white matter volume»\nOR\nas white matter «volume» increases so does grey matter «volume»\nb. As animal/brain size increase the volume of grey and white matter are\n«approaching» equal\nOR\nas volume of grey matter increases, the ratio grey : white becomes closer to $$1$$',
               markScheme:
@@ -8451,7 +8475,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which of the organisms A–D, identified by the key, represents a reptile?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-37-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -8478,7 +8502,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Dialysis membrane was set up to model digestion and absorption in the small intestine. What is a limitation of this model? A. There can be no active transport. B. Maltose will pass through the membrane. C. Lipase should be present with protein. D. The membrane is not permeable to starch.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-38-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -8586,7 +8610,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The image shows a section through the ileum as viewed under the light microscope.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-42-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -8597,7 +8621,9 @@ export const BIOLOGY_PYQ = {
               answer: 'arrow pointing at an epithelial cell',
               markScheme:
                 'arrow pointing at an epithelial cell\nAccept a bracket label to show the epithelium epithelial cell layer',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-42-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -8626,7 +8652,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The scanning electron micrograph (SEM) shows a cell in the liver responsible for the breakdown of erythrocytes. The cells are found in the lining of the sinusoid walls.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-43-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -8758,7 +8784,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the male reproductive organs in front view. Which structures are indicated by the letters X, Y and Z?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-47-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -8785,7 +8811,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Membrane structure can be investigated using a technique known as freeze fracture. Cells are frozen and then split. Fracturing often occurs between the two phospholipid layers of membranes in the cell. An electron micrograph of such a fractured membrane is shown.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-48-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -8890,7 +8916,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Reef-building corals are an association between two organisms: coral polyps and Zooxanthellae.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-51-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -8992,7 +9018,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Breastfed infants with rickets sometimes have seizures due to low blood calcium levels. A study was carried out to investigate the relationship between maternal blood vitamin D levels and the incidence of these infant seizures.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-53-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -9054,7 +9080,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The graph below shows a normal electrocardiogram (ECG) trace.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-54-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -9130,7 +9156,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the structure of palmitic acid. What type of fatty acid is palmitic acid? A. It is monounsaturated. B. It is polyunsaturated. C. It is saturated. D. It is a trans-fatty acid.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-56-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -9157,7 +9183,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'In an investigation to compare the elasticity of arteries and veins, rings of the same diameter ($$20\\,\\mathrm{mm}$$) of artery and vein tissue were cut from blood vessels obtained from a mammal. Each ring was attached to a clamp. Multiple masses of $$10\\,\\mathrm{g}$$ were added and removed. The vertical diameter of the artery and the vein was measured, both with the mass and once the mass had been removed. The results are shown in the table.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-57-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -9181,7 +9207,9 @@ export const BIOLOGY_PYQ = {
                 'a. width/section depth/slice of the ring;\nb. same animal/age/freshness/temperature;\nDon’t accept thickness or diameter.',
               markScheme:
                 'a. width/section depth/slice of the ring;\nb. same animal/age/freshness/temperature;\nDon’t accept thickness or diameter.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-57-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -9209,7 +9237,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram below represents a small-scale biogas fermenter.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-58-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -9261,7 +9289,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'To investigate whether carbon dioxide is required for photosynthesis, a plant was irrigated using water from which carbon dioxide had been removed and was then placed in the apparatus shown in the diagram. The apparatus was left in darkness for $$24$$ hours to destarch the leaves. Then, after several hours in light, a leaf was removed from the plant and found to contain no starch when tested. A control was performed using a second plant. A leaf from this plant tested positive for starch.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-59-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -9304,7 +9332,7 @@ export const BIOLOGY_PYQ = {
               text: 'A chromatograph was made of the photosynthetic pigments of a leaf of the plant. Outline what measurements would be taken to identify pigment X.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-59-d-q-1.webp'],
               answer:
                 'a. the distance travelled from the origin/O to the solvent front;\nb. the distance travelled by the pigment (from the origin O to X);\nAccept X to solvent front if the candidate indicates that this allows O to X to be\ncalculated.',
               markScheme:
@@ -9326,7 +9354,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the human heart. Which shows the sequence of blood flow in the heart? A. III IV I B. IV III II C. VII VIII I D. VIII VII VI',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-60-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -9379,7 +9407,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows an aerated fermenter commonly used in biotechnology.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-62-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -9428,7 +9456,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Consumption of dark chocolate has been shown to have health benefits. A study was undertaken to see the effects of epicatechin (Epi), a substance in dark chocolate, on the aerobic capacity of leg muscles of mice. A group of adult mice was used to measure the effects of a low dose of Epi given over $$15$$ days. The mice were divided into four groups and given either water or Epi and were either kept idle (no exercise) or made to exercise on a treadmill. After $$15$$ days, the results were analysed. The blood capillary density in leg muscle was measured under the light microscope. Leg muscle tension was measured over time during a treadmill exercise in all four groups. The muscle is considered to reach a point of fatigue when there is a decrease in tension to $$50\\%$$ of the initial tension. The scientists tested the expression of four different mitochondrial proteins. The protein samples were taken from leg muscles. The technique that was used to quantify the amount of protein expressed was Western blotting. In this procedure the thickness of the band is an indicator of the amount of protein.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-63-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -9604,7 +9632,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Ecologists studied the distribution of five species of insectivorous wood warblers of the genus Dendorica living on different parts of coniferous trees in mature forests.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-65-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -9669,7 +9697,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The photomicrograph drawing shows a longitudinal section of the small intestine. What is the function of the tissue layers labelled X and Y? A. Secretion of digestive enzymes B. Absorption of digested food C. Transport of absorbed foods D. Movement of food in the intestine',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-66-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -9702,7 +9730,7 @@ export const BIOLOGY_PYQ = {
               text: 'The table shows the origin and function of gastric secretions in the digestive system. Identify the missing items by completing the table.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-67-a-q-1.webp'],
               answer:
                 'Secretion: gastrin;\nFunction: digest proteins;\nSecreting cells: parietal;\nIf more than one answer do not give the mark unless all are correct.',
               markScheme:
@@ -9736,7 +9764,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The micrograph shows a section through part of the liver. The diagram illustrates the details of what is found within the marked area.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-68-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -9797,7 +9825,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Keratin is a protein found in hair, nails, wool, horns and feathers. The graphs show the relative keratinase activity obtained in experiments into keratin digestion at different pH values and different temperatures.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-69-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -9850,7 +9878,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A diagram of a membrane In the diagram, which structure is an intrinsic or integral protein?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-70-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -9877,7 +9905,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Starch from different sources contains differing proportions of amylose and amylopectin. Potatoes (Solanum tuberosum) have been genetically modified to produce high-amylopectin starch (Amflora potatoes). Heat induces starch to form a gel in excess water. The graph shows gel formation temperature at different amylose concentrations.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-71-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -9930,7 +9958,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A diagram of a membrane In the diagram, which part of the membrane structure does the molecule below form?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-72-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -9956,7 +9984,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which molecule could be hydrolysed into amino acids?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-73-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -10022,7 +10050,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The Framingham heart study was an observational study that went on for $$20$$ years. The following data were produced. Which conclusion can be drawn, based on these data? A. It is better to eat margarine than to eat butter. B. The more margarine consumed, the greater the incidence of coronary heart disease. C. Butter is a natural product whereas margarine is hydrogenated vegetable oil that leads to coronary heart disease. D. Margarine causes more heart related deaths than butter.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-75-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -10049,7 +10077,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows a leaf from Dryopteris arguta.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-76-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -10152,7 +10180,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A student recorded their dietary consumption over a $$24$$-hour period into diet tracker software. The record of their consumption is shown in the table. The bar chart shows the degree to which the student’s diet met the recommended daily target for five food groups.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-78-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -10213,7 +10241,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows red blood cells and undifferentiated tissue cells. Diffusion of oxygen from blood cells to tissue cells is represented by arrow $$3$$ in the diagram. What molecules are shown diffusing by arrow $$1$$ and arrow $$2$$?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-79-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -10295,7 +10323,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Chronic Obstructive Pulmonary Disease (COPD) is characterized by progressive airflow limitation. Classification of COPD as mild, moderate or severe is based on measurement of Forced Expiratory Volume (FEV), which is the maximum volume of air that can be exhaled in one second. The table shows the numbers of individuals in each COPD class and their mean FEV for a Swedish study of $$349$$ people. The elasticity and resilience of the lungs are mainly provided by the protein elastin. Degradation of elastin produces peptides called desmosines. Desmosines in urine or blood plasma have been proposed as biomarkers of lung degradation. The relationship between urine desmosines, plasma desmosines and COPD severity in patients was assessed. The graph shows the relationship between the diffusion capacity of the lungs for carbon monoxide (CO) and urine desmosines.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-82-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -10403,7 +10431,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Data-based / experimental',
           question: 'The micrograph shows a transverse section through blood vessels of a mammal.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-83-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -10444,7 +10472,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows a simplified fermenter used in the production of penicillin.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-84-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -10535,7 +10563,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows changes in the pressure and volume of the left ventricle during normal heartbeat. The phonocardiogram records heart sounds during the cardiac cycle.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-86-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -10588,7 +10616,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Trends in tobacco smoking and mortality due to lung cancer were measured in male and female smokers aged $$35$$ to $$59$$ living in the United Kingdom from $$1950$$ to $$2000$$. The first graph represents the proportion of smokers in the population. The second graph represents the mortality rate (deaths per year per $$100000$$ people) from lung cancer. The incidence of lung cancer in $$75$$-year-old males was studied comparing current smokers, former smokers and non-smokers.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-87-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -10665,7 +10693,7 @@ export const BIOLOGY_PYQ = {
               text: 'State two respiratory diseases, other than lung cancer, caused by smoking.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-87-g-q-1.webp'],
               answer: 'a. emphysema\nb. bronchitis\nc. COPD\nd. asthma\ne. pneumonia',
               markScheme:
                 'a. emphysema\nb. bronchitis\nc. COPD\nd. asthma\ne. pneumonia\nOnly mark first two',
@@ -10686,7 +10714,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows the liver. The arrows show the direction of blood flow into and out of the liver.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-88-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -10771,7 +10799,7 @@ export const BIOLOGY_PYQ = {
               text: 'Label the area where cellulose is found in the micrograph of a plant cell.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-90-a-i-q-1.webp'],
               answer: 'label placed anywhere along outside perimeter/cell wall of plant cell',
               markScheme: 'label placed anywhere along outside perimeter/cell wall of plant cell',
               markSchemeDiagrams: [],
@@ -10851,7 +10879,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'How are the insides of alveoli prevented from sticking together?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-92-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -10959,7 +10987,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows an electron micrograph of a cell. Which organelles correspond to the labels in the electron micrograph of this cell?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-96-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11013,7 +11041,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The Davson–Danielli model of membrane structure proposed that membranes were composed of a phospholipid bilayer that lies between two layers of globular proteins, as shown in this diagram. What evidence supported this model? A. An electron micrograph that showed two dark lines with a lighter band in between B. Freeze-fracture electron microscopy C. Evidence that all membranes are identical D. The hydrophobic regions of protein would be in contact with water',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-98-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11094,7 +11122,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which molecule represents a lipid?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-101-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11154,7 +11182,9 @@ export const BIOLOGY_PYQ = {
                 'a. correct structure of two amino acids\nb. H O lost\n$$2$$\nc. C from COOH of one links to N of NH /NH\nfrom the other\nd. correct labelling of the peptide bond\ne.g.\n$$2$$\n$$3$$+',
               markScheme:
                 'a. correct structure of two amino acids\nb. H O lost\n$$2$$\nc. C from COOH of one links to N of NH /NH\nfrom the other\nd. correct labelling of the peptide bond\ne.g.\n$$2$$\n$$3$$+',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-102-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -11182,7 +11212,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which description matches the protein?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-103-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11345,7 +11375,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Leptin helps to regulate body mass in humans and mice. The image shows an obese mouse (O) and a normal mouse (N). What hypothesis could account for the differences between the mice? A. The hypothalamus of mouse O stopped producing leptin. B. Adipose cells of mouse O are continuously producing leptin. C. Mouse N has a defective leptin receptor. D. Leptin binds to receptors in the hypothalamus of mouse N.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-109-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11398,7 +11428,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows the human heart.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-111-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -11408,7 +11438,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'both labelled clearly as in diagram',
               markScheme: 'both labelled clearly as in diagram',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-111-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -11470,7 +11502,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows the structure of an alveolus and an adjacent capillary.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-112-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -11517,7 +11549,7 @@ export const BIOLOGY_PYQ = {
               text: 'The image shows a normal human brain in vertical section. Identify the parts of the brain labelled X and Y.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-113-a-q-1.webp'],
               answer: 'X = cerebellum\nY = pituitary gland',
               markScheme: 'X = cerebellum\nY = pituitary gland',
               markSchemeDiagrams: [],
@@ -11567,7 +11599,7 @@ export const BIOLOGY_PYQ = {
               text: 'The liver receives blood from the digestive system via the hepatic portal vein as shown. Compare and contrast the composition of the blood in the hepatic portal vein with the composition of the blood in the hepatic vein.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-114-a-q-1.webp'],
               answer:
                 'Compare:\na. both HPV and HV deoxygenated blood\nOR\nboth have high levels of $$CO_{2}$$\nContrast:\nb. HPV blood richer in nutrients/glucose/amino acids than HV\nOR\nHV blood lower levels of some toxins\nOR\nHV blood has higher levels of urea/cholesterol/fatty acids/glycerol/Fe\n$$2$$+\nAccept converse.\nOne comparison and one contrast for two marks.',
               markScheme:
@@ -11601,7 +11633,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'In an experiment to explore the effect of exercise on ventilation rate, a subject breathed into a data logging sensor that measured air flow. The graphs show the result before the subject exercised and immediately after the exercise had finished.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-115-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -11689,7 +11721,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'An oval-shaped stem cell cluster is shown in the micrograph.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-117-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -11754,7 +11786,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The starch found in potato tubers (Solanum tuberosum) is normally a mixture of $$80\\%$$ amylopectin and $$20\\%$$ amylose. The Amflora potato is genetically modified to alter this ratio. The modified potato is not suitable for human consumption but is grown for industrial uses.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-118-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -11815,7 +11847,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The Davson-Danielli model of membrane structure was proposed in the $$1930\\,\\mathrm{s}$$. When electron micrographs of membranes were first produced, they were used as evidence for this model. The micrograph shows two adjacent membranes (indicated with arrows). Explain how the appearance of membranes in electron micrographs was used as evidence to support the Davson-Danielli model.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-119-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11844,7 +11876,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'What part of the plasma membrane is fluid, allowing the movement of proteins in accordance with the fluid mosaic model?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-120-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11871,7 +11903,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Apparatus was set up as shown to collect data. The graph shows the results after $$47$$ minutes of data collection. What causes the rates to differ? I. Different concentration gradients at the start II. Diffusion of sugar is initially greater in Y than in X III. The systems are reaching equilibrium over time A. I only B. II only C. I and III only D. II and III only',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-121-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11898,7 +11930,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows some codons for five amino acids. Which of these DNA strands will code for the amino acid sequence glycine-serine- glycine? A. CCUUCGCCG B. CCTTCGCCG C. GGAAGCGGA D. CCUUCGCCU',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-122-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11952,7 +11984,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The chart shows features of three organisms X, Y and Z. To which domain does each organism belong?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-124-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -11985,7 +12017,7 @@ export const BIOLOGY_PYQ = {
               text: 'Label X and Y on the diagram of the heart.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-125-a-q-1.webp'],
               answer: 'X: pulmonary artery\nY: left atrium',
               markScheme: 'X: pulmonary artery\nY: left atrium\nAccept auricle',
               markSchemeDiagrams: [],
@@ -12029,7 +12061,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Measurements of the lung capacity of a student were recorded using a spirometer and displayed with a data logger. Initially the student was at rest, then changed to carrying out strenuous exercise. The results are displayed in the graph.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-126-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -12079,7 +12111,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The bar chart shows the percentage loss of mass by various organs and tissues of the body of a person due to starvation. The overall body mass loss was $$40\\%$$.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-127-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -12130,7 +12162,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'An electrocardiogram (ECG) records the electrical activity of the heart over a period of time using electrodes placed on the skin. The ECG shown is from a patient whose heart was beating irregularly until it was treated using a defibrillator (arrows) which restored normal electrical activity.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-128-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -12181,7 +12213,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows an electron micrograph of part of a cell. Which features do the two structures labelled X and Y have in common? A. They are surrounded by a double membrane. B. They contain 70S ribosomes. C. They contain naked DNA. D. They are only found in leaf cells.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-129-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12208,7 +12240,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'What are these structures? A. Fatty acids in the small intestine B. Bacteria in the large intestine C. Villi in the small intestine D. Feces egested from the large intestine',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-130-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12262,7 +12294,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The images show a sequence of changes in an organism. What is the change and which process is necessary for it to occur?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-132-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12289,7 +12321,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which graph represents the change in cell surface area to volume ratio with increasing cell diameter?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-133-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12316,7 +12348,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'What type of molecule is formed by the chemical reaction shown in the diagram? A. Dipeptide B. Disaccharide C. Diglyceride D. Cellulose',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-134-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12370,7 +12402,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the human female reproductive system. What is produced by structure X? A. FSH B. X chromosomes C. Fertilized eggs D. Estrogen and progesterone',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-136-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12424,7 +12456,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The micrograph is of a longitudinal section through the small intestine. Which letter represents the circular muscle layer?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-138-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12478,7 +12510,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows an organism belonging to the Kingdom Animalia. What feature does this organism have in common with all members of the phylum chordata? A. Legs and wings B. Mouth but no anus C. Bilateral symmetry D. Chitinous exoskeleton',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-140-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12505,7 +12537,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the human heart. After a red blood cell picks up oxygen in the lungs, which sequence shows the path it could take when passing through the heart during its circuit of the body? A. I → II → III → IV B. II → I → IV → III C. IV → III → I → II D. IV → III → II → I',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-141-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12559,7 +12591,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows concentrations of potassium ions and sodium ions inside and outside human cells. What explains these concentrations? A. Potassium ions diffuse in and sodium ions diffuse out. B. Sodium ions diffuse in and potassium ions diffuse out. C. Active transport pumps sodium ions in and potassium ions out. D. Active transport pumps sodium ions out and potassium ions in.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-143-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12586,7 +12618,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'An experiment was carried out on osmosis in carrot (Daucus carota) root tissue and potato (Solanum tuberosum) tuber tissue. Similar sized pieces of tissue were cut and soaked in different sucrose solutions for $$24$$ hours. The results are shown in the graph below.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-144-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -12651,7 +12683,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The photomicrograph shows a section through a human small intestine. Which statement corresponds to the labelled structures? A. X moves food along the intestine. B. Y is the mucosa. C. Y contains lacteals. D. Z causes peristalsis',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-145-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12732,7 +12764,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows two polysaccharides, formed from condensation of many glucose molecules. What are the names of X and Y?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-148-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12814,7 +12846,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a motor neuron. What are the biochemical nature and function of the myelin sheath? A. The myelin sheath is mainly protein which allows growth of the axon. B. The myelin sheath is mainly protein which acts as membrane carriers. C. The myelin sheath is mainly lipid which allows saltatory conduction. D. The myelin sheath is mainly lipid which provides an energy source.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-151-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12841,7 +12873,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the results of measuring two factors in the blood of patients with HIV/AIDS. What do X and Y represent?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-152-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12868,7 +12900,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a type of fatty acid. What type of fatty acid is shown? A. Trans unsaturated B. Cis unsaturated C. Trans saturated D. Cis saturated',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-153-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12895,7 +12927,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows a spirometer trace of oxygen consumption when breathing at rest and during exercise. What explains the difference between the traces at regions X and Y on the graph? A. At X, the internal intercostal muscles contract more than the external intercostal muscles. B. At Y, the ribcage moves up and out more than at X. C. At X, the diaphragm flattens more per breath than at Y. D. At Y, the intercostal muscles contract more slowly than at X.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-154-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -12949,7 +12981,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'In $$1628$$, the physician William Harvey described details of the circulation of blood for the first time. In one experiment, he tied a tight bandage around the upper arm of a volunteer to display the blood vessels in the lower arm more clearly. He pressed his finger on the blood vessel at H. At the same time, he pushed the blood in the vessel from H to O with a second finger, removing the blood as shown in the diagram. When the finger at H was released, the blood vessel refilled with blood.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-156-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -12988,7 +13020,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'A study was conducted on $$25$$ healthy, non-smoking males to look at the effect of exercise and altitude on ventilation rate. Subjects were first asked to rest in a sitting position for six minutes. They then pedalled for three periods of six minutes at increasing exercise intensity: at $$20\\%$$, $$30\\%$$ and $$40\\%$$ of their maximal aerobic power. The entire study was conducted either in normal sea level oxygen conditions or in lower oxygen conditions simulating an altitude of $$4000\\,\\mathrm{m}$$. The results are shown in the bar chart.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-157-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -13040,7 +13072,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Celiac disease is an immune reaction to eating gluten, a protein found in many cereals. The diagram shows the arrangement of normal villi and villi affected by celiac disease in the small intestine.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-158-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -13093,7 +13125,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The photograph shows small, isolated Eucalyptus forest fragments in New South Wales, Australia, as part of a long-term experiment on habitat fragmentation.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-159-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -13179,12 +13211,14 @@ export const BIOLOGY_PYQ = {
               text: 'The figure shows a tripeptide. Label one peptide bond in this molecule.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-161-a-q-1.webp'],
               answer:
                 'circle/bracket around peptide bond / arrow pointing to peptide bond / peptide\nbond labelled;\nAllow either peptide bond\nAllow if adjacent C=O and NH groups are included in the circle/bracket, but do\nnot allow if other parts of the molecule are included',
               markScheme:
                 'circle/bracket around peptide bond / arrow pointing to peptide bond / peptide\nbond labelled;\nAllow either peptide bond\nAllow if adjacent C=O and NH groups are included in the circle/bracket, but do\nnot allow if other parts of the molecule are included',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-161-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -13250,7 +13284,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which organism is a member of the filicinophyta? (Note that these are not to scale)',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-163-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -13351,7 +13385,7 @@ export const BIOLOGY_PYQ = {
               text: 'This micrograph shows a transverse section of an artery. Explain how the specialized structures of arteries help them to achieve their function',
               marks: 6,
               difficulty: 'Hard',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-166-a-q-1.webp'],
               answer:
                 'a. arteries carry blood at high pressure;\nb. rupture of arteries is prevented by thick muscular/elastic walls;\nc. narrow lumen to maintain a high blood pressure;\nd. elastic tissue allows artery to stretch and recoil (to even out pressures);\ne. arteries have muscle layers which contract to increase/control the blood flow;\nf. folding in the endothelium allows stretching\nOR\nsmooth endothelium reduces friction;',
               markScheme:
@@ -13440,7 +13474,9 @@ export const BIOLOGY_PYQ = {
                 'a. small intestine is where nutrients are absorbed into the bloodstream;\nb. very long to maximize absorption;\nc. (the small intestine) is lined with (smooth) muscle to allow for the mixing/ and\nmoving of digested food;\nd. muscles are circular and longitudinal;\ne. that perform peristalsis;\nf. the pancreas (and gall bladder) secretes substances into the small intestine to\naid digestion;\ng. contain villi, to increase surface area;\nh. villi have microvilli to increase surface area even more;\ni. villi absorb products of digestion/mineral ions/vitamins/glucose;\nj. dense capillary network rapidly transports absorbed products;\nk. lacteal absorbs lipids from the intestine (into the lymphatic system);\nl. (most of the) chemical digestion (into monomers) occurs in small\nintestine/description of specific enzyme action;\nAccept annotated diagrams as part of the explanation.',
               markScheme:
                 'a. small intestine is where nutrients are absorbed into the bloodstream;\nb. very long to maximize absorption;\nc. (the small intestine) is lined with (smooth) muscle to allow for the mixing/ and\nmoving of digested food;\nd. muscles are circular and longitudinal;\ne. that perform peristalsis;\nf. the pancreas (and gall bladder) secretes substances into the small intestine to\naid digestion;\ng. contain villi, to increase surface area;\nh. villi have microvilli to increase surface area even more;\ni. villi absorb products of digestion/mineral ions/vitamins/glucose;\nj. dense capillary network rapidly transports absorbed products;\nk. lacteal absorbs lipids from the intestine (into the lymphatic system);\nl. (most of the) chemical digestion (into monomers) occurs in small\nintestine/description of specific enzyme action;\nAccept annotated diagrams as part of the explanation.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-167-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -13566,7 +13602,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a section through a membrane. What are the modes of transport in the diagram?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-172-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -13620,7 +13656,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which molecule is depicted in the diagram? A. A saturated fatty acid B. An unsaturated fatty acid C. A trans fat D. A vegetable oil',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-174-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -13710,7 +13746,9 @@ export const BIOLOGY_PYQ = {
                 'a. gametes of both parents shown as a capital and small letter (e.g. L and l)\nb. possible F1 genotypes\nc. $$25\\%$$ lactose intolerant, $$50\\%$$ carriers, $$25\\%$$ lactose tolerant\nOR\n$$75\\%$$ tolerant and $$25\\%$$ intolerant\nOR\nchild has $$25\\%$$/$$1$$:$$4$$/\n$$1$$\n$$4$$ chances of inheritance of intolerance',
               markScheme:
                 'a. gametes of both parents shown as a capital and small letter (e.g. L and l)\nb. possible F1 genotypes\nc. $$25\\%$$ lactose intolerant, $$50\\%$$ carriers, $$25\\%$$ lactose tolerant\nOR\n$$75\\%$$ tolerant and $$25\\%$$ intolerant\nOR\nchild has $$25\\%$$/$$1$$:$$4$$/\n$$1$$\n$$4$$ chances of inheritance of intolerance',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-176-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -13858,7 +13896,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which graph best represents the relationship between the concentration of chloride ions in the external environment of a cell and the rate at which the chloride ions move by facilitated diffusion into the cytoplasm of the cell?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-180-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -13885,7 +13923,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The chart classifies individuals according to their height and mass. Based on the information provided, which individual is most at risk of diseases associated with the accumulation of excessive body fat?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-181-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -13939,7 +13977,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The images show a structure found on members of a phylum of green plants. What is the name of the phylum to which the organisms belong? A. Coniferophyta B. Angiospermophyta C. Filicinophyta D. Bryophyta',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-183-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -14128,7 +14166,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Testosterone is a hormone that is important for male reproductive development. To which group of compounds does testosterone belong? A. Nucleotides B. Carbohydrates C. Lipids D. Amino acids',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-190-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -14155,7 +14193,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows some of the organs associated with the digestion of starch. Which o amylase?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-191-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -14209,7 +14247,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows changes in the membrane potential in an action potential. What is the approximate value of the threshold potential? A. $$-88$$ mV B. $$-70$$ mV C. $$-50$$ mV D. +$$45$$ mV',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-193-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -14236,7 +14274,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagrams represent the structure of a protein before and after it has become denatured.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-194-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -14368,7 +14406,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The light micrograph shows two blood vessels, an artery and a vein, in transverse sectio What explains the different shapes of these blood vessels? A. Arteries do not have valves. B. Muscle cells are found only in the walls of veins. C. Arteries have a larger lumen-to-wall thickness ratio. D. There are fewer elastic fibres in the walls of veins.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-198-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -14422,7 +14460,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Pressure changes inside the thorax cause the movement of air in and out of the lung alveoli during ventilation. Alveolar pressure correlates to thoracic pressure. The diagram shows pressure changes in lung alveoli during ventilation in relation to normal atmospheric pressure. What causes forced movement of air out of the lungs at T?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-200-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -14449,7 +14487,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which labelled structure of the male reproductive system contributes to formation of semen?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-201-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -14503,7 +14541,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The plant in the diagram has vascular tissue and reproduces by spores. To which phylum does the plant belong? A. Bryophyta B. Filicinophyta C. Coniferophyta D. Angiospermophyta',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-203-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -14530,7 +14568,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Pasteur used swan-necked flasks and a nutrient broth to demonstrate that spontaneous generation of organisms does not occur on Earth. Some students performed a similar experiment using two swan-necked flasks, one containing broth which had been previously boiled and another containing broth which had not been boiled. The flasks were left in the school laboratory and observed after one week. What is the evidence against the spontaneous generation theory? A. Microorganisms died in flask F due to high temperatures. B. No microorganisms grew in either flask. C. Microorganisms grew in flask G. D. No microorganisms grew in flask F but many grew in flask G.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-204-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -14649,7 +14687,9 @@ export const BIOLOGY_PYQ = {
                 'A table format is not required but clear distinctions must be apparent.\nThe full names of the bases must be given.',
               markScheme:
                 'A table format is not required but clear distinctions must be apparent.\nThe full names of the bases must be given.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-208-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -14845,7 +14885,9 @@ export const BIOLOGY_PYQ = {
                 'arrows added to the diagram to show how deoxygenated blood enters the heart;',
               markScheme:
                 'arrows added to the diagram to show how deoxygenated blood enters the heart;',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-form-and-function-212-a-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -15044,7 +15086,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram illustrates the sensitivity to sound frequencies, measured in Hz, of the different regions of the semicircular canal. The base is the region closest to the oval window. The diagram shows the human ear.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-1-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15097,7 +15141,9 @@ export const BIOLOGY_PYQ = {
               answer: 'cochlea annotated with an X',
               markScheme:
                 'cochlea annotated with an X\neg:\nX can be anywhere in the spiral of the cochlea',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-1-d-ii-ms-1.webp',
+              ],
             },
             {
               label: '(e)',
@@ -15126,7 +15172,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Hexochlorophene (HCP) and ortho-phenylphenol (OPP) are two ingredients of handwashing formulations. The antiseptic effectiveness of the two agents was tested by soaking discs in the agents and applying them to plates inoculated with Staphylococcus aureus, Escherichia coli and Pseudomonas aeruginosa. The resulting zones of inhibition are depicted.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-2-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15230,7 +15278,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Torre Guaceto is a marine protected area which covers over $$22\\,\\mathrm{km}$$ of the Adriatic $$2$$ Sea in south-eastern Italy. The diagram shows a food chain within this area. The data refers to the numbers of these three species inside the marine protected area, where fishing is limited, and outside the marine protected area, where fishing is allowed.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-4-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15281,7 +15331,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The table shows the distribution of four coral reef species along a transect as a function of depth.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-5-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15479,7 +15531,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which of the molecules shown would be most suitable for long-term energy storage in humans?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-10-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -15578,10 +15632,14 @@ export const BIOLOGY_PYQ = {
               text: 'Identify the following processes as either anabolism or catabolism by placing a tick (√) in the correct box.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-13-b-q-1.webp',
+              ],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-13-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -15663,7 +15721,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Cooperative aggregates of microorganisms can form biofilms. The micrograph shows a biofilm of Escherichia coli.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-15-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15704,7 +15764,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The climograph shows the distribution of biomes according to the temperature and rainfall of land areas on Earth.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-16-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15716,7 +15778,9 @@ export const BIOLOGY_PYQ = {
                 'Award [$$2$$] if all three are correct, [$$1$$ max] if one or two are correct and [$$0$$] if none\ncorrect.',
               markScheme:
                 'Award [$$2$$] if all three are correct, [$$1$$ max] if one or two are correct and [$$0$$] if none\ncorrect.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-16-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -15745,7 +15809,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'In $$1997$$ in South Africa, a decision was made to decrease the use of mosquito-killing pesticides due to their negative effect on the environment. Mosquitoes are known to be responsible for the spread of malaria. In $$2001$$ the decision was reversed and the use of pesticides was increased. The graph shows the estimated numbers of people with malaria in each year.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-17-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15784,7 +15850,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Cells destined to become neurons differentiate in the neural tube. They grow and mature under the influence of chemical and other signals. The influence of insulin-like growth factor (IGF) was investigated in vitro using olfactory sensory neurons. The turning angle (direction) and extension of growth of these neurons were measured.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-18-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15824,7 +15892,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows the components of a cochlear implant system.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-19-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15903,7 +15973,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Citric acid is produced industrially from sugars in continuous fermenters using the fungus Aspergillus niger and with date syrup as a growth medium. Citric acid is a byproduct of the metabolism of this fungus. The fungus requires a nitrogen source for optimal growth and the impact of different nitrogen sources on citric acid production was investigated. The control received no additional nitrogen.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-21-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -15935,7 +16007,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'Answer does not need to be in a table.',
               markScheme: 'Answer does not need to be in a table.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-21-c-ms-1.webp',
+              ],
             },
             {
               label: '(d)',
@@ -15992,7 +16066,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Isopods are a group of organisms belonging to the arthropods and include woodlice (slaters) and other species, some of which live on land and others in water. A study was carried out on the diversity of isopod species living in a bog (site B), the edge zone separating the bog and forest (site E) and adjacent forest (site F). Data collected for the three sites are summarized in the table:',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-23-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -16101,7 +16177,9 @@ export const BIOLOGY_PYQ = {
               text: 'A retreating glacier leaves an environment of lifeless glacial deposits, including sands and gravels. Retreating glaciers often offer suitable sites for primary succession. Predict the process of succession that takes place on exposed bare ground as the glacier retreats.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-25-a-q-1.webp',
+              ],
               answer:
                 'a. (bare ground) colonized by microorganisms/pioneer species\nb. thin soil forms from rock fragments/decomposing organisms\nc. soil retains water (from melting permafrost/ice)\nd. grasses/small plants/herbaceous plants/grow\ne. (larger plants) create habitats for animals\nf. weather/climate may limit plant size/biodiversity\nOR\nclimax community forms',
               markScheme:
@@ -16162,7 +16240,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a food web. Which organism in the food web is assigned to its method of nutrition? A. A violet webcap fungus is both an autotroph and a heterotroph. B. A pillbug is a secondary consumer. C. Bacteria are saprotrophs. D. A violet webcap fungus is a detritivore.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-27-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -16189,7 +16269,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The Venus flytrap (Dionaea muscipula) is a photosynthetic plant. It obtains nitrogen but not energy by digesting captured insects. Which term describes this plant? A. Secondary consumer B. Autotroph C. Primary consumer D. Saprotroph',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-28-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -16270,7 +16352,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which pair of molecules are products of aerobic and anaerobic cell respiration in some organisms?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-31-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -16324,7 +16408,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The pyramid of biomass obtained from a pine forest stream includes the parasite biomass. Parasites are fungi, worms and other organisms that live on a host.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-33-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -16373,7 +16459,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The fire ant (Solenopsis geminata) is an effective colonizer and has become invasive in a number of ecosystems. Sometimes, efforts to eliminate this species have had an unexpected impact on community structure. It is argued that S. geminata can play a beneficial role in corn production. The graph shows how the presence of S. geminata can impact insect diversity in areas where crops of corn are grown.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-34-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -16424,7 +16512,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The images show the brains of human (Homo sapiens) and baboon (Papio hamadryas). The images are not drawn to scale.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-35-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -16462,7 +16552,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The image shows a human eye.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-36-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -16584,7 +16676,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'In an experiment measuring oxygen consumption, a laboratory mouse was placed in a respirometer for a short time. Soda lime solution absorbed any carbon dioxide produced during the experiment.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-40-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -16637,7 +16731,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Common pesticides used by gardeners contain neonicotinoids. What is the effect of a neonicotinoid pesticide on the transmission of a nerve impulse between neurons in an insect? A. It prevents the release of acetylcholine from the presynaptic membrane. B. It widens the synaptic cleft so diffusion of acetylcholine across the gap is slower. C. It irreversibly binds with acetylcholine receptors on the postsynaptic membrane. D. It interferes with the enzymatic breakdown of acetylcholine by acetylcholinesterase.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-41-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -16665,7 +16761,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The enzyme amylase was extracted from the digestive system of horses and added to whole cereal grains (seeds) in test tubes at $$39\\,^\\circ\\mathrm{C}$$ to determine which grain was digested quickest. Each test tube received equal quantities of the enzyme. The quantity of starch remaining in the grains after $$15$$ minutes was measured.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-42-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -16718,7 +16816,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Urease is an enzyme that breaks down urea into ammonia and carbon dioxide. The ammonia produced causes the pH of the solution to rise. This reaction can be followed using a pH indicator or a pH probe. In an experiment conducted by a student the time taken for the pH indicator, thymol blue, to change from yellow to blue was recorded at different temperatures.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-43-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -16783,7 +16883,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The fungus Rhytisma grows on the leaves of certain trees, causing a yellow leaf area in which chlorophyll is no longer present. A black, tar-like stain later spreads out. What happens in the leaf when Rhytisma is present? I. An increase in the intake of carbon dioxide II. A reduction in the production of oxygen III. An increase in the loss of water A. I only B. II only C. II and III only D. I, II and III',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-44-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -16810,7 +16912,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Students exposed the water plant Cabomba caroliniana to different light intensities. The bubbles of oxygen gas released by the plant were counted each minute.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-45-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -16822,7 +16926,9 @@ export const BIOLOGY_PYQ = {
                 'Compare:\na. both the theoretical data and the experimental data show an increase in\nphotosynthetic rate/oxygen production with increased light intensity\nOR\nthe rate of photosynthesis in the experimental data starts to level off at high light\nintensity as expected in theoretical data\nContrast:\nb. the experimental data do not reach a plateau whereas theoretical data do\nOR\ndata show photosynthesis is occurring at zero lux/light intensity whereas\ntheoretical data would not\nAccept answers using an annotated graph.\nAccept answers as annotations of the graph or a new graph drawn:',
               markScheme:
                 'Compare:\na. both the theoretical data and the experimental data show an increase in\nphotosynthetic rate/oxygen production with increased light intensity\nOR\nthe rate of photosynthesis in the experimental data starts to level off at high light\nintensity as expected in theoretical data\nContrast:\nb. the experimental data do not reach a plateau whereas theoretical data do\nOR\ndata show photosynthesis is occurring at zero lux/light intensity whereas\ntheoretical data would not\nAccept answers using an annotated graph.\nAccept answers as annotations of the graph or a new graph drawn:',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-45-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -16863,7 +16969,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The photomicrographs below show time lapse images of a migrating neuron in the grey matter of the cerebrum of an embryo. The time lapse images were taken at one hour intervals. The cell body is the rounded bright area towards the rear of the migrating neuron.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-46-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -17003,10 +17111,14 @@ export const BIOLOGY_PYQ = {
               text: 'The diagram shows the anatomy of the human ear. Label the cochlea on the diagram.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-50-a-q-1.webp',
+              ],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-50-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -17047,7 +17159,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows the development of biogas production and substrate utilization at Svensk Biogas (Sweden) from $$1997$$ to $$2009$$.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-51-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -17100,7 +17214,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the carbon cycle. Which two processes correspond to the labelled arrows? A. K is combustion and L is catabolism. B. J is anabolism and K is respiration. C. J is combustion and K is respiration. D. J is anabolism and L is catabolism.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-52-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17154,7 +17270,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a version of the carbon cycle. What is indicated by the numbers?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-54-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17181,7 +17299,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram below shows part of the membrane of a neuron. What stage of the action potential does it depict? A. Depolarization B. Repolarization C. Resting potential D. Hyperpolarization',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-55-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17208,7 +17328,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the effect of increasing the substrate concentration on the rate of an enzyme-catalysed reaction. What is occurring during the phase indicated by section Y of the graph? A. The active site of the enzyme is saturated. B. The enzyme becomes denatured. C. The substrate concentration has risen too high. D. The optimum rate is reached.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-56-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17263,7 +17385,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Neurotransmitters are released into the synaptic cleft from the presynaptic neuron and travel to a receptor on the postsynaptic neuron membrane. Which processes are required for this to happen?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-58-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17290,7 +17414,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Native oyster populations are decreasing where rivers meet the ocean along the northwest coast of North America. These oyster populations are being attacked by a gastropod. It is known that oysters and gastropods have hard parts composed of calcium carbonate and that ocean acidification is increasing. Studies were carried out using juvenile oysters and gastropods to investigate the effects of acidification on the decrease in the population of oysters. The first step was to raise oysters in two different mesocosms. One had seawater at a normal concentration of CO and the other had sea water with a high concentration $$2$$ of CO . Gastropods were raised in two further mesocosms with normal and high $$CO_{2}$$ concentrations respectively. A juvenile gastropod will attack a juvenile oyster by using its tongue-like structure (radula) to drill a hole through the oyster shell. Once the hole has been drilled, the gastropod sucks out the soft flesh. Researchers investigated the shell thickness at the site of the drill hole in relation to the size of the oyster. The results are seen in this graph. Equal numbers of oysters raised in seawater with a normal CO concentration and in $$2$$ seawater with a high CO concentration were then presented together to the $$2$$ gastropod predators in seawater with a normal CO concentration. The same $$2$$ numbers of oysters from the two groups were also presented together to the gastropods in seawater with a high CO concentration. The bar charts show how many of the oysters were drilled by the gastropods and the mean size of drilled oysters. $$2$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-59-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -17391,7 +17517,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Korean microbiologists tested the effect of ginger root (Zingiber officinale) extracts on biofilm formation by the bacterium Pseudomonas aeruginosa. Formation of a biofilm prevents the bacteria from spreading. These bacteria were cultured on plates of agar and the results after $$24$$ hours of growth are shown in the photographs below.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-60-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -17432,7 +17560,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The Gersmehl diagram below shows the movement and storage of nutrients in a taiga ecosystem. Predict the possible effect of global warming on the nutrient flow in a taiga ecosystem.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-61-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17532,7 +17662,9 @@ export const BIOLOGY_PYQ = {
               text: 'Pancreatic juice is secreted into the pancreatic duct which carries these secretions to the small intestine. The hormone secretin is released by the small intestine when hydrochloric acid enters it from the stomach. The data below show the volume of pancreatic juice released after an injection of secretin. Pancreatic secretions contain sodium hydrogen carbonate, making them basic. Deduce the significance of the response by the pancreas to secretin.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-63-b-q-1.webp',
+              ],
               answer:
                 'a. secretin stimulates an increase in pancreatic secretions\nb. pancreatic secretions are released rapidly / within $$10$$ minutes\nc. «NaHCO in pancreatic secretions» neutralises stomach acid / HCI\n$$3$$\nd. provides optimal conditions for digestion / enzymes «in the small intestine»\ne. by $$40$$ minutes no more hydrochloric acid enters the small intestine',
               markScheme:
@@ -17566,7 +17698,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The MRI brain scans show the cerebral hemispheres of two people of the same age, one of whom is suffering from multiple sclerosis and has lost motor functions.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-64-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -17619,7 +17753,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a cycle of reactions that occurs in human liver cells. Which term describes the overall reactions of this cycle? A. Oxidation B. Catabolism C. Condensation D. Metabolism',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-65-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17645,7 +17781,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows part of a human retina.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-66-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -17655,7 +17793,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'Accept any arrow pointing upwards',
               markScheme: 'Accept any arrow pointing upwards',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-66-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -17672,12 +17812,16 @@ export const BIOLOGY_PYQ = {
               text: 'Explain, using the diagram, how the visual stimuli from the right eye reach the visual cortex of the brain.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-66-c-q-1.webp',
+              ],
               answer:
                 'a. right eye receives information/stimuli/light from both «left and right» visual\nfield\nb. light from the left visual field goes to the right side of the retina\nOR\nvice versa\nc. impulses «from retina» carried along the optic nerve\nd. «optic» nerves cross at «optic» chiasma\ne. impulses from the left side of the retina goes to the left side of the brain\nOR\nvice versa\nAccept any of these points made on an annotated diagram.',
               markScheme:
                 'a. right eye receives information/stimuli/light from both «left and right» visual\nfield\nb. light from the left visual field goes to the right side of the retina\nOR\nvice versa\nc. impulses «from retina» carried along the optic nerve\nd. «optic» nerves cross at «optic» chiasma\ne. impulses from the left side of the retina goes to the left side of the brain\nOR\nvice versa\nAccept any of these points made on an annotated diagram.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-66-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -17694,7 +17838,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the changes in lactate and pyruvate measured in an athlete’s blood during and following a mild exercise period as compared to the period before the exercise. What do these curves suggest? A. Before the exercise, there was no pyruvate produced because there was no cell respiration. B. During the exercise, there was not enough oxygen available for cell respiration, so the process was partly anaerobic. C. During the exercise, the level of lactate increased due to aerobic respiration. D. After the exercise, the level of lactate decreased because there was enough pyruvate to be used for anaerobic cell respiration.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-67-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17722,7 +17868,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'What is the relative wavelength in the visible spectrum of red light and blue light and are these colours absorbed or reflected by chlorophyll?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-68-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17777,7 +17925,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The bacterium Neisseria gonorrhoeae causes infections related to the human reproductive system. The graph shows the percentage of samples in which this bacterium showed resistance to six antibiotics over a period of ten years. What is a possible explanation for the total percentage resistance being larger than $$100\\%$$ in $$2010$$? A. People do not take the antibiotics as prescribed. B. More people have been sampled in that year. C. There was an epidemic of Neisseria gonorrhoeae in that year. D. Some bacteria are resistant to more than one antibiotic.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-70-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -17831,7 +17981,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows rays of light entering the eyes from point Q in the right visual field.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-72-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -17843,7 +17995,9 @@ export const BIOLOGY_PYQ = {
                 'Any straight line from P passing through the lens to the retina of left eye.',
               markScheme:
                 'Any straight line from P passing through the lens to the retina of left eye.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-72-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)(i)',
@@ -17890,7 +18044,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The hearing threshold is how loud a sound needs to be before an individual can perceive the sound. The chart shows the mean value of the hearing threshold for hearing-impaired individuals before and after receiving a cochlear implant. Normal human speech has a range of loudness of from $$50$$ to $$60$$ decibels (dB).',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-73-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -17943,7 +18099,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Ensuring the delivery of water to homes requires a pressure to be maintained in the pipes. Biofilm formation will reduce the pressure in the pipes. Three experimental water piping systems were set up and the water was treated before entering the system in one of the following three ways: • untreated water (Control) • ultrafiltration (UF) filters particles <$$500\\,\\mathrm{nm}$$• nanofiltration (NF) filters particles <$$1\\,\\mathrm{nm}$$. The drop in pressure of the water coming out of the tap at the end of the system compared to the pressure of water entering the system was measured.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-74-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -17996,7 +18154,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The blackberry (Rubus fruticosus) is a plant that grows in deciduous woodlands in many parts of the world. A $$30\\,\\mathrm{m}$$ transect was laid out in a woodland to investigate the relationship between light intensity and blackberry growth. The percentage cover of blackberries and the light intensity were measured at $$26$$ positions along this transect.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-75-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -18077,7 +18237,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The electron micrograph shows a palisade mesophyll cell.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-77-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -18119,7 +18281,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'Table format not required.\nMust be paired statements.',
               markScheme: 'Table format not required.\nMust be paired statements.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-77-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -18148,7 +18312,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The electron micrograph shows the structures in an exocrine gland cell of the pancreas.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-78-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -18177,10 +18343,14 @@ export const BIOLOGY_PYQ = {
               text: 'Using the table, identify the organelles labelled I and II on the electron micrograph with their principal role.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-78-b-ii-q-1.webp',
+              ],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-78-b-ii-ms-1.webp',
+              ],
             },
           ],
         },
@@ -18203,12 +18373,16 @@ export const BIOLOGY_PYQ = {
               text: 'Sketch a graph to show the effect of temperature on the activity of enzymes.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-79-a-q-1.webp',
+              ],
               answer:
                 'a. axes labelled correctly: x-axis as temperature AND y-axis as rate of\nreaction/enzyme activity\nb. correct shape of graph: increases gradually to max and then decreases more\nrapidly\nFall should be at least twice as steep as rise.',
               markScheme:
                 'a. axes labelled correctly: x-axis as temperature AND y-axis as rate of\nreaction/enzyme activity\nb. correct shape of graph: increases gradually to max and then decreases more\nrapidly\nFall should be at least twice as steep as rise.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-79-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -18248,7 +18422,9 @@ export const BIOLOGY_PYQ = {
                 'a. COO– or COOH group at one end\nb. NH or NH\nat the other\n$$2$$\n$$3$$+\nc. CH in middle with H or R group attached\nIf shown expanded, then carbonyl oxygen must attach to C\nIf shown non-expanded, N of amine group must attach to C',
               markScheme:
                 'a. COO– or COOH group at one end\nb. NH or NH\nat the other\n$$2$$\n$$3$$+\nc. CH in middle with H or R group attached\nIf shown expanded, then carbonyl oxygen must attach to C\nIf shown non-expanded, N of amine group must attach to C',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-80-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -18289,7 +18465,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Trickle filter beds are used to treat sewage. Explain the role of biofilms in sewage treatment.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-81-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -18370,7 +18548,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Plastic has accumulated in marine environments and is now causing problems for wildlife. Some marine birds have become entangled in plastic debris and some have been harmed by ingesting it. The table shows the extent of the problem worldwide in different groups of birds.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-83-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -18487,7 +18667,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The oxygen consumption rate of the fish Oplegnathus insignis was examined in a respirometer at three different water temperatures and at four different body masses.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-86-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -18580,7 +18762,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The graph shows the relationship between body mass and brain volume in three groups of primates. Analyse the relationship between body mass and brain volume in these primates.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-88-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -18609,7 +18793,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows a photoreceptor and an olfactory receptor. The arrows show the direction of the stimulus.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-89-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -18626,10 +18812,14 @@ export const BIOLOGY_PYQ = {
               text: 'Distinguish between a photoreceptor and an olfactory receptor.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-89-b-q-1.webp',
+              ],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-89-b-ms-1.webp',
+              ],
             },
           ],
         },
@@ -18675,7 +18865,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows a biofilm that has formed on a tooth. Using the diagram, explain the concept of emergent properties of biofilms.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-91-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -18704,7 +18896,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The figure shows a transmission electron micrograph of rotavirus particles. Each rotavirus is about $$70$$ nanometres in diameter.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-92-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -18757,7 +18951,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Three flasks were prepared for an analysis of the activity of amylase. At time zero, each of the substances indicated in the diagrams was added. Which flask(s) could provide support for the hypothesis that heat denatures enzymes? A. Flasks I and II after $$15$$ minutes B. Flasks II and III after $$15$$ minutes C. Flasks I and III after $$15$$ minutes D. Flask III at time zero and again after $$15$$ minutes',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-93-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -18784,7 +18980,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Paramecium aurelia and Paramecium caudatum are single cell organisms. They were grown separately and together. The population growth curves are shown. Explain the results shown in this experiment.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-94-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -18906,7 +19104,9 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which structure in the motor neuron is required for saltatory conduction?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-98-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -18944,7 +19144,9 @@ export const BIOLOGY_PYQ = {
                 'a. cell wall\nMust be shown as a double line\nb. large vacuole\nL b ll d\nith\ni\nid\nth\nb\nLabelled either inside or on the membrane\nc. chloroplast/plastid\nd. starch grain\ne. tonoplast\nAllow [$$2$$ max] if any features common to both plant cells and animal cells are\nlabelled\n[Max $$3$$ Marks]',
               markScheme:
                 'a. cell wall\nMust be shown as a double line\nb. large vacuole\nL b ll d\nith\ni\nid\nth\nb\nLabelled either inside or on the membrane\nc. chloroplast/plastid\nd. starch grain\ne. tonoplast\nAllow [$$2$$ max] if any features common to both plant cells and animal cells are\nlabelled\n[Max $$3$$ Marks]',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-99-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -18985,7 +19187,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'What is the name and source of the hormone that regulates basal metabolic rate?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-100-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -19012,7 +19216,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Thin-layer chromatography was carried out on red and brown algae to discover what photosynthetic pigments they contained. The results were compared with the known pigments found in spinach leaves.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-101-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -19062,7 +19268,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The image shows a human ear.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-102-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -19074,7 +19282,9 @@ export const BIOLOGY_PYQ = {
                 'Example of answer for part (a)(i)\nThe candidate should label the semicircular canals\nLine with the letter M is expected but accept the letter M on diagram if clearly\nindicating the correct structure',
               markScheme:
                 'Example of answer for part (a)(i)\nThe candidate should label the semicircular canals\nLine with the letter M is expected but accept the letter M on diagram if clearly\nindicating the correct structure',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-102-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -19086,7 +19296,9 @@ export const BIOLOGY_PYQ = {
                 'Example of answer for part (a)(ii)\nThe candidate should label the bones/ossicles in middle ear\nLine with the letter A is expected but accept the letter A on diagram if clearly\nindicating the correct location',
               markScheme:
                 'Example of answer for part (a)(ii)\nThe candidate should label the bones/ossicles in middle ear\nLine with the letter A is expected but accept the letter A on diagram if clearly\nindicating the correct location',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-102-a-ii-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -19127,7 +19339,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagrams illustrate changes in synapse density of the cerebral cortex from newborn to adult. Explain the processes illustrated by the diagrams.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-103-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -19155,7 +19369,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows the human brain.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-104-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -19216,7 +19432,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Tobacco mosaic virus (TMV) was used as a vector in the development of a new process for Hepatitis B vaccine production.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-105-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -19265,7 +19483,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Researchers in Korea set up an experiment to measure how accumulation of biofilm changes in water pipes under different conditions. The graph shows the accumulation of biofilm in steel pipes when the water was untreated, treated with chlorine and filtered through a membrane.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-106-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -19326,7 +19546,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The sea snail Nucella ostrina and the sea star Pisaster ochraceus are predators of the mussel Mytilus trossulus. The mussels live on rocks at the edge of the sea and feed on phytoplankton and zooplankton. The zooplankton feed on the phytoplankton. Groups of $$50$$ mussels were transplanted to an experimental area and protected from predation until the start of the experiment. Researchers then investigated the effect of the predators on the population of the mussels over a period of $$60$$ days.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-107-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -19350,7 +19572,9 @@ export const BIOLOGY_PYQ = {
                 'Award [$$2$$] for a correct food web\nAward [$$1$$] for phytoplankton, zooplankton and mussel with correct arrows\nAward [$$1$$] for mussel, sea snail and sea star with correct arrows\nAward [$$0$$] if arrows are in wrong direction\nAccept binomial or scientific names',
               markScheme:
                 'Award [$$2$$] for a correct food web\nAward [$$1$$] for phytoplankton, zooplankton and mussel with correct arrows\nAward [$$1$$] for mussel, sea snail and sea star with correct arrows\nAward [$$0$$] if arrows are in wrong direction\nAccept binomial or scientific names',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-107-b-ms-1.webp',
+              ],
             },
           ],
         },
@@ -19373,7 +19597,9 @@ export const BIOLOGY_PYQ = {
               text: 'Calculate the energy loss due to respiration in primary consumers in kJ m y . $$-2$$ $$-1$$',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-108-a-q-1.webp',
+              ],
               answer: '$$190$$',
               markScheme: '$$190$$',
               markSchemeDiagrams: [],
@@ -19417,7 +19643,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows the relationship between gastrointestinal (GI) damage and gastric acidity in $$37$$ healthy human volunteers.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-109-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -19498,7 +19726,9 @@ export const BIOLOGY_PYQ = {
               text: 'C. nemoralis (pictured below) is a mollusc. Identify two external features that distinguish this snail from an arthropod.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-110-b-q-1.webp',
+              ],
               answer:
                 'a. unsegmented body (whereas arthropods are segmented)\nb. shell (versus exoskeleton in arthropods)\nc. muscular foot (which arthropods do not have)\nd. no (jointed) appendages/(jointed) legs (whereas arthropods have jointed\nlegs/appendages)\ne. slimy/mucus-covered / arthropod is not slimy\nDo not award marks for any answers after the first two given.',
               markScheme:
@@ -19543,7 +19773,9 @@ export const BIOLOGY_PYQ = {
                 'a. hexagonal ring structure with O at one point (between C1 and C5);\nb. correct orientation of OH groups (on carbons $$1$$ to $$4$$); Hydrogens not required\nc. CH OH group shown on fifth carbon with correct orientation;\nOR\n$$2$$\nd. $$6$$ carbon chain with oxygen on first C;\ne. H and OH groups correctly orientated;\nCarbons do not need to be numbered.\nAllow boat or chair diagrams.\nAllow [$$2$$ max] if linear structure drawn.',
               markScheme:
                 'a. hexagonal ring structure with O at one point (between C1 and C5);\nb. correct orientation of OH groups (on carbons $$1$$ to $$4$$); Hydrogens not required\nc. CH OH group shown on fifth carbon with correct orientation;\nOR\n$$2$$\nd. $$6$$ carbon chain with oxygen on first C;\ne. H and OH groups correctly orientated;\nCarbons do not need to be numbered.\nAllow boat or chair diagrams.\nAllow [$$2$$ max] if linear structure drawn.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-111-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -19794,7 +20026,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The land snail Cepaea nemoralis is very common in North America and in Europe. The base colour of its shell varies between brown, pink and yellow, and also in its intensity. Some shells are unbanded, but most show one to five bands of different width on top of the shell base colour. In the early $$1950\\,\\mathrm{s}$$, scientists studied the proportion of colours and banding of C. nemoralis in woods and fields near Oxford, UK, which differed in the type of plants and background colour. Each data point on the graph represents the percentage of yellow base colour shells and unbanded shells in a sample from either one type of wood or field, although other snail colours were present. The land snail Cepaea nemoralis is very common in North America and in Europe. The base colour of its shell varies between brown, pink and yellow, and also in its intensity. Some shells are unbanded, but most show one to five bands of different width on top of the shell base colour. The population of C. nemoralis has been studied for many years in open fields in a similar area. In the graph, each data point represents the percentage of adults of a given base colour plotted against the percentage of juveniles of the same base colour collected each year.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-117-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -19915,7 +20149,9 @@ export const BIOLOGY_PYQ = {
                 'a. sex linked/gene is on the X chromosome\ntrait/disorder\nc. heterozygous females are unaffected/carriers\nd. X denotes normal allele and X denotes colour blindness allele\ne. more frequent in males because they only have one X chromosome',
               markScheme:
                 'a. sex linked/gene is on the X chromosome\nb. allele «for red-green colour blindness» is recessive/colour blindness is recessive\ntrait/disorder\nc. heterozygous females are unaffected/carriers\nd. X denotes normal allele and X denotes colour blindness allele\nB\nb\ne. more frequent in males because they only have one X chromosome\nf. $$50\\%$$ chance of colour blindness in sons whose mother who is\nheterozygote/X X\nB\nb\nAccept any other letter for the alleles.\nAward mpb, mpc, mpd and mpf if these points are clearly made on a Punnett grid.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-119-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -19955,7 +20191,9 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What is a method of transmission of HIV and its effect on the immune system?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-120-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -19982,7 +20220,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a neuron. What is the function of X? A. Increases the speed of transmission along the axon B. Increases the rate of exchange of sodium and potassium ions C. Holds bundles of neurons together to form a nerve D. Determines the direction of the action potential',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-121-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -20009,7 +20249,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Boreal forests stretch across Canada, Russia and Scandinavia. This northern ecosystem accounts for $$29\\%$$ of the world’s forest areas. The long, cold winters favour tall evergreen trees with either needles or scale-like leaves. These trees are wind- pollinated and their seeds are not enclosed in a fruit. The photograph shows a typical boreal forest in winter.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-122-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -20050,7 +20292,9 @@ export const BIOLOGY_PYQ = {
               text: 'The boreal forests are situated close to the north pole and even in summer the intensity of sunlight is lower than at the equator. Sketch a graph showing the effect of light on the rate of photosynthesis, labelling the axes.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-122-d-q-1.webp',
+              ],
               answer:
                 'photosynthesis/rate of oxygen release/rate of carbon dioxide uptake\nthen more slowly and plateauing but never dropping',
               markScheme:
@@ -20072,7 +20316,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'A study was carried out on the activity of catalase in bacteria living in extreme environments. Catalase decomposes hydrogen peroxide (H O ). The data were obtained for a strain of bacteria called Vibrio rumoiensis which exhibits high catalase activity. $$2$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-123-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -20177,7 +20423,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The energy used by the brain and skeletal muscle of a $$70\\,\\mathrm{kg}$$ man was measured over the period of one day.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-125-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -20240,7 +20488,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'There is growing evidence of a decrease in bee populations. This decrease is a serious problem because of their valuable role as pollinators in the ecosystems where they live. Neonicotinoid pesticides have been implicated in this decrease because they have been found at trace levels in the nectar and pollen of crop plants and in the bee colonies. Scientists placed colonies of a species of bumblebee, Bombus terrestris, in the laboratory to test the effects of different levels of a neonicotinoid on their development. They divided the colonies into three groups: Th t l i l ti f t d th t bl d t The control colonies were given a solution of water and sugar that resembled nectar produced by flowers. A second group of colonies was given the same sugar solution containing a neonicotinoid dissolved in it at low concentrations, similar to those found in nature. A third group of colonies was given the same sugar solution containing a neonicotinoid dissolved in it at high concentrations, similar to those found in nature. After two weeks, all colonies were placed in the field to allow the bumblebees to feed naturally. The mass of the colonies, including adult bumblebees, wax, honey and larvae, was recorded every week. The cumulative increase in mass was calculated and is shown on the graph. The number of queen bumblebees produced in each colony was recorded. New bumblebee colonies are started by a queen. A similar study compared the effect of a different neonicotinoid on four different species of bumblebees. The queens were exposed to either control conditions (with no pesticide), or low or high doses of neonicotinoid. The scientists then measured the average length of the developing eggs in the ovaries of the queens.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-126-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -20350,7 +20600,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The drawings show the development of an immature neuron in a rat.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-127-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -20454,7 +20706,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows a magnetic resonance image (MRI) of a human brain.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-129-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -20464,7 +20718,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'Accept any label within the area shown on the image',
               markScheme: 'Accept any label within the area shown on the image',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-129-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -20503,7 +20759,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows the energy consumption of photoreceptors in three different species of fly (Drosophila melanogaster, Drosophila virilis and Sarcophaga carnaria) at the mean of the highest transmission rate for each species at rest and while sending a nerve signal (signalling).',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-130-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -20565,7 +20823,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The image shows an external view of the human ear.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-131-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -20610,10 +20870,14 @@ export const BIOLOGY_PYQ = {
               text: 'Label the pupil and the retina on the diagram.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-132-a-q-1.webp',
+              ],
               answer: 'retina\npupil\ne.g:',
               markScheme: 'retina\npupil\ne.g:',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-132-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -20651,7 +20915,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'A person was given a visual stimulus while an image was taken of their brain.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-133-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -20726,7 +20992,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Vinegar is a water-based solution of ethanoic acid. Acetobacter aceti is used in the production of vinegar. This bacterium has the ability to convert ethyl alcohol, C H OH, into ethanoic acid, CH COOH. $$2$$ $$5$$ $$3$$ In the generator method of ethanoic acid fermentation, Acetobacter aceti are grown over wood shavings in a fermenter to the point where they form a biofilm. At the base of the fermenter oxygen is bubbled in, which then rises through the wood shavings. Ethanol drips through the wood shavings. At a suitable temperature the ethanol is converted to ethanoic acid, which is withdrawn from the bottom of the fermenter, and new ethanol is added at the top.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-135-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -20778,7 +21046,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'Table format is not required.',
               markScheme: 'Table format is not required.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-135-b-iii-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -20807,7 +21077,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Chromatography is a technique used to separate the components of a mixture. The photosynthetic pigments from three organisms were separated by thin layer chromatography: spinach (Spinacia oleracea), a red alga (Porphyra) and a brown alga (Fucus).',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-136-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -20919,7 +21191,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'Enzyme activity is affected by temperature and pH.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-138-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -20960,7 +21234,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The electron micrograph shows part of a cell. Which organelle is the site of aerobic respiration?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-139-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -20987,7 +21263,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows part of a food chain. The left box represents producers and the right box primary consumers. Arrows show energy flows. Which forms of energy are represented by X and Y?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-140-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21013,7 +21291,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'Gersmehl diagrams for two ecosystems are shown.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-141-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -21163,7 +21443,9 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'The image shows a neuron. Which letter shows the myelin sheath?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-146-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21190,7 +21472,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the relationship between rate of photosynthesis and light intensity as influenced by both temperature and CO concentration. $$2$$ What conclusion can be drawn from the data in the graph? A. CO is always the limiting factor at low light intensities and temperatures. $$2$$ B. Light intensity is only the limiting factor at high light intensities. C. Temperature is only the limiting factor at high light intensities and $$CO_{2}$$ concentrations. D. Both temperature and light intensity are limiting factors at $$660$$ ppm CO and less than $$200$$ W m light intensity. $$2$$ $$-2$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-147-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21263,7 +21547,9 @@ export const BIOLOGY_PYQ = {
               text: 'The table shows the global carbon budget over two decades; the years $$1990$$ to $$1999$$ and $$2000$$ to $$2009$$. Using the table, explain causes of the changes in carbon flux over the two decades.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-149-a-ii-q-1.webp',
+              ],
               answer:
                 'a. increased CO flux to the atmosphere due to increased burning of fossil fuels by\n$$2$$\nindustry/transportation / cement production\nb. «land use change leading to» decreased rate of forest burning\nOR\nbetter fire suppression leading to decrease in CO release\n$$2$$\nOR\nexample of land use changes that uses less fossil fuel\nOR\nincrease in land covered by forests/plants / forests recovering from historical\nforestry\nOR\nany other reasonable explanation of land use change that would lead to decreased\nrate of carbon flow to atmosphere\nc. carbon storage in land decreased as less photosynthesis due to fewer\nforests/more construction\nOR\nrelease of methane due to «drying of» wetlands/sealing of land with\nconcrete/buildings/roads\nd. carbon storage in ocean increased due to more photosynthesis/algae/greater\nconcentration of CO in the atmosphere\n$$2$$\nOR\nincreased diffusion/rate of dissolving of CO into ocean from the atmosphere\n$$2$$\nOR\nlimestone/carbonate accumulation «more snails»',
               markScheme:
@@ -21297,7 +21583,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows interactions between food chains in an ecosystem in the African savannah. Which arrows indicate the flow of chemical energy? A. I and II only B. I and III only C. II and III only D. I, II and III',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-150-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21350,7 +21638,9 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which products are formed by the action of the enzymes protease and amylase?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-152-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21377,7 +21667,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'A variegated Pelargonium plant was grown outdoors in a plant pot. Figure $$1$$ shows one leaf of the Pelargonium. The plant was left in the dark for $$24$$ hours to inhibit photosynthesis. After this time, a sketch was made of the leaf to show the colours (Figure $$2$$), then part of the leaf was covered with black card (Figure $$3$$). Following the exposure of the plant to sunlight for six hours, the black card was removed and the leaf tested for starch (Figure $$4$$).',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-153-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -21428,10 +21720,14 @@ export const BIOLOGY_PYQ = {
               text: 'Using the axes, sketch the action spectrum for photosynthesis in the green area of the leaf in Figure $$1$$.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-153-c-i-q-1.webp',
+              ],
               answer: 'sketch showing $$2$$ peaks at either end of the spectrum',
               markScheme: 'sketch showing $$2$$ peaks at either end of the spectrum',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-153-c-i-ms-1.webp',
+              ],
             },
             {
               label: '(c)(ii)',
@@ -21472,7 +21768,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Wisconsin Department of Natural Resources has issued guidelines to control invasive plants within the state. One mechanical method is to cut the plants down where they occur. However the time of year the plants are cut down is important in their control. The chart shows the months when it is recommended to cut down the plants and the months when they should not be cut down.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-154-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -21535,7 +21833,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'When water rises above a certain temperature, coral bleaching may occur. The coral expels Zooxanthellae algae living in its tissues, leaving the coral a white colour. The graph shows how the water temperature is changing in the coral reefs surrounding the Cayman Islands.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-155-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -21576,7 +21876,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the major events involved in the formation of a blood clot. What is Factor Y? A. Fibrin B. Prothrombin C. Fibrinogen D. Thrombin',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-156-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21630,7 +21932,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a graph of an action potential. What is happening at X? A. Sodium channels close. B. Calcium channels open. C. Sodium channels open. D. Potassium channels close.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-158-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21685,7 +21989,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the food web for an aquatic ecosystem in which letters R–Z represent individual species. Which organism is a tertiary consumer? A. Organism T B. Organism U C. Organism W D. Organism Y',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-160-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21712,7 +22018,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the results of an investigation into the activity of turnip peroxidase. The accumulation of the product of the reaction catalysed by the enzyme is shown at different pH values. Based on the data in the graph, what is most probably the optimum pH for turnip peroxidase? A. Between $$3$$ and $$5$$ B. Between $$10$$ and $$11$$ C. Between $$7$$ and $$8$$ D. Between $$9$$ and $$10$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-161-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21739,7 +22047,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Yeast cells, Saccharomyces cerevisiae, were incubated with and without glucose at three different temperatures for a period of four minutes, during which the rate of CO production was measured with a CO sensor. $$2$$ What conclusion can be drawn from the results of this experiment? A. Yeast uses lipids rather than glucose in respiration at low temperatures. B. Addition of glucose has a greater impact on rates of cell respiration at lower temperatures. C. Rates of cell respiration increase with temperature. D. More glucose is produced at higher temperatures.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-162-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21766,7 +22076,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the effect of increasing light intensity on the rate of CO uptake by $$2$$ a species of green plant maintained in conditions of constant temperature and $$CO_{2}$$ concentration. Which statement is consistent with the graph? A. Photosynthesis stops at high light intensity. B. Rates of photosynthesis increase with temperature. C. Cell respiration leads to net production of CO at low light intensity. D. There is a negative correlation between CO uptake and light intensity. $$2$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-163-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21793,7 +22105,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows an action potential. What is the threshold potential for this cell? A. $$-80$$ mV B. $$-70$$ mV C. $$-55$$ mV D. $$40$$ mV',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-164-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -21820,7 +22134,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Ebola virus disease (EVD) is the disease in humans and other primates that is caused by the Ebola virus. Fruit bats are the reservoir for the virus and are able to spread the disease without being affected. Humans can become infected by contact with fruit bats or with people infected by the virus, their body fluids or equipment used to treat them. The table shows data for four African countries that were affected by the $$2014$$–$$2015$$ Ebola outbreak. The graphs show the progress of the EVD epidemic in Guinea and Liberia for the period April $$2014$$ to May $$2015$$. An antiviral drug, T-$$705$$, was tested in order to establish whether it has potential to treat EVD. The graph shows the data from an in vitro trial of T-$$705$$ on cells that had been infected with Ebola virus five days previously. Virus concentration and live cells are shown as percentage of the control.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-165-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -21979,7 +22295,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Lactose intolerance occurs when the enzyme, lactase, that digests lactose is not produced after infancy in humans. The incidence of lactose intolerance varies in different racial groups. The graph shows the distribution of lactose intolerance in different human populations. What can be hypothesized from the graph? A. Native American people produce most lactase after infancy. B. Most Indian people do not produce lactase after infancy. C. Lactase is not produced after infancy in most Caucasian people. D. One quarter of Afro-Caribbean people will probably experience digestive problems when drinking milk.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-167-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -22006,7 +22324,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the absorption spectra of chlorophyll a and chlorophyll b. What can be concluded from the graph? A. Both chlorophyll a and chlorophyll b absorb a large amount of green light B. Chlorophyll b absorbs red light more efficiently than blue light C. Other pigments must absorb light between blue and red in the spectrum D. Chlorophyll a and chlorophyll b have different absorption peaks',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-168-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -22087,7 +22407,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The enzyme beta-galactosidase hydrolyses lactose to release glucose and fructose. A study was carried out to determine how acidity affects the activity of a beta- galactosidase enzyme, extracted from the fungus Penicillium simplicissimum.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-171-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -22128,7 +22450,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The development of the neural tube in the frog Xenopus is shown in the diagram.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-172-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -22214,7 +22538,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Mice (Mus musculus) have various defence systems against predators such as foxes (Vulpus vulpus) or stoats (Mustela erminea). The mice release specific alarm compounds when under threat that serve as danger signals for other mice. Predators also release scents that the mice can detect. In one study, mice were exposed to paper soaked in compounds taken from other mice, foxes or stoats in a test chamber. The scientists then measured the reaction of three different groups of neurons used in smelling: G1, G2 and G3, as shown in the diagram. The percentage of G1, G2 and G3 neurons responding to the mouse, fox and stoat compounds, as well as a control compound, are shown in the chart. Percentage of response of neurons in mice The scientists recorded the neural traces (action and resting potentials) of six G1 neurons exposed to the compounds from the different animals. The horizontal bar beneath each trace corresponds to the time of exposure to the test compound. Another study was carried out on the defence systems in aphids (Myzus persicae) which feed on thale cress plants (Arabidopsis thaliana). Individual aphids release an alarm compound containing the chemical (E)-β-farnesene (EBF) when attacked by a predator. Other aphids are repelled and leave the thale cress plant or hide. The gene for EBF was inserted to produce transgenic (T) thale cress plants to test aphid reaction to EBF over several generations. Aphids were raised on wild type (W) thale cress and then allowed to feed for three generations on either W or T thale cress. Aphids were tested in each generation for their reaction when EBF was added to a choice chamber. The percentages of aphids attracted to or repelled by EBF and those which made no choice were recorded.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-174-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -22346,7 +22672,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The Silver Springs feed into the Silver River in Florida. The diagram shows a pyramid of energy for the Silver Springs ecosystem. The units are kJ m y . $$-2$$ $$-1$$ What do level I and level III represent in the pyramid of energy?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-175-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -22396,7 +22724,9 @@ export const BIOLOGY_PYQ = {
                 'a. two amino acids, one with NH /NH +end and one with COOH/COO– end\nb. peptide bond between C=$$0$$ and N—H correctly drawn\nc. «chiral» C with H and R group on each amino acid\nand N terminal of the second amino acid',
               markScheme:
                 'a. two amino acids, one with NH /NH +end and one with COOH/COO– end\n$$2$$\n$$3$$\nb. peptide bond between C=$$0$$ and N—H correctly drawn\nc. «chiral» C with H and R group on each amino acid\nd. peptide bond labelled/clearly indicated between C terminal of one amino acid\nand N terminal of the second amino acid\nLabels not required for amino group and carboxyl group.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-176-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -22425,7 +22755,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'When feed for animals is stored, moisture levels need to be kept low to prevent the growth of fungi. Feed was exposed to $$15\\%$$ moisture and placed into a respirometer. O consumption was monitored using the respirometer over a period of six days. $$2$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-177-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -22490,7 +22822,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The scan shows the brain of a patient affected by a stroke. The dark patch labelled X represents an area where cells have died.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-178-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -22581,7 +22915,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows some of the metabolic processes taking place in a plant cell.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-180-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -22662,7 +22998,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The performance of mice on a Barnes maze, shown in the photograph, was used to test the effect of cinnamon on learning. Mice were trained for three days to find a compartment in the maze containing food. Their ability to find the compartment was tested by placing the mice at the centre and recording their movement. The mice were divided into two groups according to the route taken: good performers and poor performers. After this all the mice were fed a small amount of cinnamon in their diet for $$30$$ days. They were then trained for three days and retested on the maze. The diagrams show the movements of a typical good performer and a typical poor performer before and after cinnamon was included in their diet.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-181-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -22714,7 +23052,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Scientists investigated how relative brain mass varied in primate evolution. The graph shows the relative brain mass for species belonging to different primate groups against time of divergence from the common ancestor of modern humans in million years ago (Mya), $$0$$ being the present era.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-182-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -22778,7 +23118,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows the formation of a biofilm in a mammary gland, producing a mastitis infection.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-183-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -22819,7 +23161,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Hearing loss can range from mild to severe. Cochlear implants have been used in those with profound hearing loss such as children who are born deaf. The image shows a cross section of the ear with a cochlear implant.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-184-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -22887,7 +23231,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Rice straw waste can be used to produce biogas, but it contains cellulose that is difficult to digest. Bacteria capable of digesting cellulose are found in the cow’s digestive system. Rice straw waste was pre-treated in a batch fermenter with liquid cow manure. A control was kept under the same conditions without the liquid cow manure. The resultant products of each culture were placed in two separate continuous biogas fermentation tanks with anaerobic bacteria for $$30$$ days under the same conditions. The graph shows the differences in biogas production and amount of methane produced.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-186-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -22940,7 +23286,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows the copper concentration (μg g ) in the seaweed Porphyra $$-1$$ umbilicalis collected along the shoreline in Arklow, Ireland. Explain how the copper found in these seaweeds could affect the birds living in Arklow town.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-187-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -22998,7 +23346,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Blue fin tuna (Thunnus orientalis) are top carnivores in the marine ecosystem. Some radioisotopes of elements are produced by nuclear reactors. Following a nuclear accident at Fukushima in Japan in March $$2011$$, the levels of certain radioisotopes were measured in the bodies of blue fin tuna caught off California in August $$2011$$, the other side of the Pacific Ocean from Japan. The becquerel (Bq) is a measure of radioactivity.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-189-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -23038,7 +23388,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows metabolic pathways for lactate in humans.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-190-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -23089,7 +23441,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a respirometer used to measure respiration rate in germinating seeds. What is the expected direction of movement of the fluid at X and the function of the fluid at Y?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-191-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -23116,7 +23470,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The drawing shows the typical action potential waveforms with the different phases of the cardiac cycle recorded in different regions of a human heart.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-192-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -23162,7 +23518,9 @@ export const BIOLOGY_PYQ = {
                 'a. sketch with the correct shape\nb. P, Q, R, S and T indicated\nc. atrial contraction/systole/depolarisation labelled\nd. ventricular contraction/systole/depolarisation labelled\ne. ventricular relaxation/diastole/repolarization labelled',
               markScheme:
                 'a. sketch with the correct shape\nb. P, Q, R, S and T indicated\nc. atrial contraction/systole/depolarisation labelled\nd. ventricular contraction/systole/depolarisation labelled\ne. ventricular relaxation/diastole/repolarization labelled\nCorrect shape should show peaks at P R and T and dips at Q and S',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-192-d-ms-1.webp',
+              ],
             },
           ],
         },
@@ -23206,7 +23564,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'In the diagram, which of the processes labelled A to D transfers the largest mass of carbon per year in a woodland ecosystem?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-194-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -23266,19 +23626,25 @@ export const BIOLOGY_PYQ = {
               text: 'Compare and contrast the mode of nutrition of detritivores and saprotrophs.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-196-a-q-1.webp',
+              ],
               answer:
                 'Accept not autotrophic/not photosynthetic instead of heterotrophic.\nDo not accept that both groups are decomposers or consumers for the similarity.',
               markScheme:
                 'Accept not autotrophic/not photosynthetic instead of heterotrophic.\nDo not accept that both groups are decomposers or consumers for the similarity.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-196-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)(i)',
               text: 'The image shows an example of a soil food web. Draw a food chain from this food web, showing at least three organisms.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-196-b-i-q-1.webp',
+              ],
               answer: 'food chain of three or more organisms starting with plants;',
               markScheme: 'food chain of three or more organisms starting with plants;',
               markSchemeDiagrams: [],
@@ -23312,7 +23678,9 @@ export const BIOLOGY_PYQ = {
               text: 'All of the leaves in the image are from Solanum, a wild genus of tomato. State one cause of variation in a plant such as the tomato.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-196-d-q-1.webp',
+              ],
               answer:
                 'a. mutations;\nb. meiosis/crossing over/random assortment of homologous pairs;\nc. sexual reproduction/recombination/random fertilisation;',
               markScheme:
@@ -23362,7 +23730,9 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which reaction occurs in blood clotting?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-198-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -23389,7 +23759,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a respirometer. What solution should be in the bottom of each tube and in which direction will the manometer fluid move?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-199-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -23443,7 +23815,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The image represents the structure of the enzyme Rubisco from common pea (Pisum sativum).',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-201-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -23506,7 +23880,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Plants produce carbon dioxide in respiration and use carbon dioxide in photosynthesis. The graph shows the volume of carbon dioxide exchanged in a plant at different light intensities. What is shown by the graph? A. There is no photosynthesis between W and X. B. There is no photosynthesis between Y and Z. C. There is more respiration than photosynthesis between Y and Z. D. There is more respiration than photosynthesis between W and X.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-202-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -23560,7 +23936,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The chart shows ranges of body mass index (BMI) for children and teenagers. A $$9$$-year-old boy has a height of $$120\\,\\mathrm{cm}$$ and weighs $$28.8\\,\\mathrm{kg}$$. What weight category is h according to his BMI? A. Underweight B. Healthy C. Overweight D. Obese',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-204-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -23641,7 +24019,9 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which enzyme is matched to its function?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-207-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -23695,7 +24075,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the energy flow between five “sinks” in a terrestrial ecosystem. In a typical terrestrial ecosystem, which trophic level would have the highest biomass? A. Autotrophs B. Primary consumers C. Secondary consumers D. Detritus feeders',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-209-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -23722,7 +24104,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The mass of an individual organism can affect its physiology and feeding ecology. The diagram shows the relative mass of carbon (black) and total wet mass (grey) of a marine crustacean, Calanus hyperboreus and a jellyfish, Bathocyroe fosteri.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-210-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -23797,7 +24181,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Squid have been used for research on nerve impulses. The mechanism of nerve transmission in these animals is the same as that in humans. The image shows an oscilloscope trace from a nerve impulse in a squid’s giant axon. [squid] Pixabay.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-211-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -23890,7 +24276,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Honeybees (Apis mellifera) are key pollinators in most ecosystems. The worldwide use of neonicotinoid pesticides has caused concern because they may be contributing to the decline of honeybee populations. Scientists measured the concentration of five neonicotinoids (acetamiprid, clothianidin, imidacloprid, thiacloprid and thiamethoxam) in honey samples from $$198$$ different locations across the world. Each pie chart shows the relative frequency of neonicotinoids in honey samples from a continent. The neonicotinoids can be used alone or together with other neonicotinoids. The percentage of honey samples with $$0$$, $$1$$, $$2$$, $$3$$, $$4$$ or $$5$$ different neonicotinoids in each continent are shown in the stacked bar chart. In order to grow, honeybee larvae are fed royal jelly, a high energy food with very high acetylcholine concentrations. In an experiment, larvae were bred artificially on a diet with reduced acetylcholine content in the royal jelly. The graph shows the mean survival rate of these larvae compared to control larvae fed on a normal diet. The concentration of acetylcholine was measured in royal jelly produced by honeybees that had never been exposed to neonicotinoids (control) and honeybees that had been exposed for three weeks to two neonicotinoids; clothianidin and thiacloprid.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-213-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -23999,7 +24387,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagrams represent cells with the same concentration of dissolved substances in their cytoplasm. If all the cells were placed in the same hypertonic sucrose solution, which cell would show the greatest rate of change in the concentration of its cytoplasm?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-214-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24025,7 +24415,9 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows part of two neurons.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-215-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -24103,7 +24495,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the results of an experimental investigation that compared the rates at which lactose, glucose and galactose are broken down in the process of anaerobic cellular respiration by the yeast Torulopsis cremoris. What can be concluded from these results? A. Cellular respiration of lactose involves the production of glucose and galactose. B. The breakdown of glucose and galactose occurs more slowly in the presence of lactose. C. The rate of cellular respiration is greater for glucose than for lactose and galactose. D. The percentage of sugar remaining after $$42$$ hours is greater for galactose than glucose.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-217-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24186,7 +24580,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the flow of energy through an ecosystem in kJ m – $$2$$ y – $$1$$ . What percentage of the energy passed from primary producers to primary consumers is lost to cellular respiration by tertiary consumers? A. $$0.001\\%$$ B. $$0.08\\%$$ C. $$0.2\\%$$ D. $$0.4\\%$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-220-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24213,7 +24609,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'What is the name of the enzyme in the diagram? A. Amylase B. Maltase C. Glucosidase D. Sucrase',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-221-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24267,7 +24665,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A respirometer is used to measure the oxygen consumption of germinating seeds. The distance that the oil drop moves is measured at $$15$$-minute intervals. What is the function of chemical X? A. Absorbs carbon dioxide so the oxygen released by the seeds can be measured B. Absorbs carbon dioxide so the oxygen absorbed by the seeds can be measured C. Absorbs oxygen so the carbon dioxide released by the seeds can be measured D. Absorbs oxygen so the carbon dioxide absorbed by the seeds can be measured',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-223-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24349,7 +24749,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A person was infected with a pathogen and then later in life they were re-infected with the same pathogen. The graph shows the concentration of antibodies found in the blood that were produced in response to these two infections. What is the reason for the faster rise in antibody concentration after the second infection? A. The patient had previously been vaccinated with the antibody. B. Antibodies had been stored after the first exposure. C. Lymphocytes rapidly reproduced to form plasma cells. D. The second exposure was more infectious.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-226-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24403,7 +24805,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'In a woodland ecosystem, each tree provides food for numerous aphids which feed on the sap of the tree. The aphids are eaten by carnivorous beetles, as shown in the food chain. Oak Tree → Aphids → Beetles Which pyramid of energy represents this relationship?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-228-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24430,7 +24834,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The incidence of white syndrome, an infectious disease of coral, was investigated in a six-year study on Australia’s Great Barrier Reef. The map shows disease conditions on coral reefs at six study sites. Satellites were used to record sea surface temperatures. The temperatures each week above a reef were compared with mean temperatures for that week between $$1985$$ and $$2004$$. If the sea surface temperature was $$1\\,^\\circ\\mathrm{C}$$ or more above the mean, this was recorded as a weekly sea surface temperature anomaly (WSSTA). The number of WSSTAs was calculated for the twelve months preceding the date on which a reef was surveyed for white syndrome. On each reef, the number of cases of white syndrome in a $$1500\\,\\mathrm{m}$$ sample area was $$2$$ surveyed once per year. The table shows these cases in relation to numbers of WSSTAs and coral cover on the reef. Low coral cover was $$0$$–$$24\\%$$ and high coral cover was $$50$$–$$75\\%$$. The graphs show the relationship between the weekly sea surface temperature anomalies (WSSTA) and coral cover during two twelve-month periods ($$1998$$–$$99$$ and $$2002$$–$$03$$), which were the warmest in the six-year study. Each dot represents one studied reef.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-229-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -24547,7 +24953,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Changes in heart rate occur during and after a period of exercise. Which structure sends messages to the sinoatrial node of the heart to cause changes in heart rate? A. Adipose tissue B. Medulla of the brain C. Pineal gland D. Thyroid gland',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-230-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24601,7 +25009,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The table contains information about the diet of some animals. Which pyramid of energy represents this information?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-232-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24628,7 +25038,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the synaptic transmission of nerve impulses by the neurotransmitter acetylcholine. What is the fate of acetylcholine immediately after binding to the receptor? A. It is pumped into the postsynaptic neuron. B. It diffuses into the presynaptic neuron. C. It is broken down in the synaptic cleft. D. It binds to another receptor in the postsynaptic neuron.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-233-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24655,7 +25067,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a simplified carbon cycle. Which processes are taking place at X and Y?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-234-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24682,7 +25096,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows enzyme activity plotted against temperature. What is the reason for the drop in enzyme activity above $$40\\,^\\circ\\mathrm{C}$$? A. A decrease in the enzyme concentration B. Reaction is saturated because active sites are occupied C. Insufficient activation energy for the reaction to proceed D. Changes to the conformation of the enzyme',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-235-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24709,7 +25125,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the proportion of a bacterial population of Neisseria gonorrhoeae, displaying resistance to the antibiotic tetracycline. What can be deduced from this graph? A. Bacteria with beneficial adaptations survive and pass on their genes. B. Immunity to tetracycline is triggered by over-use of the antibiotic. C. Genetic variation in this bacterial population is increasing. D. Use of tetracycline inhibits the growth of antibiotic-resistant N. gonorrhoeae.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-236-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24736,7 +25154,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the changes in lactate measured in an athlete’s blood during exercise. Which hypothesis provides the most likely explanation for the curve? A. As exercise intensity increases, lactate is converted back to glucose. B. Anaerobic exercise results in high levels of lactate. C. Lactate provides energy for intense exercise. D. Under anaerobic conditions the body produces less lactate.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-237-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24763,7 +25183,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows how the rate of photosynthesis of a green plant varies with $$CO_{2}$$ concentration at two different light intensities. The temperature is kept constant at $$20\\,^\\circ\\mathrm{C}$$. What is the limiting factor at X? A. Chlorophyll B. Light intensity C. Temperature D. CO concentration $$2$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-238-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24790,7 +25212,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows the change in the membrane potential of an axon during an action potential.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-239-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -24855,7 +25279,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which curve shows the concentration of product during the course of an enzyme- catalysed reaction?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-240-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24909,7 +25335,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The apparatus shown was used to investigate the effect of varying carbon dioxide concentration on the rate of photosynthesis. Carbon dioxide concentrations were varied by adding different amounts of sodium hydrogen carbonate (NaHCO ) to $$3$$ water. What is the dependent variable in this investigation? A. Temperature B. Light intensity C. Amount of NaHCO added D. Volume of oxygen produced $$3$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-242-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -24962,7 +25390,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Yeast cells, Saccharomyces cerevisiae , were incubated with and without glucose at three different temperatures for a period of four minutes, during which the rate of CO production was measured with a CO sensor. $$2$$ What conclusion can be drawn from the results of this experiment? A. Yeast uses lipids rather than glucose in respiration at low temperatures. B. Addition of glucose has a greater impact on rates of cell respiration at lower temperatures. C. Rates of cell respiration increase with temperature. D. More glucose is produced at higher temperatures.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-244-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -25405,7 +25835,9 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'In the grass plant Halopyrum mucronatum , the enzyme amylase breaks bonds in polysaccharides during germination. The graph shows how the activity of the enzyme varies with the concentration of polysaccharide. What is the reason for the curve levelling off? A. There is insufficient substrate for the enzyme to act on. B. The product acts as an enzyme inhibitor. C. The enzymes have all been consumed in the reaction. D. All the enzyme active sites are occupied by substrate. (i) Identify the relationship between migration distance and plumage colouration. (ii) Suggest two reasons, other than mate selection, for variation in plumage colouration in red knots. of',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/sl/bio-sl-interaction-and-interdependence-254-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -25845,7 +26277,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'In the micrograph, which letter points to a cell in anaphase?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-1-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -25872,7 +26304,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Students examined micrographs and counted cells in the different stages of mitosis as well as those cells with no visible chromosomes. The table shows their results. What is the mitotic index? A. $$0.2$$ B. $$0.4$$ C. $$0.6$$ D. $$0.7$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-2-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -25932,7 +26364,7 @@ export const BIOLOGY_PYQ = {
               text: 'The image is an electron micrograph. Determine, with a reason, whether the image is of a prokaryotic cell or eukaryotic cell.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-4-a-q-1.webp'],
               answer:
                 'eukaryotic because nucleus/membrane-bound organelles/named organelle other\nthan ribosome «eg, mitochondria, vesicles» internal membranes «ER»/multicellular',
               markScheme:
@@ -26026,7 +26458,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'One method of inserting new genes into plants is by gene gun.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-6-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -26091,7 +26523,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A study undertaken in West Virginia, USA, shows the relationship between body mass and the probability of having hypertension or type II diabetes. The test subjects in the study were classified as normal, overweight or obese according to their body mass index (BMI).',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-7-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -26136,7 +26568,7 @@ export const BIOLOGY_PYQ = {
               text: 'Transformed leaf discs containing recombinant DNA can be used to grow genetically modified crop plants. Discs taken from the new plant can be used to monitor successful uptake of the recombinant DNA. State one other method by which recombinant DNA can be introduced into a plant.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-8-a-q-1.webp'],
               answer:
                 'viral/bacterial vector / (micro)injection / electroporation / liposomes / biolistics',
               markScheme:
@@ -26182,7 +26614,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Microorganisms can be used in bioremediation of pollution, including oil spills at sea.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-9-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -26221,7 +26653,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'A study was carried out to monitor mortality rates resulting from coronary heart disease (CHD) in people with and without diabetes. The data show the coronary heart disease mortality rates for two time periods.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-10-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -26301,7 +26733,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which mitotic phase is labelled X in the micrograph of an onion (Allium cepa) root tip? A. Prophase B. Metaphase C. Anaphase D. Telophase',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-12-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26327,7 +26759,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What happens during meiosis I and meiosis II?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-13-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26489,7 +26921,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a pedigree chart. What does it reveal about the inheritance of the blood disorder beta-thalassaemia? A. The allele is autosomal recessive. B. The allele is autosomal dominant. C. The allele is sex-linked. D. The allele is co-dominant.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-19-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26516,7 +26948,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Lichens are returning to the forests of the industrial areas of the United Kingdom due to strict pollution control. What is the expected outcome in the population of peppered moths (Biston betularia)? A. Increased numbers of light-coloured peppered moths B. Increased industrial melanism in peppered moths C. Increased predation of peppered moths D. Increased speciation of peppered moths',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-20-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26597,7 +27029,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows the early development of the nervous system in embryonic chordates.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-23-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -26648,7 +27080,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The concentrations of cyclins rise and fall in cells at certain times. What times are these? A. Day and night B. Seasons of the year C. Stages of mitosis and interphase D. Developmental stages in the life cycle',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-24-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26756,7 +27188,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Some breeds of dogs are characterized by the presence of a melanistic mask, which is a darkening of the fur near the nose, as shown by the arrow in this photograph. Which outcome is matched with a valid conclusion if dogs that were pure breeding for melanistic masks were crossed with dogs without melanistic masks? A. If $$0\\%$$ of the puppies have a mask, the character is recessive. B. If $$25\\%$$ of the puppies have a mask, the character is dominant. C. If $$75\\%$$ of the puppies have a mask, the character is dominant. D. If $$100\\%$$ of the puppies have a mask, the character is recessive.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-28-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26783,7 +27215,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a pedigree of cystic fibrosis, in which the black colour indicates the presence of cystic fibrosis. What is the probability that the individual labelled X is a carrier of cystic fibrosis? A. $$1.00$$ B. $$0.50$$ C. $$0.25$$ D. $$0.00$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-29-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26866,7 +27298,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The micrographs show four different phases from meiosis II. What is the correct order? A. $$3$$–$$4$$-$$2$$-$$1$$ B. $$2$$-$$3$$–$$4$$–$$1$$ C. $$4$$–$$3$$-$$2$$-$$1$$ D. $$4$$-$$2$$-$$3$$–$$1$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-32-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26920,7 +27352,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which diagram(s) represent(s) processes used in asexual reproduction? A. I only B. I and II only C. II only D. I, II and III',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-34-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26947,7 +27379,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'An allele for lactase persistence allows humans to digest milk as adults. People who lack this allele are lactose intolerant in adulthood. What is the pattern of inheritance? A. Lactase persistence is sex-linked recessive. B. Lactase persistence is autosomal recessive. C. Lactase persistence is sex-linked dominant. D. Lactase persistence is autosomal dominant.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-35-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -26974,7 +27406,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Usually the size of particles used in biolistics with plant cells is $$1000\\,\\mathrm{nm}$$. Researchers tested the effect of using smaller sized particles ($$40\\,\\mathrm{nm}$$) in the biolistic treatment of animal cells. The degree of transfection by DNA and the damage to embryonic kidney cells was assessed using particles of the two different sizes. The amount of DNA attached to each particle, whether large or small, was the same.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-36-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -27039,7 +27471,7 @@ export const BIOLOGY_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'When during the cell cycle does DNA replication take place?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-38-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -27066,7 +27498,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows the genetic code. Which mRNA could code for the sequence Met-Ser-Leu-Arg-Phe? A. AUG UCA UCG UGG UUU B. AUG UCC ACC AGA UUC C. AUG UCU CCC AGA UUU D. AUG UCG CUG AGG UUC',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-39-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -27093,7 +27525,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'During which phase of the first division of meiosis can non-disjunction take place and what structure is affected by the non-disjunction?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-40-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -27154,7 +27586,7 @@ export const BIOLOGY_PYQ = {
               text: 'Pictured below are Louis Pasteur’s original drawings of swan-necked flasks. Describe how Pasteur’s experiments provided convincing evidence to falsify the concept of spontaneous generation.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-42-a-q-1.webp'],
               answer:
                 'a. spontaneous generation is life appearing from nothing / from non-living / cells\nonly come from pre-existing cells/life\nb. broth/culture medium (for bacteria) (used/placed) in flasks\nc. broth boiled/sterilized «in some flasks» to kill microbes\nd. no clouding/signs of bacterial growth/reproduction / microbes did not appear\n«in flasks of boiled broth»\nAllow bacteria or organisms instead of microbes.\ne. after necks of flasks were snapped boiled broth became cloudy/growth of\nmicrobes\nf b\ni\nb\nf\nh\ni\nd h\nb il d\nb\nh\nf. because microbes from the air contaminated the «boiled» broth\ng. curved necks allowed indirect exposure to air but prevented entry of microbes',
               markScheme:
@@ -27221,7 +27653,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows the greenhouse effect.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-43-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -27331,7 +27763,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram below shows the liver and main vessels associated with it. Suggest advantages of the blood supply from the pancreas passing directly into the liver.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-46-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -27360,7 +27792,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'A nomogram can be used to determine the body mass index (BMI) of an individual.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-47-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -27426,7 +27858,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A study was carried out in Brazil on the transfer of pollen (cross-pollination) from transgenic strains to non-transgenic strains of soybean (Glycine max). The transgenic crop was resistant to the herbicide glyphosate. The graph below shows the percentage of cross-pollination between transgenic and non-transgenic crops in fields separated by different distances.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-49-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -27489,7 +27921,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The chart shows the use of glyphosate and other herbicides on soybeans (Glycine max) grown in the US from $$1998$$ to $$2011$$. Also shown is the trend for the environmental impact quotient (EIQ) which is calculated from the toxicity of herbicides to wildlife and to humans, their persistence in the environment and their other ecological effects.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-50-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -27563,7 +27995,9 @@ export const BIOLOGY_PYQ = {
                 'a. correct allele identification\n«eg: S=dominant/normal; s=recessive/disease»\nb. correct Punnett grid\nc. correct phenotypic ratio/outcome\nexample:\ns =recessive, disease-causing form of gene,\nS =dominant,\nnormal form parents =Ss.\nAny letter can be used as capital and lower case but a legend/key is not required\nif correct notation is used.\nDo not award mp b if the gametes do not show heterozygous organisms\nphenotypic ratio:\nnormal : with disease\nOR\n$$3$$ normal : $$1$$ with disease\nOR\n«$$75\\%$$ normal :» $$25\\%$$ disease',
               markScheme:
                 'a. correct allele identification\n«eg: S=dominant/normal; s=recessive/disease»\nb. correct Punnett grid\nc. correct phenotypic ratio/outcome\nexample:\ns =recessive, disease-causing form of gene,\nS =dominant,\nnormal form parents =Ss.\nAny letter can be used as capital and lower case but a legend/key is not required\nif correct notation is used.\nDo not award mp b if the gametes do not show heterozygous organisms\nphenotypic ratio:\nnormal : with disease\nOR\n$$3$$ normal : $$1$$ with disease\nOR\n«$$75\\%$$ normal :» $$25\\%$$ disease',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-51-b-ms-1.webp',
+              ],
             },
           ],
         },
@@ -27621,7 +28055,7 @@ export const BIOLOGY_PYQ = {
               text: 'Some lice live in human hair and feed on blood. Shampoos that kill lice have been available for many years but some lice are now resistant to those shampoos. Two possible hypotheses are: Discuss which hypothesis is a better explanation of the theory of evolution by natural selection.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-52-b-ii-q-1.webp'],
               answer:
                 'a. «scientists would accept» hypothesis A as the better one as mutations are\nrandom\nb. scientists would reject hypothesis B because characteristics acquired during the\nlifetime of the individual being inherited is Lamarckian/not part of the evolution by\nnatural selection theory/not all mutations are heritable\nc. «the resistance» mutation would be present in the population initially and not\ncaused by the shampoo «as hypothesis B states»\nd. both hypotheses include variation in the population of lice «resistant and non-\nresistant»\ne. variation is necessary for natural selection to occur\nf. frequency of the best adapted increases and these individuals reproduce/pass\non resistance to their offspring, so the resistant population increases «so\nhypothesis A is better»\nOWTTE can be used for any of the answers in this part.',
               markScheme:
@@ -27696,7 +28130,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Aequorea victoria is a jellyfish that produces green fluorescent protein (GFP) which glows in blue light. The gene for GFP has been isolated and can be used as a marker gene. Plants with the gene incorporated glow when exposed to blue light.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-54-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -27857,7 +28291,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which sequence of bases and amino acids could be produced by transcription and translation of the DNA molecule shown?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-59-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -27936,7 +28370,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The bar chart indicates that both males and females in the US eat, on average, less fibre than is recommended. Explain the importance of dietary fibre.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-61-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -27965,7 +28399,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The picture shows workers cleaning up a polluted stretch of coastline in Alaska after oil was leaked from a tanker. Explain how oil pollution can be treated by bioremediation.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-62-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -28000,12 +28434,14 @@ export const BIOLOGY_PYQ = {
               text: 'Sketch the complementary strand to complete the section of a DNA diagram.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-63-a-q-1.webp'],
               answer:
                 'a. correct base sequence: T, G, A;\nb. strand drawn anti-parallel;\nc. correct shapes used;\nAward [$$2$$ max] if bonds are not from the correct carbon or if the nucleotides are\nnot joined.',
               markScheme:
                 'a. correct base sequence: T, G, A;\nb. strand drawn anti-parallel;\nc. correct shapes used;\nAward [$$2$$ max] if bonds are not from the correct carbon or if the nucleotides are\nnot joined.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-63-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)(i)',
@@ -28071,7 +28507,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows cells in the different stages of mitosis. Which cell is in telophase?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-65-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -28098,7 +28534,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A tissue sample was examined under the microscope in order to determine a mitotic index. The number of cells in each stage of the cell cycle was determined and the data were entered into a table. What is the mitotic index? A. $$0.125$$ B. $$0.25$$ C. $$0.75$$ D. $$1.00$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-66-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -28131,12 +28567,14 @@ export const BIOLOGY_PYQ = {
               text: 'Using the Punnett grid, explain how two parents can have children with any of the different ABO blood groups.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-67-a-q-1.webp'],
               answer:
                 'a. correct gametes of one parent as I AND i in header line/column\nA\nAND\ncorrect gametes of other parent as I AND i in header column/line\nB\nb. correct corresponding genotypes in inner squares as I I , I i, I i, ii\nA B\nA\nB\nc. corresponding phenotypes of children identified as AB, A, B and O\nd. ratio of phenotypes is $$1$$:$$1$$:$$1$$:$$1$$ OWTTE\nAllow ECF.',
               markScheme:
                 'a. correct gametes of one parent as I AND i in header line/column\nA\nAND\ncorrect gametes of other parent as I AND i in header column/line\nB\nb. correct corresponding genotypes in inner squares as I I , I i, I i, ii\nA B\nA\nB\nc. corresponding phenotypes of children identified as AB, A, B and O\nd. ratio of phenotypes is $$1$$:$$1$$:$$1$$:$$1$$ OWTTE\nAllow ECF.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-67-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -28176,7 +28614,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Data-based / experimental',
           question: 'The micrograph shows mitosis in a cell of an onion (Allium cepa) root tip.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-68-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -28195,7 +28633,7 @@ export const BIOLOGY_PYQ = {
               text: 'The cells visible in the onion root tip were classified and counted. Calculate the mitotic index.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-68-b-q-1.webp'],
               answer: '$$0.3$$ or $$30\\%$$',
               markScheme: '$$0.3$$ or $$30\\%$$',
               markSchemeDiagrams: [],
@@ -28226,7 +28664,9 @@ export const BIOLOGY_PYQ = {
                 'a. ribose drawn as a pentagon and labelled;\nb. base linked correctly (to C1) of ribose and labelled;\nc. phosphate linked correctly (to C5) of ribose and labelled;\nAward [$$2$$ max] if more than one nucleotide drawn.\n“Sugar” alone is insufficient.',
               markScheme:
                 'a. ribose drawn as a pentagon and labelled;\nb. base linked correctly (to C1) of ribose and labelled;\nc. phosphate linked correctly (to C5) of ribose and labelled;\nAward [$$2$$ max] if more than one nucleotide drawn.\n“Sugar” alone is insufficient.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-69-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -28236,7 +28676,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-69-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -28264,7 +28706,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The image shows the chromosomes from a body cell of an adult human.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-70-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -28303,7 +28745,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A section of mRNA contains the start codon for translation of a polypeptide by the ribosomes.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-71-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -28394,7 +28836,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The karyogram shown belongs to a human being. What can be deduced from this karyogram? A. The person is a male with Down syndrome. B. The person is a female with Down syndrome. C. The person is a male with a genetic disorder. D. The person is a female with a missing chromosome.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-73-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -28475,7 +28917,9 @@ export const BIOLOGY_PYQ = {
                 'a alleles clearly labelled for both parents (in a Punnett square or other format);\na. alleles clearly labelled for both parents (in a Punnett square or other format);\nb. correct genotypes for all four possibilities for children;\nc. phenotypes of the children: the sons would have a $$50\\%$$ chance of having\nhemophilia and the daughters would have $$0\\%$$ chance of having hemophilia/$$50\\%$$\nchance of being a carrier;\nSex needs to be mentioned for mpc but info can be taken from the Punnett square.\na. alleles clearly labelled for both parents (in a Punnett square or other format);\nb. correct genotypes for all four possibilities for children;\nc. phenotypes of the children: the sons would have a $$50\\%$$ chance of having\nhemophilia and the daughters would have $$0\\%$$ chance of having hemophilia/$$50\\%$$\nchance of being a carrier;\nSex needs to be mentioned for mpc but info can be taken from the Punnett square.',
               markScheme:
                 'a alleles clearly labelled for both parents (in a Punnett square or other format);\na. alleles clearly labelled for both parents (in a Punnett square or other format);\nb. correct genotypes for all four possibilities for children;\nc. phenotypes of the children: the sons would have a $$50\\%$$ chance of having\nhemophilia and the daughters would have $$0\\%$$ chance of having hemophilia/$$50\\%$$\nchance of being a carrier;\nSex needs to be mentioned for mpc but info can be taken from the Punnett square.\na. alleles clearly labelled for both parents (in a Punnett square or other format);\nb. correct genotypes for all four possibilities for children;\nc. phenotypes of the children: the sons would have a $$50\\%$$ chance of having\nhemophilia and the daughters would have $$0\\%$$ chance of having hemophilia/$$50\\%$$\nchance of being a carrier;\nSex needs to be mentioned for mpc but info can be taken from the Punnett square.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-75-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -28504,7 +28948,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The pedigree chart shows the inheritance of hemochromatosis, a genetic disease which causes an excessive accumulation of iron in the body. What can be deduced about this genetic disease from the pedigree chart? A. It is sex-linked. B. It is autosomal dominant. C. It is autosomal co-dominant. D. It is autosomal recessive.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-76-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -28558,7 +29002,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A cloning method used for livestock involves in vitro fertilization (IVF) with selected male and female gametes. The diagram shows the steps followed after in vitro fertilization. What does X represent? A. A group of eggs B. An embryo C. A follicle D. A group of zygotes',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-78-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -28665,7 +29109,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Humans have been improving crop species for thousands of years by cross-breeding plants with desirable characteristics. The photograph shows the changes in dry cobs of corn (Zea mays) over $$10000$$ years. What is the name of the process that was used to produce modern corn? A. Selective breeding B. Adaptive radiation C. Discontinuous variation D. Natural selection',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-81-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -28719,7 +29163,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram represents the nucleus of a cell $$2$$ n = $$8$$ in late prophase of mitosis. Which diagram represents a cell from the same species in anaphase II of meiosis?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-83-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -28827,7 +29271,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows the chromosomes in four cells of an insect at the end of meiosis. What is the diploid number of this insect? A. $$16$$ B. $$8$$ C. $$4$$ D. $$2$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-87-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -28860,7 +29304,7 @@ export const BIOLOGY_PYQ = {
               text: 'Identify the stage of mitosis labelled X in the image, giving a reason.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-88-a-q-1.webp'],
               answer:
                 'telophase because the chromosomes/chromatids have reached the poles\nOR\n«late» anaphase as some chromosomes/chromatids are still moving/tails visible\nOWTTE',
               markScheme:
@@ -29000,7 +29444,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows the number of cells in various stages of the cell cycle in four samples of ovarian tissue from different patients. Which tissue sample A, B, C or D has the highest mitotic index?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-92-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -29054,7 +29498,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Which pedigree chart is consistent with the inheritance of red-green colour blindness?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-94-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -29189,7 +29633,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'On the graph, which curve represents the change in FSH levels during the menstrual cycle?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-99-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -29268,7 +29712,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a micrograph of a cell. What explains the appearance of the cell in the micrograph? A. The cell is dying. B. The DNA is replicating. C. The cell is in metaphase. D. The cell is in telophase.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-101-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -29322,7 +29766,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The base sequences of a short section of DNA are shown, together with mRNA that has been transcribed from it and one of the tRNA anticodons that could be used to translate the mRNA. Which strand of DNA is transcribed and to which codon in the mRNA would the tRNA anticodon bind during translation?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-103-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -29376,7 +29820,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the human female reproductive system Which labels indicate where fertilization occurs and where luteinizing hormone (LH) acts?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-105-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -29403,7 +29847,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the incidence of trisomy resulting from non-disjunction in pregnancies at different maternal ages. What can be inferred from the graph? A. The incidence of three copies of a chromosome increases directly in proportion with the age of the mother. B. The incidence of three sets of chromosomes increases from age $$20$$. C. The incidence of three copies of a chromosome increases the most from age $$35$$. D. The incidence of three sets of chromosomes increases the most from age $$30$$.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-106-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -29431,7 +29875,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The pedigree chart shows a family affected by cystic fibrosis. What is the genotype of the affected boy’s father? A. AA only B. Either AA or Aa C. Aa only D. aa only',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-107-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -29540,7 +29984,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A study was conducted to look at the short-term effects of a change in diet on the risk of disease in young adults. The table shows data on the habitual diet of the participants as well as the study diet followed for two weeks. Total blood plasma cholesterol levels were measured before the study began and once a week after starting the study diet. Mean results are shown in the bar chart, including the standard deviation. Control of blood glucose concentration was investigated using an oral glucose tolerance test. For this test, the person was given a concentrated glucose drink (at time zero) and then blood samples were taken every $$15$$ minutes to determine the plasma insulin level. This test was done before the study diet and after two weeks on the study diet. Mean results are shown in the graph, including the standard deviation.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-111-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -29693,7 +30137,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Antiretroviral drugs are used to treat Human Immunodeficiency Virus (HIV) infections. Zidovudine (ZDV) and nevirapine (NVP) are examples of antiretroviral drugs. There are concerns that these drugs may be toxic to body cells in mitosis. In a study using Allium cepa, root tips were exposed to the drugs for $$96$$ hours at a range of concentrations. The control treatment was a drug concentration of 0μmol. In the graph, root lengths after the $$96$$-hour treatment period are expressed as a percentage of the length of the control. Both ZDV and NVP are believed to have a damaging effect on the process of mitosis but ZDV in particular is believed to block the formation of the spindle. Mitosis plays an important role in tissue regeneration and can be an important factor in recovery from surgery. The hormone leptin has been shown to promote mitosis in certain circumstances. The bar chart shows the mitotic indices of liver tissue exposed to leptin and control tissue during $$72$$ hours after surgery.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-114-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -29829,7 +30273,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows a method of production of transgenic plants and some of their uses.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-116-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -29940,7 +30384,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'A short base sequence of mRNA and a table of the genetic code are shown below. Sequence of mRNA Table of the genetic code The diagram shows a section of a polypeptide.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-118-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -29994,7 +30438,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'any annotation between a C=O and the next NH',
               markScheme: 'any annotation between a C=O and the next NH\ne.g.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-118-d-i-ms-1.webp',
+              ],
             },
             {
               label: '(d)(ii)',
@@ -30004,14 +30450,16 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'condensation',
               markScheme: 'condensation\nDo not accept anabolism alone.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-118-d-ii-ms-1.webp',
+              ],
             },
             {
               label: '(e)',
               text: 'Outline the function of Rubisco and of spider silk in relation to their three- dimensional conformation.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-118-e-q-1.webp'],
               answer: 'Award [$$1$$] per correct row or correct column.',
               markScheme: 'Award [$$1$$] per correct row or correct column.',
               markSchemeDiagrams: [],
@@ -30031,7 +30479,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A pregnant woman had fetal cells removed by chorionic villus sampling and tested. The following karyogram was produced. What does this show? A. The child is female with Down syndrome. B. The child is female without Down syndrome. C. The child is male with Down syndrome. D. The child is male without Down syndrome.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-119-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30058,7 +30506,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A variety of Pelargonium has yellow leaves. When plants of this variety are crossed, the resulting seeds produce green, yellow and white seedlings in the ratio $$1$$ : $$2$$ : $$1$$. If plants with yellow leaves are crossed with plants with green leaves, what would the expected ratio of phenotypes in the offspring be?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-120-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30085,7 +30533,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A pair of alleles controls the secretion of antigens corresponding to blood group in saliva. Examine the pedigree chart. Based on this pedigree chart, which best describes the allele conferring antigen secretion in saliva? A. Dominant B. Recessive C. Sex-linked D. Co-dominant',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-121-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30139,7 +30587,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'Cultivated rice, Oryza sativa, is one of the most important human foods. The two main sub-species of cultivated rice are O. sativa indica and O. sativa japonica. O. rufipogon is a wild species from which they probably evolved. To investigate whether the sub-species of cultivated rice evolved independently from the wild species, scientists analysed their chromosomes to find areas with similar DNA base sequences. Wild species tend to have many different alleles of genes present on each chromosome, but during the development of a crop plant by artificial selection from a wild species, this diversity drops considerably, increasing the base sequence similarity. The number of different alleles of the genes on a chromosome can be represented by a diversity index. The following graph of part of chromosome $$7$$ shows the diversity index of O. rufipogon and two varieties of cultivated rice, O. sativa indica and O. sativa japonica. The gene PROG1 allows the plant to stand upright, which is typical of cultivated rice. Its position is indicated by the vertical arrow on the graph. In another experiment, scientists retrieved genome sequences of the wild rice O. rufipogon taken from a wide range of geographical sites (I, II and III) and those of the two sub-species of O. sativa from gene banks. The pie charts, presented along with a cladogram, show the proportion of alleles for three genes which confer specific characteristics to O. sativa. Mutations can produce derived alleles that are different from the original ancestral alleles. The control group represents wild rice species other than O. rufipogon.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-123-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -30272,7 +30720,7 @@ export const BIOLOGY_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows the stages in the cell cycle.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-125-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -30345,7 +30793,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the blood levels of hormones associated with the menstrual cycle. Which line on the graph represents progesterone? A. Line A B. Line B C. Line C D. Line D',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-126-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30372,7 +30820,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The genetic code is shown. In a coding gene, the DNA triplet in the transcribed strand is changed from AGG to TCG. What would be the result of this change in the genome? A. A non-functional protein B. A different but functional protein C. No change in the protein D. Termination of the polypeptide',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-127-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30399,7 +30847,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram represents transcription and translation. What structures do the letters X and Y represent?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-128-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30453,7 +30901,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'In the pedigree chart, individuals affected by a genetic disease are shown as shaded symbols. Squares represent males and circles females. What is the mode of inheritance of the genetic disease? A. Inherited as a dominant autosomal allele B. Inherited as a recessive autosomal allele C. Inherited as a recessive sex-linked allele D. Inherited as a dominant sex-linked allele',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-130-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30561,7 +31009,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'A two-cell sea urchin (Echinoidea) embryo was physically separated by scientists into two cells. Each cell, through further embryonic development, became an adult sea urchin. What is the relationship between the two adult sea urchins? A. They are equivalent to non-identical twins. B. Half of the genes would be the same. C. Both adults would have haploid cells. D. They are clones.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-134-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30696,7 +31144,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the mitotic index in the roots of lentil plants at different distances from the end of the root. What can be deduced from the graph? A. As the distance from the end of the root increases, more cells are undergoing mitosis. B. At $$0.5\\,\\mathrm{mm}$$ from the end of the root, most of the cells are in prophase. C. There were fewer cells observed at $$1.5\\,\\mathrm{mm}$$ than at $$0.5\\,\\mathrm{mm}$$. D. As the distance from the end of the root increases, the percentage of cells in interphase increases.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-139-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30724,7 +31172,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'In humans, male pattern baldness is caused by a recessive sex-linked gene found only on the X chromosome. If a father who does not have male pattern baldness and a mother who is a carrier for it have a child, what is the probability that the child will develop male pattern baldness in adulthood? A. $$0\\%$$ B. $$25\\%$$ C. $$50\\%$$ D. $$75\\%$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-140-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30751,7 +31199,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The data shows part of the genetic code for mRNA. Which anticodon could be found on a tRNA molecule bonded to lysine? A. AAG B. UUC C. TTT D. GAA',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-141-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30805,7 +31253,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'Scientists studying ground finches (Geospiza fortis) on the island of Daphne Major in Galapagos found great differences in the shapes of the beaks. What is the explanation for this variation in beak shape between the birds? A. Ground finches grow larger beaks if there is competition for food. B. They belong to different species. C. They are adapted for different diets. D. The more a beak is used by a ground finch, the larger it becomes.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-143-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -30859,7 +31307,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows the estimated total number of genes in several organisms. What can be deduced from the information in this table? A. Throughout evolution, the number of genes increases. B. The domestic dog is more closely genetically related to the fruit fly than to the human. C. The number of genes does not determine evolutionary success. D. Humans produce about half as many proteins as rice.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-145-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -31021,7 +31469,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows the mean annual changes in global temperatures between $$1880$$ and $$2014$$. The mean temperature from $$1951$$ to $$1980$$ was used as the value of zero change in temperature.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-151-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -31072,7 +31520,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'Structured response',
           question:
             'The pedigree chart shows the incidence of hemophilia in some of the descendants of Queen Victoria.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-152-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -31111,7 +31559,7 @@ export const BIOLOGY_PYQ = {
           questionType: 'MCQ',
           question:
             'In an experiment on osmosis, red blood cells were immersed in a salt solution for two h micrographs show the appearance of these cells before and after immersion in the salt s What explains the observed changes? A. The salt solution was hypertonic and entered the red blood cells. B. The salt solution was hypotonic and disrupted the membranes of the red blood cells. C. The salt solution was hypertonic and water moved into it from the red blood cells. D. The salt solution was hypotonic and mineral salts were lost from the red blood cells.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-153-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -31177,7 +31625,9 @@ export const BIOLOGY_PYQ = {
                 '. ribose drawn as a pentagon and labelled;\n. base linked correctly (to C ) of ribose and labelled;\n$$1$$\n. phosphate linked correctly (to C ) of ribose and labelled;\n$$5$$',
               markScheme:
                 '. ribose drawn as a pentagon and labelled;\n. base linked correctly (to C ) of ribose and labelled;\n$$1$$\n. phosphate linked correctly (to C ) of ribose and labelled;\n$$5$$',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-155-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -31277,7 +31727,9 @@ export const BIOLOGY_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-157-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -31339,7 +31791,9 @@ export const BIOLOGY_PYQ = {
                 'label P on x -axis below the peak yield;\nDotted line for guidance, not required in answer.\nDo not accept if P is only on the curve',
               markScheme:
                 'label P on x -axis below the peak yield;\nDotted line for guidance, not required in answer.\nDo not accept if P is only on the curve',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-158-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -31525,7 +31979,9 @@ export const BIOLOGY_PYQ = {
                 '. male and female gamete genotypes/alleles shown as P and p (or others following\nconvention with a suitable key) in a punnet grid ;\n. F genotypes shown as PP, Pp, pP and pp;\n$$2$$\n. F phenotypes indicated for each genotype on the Punnett grid / $$3$$ purple to $$1$$ white\n$$2$$\nratio indicated;\nAccept other upper-case and lower-case letters for the alleles.\nNo punnet grid = $$2$$ MAX.\nAllow ECF if alleles incorrect.',
               markScheme:
                 '. male and female gamete genotypes/alleles shown as P and p (or others following\nconvention with a suitable key) in a punnet grid ;\n. F genotypes shown as PP, Pp, pP and pp;\n$$2$$\n. F phenotypes indicated for each genotype on the Punnett grid / $$3$$ purple to $$1$$ white\n$$2$$\nratio indicated;\nAccept other upper-case and lower-case letters for the alleles.\nNo punnet grid = $$2$$ MAX.\nAllow ECF if alleles incorrect.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/sl/bio-sl-continuity-and-change-161-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -31729,6 +32185,7 @@ export const BIOLOGY_PYQ = {
     },
   },
 }
+
 export const BIOLOGY_HL_PYQ = {
   'higher-level': {
     total: 761,
@@ -31795,7 +32252,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The images show parts of plants belonging to two different phyla. State the phylum of plant X and of plant Y. X: Y:',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-1-a-q-1.webp'],
               answer: 'X: Filicinophyta\nY: Coniferophyta/Conifera/Gymnosperms',
               markScheme: 'X: Filicinophyta\nY: Coniferophyta/Conifera/Gymnosperms',
               markSchemeDiagrams: [],
@@ -31874,7 +32331,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Zoos devote much effort to preserving and breeding elephants in captivity. Data for births resulting from artificial insemination in zoos in the United States from $$1960$$ to $$2012$$ are shown below. $$54\\%$$ of successful artificial inseminations have resulted in miscarriages, stillborn births or premature deaths. Evaluate the success rate of breeding elephants by artificial insemination using these data.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-3-a-q-1.webp'],
               answer:
                 'a. «not very successful as» less than half of the artificial inseminations have resulted\nin live births\nb. there are no data for artificial insemination that did not result in pregnancy / no\ndata for normal breeding success «in zoos»\nAccept answers in the converse: «not very successful as» more than half do not\nresult in live births',
               markScheme:
@@ -31920,7 +32377,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The micrograph shows a section of an organ in the human body. One of the functions of this organ is absorption. On the micrograph, draw an arrow showing the direction of absorption.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-4-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -31930,7 +32387,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-4-q-ms-1.webp',
+              ],
             },
           ],
         },
@@ -32191,7 +32650,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'What movement occurs at the elbow and what is the state of the triceps when lifting an apple to take a bite from it?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-13-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32298,7 +32757,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Where does the acrosome reaction occur?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-17-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32404,7 +32863,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The scientific name of the great egret has recently been changed from Casmerodius albus to Ardea alba. What is a possible reason for the reclassification of egrets? A. Allopatric speciation B. Discovery of different ancestry C. A change in the mating behaviours D. Change in habitat and geographic range',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-20-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32537,7 +32996,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The micrograph shows part of a cell. Which principal function is this cell likely to have, as judged by its cell structure and organelles? A. High rate of protein processing B. High rate of absorption C. High rate of photosynthesis D. High rate of movement',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-24-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32564,7 +33023,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'In which image are polysomes visible? (The images do not have the same magnification)',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-25-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32676,7 +33135,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The number of plants in two fields of approximately the same size was counted. Compare and contrast the richness and the evenness of the two fields.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-28-c-q-1.webp'],
               answer:
                 'a. same richness as they have the same number of species/total of individuals\nb. field $$1$$ has more evenness as more even distribution of numbers among the\nspecies\nAccept correct use $$2$$ of Simpson diversity index.',
               markScheme:
@@ -32724,7 +33183,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which process and cause are responsible for water uptake by the roots?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-30-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32805,7 +33264,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the daily amount of the residue of a drug in the wastewater of a hospital. What can be deduced from these data? A. The drug is not fully reabsorbed by the proximal convoluted tubules. B. The glomeruli are not permeable to the drug. C. The collecting ducts reabsorb all of the drug. D. The drug is catabolized by the liver.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-33-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32885,7 +33344,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image is a cross section through an Ammophila leaf, which grows on coastal sand dunes. What feature suggests that Ammophila is a xerophyte? A. The leaf surface area is increased. B. The rolled leaf reduces the upper epidermis area. C. The rolled leaf protects the lower epidermis from the wind. D. The lower epidermis can transpire more easily.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-36-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32912,7 +33371,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The salt concentration inside the Paramecium is $$1.8\\%$$. The salt concentration in the surrounding medium suddenly drops to $$0.2\\%$$. What will be the likely response? A. The cell will lose salt to the medium. B. The contractile vacuole will expel more water. C. The cell will swell and eventually burst. D. The membrane will become more permeable to salt.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-37-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32939,7 +33398,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a karyogram. What information can be determined from this karyogram? A. The sex is female. B. The haploid number is $$54$$. C. Disjunction occurred during meiosis. D. The species is not human.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-38-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -32992,7 +33451,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which letter (A–D) indicates where a new nucleotide would attach?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-40-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -33019,7 +33478,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'This image is taken from a visualization of a eukaryotic ribosome. The arrows show the direction of movement of mRNA. Which letter represents a tRNA exiting from the E site?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-41-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -33073,7 +33532,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a transect through a stream and a field. Which calculation would test for the association between two species of plants from quadrat data from section A and section B of the field? A. Correlation coefficient B. Random numbers sampling C. Standard deviation D. Chi-squared',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-43-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -33127,7 +33586,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the song duration of birds from the genus Phylloscopus sampled from west to east throughout Northern Europe and Northern Asia. What concept do these data illustrate? A. Gradual divergence B. Adaptive radiation C. Interbreeding populations D. Punctuated equilibrium',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-45-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -33181,7 +33640,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The photograph shows vegetation in a rocky area. Which characteristic of the plants indicates that the area in which they are growing is probably dry? A. Relatively small size B. Small flowers C. Narrow leaf surface D. Small root system',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-47-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -33207,7 +33666,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which process is matched with a valid example?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-48-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -33261,7 +33720,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Mean annual chlorophyll concentration was measured in surface water of Narragansett Bay along the Atlantic coast of the USA, from $$1971$$ to $$2006$$. Field data of chlorophyll concentrations are shown below.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-50-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -33308,7 +33767,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'A study examined the effects of four weeks of intensive training in athletes on vertical jumping performance and neuromuscular learning. The graph shows the results for jumping height. Outline the effect of training on jumping performance.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-51-a-q-1.webp'],
               answer:
                 'a. jumping performance shows an improvement «during the first two/three\nweeks»\nOR\nno/little improvement as error bars all overlap\nb. «during the period of this investigation» it reaches a plateau\nc. the investigation was over a short time and is not conclusive of the effects of\ntraining over a longer period',
               markScheme:
@@ -33395,7 +33854,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The cladogram is based on a comparison of open reading frames in DNA taken from fungi. It is an example of how open reading frames can be used in phylogenetic studies.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-53-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -33448,7 +33907,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The stomatal density is the number of stomata per area of leaf epidermis. A study was done on the stomatal density of the lower epidermis of leaves from Protium decandrum, a tree found in the Amazon forest. The image shows the epidermis stripped from the lower surface of a leaf.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-54-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -33489,7 +33948,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The images show the early stages and completed outcome of the process of neurulation.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-55-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -33526,7 +33985,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The diagrams show a rat brain and a human brain. They are not drawn to scale. Distinguish between the cerebral cortex of the human brain and of the rat brain.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-55-b-q-1.webp'],
               answer:
                 'a. human cortex larger than rat cortex\nb. human cortex proportionally larger than other brain parts than rat cortex\nOWTTE\nc. surface area «of cortex» larger for humans\nd. more infolding of the surface of the cerebral cortex in humans',
               markScheme:
@@ -33559,7 +34018,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. at least one of the amino acid structures completely correct\nb. peptide bond shown with N–C and C=O and N–H correct\nc. release of water clearly shown',
               markScheme:
                 'a. at least one of the amino acid structures completely correct\nb. peptide bond shown with N–C and C=O and N–H correct\nc. release of water clearly shown',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-56-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -33640,7 +34101,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a flow chart. Which sequence would correspond to the stages shown in the flow chart?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-58-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -33694,7 +34155,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The table shows a comparison of DNA base sequences in several yeast (Saccharomyces) genomes.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-60-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -33783,7 +34244,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'To assess the impact of introduced cats (Felis silvestris) that prey on native species, a study was carried out on $$120$$ islands around the world. The graph shows the impact of F. silvestris on reptiles, birds and mammals. The ‘Ua‘u petrel (Pterodroma sandwichensis) is considered to be an indicator species in Islands.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-62-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -33859,7 +34320,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What contributes to the total DNA content of a zygote?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-63-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -33885,7 +34346,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows an industrial anaerobic fermenter.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-64-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -33926,7 +34387,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The diagram represents the cell walls of Gram-positive and Gram-negative bacteria. Label the layers I, II and III.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-64-c-q-1.webp'],
               answer:
                 'l. peptidoglycan\nll. outer membrane/layer of lipopolysaccharide and protein\nlll. peptidoglycan',
               markScheme:
@@ -34029,7 +34490,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Mutagens can be removed from the body by converting them to readily excreted metabolites. NNK is converted to a metabolite, NNAL-Gluc, which can be used as a biomarker for the uptake of NNK. Cotinine, a metabolite of nicotine, is an indicator of tobacco smoke uptake. The graph shows the relationship between these two metabolites in the urine of $$233$$ smokers.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-68-c-q-1.webp'],
           parts: [
             {
               label: '(c)',
@@ -34080,7 +34541,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Which equation is an example of decarboxylation? A. Pyruvate → Acetyl CoA + $$CO_{2}$$ B. CO + H O H $$CO_{2}$$ $$3$$ C. CH + 2O CO + 2H O D. $$4$$ $$2$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-69-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -34140,7 +34601,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Caenorhabditis elegans, a nematode, was the first multicellular organism whose genome was completely sequenced. Outline the benefits of using model organisms for studying gene function.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-71-a-q-1.webp'],
               answer:
                 'a. organisms with similar gene sequence could be used as models for specific\ngene functions (in humans)\nb. it is possible for researchers to learn about the gene function faster/more easily\nas fewer genes (in model)\nc. can predict effects in other organisms\nd. some research may be unethical in humans',
               markScheme:
@@ -34255,7 +34716,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows the total number of alien species in marine ecosystems estimated by the European Environment Agency.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-75-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -34298,7 +34759,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The map shows an area of the Pacific Ocean characterized by exceptionally high concentrations of plastics and other debris that have been trapped by the currents of the North Pacific Gyre. Outline one consequence of marine plastic pollution.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-75-d-q-1.webp'],
               answer:
                 'a. organisms may get tangled in plastic debris\nb. animals accidentally eat plastic mistaking it for food/feed plastic pieces to\noffspring\nc. (floating) plastic debris can block sunlight preventing photosynthesis\n(allow any other reasonable example)',
               markScheme:
@@ -34331,7 +34792,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The image shows an example of a label showing nutritional information.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-76-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -34362,10 +34823,12 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Distinguish between gastric juice and pancreatic juice using the table.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-76-b-q-1.webp'],
               answer: 'Each row must be a distinction',
               markScheme: 'Each row must be a distinction',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-76-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -34438,7 +34901,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The diagram shows one of the stages in neurulation. Describe what happens next in neurulation.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-78-a-q-1.webp'],
               answer:
                 'a. neural plate moves/folds/bends inwards to form a groove\nb. cells multiply/edges increase in height\nc. borders/edges of neural plate join/form neural crest\nd. neural tube forms/separates from rest (of ectoderm)',
               markScheme:
@@ -34483,7 +34946,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The electron micrographs show a typical prokaryote and a mitochondrion.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-79-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -34551,7 +35014,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'To investigate the effects of the drug MDMA (ecstasy) on impulsive behaviour, investigators carried out a test on former users, current users and those who had never taken the drug. Impulsive behaviours were defined by the researchers as those done quickly, without fully considering the consequences. The participants in the study were asked which of the images ($$1$$ to $$6$$) was identical to the original image on the left. The time and accuracy of their responses were recorded. The results are based on $$15$$ participants per group.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-81-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -34602,7 +35065,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'A dog owner wants to teach a dog to stop jumping up on people. Explain how operant conditioning could be used to train the dog.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-82-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -34631,7 +35094,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'A group of students used quadrat sampling and the chi-squared test to find out whethe distributions of two plant species were associated with each other or not. These two sp found in the ground vegetation in a woodland ecosystem. The numbers of quadrats with one, both or neither species present were counted and r observed frequencies from $$150$$ quadrats are shown in the following contingency table.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-83-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -34694,7 +35157,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows an electron micrograph of a fungus, Candida albicans. Which terms identify the structures labelled I and II in the image?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-84-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -34721,7 +35184,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Sanger developed a method for determining DNA base sequences using terminating nucleotides called dideoxyribonucleotides. After an incubation period, the DNA samples are run on an electrophoresis gel. Results are shown in the diagram. What is the base sequence of the original DNA template strand? A. A C G C C C G A G T A G C C C A G A T T B. U G C G G G C U C A U C G G G U C U A A C. A C G C C C G A G U A G C C C A G A U U D. T G C G G G C T C A T C G G G T C T A A',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-85-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -34748,7 +35211,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Hershey and Chase used a bacteriophage (a virus that infects bacteria) to investigate the chemical nature of genes. The diagram shows a bacteriophage. The sulphur in the protein and the phosphorus in the DNA of the bacteriophage were radioactively labelled. The data obtained after bacterial infection and centrifugation are shown in the table. What did Hershey and Chase conclude from their experiment? A. DNA was mainly outside the bacterial cells. B. Viruses infect bacterial cells with proteins. C. Viral DNA was found within the bacterial cells. D. Neither protein nor DNA were chemicals making up genes in viruses.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-86-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -34813,7 +35276,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. enzymes have active sites that bind specific substrates;\nb. act as catalysts to speed up reactions\nOR\nlower activation energy;\nc. rate/activity increases with temperature;\nd. up to an optimum temperature;\ne. sharp decline in activity above (optimum temperature);\n(Graph has to be clearly asymmetrical for mpe)\n(Graph shown would earn mpc, mpd and mpe)\n;\nf. rate/activity declines at a pH above and below the optimum pH\n(Graph shown would earn mpf)\n;\ng. rate/activity increases sharply as substrate concentration goes up;\nh. above a certain concentration, the rate reaches a maximum/plateau;\n(Graph shown would earn mpg and mph)\n;\ni. competitive inhibitor present, as substrate concentration increases, enzyme\nrequires higher concentration to achieve maximum rate / graph showing this with\nand without inhibitor;\nj. non-competitive inhibitor present, as substrate concentration rises, enzyme\nactivity is lower at all substrate concentrations / graph showing shape with and\nwithout inhibitor;\nAward [$$3$$ max] if there are no graphs.\nFor each graph, axes must be correctly labelled, the shape must be correctly\ndrawn.\nMarks can be awarded to a correctly annotated graph.',
               markScheme:
                 'a. enzymes have active sites that bind specific substrates;\nb. act as catalysts to speed up reactions\nOR\nlower activation energy;\nc. rate/activity increases with temperature;\nd. up to an optimum temperature;\ne. sharp decline in activity above (optimum temperature);\n(Graph has to be clearly asymmetrical for mpe)\n(Graph shown would earn mpc, mpd and mpe)\n;\nf. rate/activity declines at a pH above and below the optimum pH\n(Graph shown would earn mpf)\n;\ng. rate/activity increases sharply as substrate concentration goes up;\nh. above a certain concentration, the rate reaches a maximum/plateau;\n(Graph shown would earn mpg and mph)\n;\ni. competitive inhibitor present, as substrate concentration increases, enzyme\nrequires higher concentration to achieve maximum rate / graph showing this with\nand without inhibitor;\nj. non-competitive inhibitor present, as substrate concentration rises, enzyme\nactivity is lower at all substrate concentrations / graph showing shape with and\nwithout inhibitor;\nAward [$$3$$ max] if there are no graphs.\nFor each graph, axes must be correctly labelled, the shape must be correctly\ndrawn.\nMarks can be awarded to a correctly annotated graph.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-88-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -34854,7 +35319,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows results of experiments into flowering in a species of plant. What can be used to promote off-season flowering in long-day plants? A. Interrupt the day with a period of darkness. B. Close blinds at the end of the night to delay the start of the light period. C. Turn on the lights during the night for a brief period. D. Extend the cycle of light and dark to more than $$24$$ hours.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-89-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -34935,7 +35400,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'An investigation was carried out to examine whether honeybees (Apis mellifera) can learn “rules” to deal with complex tasks and then apply them to new situations. To train bees, they were rewarded each time they followed a cue to make a correct turn at the start of a training maze. They were then allowed to find their way through the entire training maze. This was followed by attempts to navigate two unfamiliar mazes (maze $$1$$ and maze $$2$$) to see whether the bees could apply the rules to follow a path through different mazes. Untrained control bees were also put into mazes. Only one bee was tested in each maze at a time. The bees were classified according to how successful they were in making their way through each maze. The results are shown in the bar chart.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-92-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -34945,7 +35410,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'Not necessary to answer within a table.',
               markScheme: 'Not necessary to answer within a table.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-92-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)(i)',
@@ -34957,7 +35424,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. trained bees made few mistakes/were successful\nb. trained bees could use cues on two different mazes so able to remember\n«overtime»\nOR\nbees who did well on training maze continued to do well on other mazes\nc. «approximately» same percentage/frequency of successful bees on training and\nother two mazes\nd. most control/untrained bees unable to find path through maze without\nmistakes\nOR\nmost control/untrained bees always made mistakes\nAccept converse statements.',
               markScheme:
                 'a. trained bees made few mistakes/were successful\nb. trained bees could use cues on two different mazes so able to remember\n«overtime»\nOR\nbees who did well on training maze continued to do well on other mazes\nc. «approximately» same percentage/frequency of successful bees on training and\nother two mazes\nd. most control/untrained bees unable to find path through maze without\nmistakes\nOR\nmost control/untrained bees always made mistakes\nAccept converse statements.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-92-b-i-ms-1.webp',
+              ],
             },
             {
               label: '(b)(ii)',
@@ -34986,7 +35455,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows part of the control of the pituitary gland by the hypothalamus and, at the same time, the control of secretion in the breasts and the ovary by the pituitary gland.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-93-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -35055,7 +35524,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a phagocytic white blood cell as seen with a transmission electron microscope. Which features can be found both within this cell and in a photosynthetic bacterium? A. Chloroplasts B. Multiple nuclei C. 70S ribosomes D. Lysosomes',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-94-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35082,7 +35551,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Water has a specific heat capacity of $$4.2\\,\\mathrm{J}$$ g K at room temperature, a latent heat $$-1$$ of vaporization equal to $$2257\\,\\mathrm{J}$$ g , and a boiling point of $$100\\,^\\circ\\mathrm{C}$$. What are the $$-1$$ specific heat capacity, latent heat of vaporization and boiling point of methane?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-95-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35217,7 +35686,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the arrangement of introns and exons in a segment of pre-mRNA. Pre-mRNA is immature mRNA containing introns and exons. Which is a mature mRNA molecule derived from the pre-mRNA by splicing?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-100-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35244,7 +35713,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a polysome in a bacterial cell. How many genes have been transcribed? A. $$1$$ B. $$2$$ C. $$3$$ D. $$4$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-101-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35298,7 +35767,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The electron micrograph shows a section through part of an animal cell. Which process is occurring on the structures labelled X? A. The Krebs cycle B. The link reaction C. Glycolysis D. Phosphorylation of ADP',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-103-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35325,7 +35794,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a light micrograph of tissue stained with a dye that binds to the nucleic acids in a cell. What is the major purpose of the tissue depicted in the image? A. Absorption of digested food B. Production of insulin C. Spermatogenesis D. Fertilization',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-104-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35352,7 +35821,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The large tree finch (Camarhynchus psittacula) communicates through singing. The frequency (pitch) of a finch’s song was recorded. The results for a short period of the song are shown.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-105-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -35393,7 +35862,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'A nucleotide containing dideoxyribose is shown. What is the reason for the use of dideoxyribonucleotides to terminate sequences in base sequencing? A. Nucleotides cannot form $$5$$′ to $$3$$′ linkages with dideoxyribonucleotides. B. Nucleotides cannot form base pairs with dideoxyribonucleotides. C. Dideoxyribonucleotides cannot form hydrogen bonds with deoxyribose. D. Dideoxyribonucleotides do not have all four nitrogenous bases.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-106-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35421,7 +35890,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a section through a thylakoid. Electrons move from X to Y. What do the letters X, Y and Z represent?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-107-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35448,7 +35917,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The cladogram shows some major orders of placental mammals and is based on biochemical evidence. Which conclusion can be drawn from evidence in the cladogram? A. Primates and Sirenia have not evolved from a common ancestor. B. Primates and Cetacea do not form part of any clade. C. Cetacea are less closely related to Sirenia than to Primates. D. Xenarthra have not been changed by evolution for longer than other clades.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-108-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35475,7 +35944,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Some halophilic bacteria biodegrade benzene, which makes them useful in treating oil spills as benzene is contained in crude oil. Investigators added cultures of the bacteria to benzene solutions at different salinities in containers. The amount of benzene remaining in the container was recorded once a week for two weeks.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-109-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -35615,7 +36084,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a section through a seminiferous tubule. Which labelled cells are diploid and haploid, respectively?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-113-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -35642,7 +36111,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Water in a calorimeter is heated by burning food in oxygen. The temperature change of the water is used to calculate the energy value of the food. An experiment was set up to calculate the energy value of avocado.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-114-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -35747,10 +36216,12 @@ export const BIOLOGY_HL_PYQ = {
               text: 'A segment of DNA is shown. Determine a possible open reading frame (ORF) segment in the DNA segment by completing the table.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-116-a-q-1.webp'],
               answer: 'a. correct starting point\neg\nOR\nb. correct RNA nucleotides',
               markScheme: 'a. correct starting point\neg\nOR\nb. correct RNA nucleotides',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-116-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)(i)',
@@ -35879,7 +36350,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'In the diagram of a ribosome, which letter indicates the P site?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-119-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36121,7 +36592,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What are the evolutionary origins and functions of homologous structures?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-128-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36281,7 +36752,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows results of an experiment by Hershey and Chase in $$1952$$ in which bacteria were infected with a mixture of virus particles labelled with either P or S. $$32$$ $$35$$ A suspension of the infected bacteria was agitated with a blender, and samples collected from the suspension were centrifuged to record the percentage of isotope remaining on the outside of the cells. What do curves X and Y represent?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-133-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36308,7 +36779,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows part of a molecule. What is the molecule? A. Amylose B. Cellulose C. Collagen D. Amylopectin',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-134-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36335,7 +36806,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a plant shoot and the direction of the light which the shoot received. .] What are the direction of movement and the effect of auxin in the tip of a plant shoot when receiving light from one side?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-135-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36362,7 +36833,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'A nucleus was removed from a cell of sheep P and fused with a denucleated egg cell of sheep Q. This was transplanted into the uterus of sheep R, which gave birth to Dolly. $$20$$-year-anniversary.html .] Which describes Dolly? A. A clone of sheep P, because Dolly was formed from the nucleus of its udder cell B. A clone of sheep Q, because Dolly was formed from one of its egg cells C. A clone of sheep R, because Dolly developed in its uterus D. Not a proper clone, as more than one sheep was involved in the development',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-136-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36390,7 +36861,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'To which phylum does the earthworm Lumbricus rubellus belong? A. Annelida B. Cnidaria C. Platyhelmintha D. Arthropoda',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-137-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36417,7 +36888,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a cross section through the small intestine of a mammal. Which label points to the mucosa?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-138-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36444,7 +36915,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Leptin is a hormone which initiates the process to reduce food intake. What is the location of the glands that produce leptin and where are its target cells found?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-139-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36471,7 +36942,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Rosalind Franklin produced X-ray diffraction images of DNA. Which previously unknown aspect of DNA was deduced from these images? A. Chromosomes are made of DNA. B. Deoxyribose sugar is attached to a phosphate group. C. The base A pairs with T and C with G. D. The DNA molecule is a double helix.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-140-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36498,7 +36969,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'What is the primary function of the free ribosomes shown in the electron micrograph? A. Synthesize proteins to be used within the cell B. Synthesize proteins for use in lysosomes C. Carry amino acids to mRNA for protein synthesis D. Synthesize proteins for secretion',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-141-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36525,7 +36996,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows some of the intermediate compounds produced during the Calvin cycle. At what stage does carboxylation take place?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-142-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36632,7 +37103,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Where in the mitochondrion does the formation of acetyl CoA occur?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-146-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36659,7 +37130,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Two cells have the following characteristics. Which deduction is supported by this information? A. Both cells are from plants. B. Cell I is more complex than cell II. C. Cell II is an animal cell. D. Cell I is prokaryotic.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-147-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36713,7 +37184,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a replication fork. Which row identifies X, Y and Z in the diagram?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-149-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36821,7 +37292,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The mitochondrion in the electron micrograph shows some features that make it efficient for its function. Which labelled feature allows a rapid build-up of proton concentration for chemiosmosis?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-153-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -36950,7 +37421,9 @@ export const BIOLOGY_HL_PYQ = {
                 'What is important is that the proper relationships are shown not the style used .',
               markScheme:
                 'What is important is that the proper relationships are shown not the style used .',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-unity-and-diversity-156-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -37406,7 +37879,9 @@ export const BIOLOGY_HL_PYQ = {
                 'A table format is not required but clear distinctions must be apparent.\nThe full names of the bases must be given.',
               markScheme:
                 'A table format is not required but clear distinctions must be apparent.\nThe full names of the bases must be given.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-2-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -37482,7 +37957,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Samples from cardiac muscle were taken during autopsies from individuals who had coronary heart disease (CHD) and a control group. The histogram shows the relationship between the quantity of cardiac muscle cells and their diameter in the left ventricle in the two groups. Distinguish between the distribution of cardiac muscle cell diameters in the CHD and control groups.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-4-a-q-1.webp'],
               answer:
                 'a. CHD has wider range/spread/more variation of diameter values / vice versa\nb. control has higher percentage/proportion/peak in middle values (accept\nnumbers between $$8$$–$$12$$)\nAccept numerical statement supporting this',
               markScheme:
@@ -37539,7 +38014,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. behaviour is observable impulse/reaction of an organism to «internal and external»\nstimuli\nb. exhibited behaviour results from the combination of inherited traits, experience\nand environment\nOR\nexhibited behaviour is a result of the combination of innate and learned behaviour\nAward [$$5$$ max] if no similarities are given.',
               markScheme:
                 'a. behaviour is observable impulse/reaction of an organism to «internal and external»\nstimuli\nb. exhibited behaviour results from the combination of inherited traits, experience\nand environment\nOR\nexhibited behaviour is a result of the combination of innate and learned behaviour\nAward [$$5$$ max] if no similarities are given.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-5-q-ms-1.webp',
+              ],
             },
           ],
         },
@@ -37555,7 +38032,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The hematocrit is the volume percentage fraction of erythrocytes in blood.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-6-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -37618,7 +38095,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows the relationship between the maximum heart rate during exercise and a person’s age.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-7-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -37775,7 +38252,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The rate of transpiration can be measured using a data-logging pressure sensor connected to a plant cutting via a plastic tube. In an experiment, a control set-up was connected to the tube and placed in a well-lit room with normal humidity levels.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-10-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -37879,7 +38356,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'In a plant, what tissue(s) is/are specially adapted to transport sucrose?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-13-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -38049,7 +38526,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-18-q-ms-1.webp',
+              ],
             },
           ],
         },
@@ -38093,7 +38572,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'In control subjects, blood potassium levels are maintained, through homeostasis,between $$3.5$$ and $$4.5$$ mmol litre . In patients with anorexia, blood potassium canfall below this level. This is known as hypokalemia. In patients with kidney failure, levels can rise above this range, causing hyperkalemia. The traces show $$-1$$ the electrocardiograms (ECGs) of a patient with hypokalemia, a normal subject and a patient with hyperkalemia.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-20-b-i-q-1.webp'],
           parts: [
             {
               label: '(b)(i)',
@@ -38265,7 +38744,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Where does a tRNA-activating enzyme attach the appropriate amino acid to the tRNA molecule?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-24-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -38292,7 +38771,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the female reproductive system. Which structures do K and L identify?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-25-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -38346,7 +38825,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The diagram shows the development of potato plants (Solanum tuberosum) over $$14$$ weeks. New tubers start growing from week $$9$$. These are modified underground stems serving as a starch reserve and bearing buds from which new plants arise. Scientists planted several potato plants in a greenhouse. The sucrose and amino acids in potato plant phloem exudates were measured during several weeks.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-27-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -38414,7 +38893,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'What type of molecule is shown in this diagram? A. Trans saturated fatty acid B. Cis unsaturated fatty acid C. Cis saturated fatty acid D. Trans unsaturated fatty acid',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-29-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -38441,7 +38920,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The genetic code is the information encoded within the mRNA sequence that is translated into proteins by living cells. The codon table is shown. The alignment was used to obtain a cladogram of these organisms.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-30-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -38514,7 +38993,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Cryptococcus neoformans and the closely related species Cryptococcus gattii are human fungal pathogens. The reproduction of these yeast species on increasing concentrations of pigeon droppings (PD) was examined to determine whether they occupy the same or different ecological niches. The results for reproduction are expressed as a percentage relative to the control. Suggest how this experiment shows that pigeon droppings represent a realized ecological niche for C. neoformans and a fundamental (but not a realized) niche for C. gattii.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-31-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -38649,7 +39128,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows how pre-mRNA is processed into mature mRNA. Which structures are indicated by the letters W and X?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-35-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -38703,7 +39182,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the exchange processes that take place in the placenta between the maternal and fetal blood. Which process requires endocytosis?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-37-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -38730,7 +39209,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram demonstrates the action of steroid and peptide hormones in a section of cell and adjacent capillary.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-38-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -38742,7 +39221,9 @@ export const BIOLOGY_HL_PYQ = {
                 '(i) a. second messenger correctly labelled\n(ii) b. gene regulatory protein correctly labelled\nDo not accept steroid hormone/protein complex.',
               markScheme:
                 '(i) a. second messenger correctly labelled\n(ii) b. gene regulatory protein correctly labelled\nDo not accept steroid hormone/protein complex.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-38-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -38766,7 +39247,9 @@ export const BIOLOGY_HL_PYQ = {
                 'Answers do not need to be presented as a table. Award marks for pairs of\ncorresponding elements on the same line of this table.',
               markScheme:
                 'Answers do not need to be presented as a table. Award marks for pairs of\ncorresponding elements on the same line of this table.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-38-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -38783,7 +39266,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'This image shows a normal red blood cell. These images show two red blood cells that have been placed in solutions with different concentrations of solutes.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-39-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -38869,7 +39352,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which flower structures are indicated by the letters Y and Z?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-41-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -38895,7 +39378,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The electrocardiogram (ECG) of a normal patient after exercise is shown.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-42-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -38907,7 +39390,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. determining time of $$1$$ beat = $$0.46$$ «seconds»\nb. correct calculation of heart rate/beats per minute = $$130$$ «bpm»\nOther possible calculations\neg:\n$$23$$ «squares» $$\\times 0.02$$ «sec» = $$0.46$$\nOR\n$$2.3$$ $$\\times 0.2$$ «sec» = $$0.46$$\nOR',
               markScheme:
                 'a. determining time of $$1$$ beat = $$0.46$$ «seconds»\nb. correct calculation of heart rate/beats per minute = $$130$$ «bpm»\nOther possible calculations\neg:\n$$23$$ «squares» $$\\times 0.02$$ «sec» = $$0.46$$\nOR\n$$2.3$$ $$\\times 0.2$$ «sec» = $$0.46$$\nOR',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-42-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -38987,7 +39472,9 @@ export const BIOLOGY_HL_PYQ = {
                 'How hemoglobin supplies oxygen to respiring tissues\na. properly labelled axes showing % saturation hemoglobin and partial pressure of\noxygen\nb. correct/sigmoid shape of «normal» oxygen dissociation curve\nDo not accept concave curves. Curve should start at origin.\nc. tissues use O for «cellular» respiration thus lowering pO at tissue level\n$$2$$\nOR\nrespiring tissues produce $$CO_{2}$$\nd. O dissociates more at lower pO from Hb «than at higher pO » thus providing $$O_{2}$$\nto «respiring» tissues/OWTTE\nHow Bohr shift increases the supply\ne. CO is converted to hydrogen carbonate ions/HCO\n$$2$$\nand $$H_{3}$$−\n+\nf. increase in H lowers blood pH\nH\nbi\ni h Hb /\nf\ni\nl\nh\ni\nHb\ni\nd bl\nd\nll\nf\ni\n+\ng. H combines with Hb / conformational change in Hb «in red blood cell» freeing\n+\nsome $$O_{2}$$\nh. shifts the oxygen dissociation curve to the right «Bohr shift»\nOR\nshift to the right shown on diagram labelled Bohr shift\ni. oxygen dissociation curve steeper at lower pO «corresponding to respiring\n$$2$$\ntissues»\nj. lowers the affinity of hemoglobin for oxygen\nk. means less oxygen can be carried for same pO «as normal»\n$$2$$\nOR\n«even» more oxygen available for respiring tissues for same pO\n$$2$$\nAccept any of the marking points in a clearly annotated diagram. Values not required.',
               markScheme:
                 'How hemoglobin supplies oxygen to respiring tissues\na. properly labelled axes showing % saturation hemoglobin and partial pressure of\noxygen\nb. correct/sigmoid shape of «normal» oxygen dissociation curve\nDo not accept concave curves. Curve should start at origin.\nc. tissues use O for «cellular» respiration thus lowering pO at tissue level\n$$2$$\nOR\nrespiring tissues produce $$CO_{2}$$\nd. O dissociates more at lower pO from Hb «than at higher pO » thus providing $$O_{2}$$\nto «respiring» tissues/OWTTE\nHow Bohr shift increases the supply\ne. CO is converted to hydrogen carbonate ions/HCO\n$$2$$\nand $$H_{3}$$−\n+\nf. increase in H lowers blood pH\nH\nbi\ni h Hb /\nf\ni\nl\nh\ni\nHb\ni\nd bl\nd\nll\nf\ni\n+\ng. H combines with Hb / conformational change in Hb «in red blood cell» freeing\n+\nsome $$O_{2}$$\nh. shifts the oxygen dissociation curve to the right «Bohr shift»\nOR\nshift to the right shown on diagram labelled Bohr shift\ni. oxygen dissociation curve steeper at lower pO «corresponding to respiring\n$$2$$\ntissues»\nj. lowers the affinity of hemoglobin for oxygen\nk. means less oxygen can be carried for same pO «as normal»\n$$2$$\nOR\n«even» more oxygen available for respiring tissues for same pO\n$$2$$\nAccept any of the marking points in a clearly annotated diagram. Values not required.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-44-q-ms-1.webp',
+              ],
             },
           ],
         },
@@ -39004,7 +39491,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Measurements of the lung capacity of a student were recorded using a spirometer and displayed with a data logger. Initially the student was at rest, then changed to carrying out strenuous exercise. The results are displayed in the graph.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-45-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -39066,7 +39553,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the ventilation rate and the oxygen consumption of a subject before, during and after a period of exercise. Which could be a reason for the oxygen consumption to remain high for some time after the end of the period of exercise? A. Epinephrine keeps the ventilation rate high. B. Part of the exercise was done using anaerobic respiration. C. A low ventilation rate keeps the consumption high. D. More ATP is necessary for cross bridge formation while muscles cool down.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-46-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -39120,7 +39607,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The micrograph shows a section through the root of a dicotyledonous plant ($$\\times 400$$).',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-48-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -39137,7 +39624,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Calculate the actual width along line A-B of the parenchyma cell shown.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-48-b-q-1.webp'],
               answer:
                 'A-B =\n$$7\\,\\mathrm{mm^{400}}$$\nOR\n$$17.5\\,\\mathrm{\\mu m}$$\nAccept answers in the range of $$17$$ to $$19\\,\\mathrm{\\mu m}$$',
               markScheme:
@@ -39154,7 +39641,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. stem vascular tissue is in bundles\nb. «bundles» form a ring\nc. phloem is towards outside «of bundle»\nOR\nxylem is towards centre «of bundle»\nAllow answers in an annotated drawing',
               markScheme:
                 'a. stem vascular tissue is in bundles\nb. «bundles» form a ring\nc. phloem is towards outside «of bundle»\nOR\nxylem is towards centre «of bundle»\nAllow answers in an annotated drawing',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-48-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -39225,7 +39714,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The photomicrograph shows a section through the top of a plant shoot. What are the structures labelled X and Y?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-51-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -39430,7 +39919,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The micrograph shows a section of cardiac muscle.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-56-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -39478,7 +39967,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which function is accomplished by structures X and Y in the Paramecium?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-57-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -39504,7 +39993,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which of the molecules contain peptide bonds or are sugar molecules?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-58-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -39613,7 +40102,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a section through the seminiferous tubules. What is the cell labelled X? A. Spermatid that will differentiate into sperm B. Primary spermatocyte that will undergo meiosis to form secondary spermatocytes C. Sertoli cell that provides nutrients D. Stem cell that will divide by mitosis to form spermatogonia',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-62-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -39640,7 +40129,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows an electron micrograph of pancreatic exocrine cells. What is the role of the vesicles shown in the micrograph? A. To transport hormones between the rough endoplasmic reticulum and the Golgi apparatus B. To store glycogen when blood glucose levels are high C. To move enzymes out of the cell by exocytosis D. To digest cellulose',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-63-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -39694,7 +40183,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'What characteristic shows that this steroid molecule is a lipid? A. It is made of carbon rings. B. It has a very low proportion of oxygen to carbon. C. It contains OH groups as do fatty acids. D. It is made only of nitrogen, oxygen and hydrogen.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-65-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -39721,7 +40210,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Scientists have heated a solution containing the protein albumin and measured its relative alpha helix content, shown on the graph. What does the zone labelled X indicate? A. Rapid increase in beta pleated sheets B. Rapid formation of hydrogen bonds C. Rapid increase in denatured protein molecules D. Rapid decrease in peptide bonds',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-66-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -39748,7 +40237,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph below shows the oxygen dissociation curve at a low CO concentration. $$2$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-67-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -39784,7 +40273,9 @@ export const BIOLOGY_HL_PYQ = {
                 'curve has to be towards the right and starting together\nMust start together but can finish slightly below the original curve.',
               markScheme:
                 'curve has to be towards the right and starting together\nMust start together but can finish slightly below the original curve.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-67-b-i-ms-1.webp',
+              ],
             },
             {
               label: '(b)(ii)',
@@ -39847,7 +40338,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The diagram shows alpha amylase. Explain the secondary structure of this protein molecule.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-69-a-q-1.webp'],
               answer:
                 'a. secondary structure includes alpha helices/beta pleated sheets\nb. secondary structure «of this protein» consists «mainly» of alpha helices\nc. spiral coils «of polypeptide chain» held together by hydrogen bonds\nd. between oxygen «C=O» and hydrogen atoms «N−H» of amino acids«on\nbackbone»\ne. «some» beta pleated sheets present in this protein',
               markScheme:
@@ -39907,7 +40398,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Graph $$1$$ shows the range of light wavelengths detected by the three types of cone cells in normal colour vision. Graph $$2$$ shows the range of light wavelengths detected by a person with one form of colour blindness. Each line shows a different type of cone cell. Deduce, with a reason, the difference in colour perception between people with normal colour vision and those with this type of colour blindness.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-70-a-q-1.webp'],
               answer:
                 'difference in colour perception:\na. cannot distinguish red and green\nreason:\nb. green and red cones detect very similar wavelengths\nOR\npeak of altered green shifts to the right\nOR\nrange of altered green wider «than normal green»',
               markScheme:
@@ -39941,7 +40432,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The graph shows the effect of relative humidity on the transpiration rate in Chinese privet (Ligustrum sinense). The rate of water uptake was measured using the potometer shown in the diagram. The diameter of the capillary tube is $$1\\,\\mathrm{mm}$$.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-71-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -39994,7 +40485,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Hypoxia is a condition in which tissues of the body are deprived of an adequate oxygen supply. A study was carried out in rats to examine the effects of continuing hypoxia on the structure of the diaphragm, and to determine whether nitric oxide is implicated in adaptation of the diaphragm to hypoxia. The diaphragm helps to supply oxygen to tissues and organs in the body by ventilating the lungs. A group of $$36$$ adult male rats were kept for $$6$$ weeks in low oxygen while $$36$$ adult male rats were kept in normal oxygen levels. The graph shows the effect of hypoxia on the endurance of rats’ diaphragm muscle after $$6$$ weeks. Endurance is the change in force measured as a percentage of the initial force. The sodium–potassium pump plays a role in muscle activity. Nitric oxide may have a role in the recovery of hypoxic muscles. The production of nitric oxide can be blocked with an inhibitor of the enzyme nitric oxide synthase. The graph shows the concentration of sodium–potassium pumps in the diaphragm of control and hypoxic rats without and with nitric oxide synthase inhibitor. Skeletal muscle contractions can take two different forms: if they are stimulated by a single action potential they take the form of a twitch and if they are stimulated by a series of action potentials the contraction is longer lasting (tetanic). The table shows the effects of hypoxia on the force of twitch and peak tetanic contraction in the diaphragm.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-72-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -40117,7 +40608,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Agar is a growth medium without nutrients; starch agar is agar with starch added to it. Seed coats were removed from seeds and the seeds were used to set up the following conditions. Which plant embryo was unable to grow?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-73-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -40143,7 +40634,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which letter identifies phloem?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-74-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -40197,7 +40688,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Blood pressure changes in chimpanzees (Pan troglodytes) fed a salt-supplemented diet during a two-and-a-half-year treatment period were compared to the blood pressure of those fed a normal diet. The graph shows the mean systolic and diastolic blood pressure (± standard deviation) before, during and after the treatment period.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-76-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -40248,7 +40739,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'What structure is indicated by the arrows? A. One muscle fibre B. One sarcomere C. One myofibril D. One Z line',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-77-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -40274,7 +40765,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The graph shows the Bohr shift.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-78-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -40339,7 +40830,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'White clover (Trifolium repens) is native to Eurasia but is now a common plant found worldwide in lawns, next to roads, in pastures and similar habitats. Some T. repens plants are able to produce the toxin hydrogen cyanide (HCN) by cyanogenesis. A study at $$128$$ sites ($$2509$$ plants) in Toronto (Canada) looked at the proportion of T. repens plants producing HCN. The sites were at regular intervals from the city centre towards rural areas. $$283$$. To determine whether similar patterns in cyanogenesis were seen in other cities, studies were also carried out around New York City and Boston (USA) and Montreal (Canada). $$283$$. The researchers considered two possible ecological causes for the observed gradients in cyanogenesis. First, the researchers assessed the extent of herbivory of T. repens plants in Toronto by measuring the percentage of leaf area that was eaten. The graph shows the results for both cyanogenic and non-cyanogenic plants. $$283$$. The researchers then investigated a possible correlation between cyanogenesis and exposure to freezing conditions. It had been proposed that when a cyanogenic plant freezes, its cells burst, releasing HCN which is toxic to the plant. Snow can insulate the ground and plants from freezing temperatures. However, snow is more likely to melt in cities, which then exposes plants to freezing temperatures. All four of the cities studied receive below freezing temperatures and winter snowfall. Researchers looked at the number of days below freezing ($$0\\,^\\circ\\mathrm{C}$$) that did not have snow cover in these cities. $$283$$.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-79-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -40452,7 +40943,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which fatty acid would occur in a trans fat?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-81-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -40582,12 +41073,14 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Label a peptide bond in the diagram of a polypeptide.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-85-a-i-q-1.webp'],
               answer:
                 'Award [$$1$$] for any one of the four peptide bonds identified in this markscheme.',
               markScheme:
                 'Award [$$1$$] for any one of the four peptide bonds identified in this markscheme.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-85-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -40672,7 +41165,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Sickle cell anemia is due to a single base substitution in DNA. Using the diagram, outline how this translates into the production of an abnormal hemoglobin molecule by completing the spaces labelled I, II and III.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-87-a-q-1.webp'],
               answer:
                 'a. I: GUG\nAND\nII: CAC\nb. III: Val/valine\nBoth required. Do not accept GAG to GTC.',
               markScheme:
@@ -40717,7 +41210,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'The diagram represents a sarcomere. Which structure is myosin?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-88-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -40771,7 +41264,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Data was collected on rabbit red blood cells that were exposed to sodium chloride (NaCl) and scorpion venom. Under some osmotic conditions red blood cells swell and burst, releasing hemoglobin (hemolysis). The graph shows the response of red blood cells to different concentrations of sodium chloride, with and without scorpion venom.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-90-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -40806,12 +41299,14 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The diagram shows the liver and its main blood vessels. Label the hepatic portal vein bringing blood to the liver.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-91-a-i-q-1.webp'],
               answer:
                 'Accept the vessel labeled (hepatic portal vein) as it ends in the liver and does not\ncontinue. A label anywhere on the vessel or pointing to the arrow underneath it is\nacceptable.',
               markScheme:
                 'Accept the vessel labeled (hepatic portal vein) as it ends in the liver and does not\ncontinue. A label anywhere on the vessel or pointing to the arrow underneath it is\nacceptable.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-91-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -40858,7 +41353,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The graph shows the ventilation rate and tidal volume of a well-trained runner during exercise on a treadmill. The tidal volume is the volume of air being moved in and out of the lungs in each breath. a . State the apparatus used to measure the tidal volume.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-92-q-q-1.webp'],
               answer: 'a .\nspirometer',
               markScheme: 'a .\nspirometer',
               markSchemeDiagrams: [],
@@ -40920,7 +41415,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The graph shows the results of a study of the incidence of coronary heart disease (CHD) in different age groups of men participating in a study carried out by the National Heart, Blood and Lung Institute. Comment on the claim that the bar chart proves that old age causes CHD.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-93-b-i-q-1.webp'],
               answer:
                 'a. data show correlation (increased chance of CHD with age) not causation\nOWTTE.',
               markScheme:
@@ -40966,7 +41461,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Transpiration in plants can be measured using a bubble potometer or a mass potometer.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-94-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -41006,7 +41501,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The micrograph shows a vascular bundle from the stem of a barley plant.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-95-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -41058,7 +41553,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'The diagram shows the human digestive system. Where are lipids digested?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-96-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41112,7 +41607,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows two states of skeletal muscle, relaxed and contracted. Which process is part of muscle contraction? A. Myosin filaments cause the actin filaments to shorten. B. Ca $$2$$+ from the sarcoplasmic reticulum binds to the myosin heads. C. ATP provides energy for the movement of the myosin heads. D. Ca binds to tropomyosin and uncovers troponin. $$2$$+',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-98-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41139,7 +41634,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Prickly pear cactus plants are well adapted to desert conditions. The stems are the flattened structures visible in the image and the leaves are reduced to spines. The white spots in the image are groups of spines. Which characteristic describes the advantage of one of their adaptations? A. Leaves are reduced to spines to lose less carbon dioxide. B. Spines increase surface area for more photosynthesis. C. Stems are flattened to allow more water to be stored between periods of rain. D. Waxy cuticle on the stems is very thin to allow rapid absorption of rain.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-99-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41166,7 +41661,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The micrograph shows the cross-section of the vascular tissue in a dicotyledonous root. Which letter identifies phloem sieve tubes?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-100-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41193,7 +41688,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'A leafy shoot was cut from a plant and connected to a potometer to measure the transpiration rate. The length of the air column in the glass tube was measured using the ruler. Red dye was added to the water in the potometer. A cross section of the stem was observed under the light microscope.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-101-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -41239,7 +41734,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'Award [$$1$$] for correct labeling of R',
               markScheme: 'Award [$$1$$] for correct labeling of R',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-101-d-i-ms-1.webp',
+              ],
             },
             {
               label: '(d)(ii)',
@@ -41341,7 +41838,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-104-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -41396,7 +41895,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows the emulsion and absorption of a fat globule in the gut.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-106-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -41449,12 +41948,14 @@ export const BIOLOGY_HL_PYQ = {
               text: 'In order to compare the absorption of fat and of glucose in the digestive system, state in the table, using yes or no, whether the processes occur.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-106-e-q-1.webp'],
               answer:
                 'Award [$$1$$] for each correct row\nAward the mark only for rows containing two correct answers, ie: no blanks\naccepted',
               markScheme:
                 'Award [$$1$$] for each correct row\nAward the mark only for rows containing two correct answers, ie: no blanks\naccepted',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-106-e-ms-1.webp',
+              ],
             },
           ],
         },
@@ -41471,7 +41972,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The mean systolic blood pressure and body mass index (BMI) of many individuals were measured. The results are displayed in the box plot.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-107-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -41513,7 +42014,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'State how blood pressure and heart rate can be measured.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-107-c-q-1.webp'],
               answer:
                 'blood pressure:\nsphygmomanometer/blood pressure monitor\nOR\ndescription how this is used\nheart rate:\ntaking pulse manually/using a blood rate monitor/stethoscope «to count the\nbeats»\nOWTTE',
               markScheme:
@@ -41589,7 +42090,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which diagram represents blood flow through the mammalian heart?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-110-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41616,7 +42117,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'A student designed an experiment to study the transpiration through the leaves of a tomato plant (Solanum lycopersicum). Measurements were taken in the initial conditions with five leaves on a tomato shoot and then again after each of the five leaves was removed.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-111-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -41679,7 +42180,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows part of a section through the stem of a non-woody plant. Which feature distinguishes the transport of materials in the tissue labelled I from that in the tissue labelled II? A. In II, active transport is used. B. In II, products of photosynthesis are transported. C. In I, movement of materials is the result of transpiration. D. In I, there is a higher solute concentration.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-112-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41706,7 +42207,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows the results of blood type tests on samples from four individuals. Which row represents an individual who can accept transfusions from people with blood type AB?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-113-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41756,7 +42257,9 @@ export const BIOLOGY_HL_PYQ = {
                 'Not necessary to present answer in a table.\nAward [$$1$$] for each set of corresponding structure and function.',
               markScheme:
                 'Not necessary to present answer in a table.\nAward [$$1$$] for each set of corresponding structure and function.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-114-b-ms-1.webp',
+              ],
             },
           ],
         },
@@ -41801,7 +42304,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which protein is identified with its function?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-116-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41855,7 +42358,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the three-dimensional structure of tRNA. What can attach to the region marked X? A. mRNA B. An amino acid C. An anticodon D. The P site of the ribosome',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-118-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41882,7 +42385,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows a spherical array of phospholipid molecules enclosing a water droplet. Such structures can be used to introduce genes into plant protoplasts. Explain briefly how plant protoplasts are prepared and how vesicles can be used to introduce genes into them.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-119-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -41963,7 +42466,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the percentage of stomata that are open in two different species of plants over a $$24$$-hour period. What does this graph show about plants X and Y? A. Plant X absorbs most carbon dioxide at night. B. Plant Y is adapted to desert conditions. C. Plant X photosynthesises most at midday. D. Plant Y only respires during the day.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-121-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -42044,7 +42547,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The X-ray shows the thorax of a patient who has had an artificial pacemaker fitted. The micrograph shows cardiac muscle.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-124-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -42107,7 +42610,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'In Wales, UK, the grey squirrel (Sciurus carolinensis) is an alien species and the red squirrel (Sciurus vulgaris) is endemic. The maps show the distribution of red and grey squirrels in $$1945$$ and $$2010$$.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-125-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -42166,7 +42669,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The electron micrograph shows a section through an alveolus showing blood in a capillary. Identify the cells found at X and Y. X: Y:',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-126-a-q-1.webp'],
               answer: 'a. X: «type I» pneumocyte\nb. Y: endothelial cells',
               markScheme:
                 'a. X: «type I» pneumocyte\nb. Y: endothelial cells\nAccept endothelium/capillary wall',
@@ -42182,7 +42685,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. diagram showing normal oxygen dissociation curve\nb. diagram showing curve with increased CO to the right\nc. both axes correctly labelled\nd. where tissues are respiring there is a higher concentration of CO\ne. exercise increases the amount of CO in the blood\nf. an increase in CO lowers the pH of the blood\ng. a lower pH causes hemoglobin to release oxygen\nconformation\ni. oxygen is released in tissue where it is required for respiration\nj. this is known as the Bohr effect/shift\nhemoglobin\nl. «Bohr» effect particularly important during exercise',
               markScheme:
                 'a. diagram showing normal oxygen dissociation curve\nb. diagram showing curve with increased CO to the right\n$$2$$\nc. both axes correctly labelled\nd. where tissues are respiring there is a higher concentration of CO\n$$2$$\ne. exercise increases the amount of CO in the blood\n$$2$$\nf. an increase in CO lowers the pH of the blood\n$$2\\,\\mathrm{g}$$. a lower pH causes hemoglobin to release oxygen\nh. lower pH decreases hemoglobin affinity for O /changes hemoglobin\n$$2$$\nconformation\ni. oxygen is released in tissue where it is required for respiration\nj. this is known as the Bohr effect/shift\nk. at the lungs the low concentration of CO means oxygen attaches to\n$$2$$\nhemoglobin\nl. «Bohr» effect particularly important during exercise\nApply [$$4$$ max] if no diagram.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-126-b-ms-1.webp',
+              ],
             },
           ],
         },
@@ -42199,7 +42704,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The table below summarizes the distribution of the amino acids lysine and tryptophan in four food items. The table below shows the average content of lysine and tryptophan in diets of the UK and India. The Indian diet is mainly vegetarian.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-127-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -42209,7 +42714,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'Distinctive elements from the same line required to gain the mark.',
               markScheme: 'Distinctive elements from the same line required to gain the mark.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-127-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -42257,7 +42764,9 @@ export const BIOLOGY_HL_PYQ = {
                 'Both one cause from left column and one symptom from right column required for\nthe mark.\nFor the cause, do not accept risk factors, e.g. high sugar intake/obesity, lack of\nexercise, genetic predisposition, etc.\nOther valid symptoms could be: slow-healing sores, dizziness, tiredness,\nred/swollen gums, kidney/back pain, nerve damage, erectile dysfunction.',
               markScheme:
                 'Both one cause from left column and one symptom from right column required for\nthe mark.\nFor the cause, do not accept risk factors, e.g. high sugar intake/obesity, lack of\nexercise, genetic predisposition, etc.\nOther valid symptoms could be: slow-healing sores, dizziness, tiredness,\nred/swollen gums, kidney/back pain, nerve damage, erectile dysfunction.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-127-e-ms-1.webp',
+              ],
             },
           ],
         },
@@ -42274,7 +42783,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Australia is in the Southern Hemisphere so December to February are summer months and June to August are winter months. Data on vitamin D deficiency levels were collected throughout the year for the Australian National Health Measures Survey. This was then used to analyse the seasonal effects of vitamin D deficiency. Vitamin D deficiency levels for those who had their blood samples taken in summer were compared with those who had them taken in winter. The maps show the vitamin D deficiency by state between $$2011$$ and $$2012$$.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-128-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -42320,7 +42829,9 @@ export const BIOLOGY_HL_PYQ = {
                 'Not necessary to present answer in a table.\nAccept other valid similarities and/or differences.\nAward marks for complete lines only.',
               markScheme:
                 'Not necessary to present answer in a table.\nAccept other valid similarities and/or differences.\nAward marks for complete lines only.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-128-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -42337,7 +42848,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Liver transplantation is a viable treatment option for end-stage liver disease and acute hepatic failure. The graph below shows the main diseases leading to liver transplants, in three age groups. One of the functions of the liver is to break down hemoglobin.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-129-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -42397,7 +42908,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram below represents a small-scale biogas fermenter.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-130-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -42466,7 +42977,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The figure below shows the average death rates from coronary heart disease in the UK. Suggest one reason for the general decrease in the incidence of coronary heart disease.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-131-a-q-1.webp'],
               answer:
                 'improvement in medical care Accept improvements in medication.\nOR\nhealthier diet\nOR\ndecrease in blood cholesterol/pressure\nOR\ndecrease in cigarette smoking\nOR\nincrease in exercise\nAccept other answers relating to greater awareness about health issues.',
               markScheme:
@@ -42535,7 +43046,9 @@ export const BIOLOGY_HL_PYQ = {
                 'Award [$$1$$ mark] for each complete row, up to [$$3$$ max].\nApply ECF the second time plasma is omitted and award the mark.',
               markScheme:
                 'Award [$$1$$ mark] for each complete row, up to [$$3$$ max].\nApply ECF the second time plasma is omitted and award the mark.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-132-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -42563,7 +43076,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'This light micrograph shows skeletal muscle.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-133-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -42742,7 +43255,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows mRNA codons. The mRNA sequence UGGAACGUA codes for what amino acid sequence? A. Glycine-Glutamine-Methionine B. Methionine-Glutamine-Glycine C. Threonine-Valine-Histidine D. Tryptophan-Asparagine-Valine',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-137-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -42796,7 +43309,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Which structure in the chloroplast diagram is adapted to carry out chemiosmosis?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-139-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -42822,7 +43335,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'In the micrograph of a plant stem, which letter indicates the xylem?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-140-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -42876,7 +43389,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows the mass of different types of fat in some foods. Which oil would be least recommended for inclusion in the human diet? A. Palm oil B. Canola oil C. Sunflower oil D. Partially hydrogenated soybean oil',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-142-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -42930,7 +43443,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The images show samples of red blood cells that were placed in different concentrations of salt solutions. Which solution has the highest salt concentration? A. The original solution B. Solution $$1$$ C. Solution $$2$$ D. Solution $$3$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-144-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43012,7 +43525,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Cholinergic synapses use acetylcholine as their neurotransmitter. They are widespread in the body, passing on signals to muscle cells. These synapses are affected by neonicotinoid pesticides. The diagrams, which are not drawn to scale, show the synapse between two neurons and a detail of the synaptic cleft.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-147-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -43108,7 +43621,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'A broad bean is the seed of a species, Vicia faba, in the Fabaceae, a family of flowering plants. This family contains many species that are used as sources of food.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-148-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -43120,7 +43633,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. testa labelled\nb. radicle labelled (must point to the bottom half of the embryo or the tip).',
               markScheme:
                 'a. testa labelled\nb. radicle labelled (must point to the bottom half of the embryo or the tip).',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-148-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -43184,7 +43699,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows structures involved in contraction of a sarcomere. What is X? A. Myosin filament B. Sarcomere C. Actin filament D. Myofibril',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-149-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43211,7 +43726,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Three cell types are shown in the micrographs. What feature distinguishes striated muscle fibres from the three cell types shown in the images? A. Mitochondria B. Nucleoid regions C. Multinucleate structure D. Membrane-bound organelles',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-150-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43265,7 +43780,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The mRNA codon UAC codes for the amino acid tyrosine. Which tRNA carries tyrosine?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-152-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43319,7 +43834,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The apparatus in the diagram was used to assess the effects of factors on transpiration rates. Which factor would be a controlled variable in an experiment designed to assess the effects of temperature on transpiration rate? A. The opening and closing of stomata B. The intensity of light striking the plant C. The height of the water in the reservoir D. The evaporation of water from the leaves',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-154-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43346,7 +43861,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows part of a section through the stem of a non-woody plant. Where does transport of sucrose occur?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-155-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43400,7 +43915,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows the structure of the protein hemoglobin What level of protein structure bonds the α and β chains together? A. Primary B. Secondary C. Tertiary D. Quaternary',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-157-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43427,7 +43942,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Hemoglobin is a conjugated protein consisting of four polypeptide chains with attached heme groups.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-158-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -43478,7 +43993,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagrams show how monosaccharide molecules are joined to form chains in two polysaccharides. Using the diagram and the table, which diagram and monosaccharide represent glycogen?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-159-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43505,7 +44020,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows part of a myofibril from a relaxed muscle fibre. .] What occurs during muscle contraction? A. Myosin binding sites are blocked. B. The bands labelled Y get shorter. C. The bands labelled X get shorter. D. Calcium ions bind to myosin.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-160-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43532,7 +44047,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows the four chambers of the mammalian heart viewed from the ventral side. The sinoatrial node is located in the wall of one of these chambers. Which chamber is it? .]',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-161-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43592,7 +44107,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The image shows human red blood cells. Outline what will happen to human red blood cells if transferred to distilled water.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-163-a-q-1.webp'],
               answer:
                 'cells absorb water by osmosis and swell/increase in volume\nOR\ncells burst/lyse;',
               markScheme:
@@ -43642,12 +44157,14 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The figure shows a tripeptide. Label one peptide bond in this molecule.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-164-a-q-1.webp'],
               answer:
                 'circle/bracket around peptide bond / arrow pointing to peptide bond / peptide\nbond labelled;\nAllow either peptide bond\nAllow if adjacent C=O and NH groups are included in the circle/bracket, but do\nnot allow if other parts of the molecule are included.',
               markScheme:
                 'circle/bracket around peptide bond / arrow pointing to peptide bond / peptide\nbond labelled;\nAllow either peptide bond\nAllow if adjacent C=O and NH groups are included in the circle/bracket, but do\nnot allow if other parts of the molecule are included.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-164-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -43686,7 +44203,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows a section through part of the leg of an insect and antagonistic muscles X and Y. The tibia moves in the direction shown by the arrow when the muscle is flexing.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-165-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -43748,7 +44265,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Where in the digestive system are lipids broken down?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-166-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43775,7 +44292,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagrams represent cross sections of the stem and root of a plant. Which tissues transport water in the stem and the root?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-167-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43802,7 +44319,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows the changes in heart rate of an athlete during exercise. What is likely to have occurred between $$0$$ and $$4$$ minutes and between $$24$$ and $$28$$ minutes?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-168-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43829,7 +44346,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Which graph represents the effect of humidity on the transpiration rate in plants?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-169-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43856,7 +44373,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the side view of the human elbow. Which structure is the radius?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-170-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43882,7 +44399,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which plasma membrane is the least fluid at high temperatures?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-171-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43936,7 +44453,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the structure of the protein CXCL12. Which chemical group is found at X? A. $$NH_{2}$$ B. NOH C. COH D. COOH',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-173-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43963,7 +44480,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The electron micrograph shows sarcomeres in myofibrils of striated muscle during muscle contraction. The lines P–Q and R–S show two regions of one sarcomere. How would regions P–Q and R–S change when the muscle relaxes?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-174-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -43990,7 +44507,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The micrograph shows a glomerulus and Bowman’s capsule, where ultrafiltration takes place in the kidney. What facilitates the formation of glomerular filtrate? A. Many fenestrations in walls of capillaries in the glomerulus B. High pressure in the Bowman’s capsule C. ADH secreted by the pituitary gland D. Osmosis caused by a high concentration of urea in the blood',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-175-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -44017,7 +44534,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the structure of E. coli ribonuclease HI, a bacterial protein consisting of one polypeptide chain. Which level(s) of protein structure is/are shown? A. Alpha helix only B. Quaternary only C. Primary and secondary D. Secondary and tertiary',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-176-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -44044,7 +44561,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the longitudinal section of phloem tissue at a plant source. What is a function of the structures labelled X? A. To provide the companion cell with carbon dioxide B. To provide the companion cell with glucose C. To allow movement of sucrose into the sieve tube D. To allow movement of starch into the sieve tube',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-177-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -44168,7 +44685,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. sketch with the correct shape\nb. P, Q, R, S and T indicated\nc. atrial contraction/systole/depolarisation labelled\nd. ventricular contraction/systole/depolarisation labelled\ne. ventricular relaxation/diastole/repolarization labelled',
               markScheme:
                 'a. sketch with the correct shape\nb. P, Q, R, S and T indicated\nc. atrial contraction/systole/depolarisation labelled\nd. ventricular contraction/systole/depolarisation labelled\ne. ventricular relaxation/diastole/repolarization labelled\nCorrect shape should show peaks at P R and T and dips at Q and S',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-179-d-ms-1.webp',
+              ],
             },
           ],
         },
@@ -44306,7 +44825,9 @@ export const BIOLOGY_HL_PYQ = {
                 'phospholipid shown with circular head and $$2$$ tails;\ne.g.\nphospholipid shown in either the upper or lower half of the membrane only with its\nhead at the margin of the membrane and tails towards centre;\nAccept answers with two or more phospholipids shown, as long as all are correct.',
               markScheme:
                 'phospholipid shown with circular head and $$2$$ tails;\ne.g.\nphospholipid shown in either the upper or lower half of the membrane only with its\nhead at the margin of the membrane and tails towards centre;\nAccept answers with two or more phospholipids shown, as long as all are correct.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-form-and-function-182-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -44651,7 +45172,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The micrograph below shows an example of a biofilm including Staphylococcus aureus.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-2-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -44692,7 +45215,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The worm Branchiobdella italica lives on the external surface of the freshwater crayfish Austropotamobius pallipes. A study was carried out in a river in central Liguria, north-western Italy, of the range of sizes of B. italica found on adult A. pallipes.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-3-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -44778,7 +45303,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'A good marker of dietary intake of iodine is the urinary iodine level (UI). A study was carried out in the UK to establish urinary iodine levels and milk intake in schoolgirls aged $$14$$–$$15$$ years. Urinary iodine values from $$50$$ to $$99$$ μg dm are considered to be mild iodine $$-3$$ deficiency. Deduce the effect of milk intake on the iodine status of schoolgirls in the UK.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-5-a-q-1.webp',
+              ],
               answer:
                 'a. the more milk taken in, the higher the iodine levels\nb. when no milk consumed all girls «in study» were iodine deficient\nc. in all cases median value is mildly deficient so milk may have no effect\nd. increase above $$1$$ cup/day may have no/little effect\nAccept answers in the converse.',
               markScheme:
@@ -44824,7 +45351,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The rate of hydrolysis of fish proteins using the enzymes papain and pancreatin was monitored using the apparatus shown. The pH decreased with the progress of hydrolysis, so alkali in the burette was added as necessary in order for the hydrolysis to proceed at constant pH. The rate of protein hydrolysis was measured as the amount of alkali added. Measurements were taken at constant conditions of temperature and pH for two enzyme concentrations, $$1\\%$$ and $$0.1\\%$$.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-6-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -44846,7 +45375,9 @@ export const BIOLOGY_HL_PYQ = {
                 'curve with similar shape between papain $$0.1\\%$$ and $$1\\%$$\nCurve to start at $$0$$.\nAllow a similar/same shaped curve to papain $$1\\%$$ to be anywhere within the\nshaded area shown on the graph.',
               markScheme:
                 'curve with similar shape between papain $$0.1\\%$$ and $$1\\%$$\nCurve to start at $$0$$.\nAllow a similar/same shaped curve to papain $$1\\%$$ to be anywhere within the\nshaded area shown on the graph.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-6-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -44875,7 +45406,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'An organism’s diminished response to a repeated stimulus is referred to as habituation. The diagrams show the experiments performed on habituation to a stimulus in a sea slug (Aplysia californica). The sea slug is a mollusc that has an external gill for gas exchange. If the siphon of the sea slug is stimulated mechanically, it withdraws the gill in a simple reflex action.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-7-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -44938,7 +45471,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Bacterial biofilms play an important role in urinary tract infections. They can be responsible for persistence of infections. The diagram shows biofilm formation.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-8-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -44987,7 +45522,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The interaction web shows top-down and bottom-up effects in a seagrass study system.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-9-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -45038,7 +45575,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The model describes the fundamental and realized niches of a species of microscopic marine arthropod in the Northern hemisphere with respect to two different factors (X and Y). The abundance of the species is shown over twelve months. The fundamental niche is separated into five zones ranging from critical to optimal conditions. The population of the species in its realized niche each month is represented by an oval. The size of each oval shows the population abundance.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-10-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -45231,7 +45770,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Mucus traps pathogenic bacteria. Mucus also attracts viruses that attack pathogenic bacteria. What part of the immune system do these viruses resemble in their function? A. Antigens B. Antibodies C. Memory cells D. Antibiotics',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-14-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -45285,7 +45826,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'What could account for this distribution of height in a population? A. Gene linkage B. Dominant alleles C. Independent assortment D. Multiple genes',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-16-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -45339,7 +45882,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The electron micrograph shows part of a plant cell. Where do the light-independent reactions of photosynthesis take place?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-18-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -45366,7 +45911,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Compounds containing the cyanide group (CN) are used to help extract gold from gold-containing rocks called ore. The process results in heaps of rocks that are contaminated with cyanide, a toxin that can inhibit cellular respiration. The bacterium Pseudomonas fluorescens degrades cyanide to ammonia (NH ), which is less toxic. $$3$$ In an effort to explore the conditions that lead to maximum degradation of cyanide, researchers sprayed different samples of cyanide-processed ore with one of three solutions: • a sterile solution • a solution containing a culture of P. fluorescens • a solution containing a culture of P. fluorescens and sucrose.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-19-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -45425,10 +45972,14 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Identify the following processes as either anabolism or catabolism by placing a tick (√) in the correct box.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-20-a-q-1.webp',
+              ],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-20-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -45540,7 +46091,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. determine the initial and final/change in mass of the food sample\nb. determine initial and final/change in temperature of water\nc. ignite sample and place burning sample under a known volume/mass of water\nd. energy content is determined using formula\ne. divide energy of water by mass of the food sample OWTTE',
               markScheme:
                 'a. determine the initial and final/change in mass of the food sample\nb. determine initial and final/change in temperature of water\nc. ignite sample and place burning sample under a known volume/mass of water\nd. energy content is determined using formula\ne. divide energy of water by mass of the food sample OWTTE',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-22-q-ms-1.webp',
+              ],
             },
           ],
         },
@@ -45695,7 +46248,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows an example of an enzyme-catalysed reaction. What does the curve labelled X represent? A. No inhibition B. Competitive inhibition C. Non-competitive inhibition D. Reversible inhibition',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-28-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -45791,7 +46346,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Defects in the formation of synapses could be the cause of neurological disorders such as Alzheimer’s disease that affects the ability to think and remember clearly. It is more frequent in people older than $$65$$ years of age. The graph shows the changes in synapse number over time. The diagram shows activity-related neural development.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-31-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -45842,7 +46399,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Metabolic pathways are dependent on enzyme-catalysed reactions. Which term corresponds with the description?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-32-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -45869,7 +46428,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The following processes occur in aerobic cell respiration. I. Decarboxylation of pyruvate II. Diffusion of protons through ATP synthase III. Phosphorylation of glucose Which is the correct sequence for these processes?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-33-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -45896,7 +46457,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'D-$$9$$-tetrahydrocannabinol (THC) and cannabidiol (CBD), the two main psychoactive ingredients of the Cannabis sativa plant, have distinct symptomatic and behavioural effects. Functional magnetic resonance imaging (f MRI) was used in healthy volunteers to examine their effects on the parahippocampus, an area of the brain related to emotions and on the visual cortex. The effects are as shown.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-34-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -46054,7 +46617,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Lipid A is a phospholipid that makes up the external layer of the outer membranes of most Gram-negative bacteria. LpxC is an enzyme involved in the biosynthesis of lipid A. In this experiment, a lawn of the Gram-negative bacterium Escherichia coli was grown on a nutrient agar plate. Shortly after inoculation, before the lawn is formed, discs containing different test compounds were placed on top. The Petri dish shows the results after $$24$$ hours incubation.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-38-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -46107,7 +46672,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Boreal forests stretch across Canada, Russia and Scandinavia. This northern ecosystem accounts for $$29\\%$$ of the world’s forest areas. The long, cold winters favour tall evergreen trees with either needles or scale-like leaves. These trees are wind- pollinated and their seeds are not enclosed in a fruit. The photograph shows a typical boreal forest in winter.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-39-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -46172,7 +46739,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The boreal forests are situated close to the north pole and even in summer the intensity of sunlight is lower than at the equator. Sketch a graph showing the effect of light on the rate of photosynthesis, labelling the axes.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-39-e-i-q-1.webp',
+              ],
               answer:
                 'photosynthesis/rate of oxygen release/rate of carbon dioxide uptake\nthen more slowly and plateauing but never dropping',
               markScheme:
@@ -46269,7 +46838,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'State two bottom-up factors affecting algal blooms.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-42-a-q-1.webp',
+              ],
               answer:
                 'minerals\nOR\nnutrients\nOR\nphosphorus\nOR\nnitrogen\nAward [$$1$$] to any two factors stated.\nAccept abiotic factors such as temperature, light, pH, CO concentration.\n$$2$$',
               markScheme:
@@ -46303,7 +46874,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a mitochondrion. Which letter indicates the structure where ATP synthase is located?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-43-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -46329,7 +46902,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The enzyme ATP synthase has an essential role in aerobic cell respiration.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-44-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -46380,7 +46955,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the rate of an enzymatic reaction versus the substrate concentration, in the absence or presence of an enzyme inhibitor. Which condition is indicated by lines Y and Z?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-45-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -46488,7 +47065,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The blood of two men was tested and the results are shown. Anti-D refers to the rhesus blood group. Clotting indicates that antigens associated with a particular factor or blood group are present in a blood sample. The man who tested positive for anti-D was then tested for ABO blood group. These results were obtained. What ABO blood group does the man testing positive for anti-D have? A. A B. B C. AB D. O',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-49-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -46515,7 +47094,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram (not to scale) represents the average brain volume of six species of mammal. The mammals are arranged in rank order of body mass.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-50-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -46588,7 +47169,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Wild turkeys (Meleagris gallopavo) once inhabited most forested areas of North America an important food source for early European settlers, the population of M. gallopavo seriously decreased. Due to recent conservation efforts, population numbers are increas The curve shows a population of M. gallopavo from $$2000$$ to $$2015$$ in Ohio in the mid-we USA.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-51-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -46677,7 +47260,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'A cricket was placed in a respirometer at constant temperature for ten minutes. The soap bubble moved along the pipette. What was measured by the movement of the soap bubble? A. Production of carbon dioxide B. Volume of excretory products C. Oxygen consumption D. Release of heat',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-53-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -46759,7 +47344,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'This reaction occurs in mitochondria. What explains that this reaction enables energy to be converted into a usable form? A. The oxidized NAD will transfer the energy from the C compound to ATP. + $$6$$ B. The chemical energy stored in the C compound is used to reduce NAD allowing $$6$$ + ATP production. C. Energy stored in the CO molecule will generate an electron gradient. D. The C compound is reduced and the energy resulting from the removal of one carbon is used to oxidize NAD . $$2$$ $$6$$ +',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-56-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -46932,7 +47519,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The image shows a food web.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-61-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -47004,7 +47593,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. each amino acid with a COO–/COOH group at one end AND a NH /NH\nat the\n$$2$$\n$$3$$+\nother\nBoth needed.\nmp a requires the double bond to be shown between the C and O.\nb. CH in middle with H or R group attached\nc. peptide bond correctly drawn between N and C=$$0$$\nd. COO–/COOH group at one end of dipeptide AND NH /NH\nat other end\n$$2$$\n$$3$$+\nBoth needed.\ne. loss of water',
               markScheme:
                 'a. each amino acid with a COO–/COOH group at one end AND a NH /NH\nat the\n$$2$$\n$$3$$+\nother\nBoth needed.\nmp a requires the double bond to be shown between the C and O.\nb. CH in middle with H or R group attached\nc. peptide bond correctly drawn between N and C=$$0$$\nd. COO–/COOH group at one end of dipeptide AND NH /NH\nat other end\n$$2$$\n$$3$$+\nBoth needed.\ne. loss of water',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-62-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -47051,7 +47642,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The diagram shows the mechanism of action of the psychoactive drug cocaine. Suggest how cocaine might influence the brain.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-63-a-q-1.webp',
+              ],
               answer:
                 'a. «cocaine» is an excitatory drug OWTTE\nOR\nexcitatory influence on the brain\nb. increase the concentration/level of dopamine in the synapse OWTTE\nc. prolonged effect/continuous stimulus of dopamine on the brain/postsynaptic\nneuron\nd. addiction/dependence on high levels of dopamine for the same\neffect/addiction',
               markScheme:
@@ -47080,7 +47673,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. receptor cell\nb. sensory neuron passes stimulus\nc. to interneuron/relay neuron\nd. which transmit response to motor neuron\ne. effector\nAward marking points for a clearly annotated diagram.\neg:',
               markScheme:
                 'a. receptor cell\nb. sensory neuron passes stimulus\nc. to interneuron/relay neuron\nd. which transmit response to motor neuron\ne. effector\nAward marking points for a clearly annotated diagram.\neg:',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-63-c-ms-1.webp',
+              ],
             },
             {
               label: '(d)',
@@ -47107,7 +47702,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The shore crab (Carcinus maenas) preys on mussels (Mytilus edulis). M. edulis vary in size. The frequency distribution of the numbers of each length of M. edulis eaten by a population of C. maenas per day is shown in the graph.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-64-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -47185,14 +47782,18 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-66-c-ms-1.webp',
+              ],
             },
             {
               label: '(d)',
               text: 'Aspergillus niger is used to produce citric acid by continuous fermentation. Glucose is converted to pyruvate by glycolysis. Trehalose-$$6$$-phosphate normally inhibits hexokinase, an important enzyme in the glycolysis pathway. Suggest how pathway engineering could be used to address this factor which reduces yields of citric acid.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-66-d-q-1.webp',
+              ],
               answer:
                 'a. «genetically modify to» incorporate gene for low/blockage of TPS activity into\nA. niger\nb. «genetically modify to» incorporate gene that breaks down trehalose-$$6$$-\nphosphate\nc. selectively breed A. niger cultures for low/no TPS activity',
               markScheme:
@@ -47214,7 +47815,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Modification of neurons starts in the earliest stages of embryo development and continues to the final years of life. The image shows changes occurring in mice brain neurons at an early stage in life.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-67-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -47255,7 +47858,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The images show differences in structure between the brain of a person without Alzheimer’s disease (image I) and the brain of a patient with Alzheimer’s disease (image II).',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-68-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -47265,7 +47870,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'cerebellum properly labelled',
               markScheme: 'cerebellum properly labelled',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-68-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -47306,7 +47913,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The images show the differences in glucose uptake between the brain of a person without Alzheimer’s disease (image I) and the brain of a patient with Alzheimer’s disease (image II). The key indicates the levels of glucose uptake. Deduce the implications of reduced glucose uptake in the brain of a patient with Alzheimer’s disease.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-68-d-q-1.webp',
+              ],
               answer:
                 'a. brain metabolism requires large energy inputs\nOR\nglucose is the only source of energy of the brain\nb. «less glucose» means there is less respiration/metabolic reactions\nc. less cognitive/functional/synaptic activity\nd. some cell death',
               markScheme:
@@ -47434,7 +48043,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Citric acid was produced in a fermenter using the pulp of cassava (Manihot esculenta) and the fungus Aspergillus niger. This process was carried out at room temperature for $$6$$ days and citric acid was then collected. The apparatus was cleaned and set up for a new fermentation. The process is shown in the diagram.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-72-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -47495,7 +48106,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Disinfectants can be used to break up the biofilms. One of the most commonly used disinfectants is chlorine. Hypochlorous acid forms when chlorine mixes with water. Two different disinfectants were tested experimentally: monochloramine and hypochlorous acid. The concentration of disinfectant needed to kill $$99\\%$$ of the bacteria was determined, both for free bacteria and for bacteria in biofilms. The table shows the results.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-73-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -47548,7 +48161,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Plant-derived proteins are likely to be safer for human use than those derived from mammalian cell cultures, as plant pathogens are not harmful to humans. The hepatitis B vaccine has been produced in tobacco plants. In an experiment, soybean (Glycine max) cells were transformed using Agrobacterium tumefaciens to produce hepatitis B surface antigen (HBsAg). The amount of HBsAg made by the transformed soybean cells was measured at different times after transformation. The results are shown in the bar chart.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-74-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -47642,7 +48257,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows the correlation between the cerebral cortex mass and the number of neurons in the cerebral cortex of three groups of mammals (rodents, primates and insectivores). Each point indicates the mean number from different research studies for the species.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-76-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -47705,7 +48322,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Sea urchins (Strongylocentrotus) are echinoderms that consume large quantities of algae. Sea otters (Enhydra lutris) feed on sea urchins. The graphs show the biomass of sea urchins in an area of $$0.25\\,\\mathrm{m}$$ plotted against their $$2$$ size. Data were collected in two Aleutian Islands, Amchitka and Shemya. In Amchitka the sea otter population is high while at Shemya there are no sea otters.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-77-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -47785,7 +48404,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'A type of ecosystem in Brazil is tropical rainforest. Construct a Gersmehl diagram on the outline provided, to show flows of nutrients between stores in tropical rainforests.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-79-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -47797,7 +48418,9 @@ export const BIOLOGY_HL_PYQ = {
                 'Gersmehl diagram showing the following:\na. thick arrow from soil to biomass:\nb. thick arrow from litter to soil;\nc. thin arrow from biomass to litter;',
               markScheme:
                 'Gersmehl diagram showing the following:\na. thick arrow from soil to biomass:\nb. thick arrow from litter to soil;\nc. thin arrow from biomass to litter;',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-79-q-ms-1.webp',
+              ],
             },
           ],
         },
@@ -47813,7 +48436,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'A cataract is a clouding of the lens in the eye, resulting in blurred vision.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-80-b-q-1.webp',
+          ],
           parts: [
             {
               label: '(b)',
@@ -47854,7 +48479,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The elimination of wolves (Canis lupus) from Yellowstone National Park in $$1926$$ and their reintroduction in $$1995$$ provided the opportunity to examine ecological interactions with elk (Cervus elaphus). The National Park Service made efforts between the $$1920\\,\\mathrm{s}$$ and $$1968$$ to reduce the size of elk herds by culling (selective killing) because of concerns about overgrazing. The graphs provide the trends for the numbers of wolves and elk in Yellowstone National Park from $$1900$$ to $$2004$$.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-81-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -47922,7 +48549,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a portion of a cell containing a mitochondrion. Where do glycolysis and electron transport occur?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-83-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -47949,7 +48578,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The human stomach kills pathogenic bacteria while allowing some benefi cial bacteria to survive. The diagram shows how mucus lining the stomach helps in this process.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-84-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -48064,7 +48695,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Outline what happens when spinach extract is spotted on a TLC plate and placed into a container of solvent.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-86-a-q-1.webp',
+              ],
               answer:
                 'a. solvent will move up «the TLC plate/stationary phase»\nb. pigments will move up «the TLC plate/stationary phase carried by solvent»\nc. pigments will move at different rates/separate\n[Max $$2$$ Marks]',
               markScheme:
@@ -48081,7 +48714,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. (formula)\nOR\ndistance moved by pigment relative to distance moved by solvent\nb. each pigment has/is represented by a specific R «value»\nf\nc. used to identify different pigments\nd. R «value» depends on density/solubility/polarity of the pigment in solvent\nf\nAllow “compound” or “molecule” instead of pigment\n[Max $$3$$ Marks]',
               markScheme:
                 'a. (formula)\nOR\ndistance moved by pigment relative to distance moved by solvent\nb. each pigment has/is represented by a specific R «value»\nf\nc. used to identify different pigments\nd. R «value» depends on density/solubility/polarity of the pigment in solvent\nf\nAllow “compound” or “molecule” instead of pigment\n[Max $$3$$ Marks]',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-86-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -48110,7 +48745,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Transgenic rainbow trout (Oncorhynchus mykiss) were produced from both wild strain and domestic strain trout, using a gene coding for growth hormone from coho salmon (Oncorhynchus kisutch). The graph shows the mean mass of the nontransgenic and transgenic trout at $$8$$ months post-fertilization.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-87-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -48174,7 +48811,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What forms the basis of immunity after vaccination?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-88-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -48228,7 +48867,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The scanning electron micrograph shows a biofilm on a metal surface from an industrial water system.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-90-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -48319,7 +48960,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'White-nose syndrome (WNS) is a disease caused by the fungus Geomyces destructans. This kills bats from many species during their winter hibernation Scientists used echolocation to record the number of bat flights over a station in $$10$$ minute sample periods during the summers of $$2007$$ to $$2009$$. The graph shows the mean number of flights and number of recording samples for little brown bats (Myotis lucifugus), a species affected by the fungus, along with those of hoary bats (Lasiurus cinereus), which are not affected. Scientists have hypothesised that bats affected by WNS could be more likely than unaffected bats to emerge from hibernation during the winter. Bats occasionally undergo short interruptions in hibernation accompanied by an increase in body temperature. Scientists used sensors attached to M. lucifugus to monitor the temperature of a group infected with the fungus over the winter months. A second uninfected group was also monitored. The graphs show the results for two typical individuals. The graph shows data from a small group of infected bats that died during hibernation. The average time interval between hibernation emergence periods and the date of death were recorded using temperature sensors for these bats.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-92-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -48452,7 +49095,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The three-toed sloth, Bradypus variegatus, lives in tree tops where it feeds on leaves. It also feeds on algae and fungi which live in its fur. In which trophic group should the three-toed sloth be classified? A. Autotroph B. Consumer C. Detritivore D. Saprotroph',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-93-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -48478,7 +49123,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows part of two neurons.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-94-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -48636,7 +49283,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'A patient was asked to trace a line between two guidelines of a star shape, starting at point S (see star image) while viewing the star in a mirror. The graph shows the number of times the patient strayed outside the boundaries while drawing the star in each trial for both hands.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-97-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -48712,7 +49361,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Some microorganisms can form a biofilm on living or non-living surfaces. The image shows a Staphylococcus aureus biofilm inside a medical catheter.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-98-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -48791,7 +49442,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'A summary diagram of photosynthesis is shown. Which molecule represents ATP?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-100-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -48852,7 +49505,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The sea star Pisaster ochraceus is identified as a keystone species in the Pacific Ocean. Outline the characteristics of keystone species in an ecosystem.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-102-a-q-1.webp',
+              ],
               answer:
                 'a. keystone species has a strong/disproportionate effect on a community/food\nweb/ecosystem\nb. absence of keystone species would completely alter the ecosystem',
               markScheme:
@@ -48909,7 +49564,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. example of where biofilm cause problems\neg: clogging/corrosion of pipes/water systems\nslows down/interrupts/clogs water supply systems\nOR\neg: contamination of surfaces in food production\ncauses food transmitted diseases\nOR\neg: plaque formation on teeth\ncauses cavities\nOR\neg: catheter clogging\ncauses urinary infections\nb. description of problems',
               markScheme:
                 'a. example of where biofilm cause problems\neg: clogging/corrosion of pipes/water systems\nslows down/interrupts/clogs water supply systems\nOR\neg: contamination of surfaces in food production\ncauses food transmitted diseases\nOR\neg: plaque formation on teeth\ncauses cavities\nOR\neg: catheter clogging\ncauses urinary infections\nb. description of problems',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-103-b-ms-1.webp',
+              ],
             },
           ],
         },
@@ -48926,7 +49583,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The image shows a cell in a section of an onion root tip seen under a light microscope.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-104-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -48965,22 +49624,30 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Using the table, distinguish between the production of ATP, use of oxygen and release of CO in aerobic cell respiration between the cytoplasm and the $$2$$ mitochondrion.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-104-c-q-1.webp',
+              ],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-104-c-ms-1.webp',
+              ],
             },
             {
               label: '(d)',
               text: 'The graph shows energy levels throughout an uncatalysed reaction. Draw a curve to show how the action of an enzyme would affect this reaction.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-104-d-q-1.webp',
+              ],
               answer:
                 'curve starting and ending at the same energy level but rising to a lower peak',
               markScheme:
                 'curve starting and ending at the same energy level but rising to a lower peak',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-104-d-ms-1.webp',
+              ],
             },
           ],
         },
@@ -48997,7 +49664,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows an overview of the Henriksdal wastewater treatment process in Stockholm, Sweden.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-105-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -49024,7 +49693,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Probes are used to monitor significant variables within the fermenter. List three significant variables that should be monitored in the fermenter.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-105-c-q-1.webp',
+              ],
               answer:
                 'a. pH/acidity/alkalinity\nb. foam\nc. metabolites\nd. substrate\ne. oxygen\nf. carbon dioxide\ng. temperature\nh. pressure',
               markScheme:
@@ -49074,7 +49745,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'A retreating glacier leaves an environment of lifeless glacial deposits, including sands and gravels. Retreating glaciers often offer suitable sites for primary succession. State one abiotic factor that will determine the type of ecosystem in a succession.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-106-a-q-1.webp',
+              ],
               answer:
                 'temperature/precipitation/rainfall/minerals /pH of\nsoils/light/humidity/wind/slope (in this specific example)',
               markScheme:
@@ -49178,7 +49851,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'An investigation into food web interactions was conducted in mesocosms in the Mediterranean Sea, off the coast of France. The effects of the addition of soil and fish on bacterial populations were tested.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-109-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -49242,7 +49917,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'In $$1911$$, twenty-five reindeer (Rangifer tarandus) were introduced onto Saint Paul Island in Alaska and the population was recorded for $$40$$ years.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-110-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -49291,7 +49968,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Ebola virus disease (EVD) is the disease in humans and other primates that is caused by the Ebola virus. Fruit bats are the reservoir for the virus and are able to spread the disease without being affected. Humans can become infected by contact with fruit bats or with people infected by the virus, their body fluids or equipment used to treat them. The stacked bar graph shows the epidemiological data for the EVD cases in Conakry, the capital city of Guinea, surrounding suburbs and rural areas in Guinea from the beginning of January $$2014$$ to the end of March $$2015$$. The table summarizes epidemiological data from Guinea during the Ebola outbreak in $$2014$$. The data are based on figures supplied by Ebola treatment centres. The last column refers to people who died in places other than Ebola treatment centres. An antiviral drug, T-$$705$$, was tested in order to establish whether it has potential to treat EVD. The graph shows the data from an in vitro trial of T-$$705$$ on cells that had been infected with Ebola virus five days previously. Virus concentration and live cells are shown as a percentage of the control. In $$2015$$ an experimental vaccine was trialled in Guinea in an area where new Ebola In $$2015$$, an experimental vaccine was trialled in Guinea in an area where new Ebola cases continue to develop. Among the nearly $$6000$$ people who accepted the vaccine, no cases were recorded after vaccination. In comparison, there were $$23$$ cases among those who did not accept the vaccine.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-111-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -49414,7 +50093,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. cell respiration consumes O / lowers O partial pressure in tissues\n$$2$$\nb. (actively) respiring tissues release CO / partial pressure of CO increases\n$$2$$\nc. CO increases acidity / lowers pH of the blood\n$$2$$\nd. decreases hemoglobin’s affinity for $$O_{2}$$\ne. promotes the release of oxygen to respiring cells/tissues\nf. binding of hydrogen ions/ allosteric effect / conformational change in hemoglobin\nreleases O more readily\n$$2\\,\\mathrm{g}$$. more oxygen released at the same partial pressure\nh. this shifts the oxygen dissociation curve to the right/Bohr shift\nThese points can be presented in a graph.\ndiagram with correct labels:\ni. partial pressure O on x-axis and (percentage) saturation hemoglobin with O on y-\n$$2$$\naxis\nj. exponential shape curve at lower partial pressure/concentration of O\nk. curve shifted to right (and lower) for higher partial pressure /concentration of CO\n/lower pH\n$$2$$',
               markScheme:
                 'a. cell respiration consumes O / lowers O partial pressure in tissues\n$$2$$\nb. (actively) respiring tissues release CO / partial pressure of CO increases\n$$2$$\nc. CO increases acidity / lowers pH of the blood\n$$2$$\nd. decreases hemoglobin’s affinity for $$O_{2}$$\ne. promotes the release of oxygen to respiring cells/tissues\nf. binding of hydrogen ions/ allosteric effect / conformational change in hemoglobin\nreleases O more readily\n$$2\\,\\mathrm{g}$$. more oxygen released at the same partial pressure\nh. this shifts the oxygen dissociation curve to the right/Bohr shift\nThese points can be presented in a graph.\ndiagram with correct labels:\ni. partial pressure O on x-axis and (percentage) saturation hemoglobin with O on y-\n$$2$$\naxis\nj. exponential shape curve at lower partial pressure/concentration of O\nk. curve shifted to right (and lower) for higher partial pressure /concentration of CO\n/lower pH\n$$2$$',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-112-q-ms-1.webp',
+              ],
             },
           ],
         },
@@ -49524,7 +50205,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The table shows the typical sound intensity of different sources.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-116-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -49575,7 +50258,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows seedlings that have been exposed to unidirectional light. Which statement explains the growth towards the light source? A. Light causes auxin to inhibit cell division in the shoot meristem. B. Light causes auxin to promote cell division in the shoot meristem. C. Auxin is concentrated in the side of the shoot with light and inhibits cell elongation. D. Auxin is concentrated in the side of the shoot without light and promotes cell elongation.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-117-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -49602,7 +50287,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows the human ear.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-118-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -49650,7 +50337,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows a section through the human brain.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-119-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -49660,7 +50349,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'Accept any label within marked area',
               markScheme: 'Accept any label within marked area',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-119-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -49701,7 +50392,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Discs were soaked in different antibiotics and were placed on a culture of Bacillus subtilis spread on sterile agar in a Petri dish. The Petri dish was left in an incubator, after which zones of inhibition were observed surrounding some of the discs. The photograph is to scale.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-120-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -49785,7 +50478,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Ampicillin (Amp) is an antibiotic. A plasmid carrying a gene for Amp resistance was used to transform bacteria in a tube of broth. A control tube without plasmid was also produced. The results were plated as shown. Which plate has only colonies of transformed bacteria?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-121-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -49812,7 +50507,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'In a copy of Louis Pasteur’s famous experiment, broth was put into flasks as shown in the diagrams. What results would be expected with no spontaneous generation of life? A. Decomposition of broth by microbes occurred only in Flask W. B. Decomposition of broth by microbes occurred only in Flasks W and X. C. Decomposition of broth by microbes occurred only in Flasks W, X and Y. D. Decomposition of broth by microbes occurred only in Flasks W, X and Z.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-122-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -49839,7 +50536,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the effect of changing the substrate concentration on the early stages of an enzyme-catalysed reaction. What can be interpreted about the rate of reaction from the graph? A. Rate of reaction increases up to a point and then remains constant. B. Rate of reaction increases linearly with increasing substrate concentration. C. Rate of reaction increases non-linearly with increasing substrate concentration. D. Rate of reaction is not affected by any change in the substrate concentration.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-123-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -49867,7 +50566,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows an action potential moving along a neuron. Which part of the diagram represents depolarization?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-124-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -49893,7 +50594,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What are final products of photosynthesis and of aerobic respiration?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-125-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -49920,7 +50623,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the effect of substrate concentration on the rate of an enzyme- catalysed reaction with and without an inhibitor. What do the curves J, K and L on the graph indicate?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-126-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -49953,7 +50658,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The graph shows blood pressure changes on the left side of the heart during one heartbeat. Identify the two parts of the circulatory system that produce traces I and II on the graph.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-127-a-q-1.webp',
+              ],
               answer: 'I. aorta\nII: «left» atrium',
               markScheme: 'I. aorta\nII: «left» atrium',
               markSchemeDiagrams: [],
@@ -50024,7 +50731,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the activity of an enzyme at different temperatures. What does the dashed line in the graph represent? A. Increasing temperature increases substrate concentration. B. Increasing temperature affects the active site. C. Increasing temperature increases the rate of reaction. D. Increasing temperature decreases the movement of particles.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-129-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -50051,7 +50760,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the structure of a chloroplast. Where is chlorophyll located?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-130-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -50078,7 +50789,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The graph shows global CO contributions from the use of fuels since $$1825$$. Emissions $$2$$ estimates for the years since $$1950$$ are based on energy data from the United Nations while emissions estimates for years prior to $$1950$$ have been constructed using a variety of sources.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-131-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -50098,7 +50811,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-131-b-ms-1.webp',
+              ],
             },
           ],
         },
@@ -50115,7 +50830,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Hearing loss can range from mild to severe. Cochlear implants have been used in those with profound hearing loss such as children who are born deaf. The image shows a cross section of the ear with a cochlear implant. People who are deaf often learn to communicate using sign language. In a study, brain imaging was carried out using functional magnetic resonance imaging (fMRI) of profoundly deaf and hearing people who were processing the same aspects of language. The deaf individuals in the study used either an English sign language or a French sign language.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-132-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -50238,7 +50955,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The shore crab (Carcinus maenas) forages for food in the intertidal zone on rocky seashores. An experiment was carried out to assess predation at specified levels of food abundance. An area of shore was enclosed in a wire cage. All other food was removed from the encaged area except the mussels provided by the investigators. The number of mussels consumed was measured while the crabs foraged at densities of one, two or four crabs per cage.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-134-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -50250,7 +50969,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. has eaten its full\nb. feeding depends on ratio of predator to prey\nOR\nwhen «certain» ratio of predator to prey is reached feeding/graph levels off\nc. prefers certain size mussel so only preys on these',
               markScheme:
                 'a. has eaten its full\nb. feeding depends on ratio of predator to prey\nOR\nwhen «certain» ratio of predator to prey is reached feeding/graph levels off\nc. prefers certain size mussel so only preys on these',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-134-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -50347,7 +51068,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the food web for an aquatic ecosystem in which letters R–Z represent individual species. Which organism is a tertiary consumer? A. Organism T B. Organism U C. Organism W D. Organism Y',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-137-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -50374,7 +51097,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Sodium alginate beads were prepared containing a suspension of Chlorella algae. These beads were placed in nine small jars containing hydrogencarbonate indicator solution. Hydrogencarbonate indicator is commonly used to detect changes in pH. The jars were placed at different distances from a lamp, which was the only light source. The distances ranged from $$40$$ to $$130$$ centimetres. Jars were placed one at a time to avoid the jars from shading each other. Colour changes were observed.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-138-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -50437,7 +51162,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Scientists have constructed systems to reproduce the conditions of natural wetlands. The mesocosms below were used to study nutrient removal from water flowing through.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-139-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -50490,7 +51217,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The image on the left shows a developing neuron on the first day of culture (day $$1$$). The image on the right shows the same neuron after one day (day $$2$$).',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-140-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -50541,7 +51270,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a neural synapse in the central nervous system of a honey bee (Apis mellifera). How do neonicotinoid pesticides cause paralysis and death of honey bees? A. They destroy I. B. They bind to II. C. They inhibit the release of III. D. They block the activity of IV.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-141-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -50567,7 +51298,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The drawing shows a vertical section through the brain.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-142-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -50577,7 +51310,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'label to cerebellum',
               markScheme: 'label to cerebellum',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-142-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -50626,7 +51361,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The first enzyme in the metabolic pathway that produces isoleucine is threonine deaminase. Which graph illustrates the relationship between threonine deaminase activity and threonine concentration?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-143-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -50679,7 +51416,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The electron micrograph shows part of a cell including a mitochondrion.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-145-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -50772,7 +51511,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows compounds in the Krebs cycle labelled as X, Y and Z. How many carbon atoms are there in Y and in the acetyl group of acetyl CoA?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-147-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -50799,7 +51540,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Sulfanilamide inhibits an enzyme that catalyses a reaction involving PABA, an intermediate in the synthesis of folate in bacteria. The structures of sulfanilamide and PABA are shown. The graph shows the rate of reaction with increasing substrate concentration and with fixed low concentration of different types of inhibitors. Which line on the graph represents the effect of sulfanilamide?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-148-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -50826,7 +51569,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'Lipase was extracted from the fungus Aspergillus niger and used to hydrolyse one of its substrates. This was repeated for an immobilized form of lipase. The graph shows how the enzyme activity varied at different pH and temperature levels.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-149-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -50877,7 +51622,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The global carbon cycle involves sinks where carbon is stored, and fluxes where carbon is transferred. What are the largest sink and flux?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-150-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -50904,7 +51651,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Two reactions of the Krebs cycle are shown. What type of reactions are isocitrate and oxalosuccinate undergoing?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-151-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -50931,7 +51680,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows how the world rock phosphate production and world population changed between $$1900$$ and $$2005$$.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-152-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -50983,7 +51734,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The illustration shows a Gersmehl diagram of the taiga biome.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-153-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -51022,7 +51775,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The Vancouver Island marmot (Marmota vancouverensis) is a small rodent that is only found on Vancouver Island and is listed as critically endangered. Captive breeding and release programs for this species began in $$1997$$ to attempt to restore population numbers on the island. The graph shows the causes of death of the marmots born in the wild and of those marmots released after being born and reared in captivity.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-154-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -51072,7 +51827,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The garden snail, Helix aspersa, is a herbivore. Explain how the population of snails in an ecosystem could be estimated by capture- mark-release-recapture, identifying the limitations in the method.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-155-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -51101,7 +51858,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The use of human growth hormone (HGH) to enhance athletic performance is now banned from most major sporting events including the Olympics. To investigate the effect of HGH on athletic performance, doctors in the US looked at changes in body composition and strength in a group of athletes taking the drug. This was compared with a control group of similar athletes who had never taken the drug.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-156-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -51153,7 +51912,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The image shows part of a plant cell with a chloroplast in close proximity to mitochondria.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-157-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -51206,7 +51967,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The map shows the widespread distribution of coral reef ecosystems (indicated by black dots) in the world’s oceans. Death of coral reefs is related to increasing atmospheric carbon dioxide concentrations. .] Explain how increased atmospheric carbon dioxide concentrations can lead to coral death.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-158-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -51235,7 +51998,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows the bacterium Helicobacter pylori attacking the gastric mucosa of the stomach.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-159-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -51403,7 +52168,9 @@ export const BIOLOGY_HL_PYQ = {
                 'Similarities\na. both used for communication between cells/tissues/organs/parts of the body\n/ WTTE\nb. both cause a response/change in specific/target cells\nOR\nboth use chemicals that bind to receptors / hormones and neurotransmitters are\nboth chemicals\nc. both can stimulate or inhibit (processes in target cells) / WTTE\nd. both can work over long distances/between widely separated parts of the\nbody / WTTE\ne. both under (overall) control of the brain/CNS / brain (has role in) sending\nhormones and nerve impulses\nf. both use feedback mechanisms/negative feedback / both used in homeostasis\nDiff\nDifferences\nm. example of use of hormonal and use of nervous communication\nSimilarities\na. both used for communication between cells/tissues/organs/parts of the body\n/ WTTE\nb. both cause a response/change in specific/target cells\nOR\nboth use chemicals that bind to receptors / hormones and neurotransmitters are\nboth chemicals\nc. both can stimulate or inhibit (processes in target cells) / WTTE\nd. both can work over long distances/between widely separated parts of the\nbody / WTTE\ne. both under (overall) control of the brain/CNS / brain (has role in) sending\nhormones and nerve impulses\nf. both use feedback mechanisms/negative feedback / both used in homeostasis\nDifferences\ne e ces\nm. example of use of hormonal and use of nervous communication',
               markScheme:
                 'Similarities\na. both used for communication between cells/tissues/organs/parts of the body\n/ WTTE\nb. both cause a response/change in specific/target cells\nOR\nboth use chemicals that bind to receptors / hormones and neurotransmitters are\nboth chemicals\nc. both can stimulate or inhibit (processes in target cells) / WTTE\nd. both can work over long distances/between widely separated parts of the\nbody / WTTE\ne. both under (overall) control of the brain/CNS / brain (has role in) sending\nhormones and nerve impulses\nf. both use feedback mechanisms/negative feedback / both used in homeostasis\nDiff\nDifferences\nm. example of use of hormonal and use of nervous communication\nSimilarities\na. both used for communication between cells/tissues/organs/parts of the body\n/ WTTE\nb. both cause a response/change in specific/target cells\nOR\nboth use chemicals that bind to receptors / hormones and neurotransmitters are\nboth chemicals\nc. both can stimulate or inhibit (processes in target cells) / WTTE\nd. both can work over long distances/between widely separated parts of the\nbody / WTTE\ne. both under (overall) control of the brain/CNS / brain (has role in) sending\nhormones and nerve impulses\nf. both use feedback mechanisms/negative feedback / both used in homeostasis\nDifferences\ne e ces\nm. example of use of hormonal and use of nervous communication',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-162-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -51420,7 +52187,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows the formation of a biofilm in a mammary gland, producing a mastitis infection.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-163-a-i-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)(i)',
@@ -51540,7 +52309,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The figures below show a human and a sheep brain.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-166-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -51603,7 +52374,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Most stomach ulcers are caused by a bacterium that lives under the mucus lining of the stomach wall. This organism causes the production of reactive compounds which result in oxidation. This makes the ulcer progress and, consequently, healing is more difficult. A study was carried out to compare the effect of the drug nizatidine (N) alone or combined with the antioxidants vitamin E and thioctic acid.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-167-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -51625,7 +52398,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. vitamin E and thioctic acid both improve healing rate «compared with nizatidine\nalone»\nOR\nall trials with antioxidant/three trials improve healing rate «compared to N alone»\nb. adding vitamin E increases healing rate more than adding thioctic acid\nOR\nadding both vitamin E and thioctic acid increases healing rate to highest level «but\nstill less than $$100\\%$$»\nGiving values alone is not enough.',
               markScheme:
                 'a. vitamin E and thioctic acid both improve healing rate «compared with nizatidine\nalone»\nOR\nall trials with antioxidant/three trials improve healing rate «compared to N alone»\nb. adding vitamin E increases healing rate more than adding thioctic acid\nOR\nadding both vitamin E and thioctic acid increases healing rate to highest level «but\nstill less than $$100\\%$$»\nGiving values alone is not enough.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-167-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -51700,7 +52475,9 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The figure below shows the effects of soil pH on nutrient availability. Thicker bars indicate higher nutrient availability. Identify which element is more available in strongly acid conditions.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-169-a-q-1.webp',
+              ],
               answer: 'iron/Fe',
               markScheme: 'iron/Fe',
               markSchemeDiagrams: [],
@@ -51773,7 +52550,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'id h hi h d bli h d d h By mid-$$2005$$, the Chinese government had established over $$50$$ panda reserves. These p $$400\\,\\mathrm{km}$$ and over $$45\\%$$ of remaining panda habitat. There are also efforts to ensure the $$2$$ corridors between panda populations.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-171-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -51953,7 +52732,9 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The diagram shows part of a human retina.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-174-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -51963,7 +52744,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'Accept any arrow pointing upwards.',
               markScheme: 'Accept any arrow pointing upwards.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-174-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -51992,12 +52775,16 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Explain, using the diagram, how the visual stimuli from the right eye reach the visual cortex of the brain.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-174-d-q-1.webp',
+              ],
               answer:
                 'fields\nb. light from the left visual field goes to the right side of the retina Accept vice\nc. impulses «from retina» carried along the optic nerve\nd «optic» nerves cross at «optic» chiasma\nd. «optic» nerves cross at «optic» chiasma\ne. impulses from the left side of the retina go to the left side of the brain Accept',
               markScheme:
                 'a. «right» eye receives information/stimuli/light from both «left and right» visual\nfields\nb. light from the left visual field goes to the right side of the retina Accept vice\nversa.\nc. impulses «from retina» carried along the optic nerve\nd «optic» nerves cross at «optic» chiasma\nd. «optic» nerves cross at «optic» chiasma\ne. impulses from the left side of the retina go to the left side of the brain Accept\nvice versa.\nAccept any of these points made on an annotated diagram.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-174-d-ms-1.webp',
+              ],
             },
           ],
         },
@@ -52118,7 +52905,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The black-legged tick (Ixodes scapularis) is an arthropod which sucks blood from humans and other mammals. It is encountered mainly in wooded and semi-wooded areas. Some ticks can be infected by the bacterium Borrelia burgdorferi. When a tick bites a human, the bacterium is often introduced, causing Lyme disease. Lyme disease is a public health problem in North America and, if left untreated, can cause important neurological impairment. The diagram represents the two-year life cycle of a tick. Scientists fear that global warming will change the distribution range of ticks. The graphs show the developmental stages of ticks throughout seasons in a densely human-populated area of south-eastern Canada, surrounded by woods (circled on the map). Values are already established for $$2000$$ and are predicted for $$2080$$. White-footed mice (Peromyscus leucopus) in eastern North America’s wooded areas often host B. burgdorferi bacteria. To determine whether bacterial transmission from mice to tick nymphs could be prevented, mice were vaccinated with antigens from Lyme disease-causing B. burgdorferi. Scientists captured wild mice at two different sites in the woods once a month, over $$4$$ months. Each time, they measured the levels of antibodies to B. burgdorferi present in the captured and re-captured mice, inoculated all of them, and released them into the woods. The control group was not vaccinated with B. burgdorferi antigen. The summer after vaccination, the prevalence of B. burgdorferi infection in tick nymphs collected on mice from the two sites was measured.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-177-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -52434,7 +53223,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The grey line in each of the graphs below represents the rate of reaction catalysed by an uninhibited enzyme as substrate concentration is increased. Which graph shows expected results if a competitive inhibitor was added to the reaction?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-183-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -52461,7 +53252,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the link reaction between glycolysis and the Krebs cycle. Which type of reaction is occurring? A. Pyruvate is carboxylated. B. $$CO_{2}$$ is oxidized. C. NAD+ is reduced. D. Pyruvate is phosphorylated.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-184-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -52569,7 +53362,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the changing membrane potential during a nerve impulse. Which letter indicates when the potassium channels open?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-188-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -52596,7 +53391,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'In winter when temperatures drop, brown bears (Ursus arctos) enter a cave and hibernate. The graph shows the mean values for the body temperature, heart rate and activity of $$14$$ brown bears throughout the year. The grey shaded areas indicate the periods when the bears are in transition between hibernation and normal activity. It was observed that during hibernation bears are not susceptible to osteoporosis, a condition characterized by a decrease in the density of bone, resulting in porous and fragile bones. This condition may develop in humans during long periods of inactivity and with increasing age. The graph shows the porosity of the tibia bones of black bears (Ursus americanus) and humans at different ages. Age is expressed as the proportion of normal life span. Healthy bone is constantly being broken down (bone resorption) and at the same time being rebuilt (bone formation). Bone mass should therefore not normally change, nor bone diseases occur. To test whether these processes occurred during hibernation in black bears, blood serum was tested for the markers ICTP (indicating bone resorption) and PICP (indicating bone formation). Osteocalcin is a peptide hormone that causes calcium to bind in the bones, so is involved in bone formation and regeneration. Research shows that changes in the mean concentration of osteocalcin in blood serum occur before and after hibernation in bears. In this research, concentration of both osteocalcin and parathyroid hormone were measured in the blood serum of bears. Results are shown in the bar chart and graph.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-189-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -52741,7 +53538,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the progress of the same enzyme-controlled reaction at two different temperatures. Which statement is clearly supported by the data? A. The amount of product produced initially occurs at a lower rate at $$40\\,^\\circ\\mathrm{C}$$ B. The optimum temperature for the reaction is $$40\\,^\\circ\\mathrm{C}$$ C. The lower the temperature, the slower the rate of the reaction D. The enzyme is denatured at $$40\\,^\\circ\\mathrm{C}$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-190-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -52768,7 +53567,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows atmospheric oxygen levels over time. About $$2.5$$ billion years ago, a significant rise in atmospheric oxygen occurred. What was the cause of this rise? A. Photosynthesis by non-vascular land plants B. Photosynthesis by vascular land plants C. Oxygen produced by photosynthetic bacteria being released from the ocean into the atmosphere D. Volcanic activity',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-191-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -52848,7 +53649,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows an electron micrograph of virus particles known to infect the bacterium Vibrio parahaemolyticus, which is associated with gastroenteritis, wound infections and septicemia in humans and animals. (BMC Genomics, $$13$$:$$224$$).] What does a virus have in common with a living cell? A. 70S ribosomes B. Genetic material C. Reproduction by binary fission D. Anaerobic respiration',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-193-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -52875,7 +53678,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The electron micrograph shows a transverse section through a myelinated neuron. What process is facilitated by the presence of the structure labelled X? A. Repolarization of the nerve cell membrane B. Generation of an action potential C. Saltatory conduction D. Synaptic transmission',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-194-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -52929,7 +53734,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The dashed line shows the relationship between the activity of an enzyme and the concentration of its substrate. Which curve shows the effect of a non-competitive inhibitor on this relationship?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-196-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53010,7 +53817,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows changes in the concentration of an antibody in the blood of an individual subjected to two separate infections at time X and time Y. What distinguishes the events occurring at Y from those occurring at X? A. The individual was infected with different pathogens at X and Y. B. Memory B cells are involved in antibody production at Y but not at X. C. There is no clonal selection involved. D. There are no T lymphocytes involved.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-199-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53037,7 +53846,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'A plant is allowed to photosynthesize in an atmosphere containing radioactive C. $$14$$ Where in the plant stem would radioactive sugars be found?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-200-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53064,7 +53875,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'In $$1882$$, Engelmann investigated photosynthesis by shining light of varying wavelength on a green alga. He observed where aerobic bacteria accumulated. What can be deduced from this experiment? A. Only parts of the chloroplast contained chlorophyll. B. The distribution of bacteria indicates the action spectrum of photosynthesis. C. Most oxygen is released from the algae in green light. D. Chloroplasts reflect blue and red light.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-201-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53092,7 +53905,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows how the mass of a bean seed from which all water has been removed (dry mass) changes during germination. What can be deduced from the graph? A. The plant loses more water during period X than during period Y. B. During period Y, photosynthesis occurs but not respiration. C. During period Y, more CO is fixed in photosynthesis than is released by cell $$2$$ respiration. D. The seeds were not exposed to the correct temperature for germination during period X.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-202-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53147,7 +53962,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the carbon flux in gigatonnes per year between some of the Earth’s global reservoirs. What can be deduced from the information in the diagram? A. Arrows S are mainly due to respiration of marine plants and animals. B. Photosynthesis is a component of both arrows Q and S. C. Every day, more carbon is removed from the ocean than is added. D. Ocean carbon is stored as dissolved calcium carbonate.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-204-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53174,7 +53991,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a method for the production of monoclonal antibodies. What are cells P and Q?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-205-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53201,7 +54020,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The micrograph shows part of a human sperm cell. Which region of the cell is responsible for the greatest production of ATP?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-206-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53228,7 +54049,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'A community living in the water of an estuary was used to investigate how climate change may affect ecological systems. The food web in this community included phytoplankton (producers), zooplankton (consumers) and saprotrophic bacteria. Small plastic mesocosms were set up with water from the estuary containing only these three groups of organisms. The mesocosms were subjected to four different temperatures and two nutrient levels (control and nutrients added) to replicate local variations of the conditions in the estuary during springtime warming. The graph shows the biomass of the community for each of the eight mesocosms at the end of the experimental period. Biomass was measured in terms of the amount of carbon present. The horizontal line indicates the initial biomass. The graph shows the mean biomass of autotrophs and heterotrophs in the eight mesocosms. The horizontal lines indicate the initial biomasses. Chlorophyll concentration was used as an estimate of the photosynthetic capacity of the community. The rate of photosynthesis and mass of chlorophyll per unit volume were measured in a mesocosm at three different temperatures. In a larger study, California grassland was exposed to elevated temperature and nitrate concentration for five years. The graph shows the total biomass production in individual and in combined treatments. Error bars denote one standard error.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-207-a-q-1.webp',
+          ],
           parts: [
             {
               label: '(a)',
@@ -53329,7 +54152,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Some bacteria can synthesize the amino acid isoleucine from threonine, a process involving five enzymes (E to E ) and four intermediary products (P, Q, R and S). The $$1$$ $$5$$ production of isoleucine is controlled by end-product inhibition. Which statement describes this end-product inhibition? A. If isoleucine accumulates, it inhibits the production of P. B. End-product inhibition causes a build-up of intermediary products. C. Isoleucine inhibits E , so no more isoleucine is produced. D. Isoleucine affects the structure of threonine. $$5$$',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-208-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53378,7 +54203,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-209-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -53440,7 +54267,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'Accept mpd in a graph.\nAccept mpa, mpb or mpc on an annotated diagram.',
               markScheme: 'Accept mpd in a graph.\nAccept mpa, mpb or mpc on an annotated diagram.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-210-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -53539,7 +54368,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the effect of increasing substrate concentration on the rate of an enzyme-catalysed reaction. Which type of inhibition corresponds to the labelled curves?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-214-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53620,7 +54451,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the activity of an enzyme at various temperatures. The pH of the experiment was kept constant at pH $$8$$. Based on the data, what would the result be if the experiment was repeated at pH $$9$$? A. The enzyme activity would be higher. B. The results of the enzyme activity would be almost the same. C. The enzyme activity would be lower. D. There is not enough information to make a reliable prediction.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-217-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53702,7 +54535,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Ethylene glycol is used as an antifreeze chemical. If a person ingests it accidentally, ethylene glycol is rapidly converted by a series of enzyme-catalysed reactions in the liver to oxalic acid, which is toxic. The diagram summarizes the steps and enzymes involved in the conversion of ethylene glycol to oxalic acid. The production of oxalic acid can be prevented if the person drinks ethanol, a competitive inhibitor of the enzyme alcohol dehydrogenase I. Which statement explains the mode of action of ethanol on the reaction? A. It causes end product inhibition. B. It disrupts the shape of the active site by binding to another site on alcohol dehydrogenase I. C. It occupies the active site of alcohol dehydrogenase I, preventing ethylene glycol from binding. D. It binds to ethylene glycol, preventing it from fitting into the active site of alcohol dehydrogenase I.',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-220-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -53782,7 +54617,9 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Photolysis and carboxylation of RuBP occur during photosynthesis. Where in the chloroplast do these reactions occur?',
-          diagram: [],
+          diagram: [
+            '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-222-q-q-1.webp',
+          ],
           parts: [
             {
               label: '',
@@ -54105,7 +54942,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a valid example of each;\nAnswers must have at least one similarity for $$7$$ max .',
               markScheme:
                 'a valid example of each;\nAnswers must have at least one similarity for $$7$$ max .',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-interaction-and-interdependence-227-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -54159,7 +54998,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. two amino acids, one with NH /NH + end and one with COOH/COO– end\nb. peptide bond between C=$$0$$ and N—H correctly drawn\nc. «chiral» C with H and R group on each amino acid\nand N terminal of the second amino acid',
               markScheme:
                 'a. two amino acids, one with NH /NH + end and one with COOH/COO– end\n$$2$$\n$$3$$\nb. peptide bond between C=$$0$$ and N—H correctly drawn\nc. «chiral» C with H and R group on each amino acid\nd. peptide bond labelled/clearly indicated between C terminal of one amino acid\nand N terminal of the second amino acid\nLabels not required for amino group and carboxyl group.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-1-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -54188,7 +55029,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'DNA methylation has a critical role in gene regulation by affecting transcription DNA methylation has a critical role in gene regulation by affecting transcription. Samples were taken from two colon cancer tumours (T1 and T2) and two normal colon samples (N1 and $$N_{2}$$). A particular gene was implicated as a possible cause of cancer. The promoter of this gene was cloned (A–J). The data show the DNA methylation patterns from these samples. The numbers ($$32$$–$$269$$) represent different markers in the promoter.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-2-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -54432,7 +55273,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The predominant source of phosphorus is rock containing phosphate (phosphate rock). The graph below shows the world production between $$1900$$ and $$2009$$.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-6-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -54473,7 +55314,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Coral reefs are among the most spectacular ecosystems on Earth. They support a rich diversity of life and provide economic benefits to the people who use them. In Papua New Guinea in the Pacific Ocean north of Australia the following data were collected. Coral cover is the percentage of the reef surface covered by live hard coral. In order to test the effect of temperature, live samples of a species of coral, Pocillopora damicornis, were placed in an experimental chamber at a constant pH, water depth and low light. All the coral samples were started at $$26\\,^\\circ\\mathrm{C}$$ and half of them were rapidly increased to $$30\\,^\\circ\\mathrm{C}$$. The pie charts show the percentage of live and dead tissues at the end of the experiment. Acidification of the world’s oceans is an increasing threat to the health of oceanic life including coral reefs. Corals perform calcification to create their calcium carbonate exteriors. An experiment was conducted on Heron Island, Southern Great Barrier Reef, Australia. For the experiment the pH was altered by dissolving carbon dioxide in the water. Three different coral species were used, with each test group at two different temperature ranges and three different pH values. The white line in each photograph represents $$5\\,\\mathrm{cm}$$. a',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-7-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -54541,7 +55382,9 @@ export const BIOLOGY_HL_PYQ = {
                 '(i) less calcification in all three/each species (as pH decreased)\n(ii) $$7.6 / 7.7 / 7.8$$\nAccept any pH that is $$7.6$$ or higher, but lower than $$7.9$$.\n(iii)\na. greater reduction in calcification as pH drops at the higher temperature in P.\nonkodes than on the other two species (so hypothesis not supported)\nThis answer is based on the larger drop in calcification between $$8.2$$ and $$7.6$$ at\nboth temperatures in onkodes than the other two species.\nb. net loss in calcification at lowest pH and highest temperature in P. onkodes\nwhereas there is still calcification in the other two species (so hypothesis not\nsupported)\nThis answer is based only on whether there are positive values for calcification or\nnegative.\nc. warming reduces calcification at all pH levels in A. intermedia but not in the\nother two species (so hypothesis not supported)\nThis answer is based on the drop in calcification at each pH when the temperature\nrises in intermedia, whereas in the other species there is a rise at one or more of\nthe pHs.\nd. combined effect of acidification and warming is a larger reduction\ninncalcification in A. intermedia than in the other two species (so hypothesis not\nsupported)\nThis answer is based on the larger overall drop in calcification between pH $$8.2$$ at\n$$25$$/$$26\\,^\\circ\\mathrm{C}$$ and $$7.6$$ at $$28$$/$$29\\,^\\circ\\mathrm{C}$$.\ne. more calcification as temperature rises at lower pH/pH $$7.9$$ and $$7.6$$ in P. lobata\nwhereas there is less in the other two species (so hypothesis not supported)\nThe answer must either state pHs $$7.9$$ and $$7.6$$ or specify lower pH or greater\nacidification.\nf. more calcification as pH drops from $$8.2$$ to $$7.9$$ at higher temperature in P. lobata\nwhereas there is a drop/no rise in the other two species (so hypothesis not\nsupported)\nThe answer must state the two pH values and state higher temperature or $$28$$-$$29\\,^\\circ\\mathrm{C}$$.',
               markScheme:
                 '(i) less calcification in all three/each species (as pH decreased)\n(ii) $$7.6 / 7.7 / 7.8$$\nAccept any pH that is $$7.6$$ or higher, but lower than $$7.9$$.\n(iii)\na. greater reduction in calcification as pH drops at the higher temperature in P.\nonkodes than on the other two species (so hypothesis not supported)\nThis answer is based on the larger drop in calcification between $$8.2$$ and $$7.6$$ at\nboth temperatures in onkodes than the other two species.\nb. net loss in calcification at lowest pH and highest temperature in P. onkodes\nwhereas there is still calcification in the other two species (so hypothesis not\nsupported)\nThis answer is based only on whether there are positive values for calcification or\nnegative.\nc. warming reduces calcification at all pH levels in A. intermedia but not in the\nother two species (so hypothesis not supported)\nThis answer is based on the drop in calcification at each pH when the temperature\nrises in intermedia, whereas in the other species there is a rise at one or more of\nthe pHs.\nd. combined effect of acidification and warming is a larger reduction\ninncalcification in A. intermedia than in the other two species (so hypothesis not\nsupported)\nThis answer is based on the larger overall drop in calcification between pH $$8.2$$ at\n$$25$$/$$26\\,^\\circ\\mathrm{C}$$ and $$7.6$$ at $$28$$/$$29\\,^\\circ\\mathrm{C}$$.\ne. more calcification as temperature rises at lower pH/pH $$7.9$$ and $$7.6$$ in P. lobata\nwhereas there is less in the other two species (so hypothesis not supported)\nThe answer must either state pHs $$7.9$$ and $$7.6$$ or specify lower pH or greater\nacidification.\nf. more calcification as pH drops from $$8.2$$ to $$7.9$$ at higher temperature in P. lobata\nwhereas there is a drop/no rise in the other two species (so hypothesis not\nsupported)\nThe answer must state the two pH values and state higher temperature or $$28$$-$$29\\,^\\circ\\mathrm{C}$$.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-7-f-ms-1.webp',
+              ],
             },
             {
               label: '(g)',
@@ -54594,7 +55437,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'A DNA microarray chip was prepared as a collection of microscopic DNA strands from human genes attached to a solid surface. The diagram shows part of the microarray chip after hybridization with cDNA produced from normal cells and from cancer cells. cDNA of normal cells was labelled with green fluorescent dye and cDNA from cancer cells was labelled with red fluorescent dye. Both sets of labelled cDNA were then allowed to bind to the microarray.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-8-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -54635,7 +55478,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'A protein expressed by the gene carotene desaturase (CTP1) was introduced into Golden rice (Oryza sativa) through genetic engineering. Bioinformatics were used to determine if the protein sequence matched any allergenic proteins (proteins that trigger an allergic reaction). The table shows the results from the alignment of the CTP1 protein with proteins from moth, soybean and dust mite that are known to be allergenic.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-9-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -54738,7 +55581,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'A long term study followed nearly $$40000$$ apparently healthy young men for coronary heart disease (CHD) from adolescence through adulthood. The results show how the body mass index (BMI) at adolescence and adulthood affect the risk of CHD. The BMIs are divided into five groups (quintiles), Q1 being the lowest BMI and Q5 the highest. A risk factor of $$2$$ or less is desirable.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-11-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -54750,7 +55593,9 @@ export const BIOLOGY_HL_PYQ = {
                 'Hypothesis supported as:\na. all subjects with a high BMI «in Q5» in adolescence had a high risk of CHD «>$$6$$»,\neven when BMI in adulthood was low «in Q2»\nOWTTE.\nb. subjects with a high BMI in adulthood «Q4 and Q5» had a much higher risk of\nCHD if they also had a high BMI in adolescence\nOWTTE.\nc. high BMI in both adolescence and adulthood increases risk\nAccept any other valid answer based on the graph.',
               markScheme:
                 'Hypothesis supported as:\na. all subjects with a high BMI «in Q5» in adolescence had a high risk of CHD «>$$6$$»,\neven when BMI in adulthood was low «in Q2»\nOWTTE.\nb. subjects with a high BMI in adulthood «Q4 and Q5» had a much higher risk of\nCHD if they also had a high BMI in adolescence\nOWTTE.\nc. high BMI in both adolescence and adulthood increases risk\nAccept any other valid answer based on the graph.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-11-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -54779,7 +55624,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The Chinese soft-shelled turtle, Pelodiscus sinensis, lives in salt water marshes. The turtle can live under water and out of water. These turtles have fully developed lungs and kidneys, however, many microvilli have been discovered in the mouth of P. sinensis. A study was undertaken to test the hypothesis that oxygen uptake and urea excretion can simultaneously occur in the mouth. Initial experiments involved collecting nitrogen excretion data from P. sinensis. The turtle urinates both in water and out of water. When in water it allows waste products to be washed out of its mouth. When out of water it regularly dips its head into shallow water to wash its mouth. The table shows the mean rates of ammonia and urea excretion from the mouth and kidney over six days. It was noted that during long periods out of water, turtles rhythmically moved their mouths to take in water from a shallow source and then discharge it. Changes in the dissolved oxygen and the quantity of accumulated urea in the rinse water discharged by the turtles were monitored over time as shown in this graph. In order to test whether a urea transporter was present in the mouth tissues of the turtles, phloretin (a known inhibitor of membrane proteins that transport urea) was added to the water in which a further set of turtles submerged their heads. The results of that treatment are shown results of that treatment are shown. Further research was conducted to determine where mRNA expression of a urea transporter gene might be occurring in P. sinensis. Gel electrophoresis was used to analyse different tissue samples for mRNA activity. Expression of the urea transporter gene by cells in the turtle’s mouth was assessed by measuring mRNA activity. Turtles were kept out of water for $$24$$ hours and then injected with either a salt solution that matched the salt concentration of the turtle, dissolved ammonia or urea, followed by another $$24$$ hours out of water.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-12-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -54941,7 +55786,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The larval stage of the fly Eurosta solidaginis develops in the plant Solidago altissima. The larva secretes a chemical which causes plant tissue to grow around it forming a swelling called a gall. The gall provides the developing insect with protection from predators. The E. solidaginis fly is preyed upon by the parasitic wasp Eurytoma gigantea. The graph shows the relationship between gall diameter and the percentage of flies that avoid predation by E. gigantea.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-14-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -55253,7 +56098,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The following base sequence represents part of a larger DNA molecule that is going to be analysed for the presence of open reading frames. Explain how this DNA can have six possible reading frames.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-23-a-q-1.webp'],
               answer:
                 "a. «three» reading frames can occur in either strand\nb. from $$5$$' « to $$3$$' »\nc. reading frame can start from any of the first three nucleotides\nd. from the top strand: GTG or TGA or GAA as first triplet OWTTE\nOR\nfrom the bottom strand: ATA or TAT or ATT as first triplet",
               markScheme:
@@ -55303,12 +56148,14 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The image is an electron micrograph of the lining of the small intestine. Label the microvilli using the letter M and a nucleus using the letter N.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-24-a-i-q-1.webp'],
               answer:
                 'Award [$$1$$] for one microvillus labelled M and one nucleus labelled N.\nBoth are essential for the mark.\nDo not award the mark if any structure is labelled incorrectly.',
               markScheme:
                 'Award [$$1$$] for one microvillus labelled M and one nucleus labelled N.\nBoth are essential for the mark.\nDo not award the mark if any structure is labelled incorrectly.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-24-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -55413,7 +56260,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'This is a pedigree chart of a family with hypophosphatemia, an X-linked condition, in which bone deformities occur because of poor absorption of phosphates into the blood.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-26-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -55425,7 +56272,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. dominant (allele)\nReject dominant disease/homozygous dominant.\nb. all the offspring of the first generation would be affected if the allele was\nrecessive (and one son is unaffected) / affected mothers could only have affected\nsons if the allele was recessive (and the pedigree shows that they can have both\naffected and unaffected sons) / affected mothers who have an unaffected son\nmust be carriers of allele for being unaffected so the allele for being affected must\nbe dominant / unaffected fathers could not have affected\nsons/daughters/children if the unaffected allele was dominant (and the\npedigree shows that they can)\nThere must be a coherent argument here and not just observations about\nindividuals on the pedigree chart, but the argument can be expressed in various\nways and can be shown using a Punnett square or other genetic cross diagram. Do\nnot accept arguments that involve ratios between the phenotypes.',
               markScheme:
                 'a. dominant (allele)\nReject dominant disease/homozygous dominant.\nb. all the offspring of the first generation would be affected if the allele was\nrecessive (and one son is unaffected) / affected mothers could only have affected\nsons if the allele was recessive (and the pedigree shows that they can have both\naffected and unaffected sons) / affected mothers who have an unaffected son\nmust be carriers of allele for being unaffected so the allele for being affected must\nbe dominant / unaffected fathers could not have affected\nsons/daughters/children if the unaffected allele was dominant (and the\npedigree shows that they can)\nThere must be a coherent argument here and not just observations about\nindividuals on the pedigree chart, but the argument can be expressed in various\nways and can be shown using a Punnett square or other genetic cross diagram. Do\nnot accept arguments that involve ratios between the phenotypes.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-26-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -55453,7 +56302,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'What description is matched with the correct phase in meiosis I?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-27-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -55480,7 +56329,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Meselson and Stahl investigated DNA replication by first feeding bacteria with bases containing N (heavy), and then with bases containing N (light). The results are $$15$$ $$14$$ shown in the photographs. From this information, what would be the composition of the DNA in generation $$3$$? A. There will be a single N band. $$14$$ B. There will be a single N band and a single N band. $$15$$ $$14$$ C. There will be a darker N band and a lighter hybrid band. D. There will be a single N band, a single hybrid band and a single N band. $$14$$ $$15$$ $$14$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-28-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -55561,7 +56410,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the concentration of four cyclins during the cell cycle. Which curve represents the cyclin that promotes the assembly of the mitotic spindle?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-31-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -55588,7 +56437,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Crop genetic engineering was performed to improve drought tolerance in tomato plants (Solanum lycopersicum) by adding a gene from an edible fungus (Flammulina velutipes). The cotyledons of tomato plants were cut and co-cultivated with Agrobacterium tumefaciens containing the transgenic Ti plasmid. Plates containing kanamycin were used to select for transgenic cotyledons. The graph shows concentrations of three constituents of the wax that coats wild type plants (control) and transgenic tomato plants.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-32-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -55647,7 +56496,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Metabolites that indicate disease can be detected in urine. State a metabolite found in urine and the disease it could indicate.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-33-a-q-1.webp'],
               answer: 'a. named metabolite\neg: glucose\nb. associated disease\neg: diabetes',
               markScheme: 'a. named metabolite\neg: glucose\nb. associated disease\neg: diabetes',
               markSchemeDiagrams: [],
@@ -55679,7 +56528,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'What proves that the inheritance of the condition shown in this pedigree chart is autosomal recessive and not autosomal dominant? A. There is no affected person in generation I. B. Both males and females are affected. C. Two unaffected parents have a child that is affected. D. Not everybody in generation III is affected.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-34-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -55706,7 +56555,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The sketched map shows the density of microplastics and macroplastics found in a lake within a national park.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-35-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -55725,7 +56574,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'State two possible effects on organisms of microplastic pollution.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-35-b-q-1.webp'],
               answer:
                 'a. ingestion can reduce feeding\nOR\nfalse feeling of satiation\nb. microplastics absorb toxins from water\nc. filter feeders ingest the microplastics with the toxins\nd. biomagnifications/bioaccumulation',
               markScheme:
@@ -55777,7 +56626,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Label region X and structure Y on the diagram of the kidney.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-36-a-q-1.webp'],
               answer: 'X: cortex\nY: ureter',
               markScheme: 'X: cortex\nY: ureter',
               markSchemeDiagrams: [],
@@ -55809,7 +56658,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the changes in blood glucose concentration of an untreated patient with type I diabetes and a non-diabetic person after a meal. Which statement correctly describes the events in this untreated diabetic patient immediately after a meal was eaten? A. Alpha cells of the pancreas secrete too little glucagon. B. Beta cells of the pancreas secrete too little glucagon. C. Alpha cells of the pancreas secrete too little insulin. D. Beta cells of the pancreas secrete too little insulin.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-37-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -55836,7 +56685,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Auxin can be used to promote the development of roots from stem and leafy cuttings in some plants. In a study into the distribution of auxin in the development of these roots, scientists measured the amount of auxin in different leaves of a shoot tip of Petunia hybrida. The figure indicates the numbering of leaves on the shoot, from L1 as the youngest and smallest to L6 as the largest and oldest leaf. The developmental stage of L5 and L6 was very similar, so L5 was not analysed. The stem base is the lowest part of the cutting where roots may form. The graph shows the auxin concentration in the different leaves. N-$$1$$-naphthylphthalamic acid (NPA) is an inhibitor used to block auxin transport. NPA was sprayed onto the leaves of a set of cuttings for $$14$$ days. Development of the roots in control (non-treated) and NPA-treated cuttings was measured $$14$$ days after taking the cuttings. The table shows the influence of NPA on rooting. The scientists also measured the changes in auxin concentration in L6 and the stem base during the early period of root formation. They recorded the concentration in the control and NPA-treated cuttings for $$24$$ hours after taking the cuttings. The scientists wanted to know whether the accumulation of auxin over time in the stem base of the controls affected expression of the GH3 gene, known to have a role in growth regulation in different plants. The technique that was used to quantify the level of transcription of the GH3 gene was Northern blotting. In this procedure the darkness and thickness of the band is an indicator of the level of transcription of a particular gene. The image shows the result of the Northern blot from $$2$$ hours to $$24$$ hours after cutting.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-38-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -55925,7 +56774,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Compare the pattern of GH3 transcription with the pattern of auxin concentration in the stem base control cuttings. You may use the table provided to help you to record the patterns before you compare them. (Please note: a simple comparison in the table will not gain marks)',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-38-f-ii-q-1.webp'],
               answer:
                 'a. at $$2$$ and $$24$$ hours, auxin levels are similar and at $$2$$ and $$24$$ hours GH3 levels are\nsimilar\nb. the pattern for the formation of auxin is similar to the pattern of transcription of\nthe GH3 gene\nOR\nboth decrease and then increase\nc. «however» there is a lag between the peaks of the GH3 transcription and the\npeaks of auxin\nA comparison must be made to award marks. Do not award marks for simple\ncompletion of the table.',
               markScheme:
@@ -55988,7 +56837,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'A DNA profile was made of one individual in a paternity suit. Locus B was used to distinguish between this individual and other individuals. The individual had two alleles of the gene at locus B which are shown below: Gel electrophoresis was used to separate and visualize the alleles B3 and B5. The gel, with two bands of DNA, is shown below. What DNA is in bands $$1$$ and $$2$$?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-40-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -56048,7 +56897,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'A study was undertaken to determine the most effective method to delay the onset of type II diabetes in high-risk patients. Three groups were given either a placebo (control), a medicine that suppresses glucose production by the liver (anti-diabetic drug) or a lifestyle-modification program (lifestyle). The results for four years are shown in the graph. Analyse the use of the anti-diabetic drug in delaying the onset of type II diabetes.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-42-a-q-1.webp'],
               answer:
                 'a. less incidence of diabetes/more effective than placebo/control\nb. but less effective than change in lifestyle\nc. incidence nevertheless increases over the years\nd. possibly ideal would be to combine both «anti-diabetic drugs and lifestyle»\nOR\nlifestyle and anti-diabetic drugs not tried together «so we do not know the\noutcome»',
               markScheme:
@@ -56082,7 +56931,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows solute concentrations in normal blood plasma and the fluid in one section of the nephron. In which section of the nephron would you expect to fi nd these concentrations?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-43-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -56108,7 +56957,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Which gametes can result from the following crossover?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-44-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -56162,7 +57011,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the human male reproductive system. Which numbers indicate a gland providing fluid for sperm and a tube that transports sperm only?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-46-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -56245,7 +57094,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'A dominant autosomal allele for lactase persistence allows humans to digest milk as adults. People who lack this allele are lactose intolerant in adulthood. If J and K have a child L, what is the probability that L will be lactase persistent? A. $$25\\%$$ B. $$50\\%$$ C. $$75\\%$$ D. $$100\\%$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-49-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -56272,7 +57121,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows changes in an individual’s blood glucose concentration over time. What hormones were secreted at J and K?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-50-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -56353,7 +57202,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows variations in beak size for the bird Geospiza fortis on an island in the Galápagos archipelago. What evidence from the graph indicates that disruptive selection is occurring? A. An intermediate beak size is less common. B. Median beak size is the most common. C. Smaller beaks are favoured. D. Larger beaks are favoured.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-53-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -56407,7 +57256,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Arabidopsis is a small flowering plant in the mustard family (Brassicaceae) that is widely used in basic research. It has a short life cycle, flowers quickly producing a large number of seeds and is easy to cultivate. It forms a circle of leaves known as a rosette that lies close to the soil. Flowers form at the end of short stems. A study was carried out of differences in development between Arabidopsis plants grown in long days ($$16$$ hours light, $$8$$ hours dark) or short days ($$8$$ hours light, $$16$$ hours dark). The sixth leaf (L6) to emerge in the rosette of each plant was used in all investigations. New leaves are initiated by the meristem and go through four stages as they develop. • Stage $$1$$ (S1) – rapid cell division • Stage $$2$$ (S2) – cell division has ceased, cell expansion continues • Stage $$3$$ (S3) – decreasing cell expansion rate • Stage $$4$$ (S4) – leaf growth complete The start of each stage of leaf development for plants grown in long days and short days is shown above the first graph. Leaves were removed from Arabidopsis plants that had been grown in long day and short day conditions and the concentration of starch within them was measured. This was done both at the end of the day (D) and at the end of the night (N) in each of the four stages of development (S1, S2, S3, S4). To account for the observed phenotypic and metabolic differences, researchers analysed mRNA transcript data. They found certain transcripts over-represented in Arabidopsis plants grown in long days (dark grey) compared with the amount expected due to chance. Other types of transcripts were over-represented in Arabidopsis plants grown in short days (light grey).',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-55-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -56602,7 +57451,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The micrograph shows a plant cell of Lilium grandiflorum during meiosis. Identify, giving reasons, the stage of meiosis shown by this cell.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-57-a-i-q-1.webp'],
               answer:
                 'a. anaphase II\nb. as four daughter cells are being formed\nOR\nthe centromeres split / sister chromatids separate\nOR\nsister chromatids/ chromosomes are pulled «by the spindle microtubules» to\nopposite poles',
               markScheme:
@@ -56723,7 +57572,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. «crossing over/chiasmata shown between» homologous chromosomes\nb. centromere drawn and labelled\nc. single strand break «SSB»/DNA cut between homologous chromosomes\nd. non-sister chromatids labelled\nOR\nsister chromatids labelled\ne. chiasma between homologous chromosomes labelled «shown forming after\nSSB»\nHomologous chromosomes must be labelled and correctly drawn.\nIt is likely that more than one diagram will need to be included to demonstrate the\nstages.',
               markScheme:
                 'a. «crossing over/chiasmata shown between» homologous chromosomes\nb. centromere drawn and labelled\nc. single strand break «SSB»/DNA cut between homologous chromosomes\nd. non-sister chromatids labelled\nOR\nsister chromatids labelled\ne. chiasma between homologous chromosomes labelled «shown forming after\nSSB»\nHomologous chromosomes must be labelled and correctly drawn.\nIt is likely that more than one diagram will need to be included to demonstrate the\nstages.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-59-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -56780,7 +57631,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Male eastern bluebirds (Sialia sialis) display brilliant UV-blue feathers on their heads, backs, wings and tails. The brightness index of the male was calculated; the larger the score, the brighter the blue feathers. A brightness value of $$0$$ indicates normal male brightness, so birds with negative scores are less bright than normal. In an experiment to see the mating behaviour of bluebirds, scientists separated pairs of males and females and then allowed females to choose new partners. The graph shows the relationship between male brightness index and choice of mate by females in eastern bluebirds.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-61-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -56896,7 +57747,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. both result in haploid cells/gametes\nb. both involve mitosis at the start/in the «germinal» epithelium\nc. both have cell growth «before meiosis»\nd. both involve «two divisions of» meiosis\ne. both involve differentiation to produce a gamete\nf. both are stimulated by hormones\nOR\nspermatogenesis stimulated by testosterone and oogenesis stimulated by FSH\nA table is not required but both statements in one row of the table must either be\nexplicitly stated or clearly implied to award the mark\n[Max $$8$$ Marks]',
               markScheme:
                 'a. both result in haploid cells/gametes\nb. both involve mitosis at the start/in the «germinal» epithelium\nc. both have cell growth «before meiosis»\nd. both involve «two divisions of» meiosis\ne. both involve differentiation to produce a gamete\nf. both are stimulated by hormones\nOR\nspermatogenesis stimulated by testosterone and oogenesis stimulated by FSH\nA table is not required but both statements in one row of the table must either be\nexplicitly stated or clearly implied to award the mark\n[Max $$8$$ Marks]',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-63-b-ms-1.webp',
+              ],
             },
             {
               label: '(c)',
@@ -56936,7 +57789,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. radicle/embryo root shown tapering to a root tip\nb. plumule/embryo shoot shown with embryonic leaves «in a dicot seed» drawn\nand labelled\nOR\nplumule/embryo shoot shown tapering to a shoot tip «in a monocot seed»\nc. seed coat/testa shown with a double line\nd. cotyledon/endosperm shown as a large structure «for food storage»\ne. embryo shown with both embryo root and shoot visible\nAccept any dicot or monocot seed\neg:\nAward [$$1$$] for any of the structure clearly drawn and labelled\nAward mpe only if mpa and mpb have not been awarded and the labelling line\npoints clearly to the plumule or radicle or both.\n[Max $$3$$ Marks]',
               markScheme:
                 'a. radicle/embryo root shown tapering to a root tip\nb. plumule/embryo shoot shown with embryonic leaves «in a dicot seed» drawn\nand labelled\nOR\nplumule/embryo shoot shown tapering to a shoot tip «in a monocot seed»\nc. seed coat/testa shown with a double line\nd. cotyledon/endosperm shown as a large structure «for food storage»\ne. embryo shown with both embryo root and shoot visible\nAccept any dicot or monocot seed\neg:\nAward [$$1$$] for any of the structure clearly drawn and labelled\nAward mpe only if mpa and mpb have not been awarded and the labelling line\npoints clearly to the plumule or radicle or both.\n[Max $$3$$ Marks]',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-64-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -56964,7 +57819,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Data-based / experimental',
           question: 'The light micrograph shows a cross section of seminiferous tubules.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-65-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -57071,7 +57926,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Noise from ships has the capacity to disrupt the foraging behaviour of shore crabs (Carcinus maenas). In this study, C. maenas were collected from Newquay Harbour in the UK and held for a maximum of $$48$$ hours in salt-water tanks located at a neighbouring aquarium. The graph shows the effect of simulated ship noise on the time spent foraging for food by C. maenas.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-68-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -57166,7 +58021,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Dachshunds have three basic coat types: wire-, smooth- or long-haired. These are affected by two genes, W and K. The presence of W always results in wire hair. When long-haired dogs are crossed among themselves, they always produce long- haired puppies. When dogs heterozygous for both genes are crossed, they produce offspring in the ratio $$12$$ wire-haired:$$3$$ smooth-haired:$$1$$ long-haired. A male wire-haired dog was crossed with several long-haired females and the phenotypic ratio of the puppies was approximately $$2$$ wire-haired:$$1$$ smooth-haired:$$1$$ long-haired.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-71-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -57188,7 +58043,9 @@ export const BIOLOGY_HL_PYQ = {
                 'WK Wk wK and wk for male gamete genotypes and wk for female;\nwwKk shown in Punnett square and identified as smooth;',
               markScheme:
                 'WK Wk wK and wk for male gamete genotypes and wk for female;\nwwKk shown in Punnett square and identified as smooth;',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-71-b-ms-1.webp',
+              ],
             },
           ],
         },
@@ -57243,7 +58100,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. two amino acids correctly drawn;\nb. removal/production of H O molecule shown;\n$$2$$\nc. peptide bond labelled between C of C=O and N of N-H;\nAccept specific examples of amino acids correctly drawn for example glycine with\nH instead of R.\nmpc can be awarded if the peptide bond is shown as in the dipeptide diagram but\nthere are errors elsewhere.\na. two amino acids correctly drawn;\nb. removal/production of H O molecule shown;\nc. peptide bond labelled between C of C=O and N of N-H;\n$$2$$\nAccept specific examples of amino acids correctly drawn for example glycine with\nH instead of R.\nmpc can be awarded if the peptide bond is shown as in the dipeptide diagram but\nthere are errors elsewhere.',
               markScheme:
                 'a. two amino acids correctly drawn;\nb. removal/production of H O molecule shown;\n$$2$$\nc. peptide bond labelled between C of C=O and N of N-H;\nAccept specific examples of amino acids correctly drawn for example glycine with\nH instead of R.\nmpc can be awarded if the peptide bond is shown as in the dipeptide diagram but\nthere are errors elsewhere.\na. two amino acids correctly drawn;\nb. removal/production of H O molecule shown;\nc. peptide bond labelled between C of C=O and N of N-H;\n$$2$$\nAccept specific examples of amino acids correctly drawn for example glycine with\nH instead of R.\nmpc can be awarded if the peptide bond is shown as in the dipeptide diagram but\nthere are errors elsewhere.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-73-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -57369,7 +58228,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Drug misuse and abuse are major health problems in the world. The diagram shows the correlation between physical harm and dependence for various psychoactive drugs. Identify an example of inhibitory drug shown in the diagram.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-76-a-q-1.webp'],
               answer: 'benzodiazepines / alcohol / THC /barbiturates',
               markScheme: 'benzodiazepines / alcohol / THC /barbiturates',
               markSchemeDiagrams: [],
@@ -57478,7 +58337,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph showing blood levels of hormones associated with the menstrual cycle. What event occurs approximately at the time of the dotted line (time X)? A. Menstruation B. Ovulation C. Development of the primary follicle D. Implantation',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-78-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -57505,7 +58364,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows the trends of the use of genetically modified corn in the United States (USA) from $$2000$$ to $$2015$$, including herbicide tolerant varieties (HT), insect resistant varieties (Bt) and varieties with both traits combined.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-79-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -57546,7 +58405,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The drawing shows male and female Emperor birds of paradise (Paradisaea guilielmi ) found in Papua New Guinea. Suggest how the external features and courtship behaviour of these birds of paradise affect reproductive success.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-80-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -57581,7 +58440,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'State one similarity and one difference between the structure of genes and short tandem repeats.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-81-a-q-1.webp'],
               answer:
                 'similarity:\nboth made of DNA/nucleotides\nOR\nboth have bases/adenine/cytosine/guanine/thymine\nOR\nneither has uracil\ndifference:\ngenes are longer/have longer DNA/base sequences «without repeats»\nOR\ngenes have introns/exons but tandem repeats do not\nOR\ngenes have base sequences that code for polypeptides/proteins and tandem\nrepeats do not',
               markScheme:
@@ -57697,7 +58556,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The land snail Cepaea nemoralis is very common in North America and in Europe. The base colour of its shell varies between brown, pink and yellow, and also in its intensity. Some shells are unbanded, but most show one to five bands of different width on top of the shell base colour. The genes coding for the shell base colour and the presence of banding have linked loci. Allele C causes a dark pink shell and is dominant to allele c, which codes for a dark yellow shell. Allele B codes for the absence of bands and is dominant to allele b, which codes for the presence of bands.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-85-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -57745,7 +58604,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. perform a cross/test cross\nb. (if) double heterozygotes/CcBb are crossed with double homozygous\nrecessives/ccbb\nOR\nPunnett square/genetic diagram showing CcBb crossed with ccbb\nOR\nc. (then) expected ratio (for unlinked genes) is $$1$$:$$1$$:$$1$$:$$1$$\nd. (if) double heterozygotes/CcBb are crossed together\nOR\nPunnett square showing CcBb crossed with CcBb\nOR\ne. (then) expected ratio (for unlinked genes) is $$9$$:$$3$$:$$3$$:$$1$$\nf. no/fewer than expected recombinants if genes are linked\nOR\nfewer pink banded/yellow unbanded if the genes are linked\nOR\nlinked genes are expressed together more often than expected\ng. use chi-square test (for significance of difference)\nh. linked genes are on the same chromosome/diagram showing this',
               markScheme:
                 'a. perform a cross/test cross\nb. (if) double heterozygotes/CcBb are crossed with double homozygous\nrecessives/ccbb\nOR\nPunnett square/genetic diagram showing CcBb crossed with ccbb\nOR\nc. (then) expected ratio (for unlinked genes) is $$1$$:$$1$$:$$1$$:$$1$$\nd. (if) double heterozygotes/CcBb are crossed together\nOR\nPunnett square showing CcBb crossed with CcBb\nOR\ne. (then) expected ratio (for unlinked genes) is $$9$$:$$3$$:$$3$$:$$1$$\nf. no/fewer than expected recombinants if genes are linked\nOR\nfewer pink banded/yellow unbanded if the genes are linked\nOR\nlinked genes are expressed together more often than expected\ng. use chi-square test (for significance of difference)\nh. linked genes are on the same chromosome/diagram showing this',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-85-b-ii-ms-1.webp',
+              ],
             },
           ],
         },
@@ -57789,7 +58650,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Golden rice (Oryza sativa, GR) is the generic name given to genetically modified rice that produces beta-carotene (provitamin A). Golden rice was created by transforming rice with the gene coding for the PSY protein (phytoene synthase) from daffodil (Narcissus pseudonarcissus) or from corn (Zea mays). The picture shows variations of rice. A White wild-type rice B Yellow Golden rice expressing the gene coding for PSY from daffodil C Orange Golden rice expressing the gene coding for PSY from corn',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-87-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -57832,10 +58693,12 @@ export const BIOLOGY_HL_PYQ = {
               text: 'A bioinformatics analysis was performed on the protein PSY transcribed from the gene from corn and from daffodil to obtain the sequence alignment. On the alignment, identify the longest part of the sequence where the consecutive amino acids are the same.',
               marks: 1,
               difficulty: 'Easy',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-87-d-q-1.webp'],
               answer: 'sequence shown on alignment:\nseque ce s ow\no\na g\ne t:',
               markScheme: 'sequence shown on alignment:\nseque ce s ow\no\na g\ne t:',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-87-d-ms-1.webp',
+              ],
             },
             {
               label: '(e)',
@@ -57904,7 +58767,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The karyogram shown is for the African marsh rat (Dasymys incomtus). In this species, sex is determined by X and Y chromosomes. Females are XX and males are XY. Thomas Hunt Morgan established that genes for body colour and wing size in Drosophila are autosomally linked. The allele for grey body (b ) is dominant over that + for black body (b) and the allele for normal wing size (vg ) is dominant over that for + vestigial wing (vg).',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-89-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -57957,17 +58820,19 @@ export const BIOLOGY_HL_PYQ = {
               text: 'A fly that is homozygous dominant for both body colour and wing size mates with a fly that is recessive for both characteristics. In the table, draw the arrangement of alleles for the offspring of this mating and for the homozygous recessive parent.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-89-d-i-q-1.webp'],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-89-d-i-ms-1.webp',
+              ],
             },
             {
               label: '(d)(ii)',
               text: 'The offspring, which were all heterozygous for grey body and normal wings, were crossed with flies that were homozygous recessive for both genes. The table shows the percentages of offspring produced. Explain these results, based on the knowledge that the genes for body colour and wing size are autosomally linked.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-89-d-ii-q-1.webp'],
               answer:
                 'a. not a $$1$$:$$1$$:$$1$$:$$1$$ ratio «because of linkage»\nOR\nnot independent assortment\nOR\ngrey normal and black vestigial types/parental combinations/double dominant\nand double recessive were commoner than $$25\\%$$/commoner than expected\nb. «linked genes» so were on the same chromosome\nc. grey body vestigial wing and black body normal wing are recombinants\nOR\n$$2\\%$$ plus $$3\\%$$ of the offspring are recombinants\nd. recombinants due to crossing over/exchange of genes between «non-sister»\nchromatids\nOR\n$$2\\%$$ and $$3\\%$$ of offspring were due to crossing over\nOR\ngenes inherited together unless separated by crossing over\ne. crossing over between the two loci/between the two genes on the\nchromosomes\nf. few recombinants/not much crossing over because genes/gene loci close\ntogether\nAccept any of these points from an annotated diagram.',
               markScheme:
@@ -58070,7 +58935,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Nail patella syndrome is a rare disease that causes abnormalities of the nails and some bones. Its alleles are linked to the blood group alleles on the same chromosome. The pedigree chart shows the inheritance of these two characteristics over three generations. Which descendant represents a recombinant phenotype?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-93-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -58179,7 +59044,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows part of the embryonic development in a clawed toad of the genus Xenopus.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-97-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -58230,7 +59095,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The onion (Allium cepa) root cells shown in the micrograph are in different stages of mit',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-98-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -58307,7 +59172,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows chromosomes from an insect ($$2$$ n = $$8$$). Which pair of chromosomes are the sex chromosomes of this insect species? A. c and e B. a and h C. f and h D. a and e',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-99-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -58334,7 +59199,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Organisms often release chemicals when attacked as part of their defence system. Scientists studied lima bean plants (Phaseolus lunatus) infested with either an armyworm, Spodoptera exigua, or a herbivorous mite, Tetranychus urticae. Both organisms feed on lima bean leaves, causing the leaves to release chemicals. The study was conducted to see which defence chemicals were produced by lima bean leaves when infested by armyworms or herbivorous mites. The scientists identified a mixture of compounds (C) released by the plant when attacked. Two of the chemicals in this mixture were identified (C1 and C2). The scientists hypothesized that the defence chemicals in C act as signals to produce other chemicals (X, Y and Z) that are also involved in the defence of the plant. The graphs show the amounts of chemicals X, Y and Z produced when the plants were infested by either one of the two herbivores or treated with the different chemicals C1 or C2. d l f d l d RNA was collected from leaves of the plants after each treatment (armyworm, herbivorous mite and the chemicals C1 and C2). DNA copies of the extracted RNA were made by a process called reverse transcription. Targeted genes in the DNA were then amplified. The scientists then used the transcribed DNA of each treatment to study the activation of three genes of the plants’ defence system. The DNA was separated by gel electrophoresis. The activation was tested one hour after treatment and again after $$24$$ hours.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-100-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -58420,7 +59285,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'DNA forms chromosomes, but much of eukaryote DNA is non-coding. [S Pi b ] People can be analysed genetically for risks of specific diseases before they actually develop. One of these is type I diabetes.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-101-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -58533,7 +59398,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. sex linked/gene is on the X chromosome\ntrait/disorder\nc. heterozygous females are unaffected/carriers\nd. X denotes normal allele and X denotes colour blindness allele\ne. more frequent in males because they only have one X chromosome',
               markScheme:
                 'a. sex linked/gene is on the X chromosome\nb. allele «for red-green colour blindness» is recessive/colour blindness is recessive\ntrait/disorder\nc. heterozygous females are unaffected/carriers\nd. X denotes normal allele and X denotes colour blindness allele\nf\nt i\nl\nb\nth\nl\nh\nX\nh\nB\nb\ne. more frequent in males because they only have one X chromosome\nf. $$50\\%$$ chance of colour blindness in sons whose mother is heterozygous/X X\nB\nb\nAccept any other letter for the alleles.\nAward mpb, mpc, mpd and mpf if these points are clearly made on a Punnett grid.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-103-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -58602,7 +59469,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The graph shows a theoretical model that divides species into five ecological groups (I to V) related to the degree of tolerance to an increasing pollution gradient. The biotic index is calculated using the formula shown. BI = Σ(ni × ai) 𝑁',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-105-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -58661,7 +59528,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows variation in height of adult humans. What can explain the variation? A. One pair of alleles and age B. Polygenic inheritance and nutrition C. Nutrition and age D. Autosomal inheritance only',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-106-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -58740,7 +59607,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'The drawing shows part of a Thunbergia grandiflora plant. It has been widely cultivated as an ornamental garden plant. The drawing shows a section through a T. grandiflora flower, which contains a honeybee (Apis mellifera).',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-108-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -58780,7 +59647,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'After fertilization, seeds of T. grandiflora form in a small pod. If you were provided with Petri dishes, absorbent cotton balls and seeds, suggest how one variable affecting germination of these seeds could be investigated.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-108-c-q-1.webp'],
               answer:
                 'a. different values for the named independent variable Name of the independent\nvariable must be included, eg temperature.\nb. large / equal number of seeds in each Petri dish\nc. control of other variables «than seeds»\nd. mentions how germination will be determined eg appearance of radicle.\nOR\nhow germination rate/percentage will be measured eg number germinated over\ntime/in a set time. Do not accept measurement of growth of stem/number of\nleaves.\ne. includes a control giving seeds all factors needed\nPossible factors include water, oxygen, temperature, pH, light, salt concentration.',
               markScheme:
@@ -58802,7 +59669,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The pie chart shows the world demand for phosphorus in $$2010$$. The fraction used as detergents and in industries has decreased in recent years in response to evidence that phosphate pollution of surface waters causes eutrophication.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-109-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -58843,7 +59710,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Deforestation and agricultural activities including the production of crops and livestock are thought to play a major role in the greenhouse effect. The graph shows annual trends in rates of deforestation and the production of soybeans and cattle in the state of Mato Grosso in Brazil in the period from $$2001$$ to $$2010$$. What conclusion can be drawn from the information in this graph? A. The decline in rates of deforestation led to an increase in production of $$CO_{2}$$. B. Soybean production accounted for a greater proportion of deforestation than cattle production. C. Forest habitats declined during the first few years of the study. D. The decline in rates of deforestation is due to an increase in soybean production.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-110-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -58870,7 +59737,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a transverse section through a collecting duct in a vertebrate kidney. How is the movement of materials across the wall of the collecting duct affected by the release of ADH from the pituitary gland? A. There is increased movement of water in the direction of arrow I. B. There is increased movement of sodium in the direction of arrow I. C. There is increased movement of water in the direction of arrow II. D. There is increased movement of sodium in the direction of arrow II.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-111-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -58897,7 +59764,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows a cross-section of a flower. Where does production of haploid gametes occur? A. I and II only B. III and IV only C. I and III only D. II and IV only',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-112-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -58979,7 +59846,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows the chromosomes derived from a single homologous pair following meiosis in a diploid cell. Which diagram represents the homologous pair from which these chromosomes were derived?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-115-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -59006,7 +59873,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'What are the functions of DNA primase and DNA polymerase I in DNA replication?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-116-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -59060,7 +59927,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The diagram shows a stage in cell division. What is the stage shown? A. Anaphase I of mitosis B. Anaphase II of mitosis C. Anaphase I of meiosis D. Anaphase II of meiosis',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-118-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -59087,7 +59954,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'William Bateson and Reginald Punnett used the sweet pea (Lathyrus odoratus) in genetics studies in the early $$20$$ century. Pure-breeding plants that produced purple th flowers and long pollen grains were crossed with pure-breeding plants that produced red flowers and round pollen grains. The resulting offspring all produced purple flowers and long pollen grains. Two of the F generation plants were crossed. The $$1$$ table shows the ratio of phenotypes in the F generation. $$2$$ What is an explanation for these experimental results? A. Purple flowers and long pollen grains are dominant and the alleles have assorted independently. B. The genes for flower colour and pollen shape are linked and all plants producing long pollen grains are recombinants. C. The genes for flower colour and pollen shape are linked and all plants producing red flowers are recombinants. D. Plants producing purple flowers and round pollen grains arose through crossing over.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-119-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -59115,7 +59982,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Two restriction endonucleases (EcoRI and BamHI) were used to cut a DNA sample into smaller fragments. These were then subjected to gel electrophoresis and the results are shown. The lengths of the DNA fragments are measured in kilobases (kb). One kilobase is $$1000$$ DNA bases. Which statement is supported by the data? A. The DNA sample is approximately $$16$$ kb in size. B. Each endonuclease produces a $$2$$ kb fragment. C. Both endonucleases produce the same number of fragments. D. The fragments produced using both endonucleases are all different from those produced by the individual endonucleases.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-120-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -59251,7 +60118,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows three hormones circulating during pregnancy in the rat, with birth occurring at $$22$$ days. What are hormones X and Z?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-125-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -59278,7 +60145,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Data-based / experimental',
           question:
             'An experiment was carried out to study osmosis in plant cells. Small cylinders of zucchini (Cucurbita pepo) were cut and placed in different sucrose solutions at $$25\\,^\\circ\\mathrm{C}$$. The figure shows the percentage changes in mass after $$24$$ hours.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-126-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -59436,7 +60303,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The climograph shows data collected at Mangalore, India. The natural vegetation of the surrounding area is forest and the climate is tropical.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-129-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -59487,7 +60354,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The image shows a Gersmehl diagram of tropical rainforest. Explain what this diagram indicates about nutrients in this type of ecosystem.',
               marks: 3,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-129-c-q-1.webp'],
               answer:
                 'circle/circles\narrow\nc. statement correctly explaining low nutrient flow/transfer of any thin arrow\nd. any statement correctly comparing nutrient storage/flow rates\nflows in an ecosystem',
               markScheme:
@@ -59509,7 +60376,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Many animals have a unique technique for courting their mate. The male peacocks (Pavo cristatus) spread their brightly-coloured tails to impress the females (peahens).',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-130-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -59590,7 +60457,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: true,
           questionType: 'Structured response',
           question: 'The figure represents a section of DNA.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-132-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -59652,7 +60519,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The table below summarizes the number and percentage of marine species worldwide with at least one documented record of becoming entangled and at least one record of ingesting marine debris, such as plastics and fishing nets.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-133-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -59705,7 +60572,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Cupriavidus metallidurans CH34 is a heavy metal-resistant bacterium that was genetically modified to be used for bioremediation. The merB gene that controls the conversion of organic mercury into inorganic mercury was introduced in the bacterium. The gel electrophoresis image below shows the presence of the merB gene in two strains after $$70$$ generations.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-134-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -59786,7 +60653,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The diagram shows one of Thomas Hunt Morgan’s crosses of Drosophila in the early 20th century.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-136-a-q-1.webp'],
           parts: [
             {
               label: '(a)',
@@ -59814,7 +60681,7 @@ export const BIOLOGY_HL_PYQ = {
               text: 'The chi-squared value was calculated as shown. Deduce, with reasons, whether the observed ratio differed significantly from the expected Mendelian ratio.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-136-c-q-1.webp'],
               answer:
                 'a. yes/observed ratio did differ significantly «from the expected Mendelian ratio»\nOR\nexpected ratio is $$1$$:$$1$$:$$1$$:$$1 / 575$$ of each type / $$25\\%$$ of each type Correct ratio not\nneeded in first alternative of mpa\nb. $$3$$ degrees of freedom\nc. critical value is $$7.815$$ «at the $$5\\%$$ level / $$11.345$$ «at the $$1\\%$$ level» Accept mpc if\ncandidates indicate the critical value of chi squared by circling it.\nd. chi-squared value «of $$1002.6$$» exceeds the critical value\nAllow other levels of significance as long as the critical value is correctly stated for\nthe chosen level.',
               markScheme:
@@ -59930,7 +60797,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The pedigree chart shows the inheritance of hemophilia in some of the descendants of Queen Victoria. Which letter points to a family member certain to be heterozygous?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-140-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60038,7 +60905,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'In DNA profiling, short tandem repeats (STRs) of DNA are used, as these vary a great deal between individuals. Some skin cells were retrieved from a crime scene. Three STR sections of the DNA from these cells, from the victim and from a suspect, were analysed and the results are shown in the table. What can be concluded from the gel electrophoresis data? A. The suspect was at the crime scene. B. The victim has the band moving the least distance. C. The suspect and the victim have bands moving the same distance. D. The skin cells have the band moving the greatest distance.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-144-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60065,7 +60932,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Testing the chromosomes of a girl with Turner syndrome produced the following karyogram. The condition can result from non-disjunction occurring in anaphase I of meiosis in an egg cell. Two cells result from the first division, one of which would lead to Turner syndrome. Which chromosomes will be in the other cell (polar body) at the end of meiosis I? A. $$44$$ autosomes and X B. $$44$$ autosomes and XX C. $$22$$ autosomes and X D. $$22$$ autosomes and XX',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-145-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60119,7 +60986,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The images show samples of red blood cells that were placed in different concentrations of salt solutions. Which process explains the observations shown in the images? A. Active transport B. Exocytosis C. Facilitated diffusion D. Osmosis',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-147-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60146,7 +61013,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'The mechanism of action of vinblastine, an anticancer drug, was investigated over a range of concentrations. Vinblastine is an alkaloid isolated from the periwinkle plant (Catharansus roseus). The percentage of cells in mitosis and ratio of anaphase to metaphase in cells exposed to this drug in vitro for a fixed time were recorded. The data are displayed in two graphs.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-148-e-q-1.webp'],
           parts: [
             {
               label: '(e)',
@@ -60251,7 +61118,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The image shows tetrads in the anther of a lily. A tetrad is a group of four cells, produced when one mother cell divides by meiosis. The tetrad indicated by the arrow contains a total of $$48$$ chromosomes. What is the diploid number of the plant? A. $$12$$ B. $$24$$ C. $$48$$ D. $$96$$',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-150-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60278,7 +61145,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'What is a feature of transcription in the single-celled organism shown in the electron micrograph? A. mRNA splicing B. Removal of introns C. Codon-anticodon binding D. Synthesis of RNA in a $$5$$′ to $$3$$′ direction',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-151-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60359,7 +61226,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Which cell is a polyploid zygote produced by fusion of one haploid and one diploid gamete?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-154-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60413,7 +61280,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The graph shows the relationship between mass at birth and the percentage that die shortly after birth for Scottish Blackface lambs. What type of selection for the lambs is shown in the graph? A. Disruptive selection, as there is a drop in mortality at intermediate birth masses B. Stabilizing selection, as lambs with low or high birth mass are less likely to survive C. Directional selection, as lambs with a high birth mass have high mortality D. There is no evidence in the graph of selection, as survival frequency is not shown',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-156-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60440,7 +61307,7 @@ export const BIOLOGY_HL_PYQ = {
           calculator: false,
           questionType: 'MCQ',
           question: 'Where in the nephron is most glucose reabsorbed?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-157-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60494,7 +61361,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'Structured response',
           question:
             'Hemophilia is a sex-linked disease that affected some members of royal families in Europe during the 19th and 20th centuries. The diagram shows the structure of two chromosomes after the first division of meiosis, assuming that there was no crossing over or chiasmata formation.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-159-a-i-q-1.webp'],
           parts: [
             {
               label: '(a)(i)',
@@ -60506,7 +61373,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. parental alleles shown as X and X (female) and X and Y (male);\nH\nh\nH\nb. Punnett square with genotypes of offspring shown as X X and X Y and X X\nH\nh\nand X Y;\nh',
               markScheme:
                 'a. parental alleles shown as X and X (female) and X and Y (male);\nH\nh\nH\nb. Punnett square with genotypes of offspring shown as X X and X Y and X X\nH\nh\nand X Y;\nh',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-159-a-i-ms-1.webp',
+              ],
             },
             {
               label: '(a)(ii)',
@@ -60528,7 +61397,9 @@ export const BIOLOGY_HL_PYQ = {
                 'all four upper arms with one A and both chromosomes with one B and one b on\nthe lower arms;\nThe chromatids can be shown as single lines rather than the wider versions in the\nquestion.',
               markScheme:
                 'all four upper arms with one A and both chromosomes with one B and one b on\nthe lower arms;\nThe chromatids can be shown as single lines rather than the wider versions in the\nquestion.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-159-b-i-ms-1.webp',
+              ],
             },
             {
               label: '(b)(ii)',
@@ -60591,7 +61462,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. ribose drawn as pentagon and labelled sugar/ribose;\nb. base drawn with correct link to (C of) ribose and labelled base/nitrogenous\n$$1$$\nbase;\nc. phosphate drawn with correct link to (C of) ribose and labelled P/phosphate;\n$$5$$\nd. two (or more) ribonucleotides drawn with correct link (C to C )\n$$3$$\n$$5$$\na. ribose drawn as pentagon and labelled sugar/ribose;\nb. base drawn with correct link to (C of) ribose and labelled base/nitrogenous\nbase;\nc. phosphate drawn with correct link to (C of) ribose and labelled P/phosphate;\n$$1$$\n$$5$$\nd. two (or more) ribonucleotides drawn with correct link (C to C )\n$$3$$\n$$5$$',
               markScheme:
                 'a. ribose drawn as pentagon and labelled sugar/ribose;\nb. base drawn with correct link to (C of) ribose and labelled base/nitrogenous\n$$1$$\nbase;\nc. phosphate drawn with correct link to (C of) ribose and labelled P/phosphate;\n$$5$$\nd. two (or more) ribonucleotides drawn with correct link (C to C )\n$$3$$\n$$5$$\na. ribose drawn as pentagon and labelled sugar/ribose;\nb. base drawn with correct link to (C of) ribose and labelled base/nitrogenous\nbase;\nc. phosphate drawn with correct link to (C of) ribose and labelled P/phosphate;\n$$1$$\n$$5$$\nd. two (or more) ribonucleotides drawn with correct link (C to C )\n$$3$$\n$$5$$',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-160-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -60613,7 +61486,9 @@ export const BIOLOGY_HL_PYQ = {
               diagrams: [],
               answer: 'See official answer image in Mark Scheme / Working.',
               markScheme: '',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-160-c-ms-1.webp',
+              ],
             },
           ],
         },
@@ -60690,12 +61565,14 @@ export const BIOLOGY_HL_PYQ = {
               text: 'Compare and contrast the mode of nutrition of detritivores and saprotrophs.',
               marks: 2,
               difficulty: 'Medium',
-              diagrams: [],
+              diagrams: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-163-a-q-1.webp'],
               answer:
                 'Accept not autotrophic/not photosynthetic instead of heterotrophic.\nDo not accept that both groups are decomposers or consumers for the similarity.',
               markScheme:
                 'Accept not autotrophic/not photosynthetic instead of heterotrophic.\nDo not accept that both groups are decomposers or consumers for the similarity.',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-163-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -60790,7 +61667,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'An individual is heterozygous for two linked genes . To investigate the frequency of crossing over, a test cross is carried out between the individual and another that is homozygous recessive for both genes. What are the possible recombinants in the offspring of this cross?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-166-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60844,7 +61721,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Glucose moves from the filtrate in the nephron into the bloodstream during normal kidney function. Which location and method describe this movement of glucose?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-168-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60871,7 +61748,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Red blood cells from a small mammal were immersed in NaCl (sodium chloride) solutions of different concentrations for $$2$$ hours. The graph shows the percentage of hemolysed (ruptured) red blood cells at each concentration. What can be deduced from the graph? A. At Y, the net movement of Na ions between red blood cells and the NaCl solutions is zero. B. At X, Na and Cl ions disrupt the structure of cell membranes. C. At Y, the hypertonic NaCl solutions diffuse into the red blood cells. D. At X, water has moved by osmosis into the red blood cells.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-169-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60925,7 +61802,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'In which stage of the cell cycle are chromosomes duplicated? A. G1 phase B. G2 phase C. S phase D. Mitosis',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-171-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60952,7 +61829,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Bacteria can be genetically modified to produce human insulin. The diagram shows how the human insulin gene is transferred to bacterial DNA. Enzymes are required during the process. Which enzymes are used in steps I and II?',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-172-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -60979,7 +61856,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The table shows features of greenhouse gases in the atmosphere. According to the data in the table, which greenhouse gas contributes the most to climate change? A. Carbon dioxide because it is the most abundant greenhouse gas B. Methane because it has the shortest lifespan C. Nitrous oxides because they absorb the greatest amount of shortwave radiation D. CFCs because they destroy the ozone layer',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-173-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -61006,7 +61883,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             "The diagram shows the structure of a nucleosome. What is the structure labelled T? A. $$5$$' end of RNA B. $$5$$' end of uncoiled DNA C. N-terminal tail of one DNA strand D. N-terminal tail of one histone",
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-174-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -61098,7 +61975,9 @@ export const BIOLOGY_HL_PYQ = {
                 'a. ribose drawn as a pentagon and labelled;\nb. base linked correctly (to C ) of ribose and labelled;\n$$1$$\nc. phosphate linked correctly (to C ) of ribose and labelled;\n$$5$$',
               markScheme:
                 'a. ribose drawn as a pentagon and labelled;\nb. base linked correctly (to C ) of ribose and labelled;\n$$1$$\nc. phosphate linked correctly (to C ) of ribose and labelled;\n$$5$$',
-              markSchemeDiagrams: [],
+              markSchemeDiagrams: [
+                '/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-177-a-ms-1.webp',
+              ],
             },
             {
               label: '(b)',
@@ -61139,7 +62018,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'The picture shows lentils sprouts growing towards a light source from the left. How has this response been brought about? A. A higher concentration of auxins on the light side caused faster photosynthesis. B. A higher concentration of auxins on the shaded side caused faster meiosis. C. A higher concentration of auxins on the shaded side caused faster cell elongation. D. A higher concentration of chloroplasts on the light side allowed for more photosynthesis.',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-178-q-q-1.webp'],
           parts: [
             {
               label: '',
@@ -61167,7 +62046,7 @@ export const BIOLOGY_HL_PYQ = {
           questionType: 'MCQ',
           question:
             'Three-spined stickleback fish (Gasterosteus aculeatus) vary in the number of armour plates. The graph shows the frequency of individuals with low, partial or complete plating in a three-spined stickleback population living in Kennedy Lake, Vancouver Island, Canada. Which type of natural selection could result in this pattern of variation in the population? A. Disruptive B. Directional C. Stabilizing D. Convergent',
-          diagram: [],
+          diagram: ['/app/pyq/ib-dp-biology/hl/bio-hl-continuity-and-change-179-q-q-1.webp'],
           parts: [
             {
               label: '',
