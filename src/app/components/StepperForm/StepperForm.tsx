@@ -9,10 +9,11 @@ import PhoneInput, { isValidPhoneNumber } from 'react-phone-number-input'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { SuccessAnimation } from '../SuccessAnimation/SuccessAnimation'
 import { AnimatePresence, motion } from 'framer-motion'
+ import { usePathname } from 'next/navigation'
+
 
 const Grade = ['6', '7', '8', '9', '10', '11', '12']
 const SUBJECT = ['Maths', ' Science', 'English']
-const CURRICULUM = ['IB', 'British/Cambridge/IGCSE']
 const PRICE = ['Yes, find my child’s tutor', 'No, this is above my budget']
 
 const schema = z.object({
@@ -52,6 +53,13 @@ const variants = {
 const StepperForm = ({ utm_campaign }: any) => {
   const [stepper, setStepper] = useState(0)
   const [dir, setDir] = useState(1) // 1 = forward, -1 = back
+  const pathname = usePathname()
+  const CURRICULUM =
+    pathname == '/one-on-one-tutoring-uae'
+      ? ['IB', 'British/Cambridge/IGCSE', 'ICSE/CBSE']
+      : ['IB', 'British/Cambridge/IGCSE']
+
+  console.log('pathname', pathname)
   const next = () => {
     setDir(1)
     setStepper((p) => p + 1)
@@ -78,6 +86,7 @@ const StepperForm = ({ utm_campaign }: any) => {
         ? 'Our fee is ₹1200-₹1500/hour'
         : 'Our fee is $20-$25/hour'
 
+  console.log('detectedCountry', detectedCountry)
   const {
     register,
     control,
@@ -356,7 +365,7 @@ const StepperForm = ({ utm_campaign }: any) => {
                       Select Your Child's Curriculum <span className="text-red-500">*</span>
                     </label>
                     <div className="flex flex-wrap justify-start gap-2 lg:gap-3 mt-4">
-                      {CURRICULUM.map((ele) => (
+                      {CURRICULUM?.map((ele) => (
                         <button
                           type="button"
                           key={ele}
