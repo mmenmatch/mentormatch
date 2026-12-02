@@ -34,7 +34,7 @@ const TopicsHero = ({ data = {} }) => {
             <img
               src={data?.heroImage?.src ? data?.heroImage?.src : data?.heroImage}
               alt="Physics hero illustration"
-              className="w-[80%] h-auto object-contain"
+              className={'w-[80%] h-auto object-contain'}
               fetchPriority="high"
               loading="eager"
             />
