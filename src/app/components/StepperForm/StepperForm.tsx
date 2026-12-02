@@ -15,7 +15,20 @@ import { AnimatePresence, motion } from 'framer-motion'
 const Grade = ['6', '7', '8', '9', '10', '11', '12']
 const SUBJECT = ['Maths', ' Science', 'English']
 const PRICE = ['Yes, find my child’s tutor', 'No, this is above my budget']
-
+ const CITY = [
+   'Bangalore',
+   'Mumbai',
+   'Delhi',
+   'Hyderabad',
+   'Pune',
+   'Gurugram',
+   'Ahmedabad',
+   'Chennai',
+   'Coimbatore',
+   'Jaipur',
+   'Noida',
+   'Other',
+ ]
 const schema = z.object({
   grade: z.string().min(1, 'Please select a grade'),
   childName: z.string().min(3, 'Minimum 3 characters required'),
@@ -26,6 +39,7 @@ const schema = z.object({
   subject: z.string().min(1, 'Please select a subject'),
   curriculum: z.string().min(1, 'Please select a curriculum'),
   pricingAccepted: z.string().min(1, 'Please select an option'),
+  city: z.string().min(1, 'Please select an option')?.optional(),
 })
 
 type FormData = z.infer<typeof schema>
@@ -54,10 +68,10 @@ const StepperForm = ({ utm_campaign }: any) => {
   const [stepper, setStepper] = useState(0)
   const [dir, setDir] = useState(1) // 1 = forward, -1 = back
   const pathname = usePathname()
-  const CURRICULUM =
-    pathname == '/one-on-one-tutoring-uae'
-      ? ['IB', 'British/Cambridge/IGCSE', 'ICSE/CBSE']
-      : ['IB', 'British/Cambridge/IGCSE']
+  const indiaPage = pathname == '/one-on-one-tutoring-india'
+  const CURRICULUM = indiaPage
+    ? ['IB', 'British/Cambridge/IGCSE']
+    : ['IB', 'British/Cambridge/IGCSE', 'ICSE/CBSE']
 
   console.log('pathname', pathname)
   const next = () => {
@@ -86,7 +100,6 @@ const StepperForm = ({ utm_campaign }: any) => {
         ? 'Our fee is ₹1200-₹1500/hour'
         : 'Our fee is $20-$25/hour'
 
-  console.log('detectedCountry', detectedCountry)
   const {
     register,
     control,
@@ -142,9 +155,12 @@ const StepperForm = ({ utm_campaign }: any) => {
   const curriculum = watch('curriculum')
   const pricingAccepted = watch('pricingAccepted')
   const grade = watch('grade')
+  const city = watch('city')
 
   const step1Valid = childName?.trim()?.length > 3 && grade?.length > 0
   const step2Valid = subject?.length > 0 && curriculum?.length > 0
+    const step2ValidIndia = subject?.length > 0 && curriculum?.length > 0 && city
+    const validation2 = indiaPage ? step2ValidIndia : step2Valid
   const step3Valid = !!phone && isValidPhoneNumber(phone) && pricingAccepted?.length > 0
 
   // const lastValid = !!phone && isValidPhoneNumber(phone) && pricingAccepted?.length > 0
@@ -215,7 +231,7 @@ const StepperForm = ({ utm_campaign }: any) => {
     }
   }
 
-  const btnClass = (valid: boolean) =>
+  const btnClass = (valid: any) =>
     `w-full p-3 flex rounded justify-center items-center lg:text-[1rem] text-[0.85rem] font-semibold text-white ${
       valid ? 'bg-blue-700' : 'bg-gray-400'
     }`
@@ -381,12 +397,35 @@ const StepperForm = ({ utm_campaign }: any) => {
                       ))}
                     </div>
                   </div>
+                  {indiaPage && step2Valid && (
+                    <div className="">
+                      <label className="block text-[3.5vw] lg:text-[0.9rem]  font-medium text-gray-700">
+                        City<span className="text-red-500"> *</span>{' '}
+                      </label>
+                      <div className="flex flex-wrap gap-4 mt-3">
+                        <select
+                          {...register('city')}
+                          className={`w-full px-4 py-3 border border-blue-400 font-medium rounded-lg outline-none bg-white transition`}
+                        >
+                          <option value="">Select a city</option>
+                          {CITY?.map((g) => (
+                            <option key={g} value={g}>
+                              {g}
+                            </option>
+                          ))}
+                        </select>
+                        {errors?.city && (
+                          <p className="text-red-500 text-xs mt-0  mb-0">{errors?.city?.message}</p>
+                        )}
+                      </div>
+                    </div>
+                  )}
                   <div className="w-full ">
                     <button
                       type="button"
                       onClick={nextButton}
-                      disabled={!step2Valid}
-                      className={btnClass(step2Valid)}
+                      disabled={!validation2}
+                      className={btnClass(validation2)}
                     >
                       Continue →
                     </button>
