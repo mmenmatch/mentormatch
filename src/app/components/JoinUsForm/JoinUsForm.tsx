@@ -265,6 +265,7 @@ export const JoinUsForm = () => {
       date: day || '',
       country: country || '',
       fb_click_id: params.get('fbclid'),
+      hsa_mt: params.get('hsa_mt'),
     }
     localStorage.setItem('formData', JSON.stringify(payload))
 

@@ -165,6 +165,7 @@ function FreeTrialForm() {
       utm_term: params.get('utm_term'),
       meta_event_id: eventId || '',
       fb_click_id: params.get('fbclid'),
+      hsa_mt: params.get('hsa_mt'),
     }
     localStorage.setItem('formData', JSON.stringify(payload))
     console.log('payload', payload)

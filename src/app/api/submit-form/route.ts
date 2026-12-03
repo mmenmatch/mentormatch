@@ -311,6 +311,7 @@ type FormData = {
   mention: string
   day: string
   fb_click_id: string
+  hsa_mt?: string
 }
 
 // ── Visitor IP + user agent (captured once here, for every form) ──────────
@@ -406,6 +407,7 @@ export async function POST(req: NextRequest) {
     mention = '',
     day = '',
     fb_click_id = '',
+    hsa_mt = '',
   } = body
 
   const results = await Promise.allSettled([
@@ -448,6 +450,7 @@ export async function POST(req: NextRequest) {
       fb_click_id,
       ipAddress,
       userAgent,
+      hsa_mt,
     }),
   ])
 
@@ -508,6 +511,7 @@ async function submitToHubSpot(data: any) {
           // NEW: custom contact properties used by the Meta sync workflow
           { name: 'client_ip_address', value: data?.ipAddress || '' },
           { name: 'client_user_agent', value: data?.userAgent || '' },
+          { name: 'hsa_mt', value: data?.hsa_mt || '' },
         ],
         // HubSpot's own submission context (also shows the IP on the form submission)
         context: {

@@ -177,6 +177,7 @@ function FreeTrialForm() {
       utm_term: params.get('utm_term'),
       fb_click_id: params.get('fbclid'),
       meta_event_id: eventId || '',
+      hsa_mt: params.get('hsa_mt'),
     }
     localStorage.setItem('formData', JSON.stringify(payload))
     if (typeof window.fbq !== 'undefined') {
