@@ -13,7 +13,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 
 
 const Grade = ['6', '7', '8', '9', '10', '11', '12']
-const SUBJECT = ['Maths', ' Science', 'English']
+const SUBJECT = ['Maths', ' Science']
 const PRICE = ['Yes, find my child’s tutor', 'No, this is above my budget']
  const CITY = [
    'Bangalore',
