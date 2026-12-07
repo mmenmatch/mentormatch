@@ -40,7 +40,7 @@
     "global.d.ts",
     "src/app/components/ResourceForm/ResourceForm.jsx",
     ".next/dev/types/**/*.ts"
-, "src/app/components/TopicsCardSection/TopicsCardSection.jsx", "src/app/previous-year-question-papers/ib-dp-physics/standard-level/page.jsx", "src/app/components/PhysicsTopicQuestionSection/PhysicsTopicQuestionSection.jsx", "src/app/previous-year-question-papers/ib-dp-chemistry/higher-level/page.jsx"  ],
+, "src/app/components/TopicsCardSection/TopicsCardSection.jsx", "src/app/previous-year-question-papers/ib-dp-physics/standard-level/page.jsx", "src/app/components/PhysicsTopicQuestionSection/PhysicsTopicQuestionSection.jsx", "src/app/previous-year-question-papers/ib-dp-chemistry/higher-level/page.jsx", "src/app/components/CommonPypComponent/CommonPypComponent.jsx"  ],
   "exclude": [
     "node_modules"
   ]

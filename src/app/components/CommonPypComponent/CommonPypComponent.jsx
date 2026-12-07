@@ -83,6 +83,14 @@ const TopicList = ({ topics, topic, sectionPath }) => (
   </>
 )
 
+/**
+ * @param {{
+ *   topics?: Array<{ name: string, slug: string, count: number }>,
+ *   topic: string,
+ *   questions?: any[],
+ *   basePath: string,
+ * }} props
+ */
 const CommonPypComponent = ({ topics = [], topic, questions = [], basePath }) => {
   // Paper filter: 'all' | 'paper1' | 'paper2' | …
   const [selectedPaper, setSelectedPaper] = useState('all')
