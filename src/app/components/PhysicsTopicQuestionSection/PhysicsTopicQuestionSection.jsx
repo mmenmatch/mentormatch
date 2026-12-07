@@ -4,21 +4,7 @@ import { usePathname, useRouter } from 'next/navigation'
 import { useMemo, useState } from 'react'
 import { MathText } from '../MathText/MathText'
 
-/**
- * Reusable past-paper question section.
- *
- * Props
- *  - data     The subject's generated PYQ object, e.g. PHYSICS_PYQ, CHEMISTRY_PYQ
- *  - subject  The URL segment for the subject, e.g. 'ib-dp-physics', 'ib-dp-chemistry'
- *
- * Expects URLs shaped like  .../<subject>/<level>/<topic>
- * where <level> is a key of data (e.g. 'standard-level', 'higher-level')
- * and <topic> is a topic slug inside that level.
- *
- * Paper filters (Paper 1 / 2 / 3 …) are built from the data automatically.
- */
 
-// Diagram images (one or several)
 const QuestionDiagrams = ({ images, onOpen }) => {
   if (!images?.length) return null
   return (

@@ -1,8 +1,8 @@
 const TopicsHero = ({ data = {} }) => {
   return (
-    <div className="w-full py-16 bg-[#006CFF]">
+    <div className="w-full py-8 lg:py-16 bg-[#006CFF]">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="w-full flex flex-col md:flex-row items-center">
+        <div className="w-full gap-8 lg:gap-0 flex flex-col md:flex-row items-center">
           <div className="w-full md:w-1/2 flex items-start flex-col text-white">
             <p className="bg-(--green) py-2 px-4 rounded-4xl text-white font-semibold tracking-[2px]">
               {data?.chip}
