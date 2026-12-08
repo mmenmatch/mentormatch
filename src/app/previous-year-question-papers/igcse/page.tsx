@@ -16,6 +16,7 @@ export default function page() {
     topic: '5',
     paper: '2',
     heroImage: 'https://dev.mentormatch.com/IGCSE%20subjects%20hero.webp',
+    mainCurriculumPage: {},
   }
 
   const IGCSE_SUB_DIVISION = {
@@ -34,7 +35,7 @@ export default function page() {
         id: 2,
         chip: 'PEARSON EDEXCEL',
         title: 'Edexcel International GCSE',
-        link: 'edexcel-international',
+        link: 'edexcel',
         subjects: ['Maths', 'Biology', 'Chemistry', 'Physics'],
         description:
           'Paper 1 and Paper 2 for every subject, Higher tier for Maths, sorted by specification topic.',

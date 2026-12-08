@@ -10,13 +10,14 @@ type PageProps = {
 
 export default async function page({ params }: PageProps) {
   const { curriculum } = await params
+  console.log('curriculum', curriculum)
   const mainPageHeader = {
     chip: 'Cambridge (CAIE)',
     header: 'Cambridge IGCSE Past Paper Questions',
     subheader: 'Maths, Biology, Chemistry and Physics — topic-wise, with answers and markschemes',
-    questionCount: '2351',
-    topic: '5',
-    paper: '2',
+    questionCount: curriculum == 'caie' ? '16,735' : '3,778',
+    topic: curriculum == 'caie' ? '47' : '30',
+    paper: curriculum == 'caie' ? '1 - 6' : '1 - 2',
     heroImage: 'https://dev.mentormatch.com/IGCSE%20subjects%20hero.webp',
   }
 
@@ -35,12 +36,14 @@ export default async function page({ params }: PageProps) {
             <div className="w-full flex gap-2 lg:gap-4 flex-wrap text-white  ">
               {data?.map((ele, ind) => (
                 <Link
-                  href={`/previous-year-question-papers/igcse/caie/${ele?.slug}`}
-                  className="w-[48%] flex flex-col items-start border text-black border-[#d9e2f4] p-4 rounded-2xl"
+                  href={`/previous-year-question-papers/igcse/${curriculum}/${ele?.slug}`}
+                  className="w-full lg:w-[48%] flex flex-col items-start border text-black border-[#d9e2f4] p-4 rounded-2xl"
                 >
                   <div className="w-full flex justify-between">
-                    <p className="uppercase bg-(--green) text-[0.8rem] tracking-[1px] text-white px-3 rounded-4xl mb-8">
-                      CAIE
+                    <p
+                      className={`uppercase ${curriculum == 'caie' ? 'bg-(--green)' : 'bg-(--primary) '} text-[0.7rem] tracking-[1px] text-white px-3 py-1 rounded-4xl mb-8`}
+                    >
+                      {curriculum == 'caie' ? 'caie' : 'edexcel international'}
                     </p>
                     <p className="text-gray-500 text-[0.8rem] font-semibold">
                       {' '}
@@ -48,7 +51,7 @@ export default async function page({ params }: PageProps) {
                     </p>
                   </div>
                   <h2 className="text-black mx-0 mt-2 font-bold text-[1.5rem] ">
-                    CAIE {ele?.subjectName}
+                    {curriculum == 'caie' ? 'CAIE' : 'Edexcel International'} {ele?.subjectName}
                   </h2>
                   <div className="flex flex-wrap felx-row gap-3 mb-4 ">
                     {ele?.topics?.map(

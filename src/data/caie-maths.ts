@@ -9,9 +9,9 @@ export const CAIE_MATHS_PYQ = {
       paper2: 524,
       paper3: 120,
       paper4: 82,
-      metaTitle: 'IGCSE Mathematics Numbers Past Paper Questions',
+      metaTitle: 'Numbers, Indices & Surds IGCSE Maths Past Papers – 0580',
       metaDescription:
-        'Practise Cambridge IGCSE Mathematics Numbers past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Numbers IGCSE Maths past papers by topic (Cambridge 0580): 1041 questions from Core and Extended Papers 1–4, with answers and mark schemes.',
     },
     {
       name: 'Algebra and Sequence',
@@ -19,9 +19,9 @@ export const CAIE_MATHS_PYQ = {
       count: 224,
       paper1: 149,
       paper3: 75,
-      metaTitle: 'IGCSE Mathematics Algebra and Sequence Past Paper Questions',
+      metaTitle: 'Algebra & Sequences IGCSE Maths Past Papers – 0580 Core',
       metaDescription:
-        'Practise Cambridge IGCSE Mathematics Algebra and Sequence past paper questions from Papers 1, 3, with answers and mark schemes.',
+        'Algebra and Sequence IGCSE Maths past papers by topic (Cambridge 0580): 224 questions from Core Papers 1 and 3, with answers and mark schemes.',
     },
     {
       name: 'Algebra, Graphs and Coordinate Geometry',
@@ -29,9 +29,9 @@ export const CAIE_MATHS_PYQ = {
       count: 578,
       paper2: 478,
       paper4: 100,
-      metaTitle: 'IGCSE Mathematics Algebra, Graphs and Coordinate Geometry Past Papers',
+      metaTitle: 'Algebra & Functions IGCSE Maths Past Papers – 0580 Extended',
       metaDescription:
-        'Practise Cambridge IGCSE Mathematics Algebra, Graphs and Coordinate Geometry past paper questions from Papers 2, 4, with answers and mark schemes.',
+        'Algebra, Graphs and Coordinate Geometry IGCSE Maths past papers by topic (Cambridge 0580): 578 questions from Extended Papers 2 and 4 with mark schemes.',
     },
     {
       name: 'Coordinate Geometry and Graphs',
@@ -39,9 +39,9 @@ export const CAIE_MATHS_PYQ = {
       count: 58,
       paper1: 30,
       paper3: 28,
-      metaTitle: 'IGCSE Mathematics Coordinate Geometry and Graphs Past Papers',
+      metaTitle: 'Coordinate Geometry & Graphs IGCSE Maths Past Papers – Core',
       metaDescription:
-        'Practise Cambridge IGCSE Mathematics Coordinate Geometry and Graphs past paper questions from Papers 1, 3, with answers and mark schemes.',
+        'Coordinate Geometry and Graphs IGCSE Maths past papers by topic (Cambridge 0580): 58 questions from Core Papers 1 and 3, with answers and mark schemes.',
     },
     {
       name: 'Geometry and Trigonometry',
@@ -49,9 +49,9 @@ export const CAIE_MATHS_PYQ = {
       count: 405,
       paper2: 308,
       paper4: 97,
-      metaTitle: 'IGCSE Mathematics Geometry and Trigonometry Past Papers',
+      metaTitle: 'Trigonometry & Circle Theorems IGCSE Maths Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Mathematics Geometry and Trigonometry past paper questions from Papers 2, 4, with answers and mark schemes.',
+        'Geometry and Trigonometry IGCSE Maths past papers by topic (Cambridge 0580): 405 questions from Extended Papers 2 and 4, with answers and mark schemes.',
     },
     {
       name: 'Geometry, Trigonometry and Transformation Geometry',
@@ -59,9 +59,9 @@ export const CAIE_MATHS_PYQ = {
       count: 469,
       paper1: 216,
       paper3: 253,
-      metaTitle: 'IGCSE Mathematics Geometry, Trigonometry and Transformation Geometry Past Papers',
+      metaTitle: 'Geometry & Trigonometry IGCSE Maths Past Papers – 0580 Core',
       metaDescription:
-        'Practise Cambridge IGCSE Mathematics Geometry, Trigonometry and Transformation Geometry past paper questions from Papers 1, 3, with answers and mark schemes.',
+        'Geometry, Trigonometry and Transformation Geometry IGCSE Maths past papers (Cambridge 0580): 469 questions from Core Papers 1 and 3 with mark schemes.',
     },
     {
       name: 'Vectors & Transformations',
@@ -69,9 +69,9 @@ export const CAIE_MATHS_PYQ = {
       count: 219,
       paper2: 154,
       paper4: 65,
-      metaTitle: 'IGCSE Mathematics Vectors & Transformations Past Papers',
+      metaTitle: 'Vectors & Transformations IGCSE Maths Past Papers – Extended',
       metaDescription:
-        'Practise Cambridge IGCSE Mathematics Vectors & Transformations past paper questions from Papers 2, 4, with answers and mark schemes.',
+        'Vectors and Transformations IGCSE Maths past papers by topic (Cambridge 0580): 219 questions from Extended Papers 2 and 4, with answers and mark schemes.',
     },
     {
       name: 'Statistics and Probability',
@@ -81,9 +81,9 @@ export const CAIE_MATHS_PYQ = {
       paper2: 88,
       paper3: 64,
       paper4: 50,
-      metaTitle: 'IGCSE Mathematics Statistics and Probability Past Papers',
+      metaTitle: 'Statistics & Probability IGCSE Maths Past Papers – 0580',
       metaDescription:
-        'Practise Cambridge IGCSE Mathematics Statistics and Probability past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Statistics and Probability IGCSE Maths past papers by topic (Cambridge 0580): 248 questions from Core and Extended Papers 1–4 with mark schemes.',
     },
   ],
   questions: {

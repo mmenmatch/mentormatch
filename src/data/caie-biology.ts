@@ -11,9 +11,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 71,
       paper5: 70,
       paper6: 72,
-      metaTitle: 'IGCSE Biology Characteristics and Classification of Living Organisms Past Papers',
+      metaTitle: 'Classification of Living Organisms IGCSE Biology Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Characteristics and Classification of Living Organisms past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Classification of Living Organisms IGCSE Biology past papers (Cambridge 0610): 429 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Organisation of the Organism',
@@ -25,9 +25,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 66,
       paper5: 68,
       paper6: 69,
-      metaTitle: 'IGCSE Biology Organisation of the Organism Past Papers',
+      metaTitle: 'Cell Structure & Organisation IGCSE Biology Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Organisation of the Organism past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Cell Structure & Organisation IGCSE Biology past papers (Cambridge 0610): 476 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Movement into and out of Cells',
@@ -39,9 +39,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 34,
       paper5: 39,
       paper6: 40,
-      metaTitle: 'IGCSE Biology Movement into and out of Cells Past Papers',
+      metaTitle: 'Diffusion & Osmosis IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Movement into and out of Cells past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Diffusion & Osmosis IGCSE Biology past papers by topic (Cambridge 0610): 244 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Biological Molecules',
@@ -53,9 +53,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 51,
       paper5: 76,
       paper6: 76,
-      metaTitle: 'IGCSE Biology Biological Molecules Past Paper Questions',
+      metaTitle: 'Food Tests & Biological Molecules IGCSE Biology Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Biological Molecules past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Biological Molecules IGCSE Biology past papers by topic (Cambridge 0610): 430 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Enzymes',
@@ -67,9 +67,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 30,
       paper5: 25,
       paper6: 24,
-      metaTitle: 'IGCSE Biology Enzymes Past Paper Questions',
+      metaTitle: 'Enzymes IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Enzymes past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Enzymes IGCSE Biology past papers by topic (Cambridge 0610): 201 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Plant Nutrition',
@@ -81,9 +81,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 36,
       paper5: 14,
       paper6: 14,
-      metaTitle: 'IGCSE Biology Plant Nutrition Past Paper Questions',
+      metaTitle: 'Plant Nutrition IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Plant Nutrition past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Plant Nutrition IGCSE Biology past papers by topic (Cambridge 0610): 214 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Human Nutrition',
@@ -95,9 +95,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 39,
       paper5: 34,
       paper6: 36,
-      metaTitle: 'IGCSE Biology Human Nutrition Past Paper Questions',
+      metaTitle: 'Human Nutrition IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Human Nutrition past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Human Nutrition IGCSE Biology past papers by topic (Cambridge 0610): 281 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Transport in Plants',
@@ -109,9 +109,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 36,
       paper5: 7,
       paper6: 8,
-      metaTitle: 'IGCSE Biology Transport in Plants Past Paper Questions',
+      metaTitle: 'Transport in Plants IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Transport in Plants past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Transport in Plants IGCSE Biology past papers by topic (Cambridge 0610): 179 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Transport in Animals',
@@ -123,9 +123,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 72,
       paper5: 22,
       paper6: 22,
-      metaTitle: 'IGCSE Biology Transport in Animals Past Paper Questions',
+      metaTitle: 'Transport in Animals IGCSE Biology Past Papers – 0610',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Transport in Animals past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Transport in Animals IGCSE Biology past papers by topic (Cambridge 0610): 322 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Diseases and Immunity',
@@ -135,9 +135,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper2: 36,
       paper3: 22,
       paper4: 28,
-      metaTitle: 'IGCSE Biology Diseases and Immunity Past Paper Questions',
+      metaTitle: 'Diseases & Immunity IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Diseases and Immunity past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Diseases and Immunity IGCSE Biology past papers by topic (Cambridge 0610): 120 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Gas Exchange in Humans',
@@ -149,9 +149,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 38,
       paper5: 4,
       paper6: 4,
-      metaTitle: 'IGCSE Biology Gas Exchange in Humans Past Paper Questions',
+      metaTitle: 'Gas Exchange IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Gas Exchange in Humans past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Gas Exchange in Humans IGCSE Biology past papers by topic (Cambridge 0610): 128 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Respiration',
@@ -163,9 +163,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 32,
       paper5: 34,
       paper6: 35,
-      metaTitle: 'IGCSE Biology Respiration Past Paper Questions',
+      metaTitle: 'Respiration IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Respiration past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Respiration IGCSE Biology past papers by topic (Cambridge 0610): 254 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Excretion in Humans',
@@ -177,9 +177,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 8,
       paper5: 22,
       paper6: 24,
-      metaTitle: 'IGCSE Biology Excretion in Humans Past Paper Questions',
+      metaTitle: 'Excretion & Kidney IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Excretion in Humans past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Excretion in Humans IGCSE Biology past papers by topic (Cambridge 0610): 121 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Coordination and Response',
@@ -189,9 +189,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper2: 64,
       paper3: 58,
       paper4: 52,
-      metaTitle: 'IGCSE Biology Coordination and Response Past Paper Questions',
+      metaTitle: 'Coordination & Response IGCSE Biology Past Papers – 0610',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Coordination and Response past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Coordination and Response IGCSE Biology past papers by topic (Cambridge 0610): 227 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Drugs',
@@ -202,9 +202,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper3: 14,
       paper4: 11,
       paper6: 1,
-      metaTitle: 'IGCSE Biology Drugs Past Paper Questions',
+      metaTitle: 'Drugs IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Drugs past paper questions from Papers 1, 2, 3, 4, 6, with answers and mark schemes.',
+        'Drugs IGCSE Biology past papers by topic (Cambridge 0610): 61 questions from Papers 1–4 and 6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Reproduction',
@@ -216,9 +216,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 62,
       paper5: 1,
       paper6: 1,
-      metaTitle: 'IGCSE Biology Reproduction Past Paper Questions',
+      metaTitle: 'Reproduction IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Reproduction past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Reproduction IGCSE Biology past papers by topic (Cambridge 0610): 241 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Inheritance',
@@ -228,9 +228,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper2: 60,
       paper3: 39,
       paper4: 37,
-      metaTitle: 'IGCSE Biology Inheritance Past Paper Questions',
+      metaTitle: 'Inheritance IGCSE Biology Past Papers – 0610 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Inheritance past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Inheritance IGCSE Biology past papers by topic (Cambridge 0610): 190 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Variation and Selection',
@@ -240,9 +240,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper2: 26,
       paper3: 21,
       paper4: 17,
-      metaTitle: 'IGCSE Biology Variation and Selection Past Paper Questions',
+      metaTitle: 'Variation & Selection IGCSE Biology Past Papers – 0610',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Variation and Selection past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Variation and Selection IGCSE Biology past papers by topic (Cambridge 0610): 92 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Organisms and their Environment',
@@ -254,9 +254,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 53,
       paper5: 3,
       paper6: 3,
-      metaTitle: 'IGCSE Biology Organisms and their Environment Past Papers',
+      metaTitle: 'Organisms & their Environment IGCSE Biology Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Organisms and their Environment past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Organisms & their Environment IGCSE Biology past papers (Cambridge 0610): 257 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Human Influences on Ecosystems',
@@ -266,9 +266,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper2: 17,
       paper3: 46,
       paper4: 26,
-      metaTitle: 'IGCSE Biology Human Influences on Ecosystems Past Papers',
+      metaTitle: 'Human Influences on Ecosystems IGCSE Biology Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Human Influences on Ecosystems past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Human Influences on Ecosystems IGCSE Biology past papers by topic (Cambridge 0610): 115 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Biotechnology and Genetic Modification',
@@ -280,9 +280,9 @@ export const CAIE_BIOLOGY_PYQ = {
       paper4: 34,
       paper5: 21,
       paper6: 21,
-      metaTitle: 'IGCSE Biology Biotechnology and Genetic Modification Past Papers',
+      metaTitle: 'Genetic Modification & Biotech IGCSE Biology Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Biology Biotechnology and Genetic Modification past paper questions from Papers 1, 2, 3, 4, 5, 6, with answers and mark schemes.',
+        'Genetic Modification & Biotech IGCSE Biology past papers (Cambridge 0610): 128 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
   ],
   questions: {

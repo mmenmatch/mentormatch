@@ -5,6 +5,7 @@ import NavBar from '@/app/components/NavBar/NavBar'
 import { MMFooter } from '@/app/components/MMFooter/MMFooter'
 import CommonPypComponent from '../../../../../components/CommonPypComponent/CommonPypComponent'
 import { CAIE_PYQ } from '../../../../../../data/caie-pyq'
+import { EDEXCEL_PYQ } from '../../../../../../data/edexcel-pyq'
 
 type PageProps = {
   params: Promise<{ curriculum: string; subject: string; topic: string }>
@@ -22,6 +23,7 @@ type SubjectBank = { total: number; topics: Topic[]; questions: Record<string, u
 // curriculum -> subject -> question bank. Add edexcel here later.
 const BANKS: Record<string, Record<string, SubjectBank>> = {
   caie: CAIE_PYQ,
+  edexcel: EDEXCEL_PYQ,
 }
 
 const getPage = (curriculum: string, subject: string, topic: string) => {

@@ -23,7 +23,7 @@ export default async function page({ params }: PageProps) {
   const data = curriculumBasedCardData?.[curriculum]?.subjectDetails?.filter(
     (ele, ind) => ele?.slug == subject,
   )[0]?.topics
-  console.log(data)
+
   return (
     <div className="w-full min-h-screen flex flex-col overflow-x-hidden">
       <NavBar whatsapp />
@@ -39,7 +39,7 @@ export default async function page({ params }: PageProps) {
               {data?.map((ele, ind) => (
                 <Link
                   href={`/previous-year-question-papers/igcse/${curriculum}/${subject}/${ele?.slug}`}
-                  className="w-[32%] flex flex-col items-start justify-between border text-black border-[#d9e2f4] p-4 rounded-2xl"
+                  className="w-full lg:w-[32%] flex flex-col items-start justify-between border text-black border-[#d9e2f4] p-4 rounded-2xl"
                 >
                   <div className="w-full">
                     <div className="flex items-center gap-2">

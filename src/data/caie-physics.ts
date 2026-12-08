@@ -11,9 +11,9 @@ export const CAIE_PHYSICS_PYQ = {
       paper4: 65,
       paper5: 20,
       paper6: 21,
-      metaTitle: 'IGCSE Physics Motion, Forces and Energy Past Paper Questions',
+      metaTitle: 'Motion, Forces & Energy IGCSE Physics Past Papers – 0625',
       metaDescription:
-        'Practise Cambridge IGCSE Physics 0625 Motion, Forces and Energy past paper questions from Papers 1, 2, 3, 4, 5, 6, with official mark schemes.',
+        'Motion, Forces and Energy IGCSE Physics past papers by topic (Cambridge 0625): 655 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Thermal Physics',
@@ -25,9 +25,9 @@ export const CAIE_PHYSICS_PYQ = {
       paper4: 9,
       paper5: 17,
       paper6: 16,
-      metaTitle: 'IGCSE Physics Thermal Physics Past Paper Questions',
+      metaTitle: 'Thermal Physics IGCSE Physics Past Papers – 0625 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Physics 0625 Thermal Physics past paper questions from Papers 1, 2, 3, 4, 5, 6, with official mark schemes.',
+        'Thermal Physics IGCSE Physics past papers by topic (Cambridge 0625): 199 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Waves',
@@ -39,9 +39,9 @@ export const CAIE_PHYSICS_PYQ = {
       paper4: 31,
       paper5: 17,
       paper6: 17,
-      metaTitle: 'IGCSE Physics Waves Past Paper Questions',
+      metaTitle: 'Waves, Light & Sound IGCSE Physics Past Papers – 0625',
       metaDescription:
-        'Practise Cambridge IGCSE Physics 0625 Waves past paper questions from Papers 1, 2, 3, 4, 5, 6, with official mark schemes.',
+        'Waves, Light and Sound IGCSE Physics past papers by topic (Cambridge 0625): 359 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Electricity and Magnetism',
@@ -53,9 +53,9 @@ export const CAIE_PHYSICS_PYQ = {
       paper4: 39,
       paper5: 18,
       paper6: 18,
-      metaTitle: 'IGCSE Physics Electricity and Magnetism Past Paper Questions',
+      metaTitle: 'Electricity & Magnetism IGCSE Physics Past Papers – 0625',
       metaDescription:
-        'Practise Cambridge IGCSE Physics 0625 Electricity and Magnetism past paper questions from Papers 1, 2, 3, 4, 5, 6, with official mark schemes.',
+        'Electricity and Magnetism IGCSE Physics past papers by topic (Cambridge 0625): 429 questions from Papers 1–6 (MCQ, theory and practical) with mark schemes.',
     },
     {
       name: 'Nuclear Physics',
@@ -65,9 +65,9 @@ export const CAIE_PHYSICS_PYQ = {
       paper2: 85,
       paper3: 18,
       paper4: 19,
-      metaTitle: 'IGCSE Physics Nuclear Physics Past Paper Questions',
+      metaTitle: 'Radioactivity & Nuclear Physics IGCSE Physics Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Physics 0625 Nuclear Physics past paper questions from Papers 1, 2, 3, 4, with official mark schemes.',
+        'Radioactivity and Nuclear Physics IGCSE Physics past papers by topic (Cambridge 0625): 194 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Space Physics',
@@ -77,9 +77,9 @@ export const CAIE_PHYSICS_PYQ = {
       paper2: 48,
       paper3: 17,
       paper4: 20,
-      metaTitle: 'IGCSE Physics Space Physics Past Paper Questions',
+      metaTitle: 'Space Physics IGCSE Physics Past Papers – 0625 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Physics 0625 Space Physics past paper questions from Papers 1, 2, 3, 4, with official mark schemes.',
+        'Space Physics IGCSE Physics past papers by topic (Cambridge 0625): 131 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
   ],
   questions: {

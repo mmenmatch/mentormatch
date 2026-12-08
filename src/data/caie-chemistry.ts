@@ -9,9 +9,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 47,
       paper3: 54,
       paper4: 19,
-      metaTitle: 'IGCSE Chemistry States of Matter Past Paper Questions',
+      metaTitle: 'States of Matter IGCSE Chemistry Past Papers – 0620 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry States of Matter past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'States of Matter IGCSE Chemistry past papers by topic (Cambridge 0620): 165 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Atoms, Elements and Compounds',
@@ -21,9 +21,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 177,
       paper3: 186,
       paper4: 192,
-      metaTitle: 'IGCSE Chemistry Atoms, Elements and Compounds Past Papers',
+      metaTitle: 'Atomic Structure & Bonding IGCSE Chemistry Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Atoms, Elements and Compounds past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Atoms, Elements and Compounds IGCSE Chemistry past papers by topic (Cambridge 0620): 753 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Stoichiometry',
@@ -33,9 +33,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 98,
       paper3: 210,
       paper4: 222,
-      metaTitle: 'IGCSE Chemistry Stoichiometry Past Paper Questions',
+      metaTitle: 'Stoichiometry & Moles IGCSE Chemistry Past Papers – 0620',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Stoichiometry past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Stoichiometry IGCSE Chemistry past papers by topic (Cambridge 0620): 592 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Electrochemistry',
@@ -45,9 +45,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 86,
       paper3: 115,
       paper4: 120,
-      metaTitle: 'IGCSE Chemistry Electrochemistry Past Paper Questions',
+      metaTitle: 'Electrolysis & Electrochemistry IGCSE Chemistry Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Electrochemistry past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Electrochemistry IGCSE Chemistry past papers by topic (Cambridge 0620): 401 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Chemical Energetics',
@@ -57,9 +57,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 45,
       paper3: 55,
       paper4: 65,
-      metaTitle: 'IGCSE Chemistry Chemical Energetics Past Paper Questions',
+      metaTitle: 'Chemical Energetics IGCSE Chemistry Past Papers – 0620',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Chemical Energetics past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Chemical Energetics IGCSE Chemistry past papers by topic (Cambridge 0620): 194 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Chemical Reactions',
@@ -69,9 +69,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 169,
       paper3: 194,
       paper4: 166,
-      metaTitle: 'IGCSE Chemistry Chemical Reactions Past Paper Questions',
+      metaTitle: 'Rates of Reaction & Equilibrium IGCSE Chemistry Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Chemical Reactions past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Chemical Reactions IGCSE Chemistry past papers by topic (Cambridge 0620): 641 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Acids, Bases and Salts',
@@ -81,9 +81,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 120,
       paper3: 136,
       paper4: 92,
-      metaTitle: 'IGCSE Chemistry Acids, Bases and Salts Past Paper Questions',
+      metaTitle: 'Acids, Bases & Salts IGCSE Chemistry Past Papers – 0620',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Acids, Bases and Salts past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Acids, Bases and Salts IGCSE Chemistry past papers by topic (Cambridge 0620): 472 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'The Periodic Table',
@@ -93,9 +93,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 112,
       paper3: 200,
       paper4: 198,
-      metaTitle: 'IGCSE Chemistry The Periodic Table Past Paper Questions',
+      metaTitle: 'Periodic Table IGCSE Chemistry Past Papers – 0620 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry The Periodic Table past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'The Periodic Table IGCSE Chemistry past papers by topic (Cambridge 0620): 660 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Metals',
@@ -105,9 +105,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 155,
       paper3: 252,
       paper4: 117,
-      metaTitle: 'IGCSE Chemistry Metals Past Paper Questions',
+      metaTitle: 'Metals & Reactivity Series IGCSE Chemistry Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Metals past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Metals IGCSE Chemistry past papers by topic (Cambridge 0620): 710 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Chemistry of the Environment',
@@ -117,9 +117,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 154,
       paper3: 219,
       paper4: 75,
-      metaTitle: 'IGCSE Chemistry Chemistry of the Environment Past Papers',
+      metaTitle: 'Chemistry of the Environment IGCSE Chemistry Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Chemistry of the Environment past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Chemistry of the Environment IGCSE Chemistry past papers by topic (Cambridge 0620): 589 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Organic Chemistry',
@@ -129,9 +129,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 293,
       paper3: 454,
       paper4: 272,
-      metaTitle: 'IGCSE Chemistry Organic Chemistry Past Paper Questions',
+      metaTitle: 'Organic Chemistry IGCSE Chemistry Past Papers – 0620 Topical',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Organic Chemistry past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Organic Chemistry IGCSE Chemistry past papers by topic (Cambridge 0620): 1289 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
     {
       name: 'Experimental Techniques and Chemical Analysis',
@@ -141,9 +141,9 @@ export const CAIE_CHEMISTRY_PYQ = {
       paper2: 67,
       paper3: 127,
       paper4: 91,
-      metaTitle: 'IGCSE Chemistry Experimental Techniques and Chemical Analysis Past Papers',
+      metaTitle: 'Chromatography & Chemical Tests IGCSE Chemistry Past Papers',
       metaDescription:
-        'Practise Cambridge IGCSE Chemistry Experimental Techniques and Chemical Analysis past paper questions from Papers 1, 2, 3, 4, with answers and mark schemes.',
+        'Chromatography & Chemical Tests IGCSE Chemistry past papers by topic (Cambridge 0620): 350 questions from Papers 1–4 (MCQ and theory) with mark schemes.',
     },
   ],
   questions: {
