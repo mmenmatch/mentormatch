@@ -11,8 +11,19 @@ const TopicsHero = ({ data = {} }) => {
             <p className="text-[4vw] lg:text-[1.25rem] font-semibold leading-[150%]">
               {data?.subheader}
             </p>
-
-            {data?.questionCount && (
+            <div className="flex gap-4 items-center justify-center">
+              {data?.countData?.map((ele) => (
+                <div className="flex flex-col items-center justify-center gap-6 mt-4 text-white">
+                  <div>
+                    <p className="text-[2rem] font-bold text-center leading-[150%]">{ele?.count}</p>
+                    <p className="text-[1rem] font-semibold  text-center leading-[150%]">
+                      {ele?.name}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+            {!data?.isCountsAvailable && (
               <div className="flex gap-6 mt-4">
                 <div>
                   <p className="text-[2rem] font-bold leading-[150%]">{data?.questionCount}</p>

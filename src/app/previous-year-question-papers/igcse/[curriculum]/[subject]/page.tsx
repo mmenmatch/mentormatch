@@ -4,21 +4,14 @@ import NavBar from '@/app/components/NavBar/NavBar'
 import TopicsHero from '@/app/components/TopicsHero/TopicsHero'
 import Link from 'next/link'
 import { curriculumBasedCardData } from '../../../../../data/igcse-caie'
+import { subjectHeroData } from '../../../../../data/igcse-caie'
 type PageProps = {
   params: Promise<{ curriculum: string; subject: string }>
 }
 
 export default async function page({ params }: PageProps) {
   const { curriculum, subject } = await params
-  const mainPageHeader = {
-    chip: 'Cambridge (CAIE)',
-    header: 'Cambridge IGCSE Past Paper Questions',
-    subheader: 'Maths, Biology, Chemistry and Physics — topic-wise, with answers and markschemes',
-    questionCount: '2351',
-    topic: '5',
-    paper: '2',
-    heroImage: 'https://dev.mentormatch.com/IGCSE%20subjects%20hero.webp',
-  }
+  const mainPageHeader = subjectHeroData[curriculum]?.[subject]
 
   const data = curriculumBasedCardData?.[curriculum]?.subjectDetails?.filter(
     (ele, ind) => ele?.slug == subject,

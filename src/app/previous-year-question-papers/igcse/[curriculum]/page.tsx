@@ -12,13 +12,16 @@ export default async function page({ params }: PageProps) {
   const { curriculum } = await params
   console.log('curriculum', curriculum)
   const mainPageHeader = {
-    chip: 'Cambridge (CAIE)',
-    header: 'Cambridge IGCSE Past Paper Questions',
+    chip: curriculum == 'caie' ? 'Cambridge (CAIE)' : 'Edexcel International',
+    header: `${curriculum == 'caie' ? 'Cambridge' : 'Edexcel International'} IGCSE Past Paper Questions`,
     subheader: 'Maths, Biology, Chemistry and Physics — topic-wise, with answers and markschemes',
     questionCount: curriculum == 'caie' ? '16,735' : '3,778',
     topic: curriculum == 'caie' ? '47' : '30',
     paper: curriculum == 'caie' ? '1 - 6' : '1 - 2',
-    heroImage: 'https://dev.mentormatch.com/IGCSE%20subjects%20hero.webp',
+    heroImage:
+      curriculum == 'caie'
+        ? 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp'
+        : 'https://dev.mentormatch.com/mentormatch-edexcel-hero-transparent.webp',
   }
 
   const data = curriculumBasedCardData?.[curriculum]?.subjectDetails

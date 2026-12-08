@@ -9,14 +9,19 @@ export default function page() {
   const pathname = usePathname()
   const splitPath = pathname?.split('/')[2]
   const mainPageHeader = {
-    chip: 'IGCSE Physics Papers',
+    chip: 'IGCSE Past Papers',
     header: 'IGCSE Past Paper Questions',
     subheader: 'Topic-wise exam questions with answers and markschemes for Cambridge and Edexcel',
     questionCount: '2351',
     topic: '5',
     paper: '2',
     heroImage: 'https://dev.mentormatch.com/IGCSE%20subjects%20hero.webp',
-    mainCurriculumPage: {},
+    isCountsAvailable: true,
+    countData: [
+      { id: 1, count: '20,513', name: 'Total Questions' },
+      { id: 2, count: '2', name: 'Exam boards' },
+      { id: 3, count: '4', name: 'Subjects' },
+    ],
   }
 
   const IGCSE_SUB_DIVISION = {

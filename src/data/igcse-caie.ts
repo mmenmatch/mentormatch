@@ -3052,3 +3052,104 @@ export const curriculumBasedCardData: CurriculumBasedCardData = {
     ],
   },
 }
+
+
+// data/igcse-subject-hero.ts
+export type SubjectHero = {
+  chip: string
+  header: string
+  subheader: string
+  questionCount: string
+  topic: string
+  paper: string
+  heroImage: string
+}
+
+// const HERO_IMAGE = 'https://dev.mentormatch.com/IGCSE%20subjects%20hero.webp'
+
+export const subjectHeroData: Record<string, Record<string, SubjectHero>> = {
+  caie: {
+    maths: {
+      chip: 'Cambridge (CAIE)',
+      header: 'Cambridge IGCSE Maths Past Paper Questions',
+      subheader:
+        'Numbers, algebra, geometry, statistics and more — topic-wise, with answers and mark schemes',
+      questionCount: '3242',
+      topic: '8',
+      paper: '4',
+      heroImage: 'https://dev.mentormatch.com/math-igcse-img.webp',
+    },
+    physics: {
+      chip: 'Cambridge (CAIE)',
+      header: 'Cambridge IGCSE Physics Past Paper Questions',
+      subheader:
+        'Motion, waves, electricity, nuclear and space physics — topic-wise, with answers and mark schemes',
+      questionCount: '1967',
+      topic: '6',
+      paper: '6',
+      heroImage: 'https://dev.mentormatch.com/mentormatch-physics-hero-transparent.webp',
+    },
+    chemistry: {
+      chip: 'Cambridge (CAIE)',
+      header: 'Cambridge IGCSE Chemistry Past Paper Questions',
+      subheader:
+        'Stoichiometry, electrochemistry, organic chemistry and more — topic-wise, with answers and mark schemes',
+      questionCount: '6816',
+      topic: '12',
+      paper: '4',
+      heroImage: 'https://dev.mentormatch.com/chemistry-hero-lab.webp',
+    },
+    biology: {
+      chip: 'Cambridge (CAIE)',
+      header: 'Cambridge IGCSE Biology Past Paper Questions',
+      subheader:
+        'Cells, nutrition, transport, inheritance, ecology and more — topic-wise, with answers and mark schemes',
+      questionCount: '4710',
+      topic: '21',
+      paper: '6',
+      heroImage: 'https://dev.mentormatch.com/biology-hero-immune-scan.webp',
+    },
+  },
+  edexcel: {
+    maths: {
+      chip: 'Pearson Edexcel',
+      header: 'Edexcel IGCSE Maths Past Paper Questions',
+      subheader:
+        'Foundation and Higher tiers, Papers 1F, 1H, 2F and 2H — topic-wise, with answers and mark schemes',
+      questionCount: '1693',
+      topic: '8',
+      paper: '4',
+      heroImage: 'https://dev.mentormatch.com/math-igcse-img.webp',
+    },
+    physics: {
+      chip: 'Pearson Edexcel',
+      header: 'Edexcel IGCSE Physics Past Paper Questions',
+      subheader:
+        'Forces, electricity, waves, energy, radioactivity and astrophysics — topic-wise, with answers and mark schemes',
+      questionCount: '735',
+      topic: '8',
+      paper: '2',
+      heroImage: 'https://dev.mentormatch.com/mentormatch-physics-hero-transparent.webp',
+    },
+    chemistry: {
+      chip: 'Pearson Edexcel',
+      header: 'Edexcel Chemistry Past Paper Questions',
+      subheader:
+        'Principles, inorganic, physical and organic chemistry — topic-wise, with answers and mark schemes',
+      questionCount: '573',
+      topic: '8',
+      paper: '2',
+      heroImage: 'https://dev.mentormatch.com/chemistry-hero-lab.webp',
+    },
+    biology: {
+      chip: 'Pearson Edexcel',
+      header: 'Edexcel IGCSE Biology Past Paper Questions',
+      subheader:
+        'Living organisms, reproduction, ecology and biological resources — topic-wise, with answers and mark schemes',
+      questionCount: '777',
+      topic: '6',
+      paper: '2',
+      heroImage: 'https://dev.mentormatch.com/biology-hero-immune-scan.webp',
+    },
+  },
+}
