@@ -50,10 +50,36 @@ export default function page() {
   }
 
   const IGCSE_SUBJECTS = [
-    { id: 1, title: 'IGCSE Maths', caieLink: '', edxel: '', subjectIcon: 'π' },
-    { id: 2, title: 'IGCSE Biology', caieLink: '', edxel: '', subjectIcon: 'Bi' },
-    { id: 3, title: 'IGCSE Chemistry', caieLink: '', edxel: '', subjectIcon: 'Ch' },
-    { id: 4, title: 'IGCSE Physics', caieLink: '', edxel: '', subjectIcon: 'Ph' },
+    {
+      id: 1,
+      title: 'IGCSE Maths',
+      caieLink: 'https://www.mentormatch.com/app/previous-year-question-papers/igcse/caie/maths',
+      edxel: 'https://www.mentormatch.com/app/previous-year-question-papers/igcse/edexcel/maths',
+      subjectIcon: 'π',
+    },
+    {
+      id: 2,
+      title: 'IGCSE Biology',
+      caieLink: 'https://www.mentormatch.com/app/previous-year-question-papers/igcse/caie/biology',
+      edxel: 'https://www.mentormatch.com/app/previous-year-question-papers/igcse/edexcel/biology',
+      subjectIcon: 'Bi',
+    },
+    {
+      id: 3,
+      title: 'IGCSE Chemistry',
+      caieLink:
+        'https://www.mentormatch.com/app/previous-year-question-papers/igcse/caie/chemistry',
+      edxel:
+        'https://www.mentormatch.com/app/previous-year-question-papers/igcse/edexcel/chemistry',
+      subjectIcon: 'Ch',
+    },
+    {
+      id: 4,
+      title: 'IGCSE Physics',
+      caieLink: 'https://www.mentormatch.com/app/previous-year-question-papers/igcse/caie/physics',
+      edxel: 'https://www.mentormatch.com/app/previous-year-question-papers/igcse/edexcel/physics',
+      subjectIcon: 'Ph',
+    },
   ]
   return (
     <div className="w-full min-h-screen flex flex-col overflow-x-hidden">
@@ -121,12 +147,18 @@ export default function page() {
                     {ele.subjectIcon}
                   </p>
                   <h2 className="text-[4vw] lg:text-[1.5rem]  m-0 font-bold">{ele?.title}</h2>
-                  <p className="mt-4 lg:mt-8 flex justify-between w-full bg-[#ecfaf4] p-2 rounded text-(--green) font-semibold">
+                  <Link
+                    href={ele?.caieLink}
+                    className="mt-4 lg:mt-8 flex justify-between w-full bg-[#ecfaf4] p-2 rounded text-(--green) font-semibold"
+                  >
                     Cambridge <span> ⟶</span>
-                  </p>
-                  <p className="flex justify-between w-full bg-[#f3f2fb] p-2 rounded text-(--primary) font-semibold">
+                  </Link>
+                  <Link
+                    href={ele?.edxel}
+                    className="flex justify-between w-full bg-[#f3f2fb] p-2 rounded text-(--primary) font-semibold"
+                  >
                     Edexcel <span> ⟶</span>
-                  </p>
+                  </Link>
                 </div>
               ))}
             </div>
