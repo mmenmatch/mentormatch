@@ -147,10 +147,17 @@ label{
   width: 100%;
   min-width: 0;
 }
+.ib-phone-input-wrapper .PhoneInput {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
 .cuemath-phone-input-wrapper .PhoneInput {
   display: flex;
   gap: 8px;
 }
+
 .phone-input-wrapper .PhoneInputInput {
   flex: 1;
   min-width: 0;        /* lets the input shrink */
@@ -161,6 +168,18 @@ label{
   outline: none;
   font-size: 16px;
   
+}
+
+.ib-phone-input-wrapper .PhoneInputInput {
+  flex: 1;
+  min-width: 0;
+  /* lets the input shrink */
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #63b3ed;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
 }
 .cuemath-phone-input-wrapper .PhoneInputInput {
   flex: 1;
@@ -174,6 +193,10 @@ border-bottom: 1px solid black;
   box-shadow: 0 0 0 2px #bfdbfe;
   border-color: #93c5fd;
 }
+.ib-phone-input-wrapper .PhoneInputInput:focus {
+  box-shadow: 0 0 0 2px #bfdbfe;
+  border-color: #63b3ed;
+}
 .phone-error .PhoneInputInput {
   border-color: #f87171;
 }
@@ -184,6 +207,15 @@ border-bottom: 1px solid black;
   gap: 4px;
   padding: 8px;
   border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+.ib-phone-input-wrapper .PhoneInputCountry {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  border: 1px solid #63b3ed;
   border-radius: 8px;
 }
 .cuemath-phone-input-wrapper  .PhoneInputCountry {
