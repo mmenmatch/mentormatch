@@ -42,9 +42,11 @@ export const SudentsWin = () => {
   return (
     <section className="bg-white overflow-hidden">
       <div className="max-w-360 mx-auto px-4 md:px-16 py-12 md:py-16">
-        <div className="flex flex-col items-center  gap-2 justify-center mb-4 md:mb-8">
-          <h2 className="text-center text-[2.5rem] font-bold text-[#0A1A4A]">Student Wins</h2>
-          <p className="text-center text-[1.1rem]  text-[#45507A]">
+        <div className="flex flex-col items-center  gap-2 justify-center mb-8 md:mb-8">
+          <h2 className="text-center text-[6vw] m-0 lg:text-[2.5rem] font-bold text-[#0A1A4A]">
+            Student Wins
+          </h2>
+          <p className="text-center text-[4vw] lg:text-[1.1rem]  text-[#45507A]">
             Recent results from Mentor Match IB students.
           </p>
         </div>

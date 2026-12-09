@@ -19,18 +19,18 @@ export default function DemoClass() {
     },
   ]
   return (
-    <div className="w-full py-16">
+    <div className="w-full py-8 lg:py-16">
       <div className="max-w-[80rem] mx-auto flex flex-col gap-4">
         <div className="mb-4">
-          <h2 className="text-center text-[2.5rem] font-bold text-[#0A1A4A] mb-4">
+          <h2 className="text-center text-[5.25vw] m-0 lg:text-[2.5rem] font-bold text-[#0A1A4A] mb-1 lg:mb-4">
             What Happens in the Demo Class
           </h2>
-          <p className="text-center text-[1.1rem]  text-[#45507A]">
+          <p className="text-center text-[3.75vw] lg:text-[1.1rem]  text-[#45507A]">
             One session, built around your child's IB subject.
           </p>
         </div>
-        <div className="flex items-center justify-center px-8 gap-8">
-          <div className="w-[45%]  rounded-4xl ">
+        <div className="flex flex-col lg:flex-row items-center justify-center px-8 gap-8">
+          <div className="w-full lg:w-[45%]  rounded-4xl ">
             <video
               autoPlay
               muted
@@ -43,7 +43,7 @@ export default function DemoClass() {
               <source src="https://dev.mentormatch.com/IB-curicullum.mp4" type="video/mp4" />
             </video>
           </div>{' '}
-          <div className="w-[28%]  flex flex-col gap-4">
+          <div className="w-full lg:w-[28%]  flex flex-col gap-4">
             {IB_DATA?.map((ele) => (
               <div className="p-4 bg-[#F2F5FF] rounded-2xl flex flex-col gap-2" key={ele?.id}>
                 <p className="font-bold text-[1.1rem] text-[#0A1A4A]">{ele?.title}</p>

@@ -33,14 +33,14 @@ export default function AfterDemo() {
     },
   ]
   return (
-    <div className="w-full py-16">
-      <div className="max-w-[80rem] mx-auto">
-        <h2 className="text-center text-[2.5rem] font-bold text-[#0A1A4A] mb-4">
+    <div className="w-full py-8 lg:py-16">
+      <div className="max-w-[80rem] mx-auto px-4">
+        <h2 className="text-center text-[5vw] lg:text-[2.5rem] m-0 font-bold text-[#0A1A4A] mb-1 lg:mb-4">
           If You Continue After The Demo
         </h2>
-        <div className="flex gap-4 mt-8">
+        <div className="flex flex-col gap-4 mt-8">
           {data?.map((ele) => (
-            <div className="w-[24%] border-2 border-[#E1E7F8] p-4 rounded-2xl flex flex-col gap-2">
+            <div className="w-full lg:w-[24%] border-2 border-[#E1E7F8] p-4 rounded-2xl flex flex-col gap-2">
               <Image src={ele.img} alt={ele?.name} width={40} />
               <p className="text-[#0A1A4A] font-bold text-[1.1rem]">{ele?.name}</p>
               <p className="text-[#45507A]  text-[0.9rem]">{ele?.subtext}</p>
