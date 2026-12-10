@@ -7,6 +7,7 @@ import { SudentsWin } from '../components/StudentsWin/SudentsWin'
 import DemoClass from '../components/DemoClass/DemoClass'
 import AfterDemo from '../components/AfterDemo/AfterDemo'
 import IbFooterCard from '../components/IbFooterCard/IbFooterCard'
+import FloatingCTA from '../components/FloatingCTA/FloatingCTA'
 export default function page() {
   return (
     <div className="w-full min-h-screen flex flex-col overflow-x-hidden">
@@ -19,6 +20,7 @@ export default function page() {
         <IbFooterCard />
       </main>
       <MMFooter />
+      <FloatingCTA />
     </div>
   )
 }

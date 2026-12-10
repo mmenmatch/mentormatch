@@ -41,11 +41,17 @@ const inputClass =
   'lg:px-4 px-6 py-2.5 border rounded font-medium lg:text-[0.85rem] border-blue-400'
 const headingClass = 'text-left lg:text-[1.5rem] text-[4.25vw] text-[#0A1A4A] m-0 leading-8'
 
-const btnClass = (enabled: boolean) =>
-  `w-full p-3 flex rounded justify-center items-center lg:text-[1rem] text-[0.85rem] font-semibold text-white ${
-    enabled ? 'bg-blue-700' : 'bg-gray-400 cursor-not-allowed'
-  }`
+// const btnClass = (enabled: boolean) =>
+//   `w-full p-3 flex rounded justify-center items-center lg:text-[1rem] text-[0.85rem] font-semibold text-white ${
+//     enabled ? 'bg-blue-700' : 'bg-gray-400 cursor-not-allowed'
+//   }`
 
+  const btnClass = (enabled: boolean) =>
+    `w-full p-3 flex rounded-xl justify-center items-center lg:text-[0.9rem] text-[0.85rem] font-semibold text-black  ${
+      enabled
+        ? 'bg-(--darkyellow) text-black border-2 shadow-[2px_2px_0px_black]'
+        : 'bg-gray-400 text-white'
+    }`
 const optionClass = (selected: boolean, disabled = false) =>
   `lg:px-6 px-6 py-2.5 border rounded font-medium lg:text-[0.85rem] transition ${
     selected ? 'bg-blue-700 text-white border-blue-700' : 'border-blue-400'
