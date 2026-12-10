@@ -25,7 +25,7 @@ export default function IbFooterCard() {
             Book A Free Trial Class
           </button>
         </div>
-        <div className="w-full lg:w-[50%] px-4">
+        <div className="w-full lg:w-[50%] ">
           <Image src={TutorStudentImage} alt="TutorStudentImage" />
         </div>
       </div>

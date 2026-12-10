@@ -81,7 +81,7 @@ export const SudentsWin = () => {
           >
             {STUDENT_DATA?.map((data, index) => (
               <SwiperSlide key={index}>
-                <div className="flex flex-col rounded-2xl min-h-[220px] shadow-[2px_2px_17.1px_0px_rgba(0,0,0,0.10)] p-4 bg-white">
+                <div className="flex flex-col rounded-2xl min-h-[220px] shadow-[2px_2px_17.1px_0px_rgba(0,0,0,0.10)] p-4 bg-white justify-center">
                   {/* Student Info */}
                   <div className="flex items-center gap-4 mb-6">
                     <div className="w-20">
@@ -100,37 +100,23 @@ export const SudentsWin = () => {
 
                   {/* Scores */}
                   <div className="flex gap-4 items-center text-[#3A4A6A]">
-                    <div className="bg-pink-100 p-2 min-w-[120px] flex flex-col justify-center items-center rounded-2xl">
+                    <div className="bg-pink-100 p-2 w-[50%] lg:min-w-[160px] flex flex-col justify-center items-center rounded-2xl">
                       <p className="text-[2rem] md:text-[2.2rem] leading-none text-pink-900 font-bold">
                         {data.before}
                       </p>
                       <p className="text-sm mt-1 text-pink-900  font-bold">Before</p>
                     </div>
 
-                    <div className="w-4 h-6 mt-2">
+                    <div className="w-8 h-8 mt-2">
                       <Image src={Arrow} alt="arrow" className="w-full h-full object-contain" />
                     </div>
 
-                    <div className="bg-green-100 p-2 min-w-[120px] flex flex-col justify-center items-center rounded-2xl">
+                    <div className="bg-green-100 p-2  w-[50%] lg:min-w-[160px] flex flex-col justify-center items-center rounded-2xl">
                       <p className="text-[2rem] md:text-[2.2rem] leading-none font-bold text-green-700">
                         {data.after}
-
-                        {/* <span className="ml-0.5 font-medium  text-base md:text-[1.25rem] text-green-700">
-                          {data.type === 'mark' ? '/100' : data.type === 'grade' ? ' Grade' : ''}
-                        </span> */}
                       </p>
-
                       <p className="text-sm mt-1 text-green-700 font-bold">After</p>
                     </div>
-                  </div>
-
-                  {/* Tag */}
-                  <div className="mt-4">
-                    <span className="inline-flex bg-[#2A51FF] rounded-full px-3 py-2">
-                      <span className="text-white text-sm md:text-base font-medium">
-                        {data.tag}
-                      </span>
-                    </span>
                   </div>
                 </div>
               </SwiperSlide>
