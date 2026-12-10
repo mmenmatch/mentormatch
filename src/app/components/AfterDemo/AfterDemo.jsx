@@ -38,7 +38,7 @@ export default function AfterDemo() {
         <h2 className="text-center text-[5vw] lg:text-[2.5rem] m-0 font-bold text-[#0A1A4A] mb-1 lg:mb-4">
           If You Continue After The Demo
         </h2>
-        <div className="flex flex-col gap-4 mt-8">
+        <div className="flex lg:flex-row flex-col gap-4 mt-8">
           {data?.map((ele) => (
             <div className="w-full lg:w-[24%] border-2 border-[#E1E7F8] p-4 rounded-2xl flex flex-col gap-2">
               <Image src={ele.img} alt={ele?.name} width={40} />

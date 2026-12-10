@@ -8,7 +8,7 @@ import type { Country } from 'react-phone-number-input'
 import { AnimatePresence, motion } from 'framer-motion'
 import { SuccessAnimation } from '../SuccessAnimation/SuccessAnimation'
 
-const GRADES = ['Year 12 (DP1)', 'Year 13 (DP2)', 'Pre-IB / MYP']
+const GRADES = ['Grade 11 (DP1)', 'Grade 12 (DP2)', 'MYP 1-5']
 const SUBJECTS = ['Maths', 'Physics', 'Chemistry', 'Biology']
 const PRICE = ['Yes, find my child’s tutor', 'No, this is above my budget']
 
@@ -83,10 +83,10 @@ const IbForm = ({ utm_campaign }: { utm_campaign?: string }) => {
 
   const pricingLabel =
     detectedCountry === 'AE'
-      ? 'Our fee is 70-100 AED/hour'
+      ? 'Our fee is 90-150 AED/hour'
       : detectedCountry === 'IN'
-        ? 'Our fee is ₹1200-₹1500/hour'
-        : 'Our fee is $20-$25/hour'
+        ? 'Our fee is ₹1300-₹2100/hour'
+        : 'Our fee is $25-$40/hour'
 
   const nextStep = () => {
     setDir(1)

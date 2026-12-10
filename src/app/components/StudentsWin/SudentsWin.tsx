@@ -4,13 +4,17 @@ import { Swiper, SwiperSlide } from 'swiper/react'
 import 'swiper/css'
 import 'swiper/css/navigation'
 import Arrow from '../../../../public/assets/Images/arrow.png'
-import Image from '@/app/components/img'
+import Image from 'next/image'
+import PAUL from '../../../../public/assets/Images/Paul.png'
+import Yashwant from '../../../../public/assets/Images/Yaswanth.png'
+import Karim from '../../../../public/assets/Images/Karim.png'
 
 export const SudentsWin = () => {
   const STUDENT_DATA = [
     {
       name: 'Paul',
       subject: 'IB • Maths • Grade 9',
+      img: PAUL,
       before: '3',
       after: '7',
       type: 'mark',
@@ -19,8 +23,8 @@ export const SudentsWin = () => {
     },
     {
       name: 'Yashwant',
-      // img: Sloka,
       subject: 'IBDP • ESS HL',
+      img: Yashwant,
       before: '3',
       after: '6',
       type: 'grade',
@@ -29,8 +33,8 @@ export const SudentsWin = () => {
     },
     {
       name: 'Karim',
-      // img: Adithya,
       subject: 'IB • Maths • Grade 9',
+      img: Karim,
       before: '4',
       after: '7',
       type: 'percentage',
@@ -80,6 +84,9 @@ export const SudentsWin = () => {
                 <div className="flex flex-col rounded-2xl min-h-[220px] shadow-[2px_2px_17.1px_0px_rgba(0,0,0,0.10)] p-4 bg-white">
                   {/* Student Info */}
                   <div className="flex items-center gap-4 mb-6">
+                    <div className="w-20">
+                      <Image src={data?.img} alt={data?.name} />
+                    </div>
                     <div>
                       <p className="text-xl md:text-[1.6rem] leading-none font-bold mb-2">
                         {data.name}
