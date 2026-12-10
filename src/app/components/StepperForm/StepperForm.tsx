@@ -157,8 +157,8 @@ const StepperForm = ({ utm_campaign }: any) => {
   const grade = watch('grade')
   const city = watch('city')
 
-  const step1Valid = childName?.trim()?.length > 3 && grade?.length > 0
-  const step2Valid = subject?.length > 0 && curriculum?.length > 0
+  const step1Valid = childName?.trim()?.length > 3 && curriculum?.length > 0
+  const step2Valid = subject?.length > 0 && grade?.length > 0
     const step2ValidIndia = subject?.length > 0 && curriculum?.length > 0 && city
     const validation2 = indiaPage ? step2ValidIndia : step2Valid
   const step3Valid = !!phone && isValidPhoneNumber(phone) && pricingAccepted?.length > 0
@@ -233,8 +233,10 @@ const StepperForm = ({ utm_campaign }: any) => {
   }
 
   const btnClass = (valid: any) =>
-    `w-full p-3 flex rounded justify-center items-center lg:text-[1rem] text-[0.85rem] font-semibold text-white ${
-      valid ? 'bg-blue-700' : 'bg-gray-400'
+    `w-full p-3 flex rounded-xl justify-center items-center lg:text-[0.9rem] text-[0.85rem] font-semibold text-black  ${
+      valid
+        ? 'bg-(--darkyellow) text-black border-2 shadow-[2px_2px_0px_black]'
+        : 'bg-gray-400 text-white'
     }`
 
   const BackLink = () => (
@@ -289,13 +291,13 @@ const StepperForm = ({ utm_campaign }: any) => {
           >
             {stepper === 0 && (
               <div className="w-full flex flex-col justify-center  h-auto mt-3">
-                <h2 className="text-center lg:text-[1.3rem] text-[4.25vw] m-0 leading-8 mb-1 ">
-                  Book Your Child’s Free 1:1 Demo Class
+                <h2 className="text-center lg:text-[1.3rem] text-[4vw] m-0 leading-8 mb-1 ">
+                  Book Your Child’s Free 1:1 Demo
                 </h2>
-                <p className="text-center text-gray-500 lg:text-[0.8rem] text-[3.5vw] font-medium leading-6">
+                {/* <p className="text-center text-gray-500 lg:text-[0.8rem] text-[3.5vw] font-medium leading-6">
                   Tell us a little about your child and we’ll match the right tutor.
-                </p>
-                <div className="flex flex-col gap-4 mt-4">
+                </p> */}
+                <div className="flex flex-col gap-4 mt-2">
                   <div className="w-full flex flex-col gap-2">
                     <label className="block text-[3.5vw] lg:text-[0.9rem]  font-medium text-gray-700 ">
                       Child's Name <span className="text-red-500">*</span>
@@ -309,7 +311,29 @@ const StepperForm = ({ utm_campaign }: any) => {
                       <p className="text-red-500 text-xs">{errors.childName.message}</p>
                     )}
                   </div>
-                  <div className="mb-2">
+
+                  <div className="">
+                    <label className="block text-[3.5vw] lg:text-[0.9rem]  font-medium text-gray-700">
+                      Select Your Child's Curriculum <span className="text-red-500">*</span>
+                    </label>
+                    <div className="flex flex-wrap justify-start gap-2 lg:gap-3 mt-4">
+                      {CURRICULUM?.map((ele) => (
+                        <button
+                          type="button"
+                          key={ele}
+                          className={`lg:px-6 px-6 py-2.5 border rounded font-medium text-[3.5vw] lg:text-[0.85rem] ${
+                            watch('curriculum') === ele
+                              ? 'bg-blue-700 text-white   border-blue-700'
+                              : 'border-blue-400'
+                          }`}
+                          onClick={() => handleCurriculumSelect(ele)}
+                        >
+                          {ele}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                  {/* <div className="mb-2">
                     <label className="block text-[3.5vw] lg:text-[0.9rem] font-medium text-gray-700 text-left">
                       Select Your Child's Grade <span className="text-red-500">*</span>
                     </label>
@@ -329,8 +353,7 @@ const StepperForm = ({ utm_campaign }: any) => {
                         </button>
                       ))}
                     </div>
-                  </div>
-
+                  </div> */}
                   <button
                     type="button"
                     onClick={nextButton}
@@ -347,13 +370,13 @@ const StepperForm = ({ utm_campaign }: any) => {
             )}
             {stepper === 1 && (
               <div className="w-full flex flex-col justify-center  h-auto mt-3">
-                <h2 className="text-center text-[1rem] m-0 leading-8 mb-1 ">
+                <h2 className="text-center lg:text-[1rem] text-[3.8vw] m-0 leading-6 mb-1 ">
                   Which Subject Does Your Child Need a Boost In?{' '}
                 </h2>
-                <p className="text-center text-gray-500 text-[0.8rem] font-medium leading-5">
+                {/* <p className="text-center text-gray-500 text-[0.8rem] font-medium leading-5">
                   Choose the subject and curriculum. We’ll match a tutor who teaches exactly
                   that.{' '}
-                </p>
+                </p> */}
                 {/* <p className="text-center">We'd love to know who's joining the Mentor Match family</p> */}
                 <div className="w-full mt-4 flex flex-col gap-6">
                   <div className="">
@@ -365,7 +388,7 @@ const StepperForm = ({ utm_campaign }: any) => {
                         <button
                           type="button"
                           key={ele}
-                          className={`lg:px-5 px-6 py-2.5 border rounded font-medium lg:text-[0.85rem] ${
+                          className={`lg:px-5 px-6 py-2.5 border rounded font-medium text-[3.5vw] lg:text-[0.85rem] ${
                             watch('subject') === ele
                               ? 'bg-blue-700 text-white border-blue-700'
                               : 'border-blue-400'
@@ -377,21 +400,21 @@ const StepperForm = ({ utm_campaign }: any) => {
                       ))}
                     </div>
                   </div>
-                  <div className="">
-                    <label className="block text-[3.5vw] lg:text-[0.9rem]  font-medium text-gray-700">
-                      Select Your Child's Curriculum <span className="text-red-500">*</span>
+                  <div className="mb-2">
+                    <label className="block text-[3.5vw] lg:text-[0.9rem] font-medium text-gray-700 text-left">
+                      Select Your Child's Grade <span className="text-red-500">*</span>
                     </label>
-                    <div className="flex flex-wrap justify-start gap-2 lg:gap-3 mt-4">
-                      {CURRICULUM?.map((ele) => (
+                    <div className="flex flex-wrap justify-start lg:gap-2.5  gap-2 mt-2">
+                      {Grade.map((ele) => (
                         <button
                           type="button"
                           key={ele}
                           className={`lg:px-6 px-6 py-2.5 border rounded font-medium lg:text-[0.85rem] ${
-                            watch('curriculum') === ele
-                              ? 'bg-blue-700 text-white   border-blue-700'
+                            watch('grade') === ele
+                              ? 'bg-blue-700 text-white  border-blue-700'
                               : 'border-blue-400'
                           }`}
-                          onClick={() => handleCurriculumSelect(ele)}
+                          onClick={() => handleGradeSelect(ele)}
                         >
                           {ele}
                         </button>
@@ -439,12 +462,12 @@ const StepperForm = ({ utm_campaign }: any) => {
             )}
             {stepper === 2 && (
               <div className="w-full flex flex-col mt-3">
-                <h2 className="text-center text-[1.2rem] m-0 leading-8 mb-1">
+                <h2 className="text-center lg:text-[1rem] text-[3.8vw] m-0 leading-8 mb-1">
                   Your Free Demo Class Is One Tap Away{' '}
                 </h2>
-                <p className="text-center text-gray-500 text-[0.8rem] font-medium leading-5">
+                {/* <p className="text-center text-gray-500 text-[0.8rem] font-medium leading-5">
                   We’ll share your tutor and class timing on this number.{' '}
-                </p>{' '}
+                </p>{' '} */}
                 <div className="flex flex-col gap-2">
                   <div className="flex flex-col gap-2 my-4">
                     <label className="block text-[3.5vw] lg:text-[0.9rem]  font-medium text-gray-700">

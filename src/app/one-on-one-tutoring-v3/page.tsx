@@ -9,6 +9,7 @@ import { Faqs } from '../components/Faqs/Faqs'
 import { TutorSection } from '../components/TutorSection/TutorSection'
 import { FooterBanner } from '../components/FooterBanner/FooterBanner'
 import OneOnOneOnlineTutoringV2 from '../components/OneOnOneOnlineTutoringV2/OneOnOneOnlineTutoringV2'
+import FloatingCTA from '../components/FloatingCTA/FloatingCTA'
 
 export const metadata: Metadata = {
   title: '1 on 1 Online Tuition | Mentor Match',
@@ -40,7 +41,7 @@ export default function page() {
           <TutorSection />
           <Faqs />
           <Footer />
-          <FooterBanner />
+          <FooterBanner /> <FloatingCTA />
         </div>
       </div>
     </div>

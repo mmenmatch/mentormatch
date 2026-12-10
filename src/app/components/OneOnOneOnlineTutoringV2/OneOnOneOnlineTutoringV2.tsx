@@ -6,12 +6,14 @@ import GoogleTag from '../../../../public/assets/Images/google-tag.png'
 import OnlineTutoring from '../../../../public/assets/Images/one-one-v3.webp'
 
 export default function OneOnOneOnlineTutoringV2() {
+      const curriculum = ['Maths', 'Science', 'Grade 6 to 12']
+
   return (
     <div>
       <div className="mx-auto flex bg-[linear-gradient(180deg,_#0285FA_-20.54%,_#006CFF_50.79%)]">
         <div className="max-w-360 w-full flex md:flex-row flex-col lg:gap-4 gap-8 mx-auto md:px-16 px-4 md:py-12 py-10 ">
-          <div className="md:w-[50%] w-full text-white flex flex-col justify-center md:gap-6 gap-4">
-            <h1 className="md:text-[2.2rem] m-0 text-[6.5vw] leading-[150%] font-bold">
+          <div className="md:w-[50%] w-full text-white flex flex-col justify-center md:gap-4 gap-4">
+            {/* <h1 className="md:text-[2.2rem] m-0 text-[6.5vw] leading-[150%] font-bold">
               <span className="w-auto bg-[#FFF116] leading-[100%] text-black px-2 rounded-sm">
                 {' '}
                 1:1 Online Tuition
@@ -25,11 +27,36 @@ export default function OneOnOneOnlineTutoringV2() {
                   className="absolute left-0 w-full bottom-0"
                 />
               </span>
+            </h1> */}
+            <h1 className="md:text-[2.25rem] m-0 text-[6vw] leading-[150%] font-bold">
+              <span className="w-auto bg-[rgb(255,241,22)] leading-[100%] text-black px-2 rounded-sm">
+                {' '}
+                1:1 Online Tuition
+              </span>{' '}
+              for IB, CBSE and Cambridge Familes
+              {/* <span className="relative ml-2  inline-block">
+                IB & IGCSE Grades
+                <Image
+                  src={TutorLine}
+                  alt="tutorline"
+                  className="absolute left-0 w-full bottom-0"
+                />
+              </span> */}
             </h1>
-            <p className="md:text-[1.2rem] text-[4vw] leading-[130%]  font-medium ">
+            <p className="hidden lg:block md:text-[1.2rem] text-[4vw] leading-[130%]  font-medium ">
               Personalised lessons tailored to IB, IGCSE, A Level & CBSE. Expert tutors, proven
               results, and first class is free.{' '}
-            </p>
+            </p>{' '}
+            <div className="w-full flex gap-2  lg:hidden">
+              {curriculum?.map((ele) => (
+                <p className="px-4 py-2 text-black font-semibold bg-white rounded shadow-[0px_2px_0px_rgb(216,216,216)]">
+                  {ele}
+                </p>
+              ))}
+            </div>
+            <div className="w-50 ">
+              <Image src={GoogleTag} alt="hero" loading="lazy" />
+            </div>
             <div className="md:w-[100%] w-full relative flex justify-end items-end">
               <Image
                 src={OnlineTutoring}
@@ -42,9 +69,9 @@ export default function OneOnOneOnlineTutoringV2() {
           <div className="md:w-[50%] flex flex-col justify-center gap-4 items-center ">
             <StepperForm />
             <div className="w-full flex gap-8 justify-center items-center">
-              <div className="w-50 ">
+              {/* <div className="w-50 ">
                 <Image src={GoogleTag} alt="hero" loading="lazy" />
-              </div>
+              </div> */}
               {/* <div className=" flex items-center gap-1 justify-center">
                 <Image
                   src={HeroStudentAvatar}

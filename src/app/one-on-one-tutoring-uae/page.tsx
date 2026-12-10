@@ -10,6 +10,8 @@ import { TutorSection } from '../components/TutorSection/TutorSection'
 import { FooterBanner } from '../components/FooterBanner/FooterBanner'
 // import OneOnOneOnlineTutoringV2 from '../components/OneOnOneOnlineTutoringV2/OneOnOneOnlineTutoringV2'
 import OneOnOneOnlineTutoringIndia from '../components/OneOnOneOnlineTutoringIndia/OneOnOneOnlineTutoringIndia'
+import FloatingCTA from '../components/FloatingCTA/FloatingCTA'
+
 export const metadata: Metadata = {
   title: '1:1 Online Tuition for IB,IGCSE and Cambridge | Mentor Match',
   description:
@@ -43,6 +45,7 @@ export default function page() {
           <Faqs type="india" />
           <Footer />
           <FooterBanner />
+          <FloatingCTA />
         </div>
       </div>
     </div>
