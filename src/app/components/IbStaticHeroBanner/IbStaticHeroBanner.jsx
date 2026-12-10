@@ -48,7 +48,7 @@ export default function IbStaticHeroBanner() {
             <li>Regular parent progress reports and PTMs</li>
           </ul>
 
-          <div className="flex justify-start gap-4 mt-4 w-full">
+          <div className="flex justify-center lg:justify-start gap-8 lg:gap-6 mt-4 w-full">
             {countsData.map((ele) => (
               <div className="flex flex-col  items-center text-center" key={ele.id}>
                 <div className="h-[9vw] lg:h-12 flex items-center">
@@ -58,7 +58,7 @@ export default function IbStaticHeroBanner() {
                     </p>
                   ) : (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <Image src={ele.image} alt={ele.name} className=" lg:h-10 w-auto" />
+                    <Image src={ele.image} alt={ele.name} className=" h-8 lg:h-10 w-auto" />
                   )}
                 </div>
                 <p className="text-[2.8vw] lg:text-[0.9rem]">{ele.name}</p>

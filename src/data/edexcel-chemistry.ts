@@ -7,9 +7,9 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
       count: 191,
       paper1: 115,
       paper2: 76,
-      metaTitle: 'IGCSE Chemistry Principles of Chemistry 1 Past Papers',
+      metaTitle: 'Edexcel IGCSE Chemistry Papers: Principles of Chemistry 1',
       metaDescription:
-        'Practise Edexcel IGCSE Chemistry Principles of Chemistry 1 past paper questions from Paper 1, Paper 2, with answers and mark schemes.',
+        'Edexcel IGCSE Chemistry past papers by topic (4CH1): Principles of Chemistry 1, 191 questions from Papers 1 and 2, with mark schemes.',
     },
     {
       name: 'Inorganic Chemistry 1',
@@ -17,9 +17,9 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
       count: 167,
       paper1: 125,
       paper2: 42,
-      metaTitle: 'IGCSE Chemistry Inorganic Chemistry 1 Past Paper Questions',
+      metaTitle: 'Edexcel IGCSE Chemistry Past Papers: Inorganic Chemistry 1',
       metaDescription:
-        'Practise Edexcel IGCSE Chemistry Inorganic Chemistry 1 past paper questions from Paper 1, Paper 2, with answers and mark schemes.',
+        'Edexcel IGCSE Chemistry past papers by topic (4CH1): Inorganic Chemistry 1, 167 questions from Papers 1 and 2, with mark schemes.',
     },
     {
       name: 'Physical Chemistry 1',
@@ -27,9 +27,9 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
       count: 9,
       paper1: 2,
       paper2: 7,
-      metaTitle: 'IGCSE Chemistry Physical Chemistry 1 Past Paper Questions',
+      metaTitle: 'Edexcel IGCSE Chemistry Past Papers: Physical Chemistry 1',
       metaDescription:
-        'Practise Edexcel IGCSE Chemistry Physical Chemistry 1 past paper questions from Paper 1, Paper 2, with answers and mark schemes.',
+        'Edexcel IGCSE Chemistry past papers by topic (4CH1): Physical Chemistry 1, 9 questions from Papers 1 and 2, with mark schemes.',
     },
     {
       name: 'Organic Chemistry 1',
@@ -37,9 +37,9 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
       count: 39,
       paper1: 2,
       paper2: 37,
-      metaTitle: 'IGCSE Chemistry Organic Chemistry 1 Past Paper Questions',
+      metaTitle: 'Edexcel IGCSE Chemistry Past Papers: Organic Chemistry 1',
       metaDescription:
-        'Practise Edexcel IGCSE Chemistry Organic Chemistry 1 past paper questions from Paper 1, Paper 2, with answers and mark schemes.',
+        'Edexcel IGCSE Chemistry past papers by topic (4CH1): Organic Chemistry 1, 39 questions from Papers 1 and 2, with mark schemes.',
     },
     {
       name: 'Principles of Chemistry 2',
@@ -47,9 +47,9 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
       count: 45,
       paper1: 29,
       paper2: 16,
-      metaTitle: 'IGCSE Chemistry Principles of Chemistry 2 Past Papers',
+      metaTitle: 'Edexcel IGCSE Chemistry Papers: Principles of Chemistry 2',
       metaDescription:
-        'Practise Edexcel IGCSE Chemistry Principles of Chemistry 2 past paper questions from Paper 1, Paper 2, with answers and mark schemes.',
+        'Edexcel IGCSE Chemistry past papers by topic (4CH1): Principles of Chemistry 2, 45 questions from Papers 1 and 2, with mark schemes.',
     },
     {
       name: 'Inorganic Chemistry 2',
@@ -57,9 +57,9 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
       count: 73,
       paper1: 24,
       paper2: 49,
-      metaTitle: 'IGCSE Chemistry Inorganic Chemistry 2 Past Paper Questions',
+      metaTitle: 'Edexcel IGCSE Chemistry Past Papers: Inorganic Chemistry 2',
       metaDescription:
-        'Practise Edexcel IGCSE Chemistry Inorganic Chemistry 2 past paper questions from Paper 1, Paper 2, with answers and mark schemes.',
+        'Edexcel IGCSE Chemistry past papers by topic (4CH1): Inorganic Chemistry 2, 73 questions from Papers 1 and 2, with mark schemes.',
     },
     {
       name: 'Physical Chemistry 2',
@@ -67,9 +67,9 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
       count: 33,
       paper1: 26,
       paper2: 7,
-      metaTitle: 'IGCSE Chemistry Physical Chemistry 2 Past Paper Questions',
+      metaTitle: 'Edexcel IGCSE Chemistry Past Papers: Physical Chemistry 2',
       metaDescription:
-        'Practise Edexcel IGCSE Chemistry Physical Chemistry 2 past paper questions from Paper 1, Paper 2, with answers and mark schemes.',
+        'Edexcel IGCSE Chemistry past papers by topic (4CH1): Physical Chemistry 2, 33 questions from Papers 1 and 2, with mark schemes.',
     },
     {
       name: 'Organic Chemistry 2',
@@ -77,9 +77,9 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
       count: 16,
       paper1: 2,
       paper2: 14,
-      metaTitle: 'IGCSE Chemistry Organic Chemistry 2 Past Paper Questions',
+      metaTitle: 'Edexcel IGCSE Chemistry Past Papers: Organic Chemistry 2',
       metaDescription:
-        'Practise Edexcel IGCSE Chemistry Organic Chemistry 2 past paper questions from Paper 1, Paper 2, with answers and mark schemes.',
+        'Edexcel IGCSE Chemistry past papers by topic (4CH1): Organic Chemistry 2, 16 questions from Papers 1 and 2, with mark schemes.',
     },
   ],
   questions: {
@@ -108,7 +108,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '76% with or without working scores 2 18.62 x 100 (1) 24.50 = 76',
             markScheme:
-              'Marking points:\n76% with or without working scores 2\n18.62 x 100 (1)\n24.50\n= 76 (1)\n\nAdditional guidance:\nNo ECF on this question\n0.76 scores 1\n\nTotal: 2 marks',
+              '76% with or without working scores 2\n18.62 x 100 [1]\n24.50\n= 76 [1]\n\nMarking notes:\nNo ECF on this question\n0.76 scores 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -138,7 +138,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '3 x 98 = 294 (1) 502 + (5 x 98) = 992 / (3 x 98) + (5 x 136) + 18 = 992 (1) 294 x 100 = 29.63709677 (1) 992',
             markScheme:
-              'Marking points:\n3 x 98 = 294 (1)\n502 + (5 x 98) = 992 /\n(3 x 98) + (5 x 136) + 18 = 992 (1)\n294 x 100 = 29.63709677 (1)\n992\n\nAdditional guidance:\n29.64/ 29.6/ 30 shown with no working,\nscores 1 only\nIf working shown mark as indicated\nFor MP3: allow 2 or more s.f., answer must be\ncorrectly rounded\nallow ecf for MP3 only if:\n-numerator is attempt at some multiple of 98 -\ndenominator is attempt using all Mr values from\neither reactants or products\nAND\nanswer <100%\n\nTotal: 3 marks',
+              '3 x 98 = 294 [1]\n502 + (5 x 98) = 992 / (3 x 98) + (5 x 136) + 18 = 992 [1]\n294 x 100 = 29.63709677 [1]\n992\n\nMarking notes:\n29.64/ 29.6/ 30 shown with no working, scores 1 only\nIf working shown mark as indicated\nFor MP3: allow 2 or more s.f., answer must be correctly rounded\nallow ecf for MP3 only if:\n-numerator is attempt at some multiple of 98 - denominator is attempt using all Mr values from either reactants or products\nAND\nanswer <100%',
             markSchemeDiagrams: [],
           },
         ],
@@ -168,7 +168,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'an explanation linking • find a use for {calcium sulfate / water / waste product(s) / all products} (1) • so the (formula) mass of the desired product increases (1) OR • find a use for {all products / calcium sulfate and water} (1) • so atom economy is 100% (1)',
             markScheme:
-              'Marking points:\nan explanation linking\n• find a use for {calcium sulfate / water / waste\nproduct(s) / all products} (1)\n• so the (formula) mass of the desired product\nincreases (1)\nOR\n• find a use for {all products / calcium sulfate and\nwater} (1)\n• so atom economy is 100% (1)\n\nAdditional guidance:\nMP2 dependent on MP1 in both options\nignore find an alternative reaction\nallow specified use, even if incorrect\nallow ‘amount’\n\nTotal: 2 marks',
+              'an explanation linking\n• find a use for {calcium sulfate / water / waste product(s) / all products} [1]\n• so the (formula) mass of the desired product\nincreases [1]\nOR\n• find a use for {all products / calcium sulfate and water} [1]\n• so atom economy is 100% [1]\n\nMarking notes:\nMP2 dependent on MP1 in both options\nignore find an alternative reaction\nallow specified use, even if incorrect\nallow ‘amount’',
             markSchemeDiagrams: [],
           },
         ],
@@ -197,7 +197,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'hydrogen + oxygen → (1) → water (1)',
             markScheme:
-              'Marking points:\nhydrogen + oxygen → (1)\n→ water (1)\nn umber\n\nAdditional guidance:\nreject if additional reactants\nreject hydrogen oxide/ hydroxide or if additional products\nallow 2H2 + O2 → 2H2O (2)\nall three formulae correct but incorrect balancing scores 1\nallow incorrect format of capital letters and subscripts\nif symbols and words both given, ignore symbols\n\nTotal: 2 marks',
+              'hydrogen + oxygen → [1]\n→ water [1]\nn umber\n\nMarking notes:\nreject if additional reactants\nreject hydrogen oxide/ hydroxide or if additional products\nallow 2H2 + O2 → 2H2O (2) all three formulae correct but incorrect balancing scores 1\nallow incorrect format of capital letters and subscripts if symbols and words both given, ignore symbols',
             markSchemeDiagrams: [],
           },
         ],
@@ -226,7 +226,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '189 with or without working scores 2 65 + (14 x 2) + (16 x 6) = (1) = 189',
             markScheme:
-              'Marking points:\n189 with or without working scores 2\n65 + (14 x 2) + (16 x 6) = (1)\n= 189 (1)\n\nAdditional guidance:\none error (i.e. incorrect Ar / one error in x2 or x3) in\nexpression, but correctly evaluated scores 1\nexamples (working needed if not 189)\n65 + (14 + 16) x 2 = 125 (1)\n65 + 14 + 6 x 16 = 175 (1)\n64 + (14 x 2) + (16 x 6) = 188 (1)\n(65 x 2) + (14 x 2) + (16 x 6) = 254 (1)\n\nTotal: 2 marks',
+              '189 with or without working scores 2\n65 + (14 x 2) + (16 x 6) = [1]\n= 189 [1]\n\nMarking notes:\none error (i.e. incorrect Ar / one error in x2 or x3) in expression, but correctly evaluated scores 1 examples (working needed if not 189)\n65 + (14 + 16) x 2 = 125 (1)\n65 + 14 + 6 x 16 = 175 (1)\n64 + (14 x 2) + (16 x 6) = 188 (1) (65 x 2) + (14 x 2) + (16 x 6) = 254 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -255,7 +255,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Copper oxide + carbon → copper + carbon dioxide',
             markScheme:
-              'Marking points:\ncopper oxide + carbon → copper + carbon dioxide\n\nAdditional guidance:\nallow 2CuO + C → 2Cu + CO2 (1)\nincorrectly balanced equation scores 0\nallow = for →\nignore heat\n\nTotal: 1 mark',
+              'copper oxide + carbon → copper + carbon dioxide\n\nMarking notes:\nallow 2CuO + C → 2Cu + CO2 (1)\nincorrectly balanced equation scores 0\nallow = for →\nignore heat',
             markSchemeDiagrams: [],
           },
         ],
@@ -284,7 +284,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Aq (1) KNO3',
             markScheme:
-              'Marking points:\naq (1)\nKNO3 (1)\n\nAdditional guidance:\nallow AQ / Aq / aQ\nreject aqueous\nallow NO3K / K(NO3) / (NO3)K\nreject any other formula\nall letters must be capitals. The 3 must be a subscript.\n\nTotal: 2 marks',
+              'aq [1]\nKNO3 [1]\n\nMarking notes:\nallow AQ / Aq / aQ\nreject aqueous\nallow NO3K / K(NO3) / (NO3)K\nreject any other formula all letters must be capitals. The 3 must be a subscript.',
             markSchemeDiagrams: [],
           },
         ],
@@ -314,7 +314,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D A, B and C are incorrect because hydrogen ions concentration decreases and the pH increases',
             markScheme:
-              'Marking points:\nD\nA, B and C are incorrect because hydrogen ions concentration decreases and the pH increases\n\nTotal: 1 mark',
+              'Correct answer: D (A, B and C are incorrect because hydrogen ions concentration decreases and the pH increases)',
             markSchemeDiagrams: [],
           },
         ],
@@ -343,7 +343,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'C 24.5 A, B and D are incorrect as the concentration g dm-3 is 24.5 g dm-3',
             markScheme:
-              'Marking points:\nC 24.5\nA, B and D are incorrect as the concentration g dm-3 is 24.5 g dm-3\n\nTotal: 1 mark',
+              'Correct answer: C (24.5)\n\nMarking notes:\nA, B and D are incorrect as the concentration g dm-3 is 24.5 g dm-3',
             markSchemeDiagrams: [],
           },
         ],
@@ -373,7 +373,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B Fractional distillation A, C and D are not correct as they would not separate oxygen and nitrogen',
             markScheme:
-              'Marking points:\nB Fractional distillation\nA, C and D are not correct as they would not separate oxygen and nitrogen\n\nTotal: 1 mark',
+              'Correct answer: B (Fractional distillation)\n\nMarking notes:\nA, C and D are not correct as they would not separate oxygen and nitrogen',
             markSchemeDiagrams: [],
           },
         ],
@@ -403,7 +403,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'N2 + 2O2 → 2NO2 (2) all formulae correct (1) balancing of correct formulae for the reaction (1)',
             markScheme:
-              'Marking points:\nN2 + 2O2 → 2NO2 (2)\nall formulae correct (1)\nbalancing of correct formulae for the reaction (1)\n\nAdditional guidance:\ndo not penalise incorrect cases\naccept = / ⇌\nignore state symbols\nreject superscripts\nallow multiples\n\nTotal: 2 marks',
+              'N2 + 2O2 → 2NO2 [2]\nall formulae correct [1]\nbalancing of correct formulae for the reaction [1]\n\nMarking notes:\ndo not penalise incorrect cases\naccept = / ⇌\nignore state symbols\nreject superscripts\nallow multiples',
             markSchemeDiagrams: [],
           },
         ],
@@ -433,7 +433,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Formula mass of Cu2CO3(OH)2: (63.5×2)+12+(16×3)+16+1)x2) = 221 (1) 22.1 = 0.1 (1) 221 0.1 x 2 = 0.2 (1) 0.2 x 79.5 = 15.9',
             markScheme:
-              'Marking points:\nformula mass of Cu2CO3(OH)2:\n(63.5×2)+12+(16×3)+((16+1)x2) = 221 (1)\n22.1 = 0.1 (1)\n221\n0.1 x 2 = 0.2 (1)\n0.2 x 79.5 = 15.9 (1)\n\nAdditional guidance:\n15.9 gains 4 marks with or without working\nallow ECF throughout\nalternative method:\n(63.5×2)+12+(16×3)+((16+1)x2) = 221 (1)\nmole ratio 1 mole: 2 moles CuO (1)\n221g malachite : 2 x 79.5 =159g CuO (1)\n22.1 malachite : 159 x 22.1/221 = 15.9g (1)\n31.8 (g) scores 3\n7.95 (g) scores 3\n\nTotal: 4 marks',
+              'formula mass of Cu2CO3(OH)2:\n(63.5×2)+12+(16×3)+((16+1)x2) = 221 [1]\n22.1 = 0.1 [1]\n221\n0.1 x 2 = 0.2 [1]\n0.2 x 79.5 = 15.9 [1]\n\nMarking notes:\n15.9 gains 4 marks with or without working\nallow ECF throughout alternative method:\n(63.5×2)+12+(16×3)+((16+1)x2) = 221 (1) mole ratio 1 mole: 2 moles CuO (1)\n221g malachite : 2 x 79.5 =159g CuO (1)\n22.1 malachite : 159 x 22.1/221 = 15.9g (1)\n31.8 (g) scores 3\n7.95 (g) scores 3',
             markSchemeDiagrams: [],
           },
         ],
@@ -463,7 +463,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two reasons valid for this process • not enough magnesium used (1) • not all titanium oxide reacted (1) • magnesium reacts with something else (1) • some titanium lost during {separation / purification}',
             markScheme:
-              'Marking points:\nany two reasons valid for this process\n• not enough magnesium used (1)\n• not all titanium oxide reacted (1)\n• magnesium reacts with something else (1)\n• some titanium lost during {separation /\npurification} (1)\n\nAdditional guidance:\nallow impurities in reactants\nallow not all reactants used\nallow incomplete reaction\nallow side reactions\nallow practical losses during {separation / purification}\nallow left on equipment\nignore spillages\nignore reactants /products lost\n\nTotal: 2 marks',
+              'any two reasons valid for this process\n• not enough magnesium used [1]\n• not all titanium oxide reacted [1]\n• magnesium reacts with something else [1]\n• some titanium lost during {separation / purification} [1]\n\nMarking notes:\nallow impurities in reactants\nallow not all reactants used\nallow incomplete reaction\nallow side reactions\nallow practical losses during {separation / purification}\nallow left on equipment\nignore spillages\nignore reactants /products lost',
             markSchemeDiagrams: [],
           },
         ],
@@ -493,7 +493,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '38 with or without working scores 3 marks 48 + (2x16) + (2x24) = 128 (1) 48 x 100 = 37.5 (1) 128 38 %',
             markScheme:
-              'Marking points:\n38 with or without working scores 3 marks\n48 + (2x16) + (2x24) = 128 (1)\n48 x 100 = 37.5 (1)\n128\n38 % (1)\n\nAdditional guidance:\n37.5 with or without working scores 2 marks\nto score MP1, 128 must have working or appear as\ndenominator in MP2\nallow ecf from MP1 as long as working is shown\nallow MP3 for correct rounding of an incorrectly\ncalculated value to 2 sig figs, only if using\nnumbers from the question\n\nTotal: 3 marks',
+              '38 with or without working scores 3 marks\n48 + (2x16) + (2x24) = 128 [1]\n48 x 100 = 37.5 [1]\n128\n38 % [1]\n\nMarking notes:\n37.5 with or without working scores 2 marks to score MP1, 128 must have working or appear as denominator in MP2\nallow ecf from MP1 as long as working is shown\nallow MP3 for correct rounding of an incorrectly calculated value to 2 sig figs, only if using numbers from the question',
             markSchemeDiagrams: [],
           },
         ],
@@ -522,7 +522,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Ammonia + sulfuric acid → (1) → ammonium sulfate',
             markScheme:
-              'Marking points:\nammonia + sulfuric acid → (1)\n→ ammonium sulfate (1)\n\nAdditional guidance:\nreject ammonium\nreject ammonia sulfate\n\nTotal: 2 marks',
+              'ammonia + sulfuric acid → [1]\n→ ammonium sulfate [1]\n\nMarking notes:\nreject ammonium\nreject ammonia sulfate',
             markSchemeDiagrams: [],
           },
         ],
@@ -551,7 +551,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Sedimentation → filtration → chlorination (2) first or last step correct',
             markScheme:
-              'Marking points:\nsedimentation → filtration → chlorination (2)\nfirst or last step correct (1)\n\nTotal: 2 marks',
+              'sedimentation → filtration → chlorination [2]\nfirst or last step correct [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -580,7 +580,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'An explanation linking • gain of electron(s) (1) • one electron',
             markScheme:
-              'Marking points:\nAn explanation linking\n• gain of electron(s) (1)\n• one electron (1)\n\nAdditional guidance:\nMP2 depends on MP1\ngains an electron (2)\n\nTotal: 2 marks',
+              'An explanation linking\n• gain of electron(s) [1]\n• one electron [1]\n\nMarking notes:\nMP2 depends on MP1 gains an electron (2)',
             markSchemeDiagrams: [],
           },
         ],
@@ -609,7 +609,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'B 0.252 is the only correct answer A, C and D are mathematically incorrect',
             markScheme:
-              'Marking points:\nB 0.252 is the only correct answer\nA, C and D are mathematically incorrect\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are mathematically incorrect',
             markSchemeDiagrams: [],
           },
         ],
@@ -639,7 +639,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '3250 (dm3) with or without working scores 2 1 mole CH4 produces 5 moles products (1) 5 x 650 = 3250 (dm3)',
             markScheme:
-              'Marking points:\n3250 (dm3) with or without working scores 2\n1 mole CH4 produces 5 moles products (1)\n5 x 650 = 3250 (dm3) (1)\n\nAdditional guidance:\nallow 1x650 = 650 or 4x650 = 2600 for 1 mark.\n\nTotal: 2 marks',
+              '3250 (dm3) with or without working scores 2\n1 mole CH4 produces 5 moles products [1]\n5 x 650 = 3250 (dm3) [1]\n\nMarking notes:\nallow 1x650 = 650 or 4x650 = 2600 for 1 mark.',
             markSchemeDiagrams: [],
           },
         ],
@@ -669,7 +669,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '825 (g) with or without working scores 3 no moles H2 1800 = 75 (1) 24 no moles CO2 75 = 18.75 (1) 4 mass of CO2 18.75 x 44 g = 825 (g) (1)',
             markScheme:
-              'Marking points:\n825 (g) with or without working scores 3\nno moles H2\n1800 = 75 (1)\n24\nno moles CO2\n75 = 18.75 (1)\n4\nmass of CO2\n18.75 x 44 g = 825 (g) (1)\n\nAdditional guidance:\nallow ECF from incorrect answer but only if using 1800 and 24\nallow ECF from an incorrect calculation of number of moles\n450 with working gains 1 mark\n3300 with working gains 2 marks\n13200 with working gains 2 marks\n\nTotal: 3 marks',
+              '825 (g) with or without working scores 3\nno moles H2\n1800 = 75 [1]\n24\nno moles CO2\n75 = 18.75 [1] [4]\nmass of CO2\n18.75 x 44 g = 825 (g) [1]\n\nMarking notes:\nallow ECF from incorrect answer but only if using 1800 and 24\nallow ECF from an incorrect calculation of number of moles\n450 with working gains 1 mark\n3300 with working gains 2 marks\n13200 with working gains 2 marks',
             markSchemeDiagrams: [],
           },
         ],
@@ -699,7 +699,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '4.515 x 1023 scores 4 with or without working relative formula mass Pb(C2H3O2)2 207 + 2 x (2x12 + 3x1 + 16x2) = 325 (1) moles of Pb(C2H3O2)2 16.25 = 0.05 (1) 325 no of “Pb(C2H3O2)2” 0.05 x 6.02 x 1023 = 3.01 x 1022 (1) no of atoms 15 x 3.01 x 1022 = 4.515 x 1023',
             markScheme:
-              'Marking points:\n4.515 x 1023 scores 4 with or without working\nrelative formula mass Pb(C2H3O2)2\n207 + 2 x (2x12 + 3x1 + 16x2) = 325 (1)\nmoles of Pb(C2H3O2)2\n16.25 = 0.05 (1)\n325\nno of “Pb(C2H3O2)2”\n0.05 x 6.02 x 1023 = 3.01 x 1022 (1)\nno of atoms\n15 x 3.01 x 1022 = 4.515 x 1023 (1)\n\nAdditional guidance:\nallow ECF at all stages\nfor ECF using Avogadro’s number, must x previously\ncalculated attempt at moles using the data in the\nquestion\nallow any number of sig figs except one with correct\nrounding\n3.01x1022 with working scores 3\n1.204x1025 with working scores 2\n1.9565x1026 with working scores 1\n\nTotal: 4 marks',
+              '4.515 x 1023 scores 4 with or without working\nrelative formula mass Pb(C2H3O2)2\n207 + 2 x (2x12 + 3x1 + 16x2) = 325 [1]\nmoles of Pb(C2H3O2)2\n16.25 = 0.05 [1]\n325\nno of “Pb(C2H3O2)2”\n0.05 x 6.02 x 1023 = 3.01 x 1022 [1]\nno of atoms\n15 x 3.01 x 1022 = 4.515 x 1023 [1]\n\nMarking notes:\nallow ECF at all stages for ECF using Avogadro’s number, must x previously calculated attempt at moles using the data in the\nallow any number of sig figs except one with correct rounding\n3.01x1022 with working scores 3\n1.204x1025 with working scores 2\n1.9565x1026 with working scores 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -729,7 +729,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Final answer of 34 with or without working scores 4 total mass = 191 (1) 64 = 0.33507 (1) 191 x 100 = 33.507 (1) = 34',
             markScheme:
-              'Marking points:\nfinal answer of 34 with or without working scores 4\ntotal mass = 191 (1)\n64 = 0.33507 (1)\n191\nx 100 = 33.507 (1)\n= 34 (1)\n\nAdditional guidance:\nallow ecf at MPs 2-4\nMP2 must be for 64/ total mass from MP1\nnote: 63.5/191 is not correct\nMP3 must be for multiplying fraction from MP2\nthat has been produced using question data x 100\nMP4 for rounding correctly number produced\nusing question data to 2s.f. and must be <100%\n33.5/ 33.51 scores 3\n0.33 scores 2\n0.34 scores 3\n33 scores 3\n64/382 x 100 = 17 scores 3\n191/64 x 100 = 298 scores 2\n64/127(.5) x 100 = 50 scores 3\n191/191 x 100 = 100 scores 1\n\nTotal: 4 marks',
+              'final answer of 34 with or without working scores 4 total mass = 191 [1]\n64 = 0.33507 [1]\n191\nx 100 = 33.507 [1]\n= 34 [1]\n\nMarking notes:\nallow ecf at MPs 2-4\nMP2 must be for 64/ total mass from MP1 note: 63.5/191 is not correct\nMP3 must be for multiplying fraction from MP2 that has been produced using question data x 100\nMP4 for rounding correctly number produced using question data to 2s.f. and must be <100%\n33.5/ 33.51 scores 3\n0.33 scores 2\n0.34 scores 3\n33 scores 3\n64/382 x 100 = 17 scores 3\n191/64 x 100 = 298 scores 2\n64/127(.5) x 100 = 50 scores 3\n191/191 x 100 = 100 scores 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -759,7 +759,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Final answer of 490 with or without working scores 2 400 =5 (1) 80 5 x 98 = 490 (1) OR 98 =1.225 (1) 80 1.225 x 400 = 490',
             markScheme:
-              'Marking points:\nfinal answer of 490 with or without working scores 2\n400 =5 (1)\n80\n5 x 98 = 490 (1)\nOR\n98 =1.225 (1)\n80\n1.225 x 400 = 490 (1)\n\nAdditional guidance:\n80/ 400 x 98 = 19.6 scores 1\nallow ecf for MP2 only if MP1 uses 80 and 98\n80/98 x 400 = 326.5 scores 1\nallow ecf for MP2 only if MP1 uses 80 and 98\nallow 490000 kg only if unit given\nallow 490000000 g only if unit given\n\nTotal: 2 marks',
+              'final answer of 490 with or without working scores 2\n400 =5 [1]\n80\n5 x 98 = 490 [1]\nOR\n98 =1.225 [1]\n80\n1.225 x 400 = 490 [1]\n\nMarking notes:\n80/ 400 x 98 = 19.6 scores 1\nallow ecf for MP2 only if MP1 uses 80 and 98\n80/98 x 400 = 326.5 scores 1\nallow ecf for MP2 only if MP1 uses 80 and 98\nallow 490000 kg only if unit given\nallow 490000000 g only if unit given',
             markSchemeDiagrams: [],
           },
         ],
@@ -789,7 +789,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Final answer of 96% with or without working scores 2 672 = 0.96 (1) 700 x 100 = 96',
             markScheme:
-              'Marking points:\nfinal answer of 96% with or without working scores\n2\n672 = 0.96 (1)\n700\nx 100 = 96 (1)\n\nAdditional guidance:\nallow 24/25\nno ecf for MP2\n4 scores 1\n104 scores 1 mark\n\nTotal: 2 marks',
+              'final answer of 96% with or without working scores [2]\n672 = 0.96 [1]\n700\nx 100 = 96 [1]\n\nMarking notes:\nallow 24/25\nno ecf for MP2\n4 scores 1\n104 scores 1 mark',
             markSchemeDiagrams: [],
           },
         ],
@@ -819,7 +819,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two of the following • incomplete reaction • loss {of substance/reactant/product} (during practical)/ practical losses • unwanted reactions / side-reactions',
             markScheme:
-              'Marking points:\nAny two of the following\n• incomplete reaction\n• loss {of substance/reactant/product} (during\npractical)/ practical losses\n• unwanted reactions / side-reactions\n\nAdditional guidance:\nignore impure reactants/ contaminants/ reaction\nconditions/ human error/ measurement errors/\nreversible reaction\nallow reaction incomplete/ reactant left over/ not\nall reactants used\nallow reasonable examples e.g. left in apparatus/\nin transfers/ escape to air/ not in a closed system/\nlost to surroundings\nignore incompetence e.g. spillages\nallow reasonable example e.g product reacts with\nair\nignore waste products/ byproducts\n\nTotal: 2 marks',
+              'Any two of the following\n• incomplete reaction\n• loss {of substance/reactant/product} (during\npractical)/ practical losses\n• unwanted reactions / side-reactions\n\nMarking notes:\nignore impure reactants/ contaminants/ reaction conditions/ human error/ measurement errors/ reversible reaction\nallow reaction incomplete/ reactant left over/ not all reactants used\nallow reasonable examples e.g. left in apparatus/ in transfers/ escape to air/ not in a closed system/ lost to surroundings\nignore incompetence e.g. spillages\nallow reasonable example e.g product reacts with air\nignore waste products/ byproducts',
             markSchemeDiagrams: [],
           },
         ],
@@ -849,7 +849,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '162.5 with or without working scores 2 marks 56 + 35.5 + 35.5 + 35.5 (1) = 162.5',
             markScheme:
-              'Marking points:\n162.5 with or without working scores 2 marks\n56 + 35.5 + 35.5 + 35.5 (1)\n= 162.5 (1)\n\nAdditional guidance:\nallow\n91.5 scores 1 mark\n\nTotal: 2 marks',
+              '162.5 with or without working scores 2 marks\n56 + 35.5 + 35.5 + 35.5 [1]\n= 162.5 [1]\n\nMarking notes:\nallow\n91.5 scores 1 mark',
             markSchemeDiagrams: [],
           },
         ],
@@ -878,7 +878,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any one of the following • shiny • high {melting / boiling} point • good conductor of {electricity / heat} • malleable / ductile • grey coloured',
             markScheme:
-              'Marking points:\nany one of the following\n• shiny\n• high {melting / boiling} point\n• good conductor of {electricity / heat}\n• malleable / ductile\n• grey coloured\n\nAdditional guidance:\nallow easily shaped / can be drawn into wires\nallow silver coloured\nignore density / sonorous / solid\nignore strength / strong / hard\n\nTotal: 1 mark',
+              'any one of the following\n• shiny\n• high {melting / boiling} point\n• good conductor of {electricity / heat}\n• malleable / ductile\n• grey coloured\n\nMarking notes:\nallow easily shaped / can be drawn into wires\nallow silver coloured\nignore density / sonorous / solid\nignore strength / strong / hard',
             markSchemeDiagrams: [],
           },
         ],
@@ -906,7 +906,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '2.8.2',
-            markScheme: 'Marking points:\n2.8.2\n\nTotal: 1 mark',
+            markScheme: '2.8.2',
             markSchemeDiagrams: [],
           },
         ],
@@ -936,7 +936,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'MP1 for dividing by atomic mass Mg : Cl 1.20 : 3.55 (1) 24.0 35.5 MP2 for deriving ratio from MP1 0.05 : 0.1 OR 1 : 2 (1) MP3 for formula using ratio in MP2 MgCl2',
             markScheme:
-              'Marking points:\nMP1 for dividing by atomic mass\nMg : Cl\n1.20 : 3.55 (1)\n24.0 35.5\nMP2 for deriving ratio from MP1\n0.05 : 0.1\nOR\n1 : 2 (1)\nMP3 for formula using ratio in MP2\nMgCl2 (1)\n\nAdditional guidance:\nMgCl2 without working scores 0\nAllow ECF\nallow\nMg 24.0 : Cl 35.5 (0)\n1.20 3.55\n20 : 10\nOR\n2 : 1 (1)\nempirical formula Mg2Cl (1)\nreject superscript numbers for MP3 only\n\nTotal: 3 marks',
+              'MP1 for dividing by atomic mass\nMg : Cl\n1.20 : 3.55 [1]\n24.0 35.5\nMP2 for deriving ratio from MP1\n0.05 : 0.1\nOR\n1 : 2 [1]\nMP3 for formula using ratio in MP2\nMgCl2 [1]\n\nMarking notes:\nMgCl2 without working scores 0\nAllow ECF\nallow\nMg 24.0 : Cl 35.5 (0)\n1.20 3.55\n20 : 10\nOR\n2 : 1 (1) empirical formula Mg2Cl (1)\nreject superscript numbers for MP3 only',
             markSchemeDiagrams: [],
           },
         ],
@@ -965,7 +965,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'In either order: calcium chloride (1) water',
             markScheme:
-              'Marking points:\nin either order:\ncalcium chloride (1)\nwater (1)\n\nAdditional guidance:\nallow phonetic spellings but reject calcium chlorine\nallow CaCl2 but formula must be correct for the mark\nignore ‘solution’/ any state symbols\nallow H2O but formula must be correct for the mark\nif three products given, allow (1) only if both correct\nproducts are given.\nfour or more products scores (0)\n\nTotal: 2 marks',
+              'in either order:\ncalcium chloride [1]\nwater [1]\n\nMarking notes:\nallow phonetic spellings but reject calcium chlorine\nallow CaCl2 but formula must be correct for the mark\nignore ‘solution’/ any state symbols\nallow H2O but formula must be correct for the mark if three products given, allow (1) only if both correct products are given. four or more products scores (0)',
             markSchemeDiagrams: [],
           },
         ],
@@ -995,7 +995,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '61 000 / 60 923 cm3 with or without working scores 4 • amount of sodium azide = 110/65 = 1.692… mol (1) • amount of nitrogen = 3/2 x 1.692 = 2.538… mol (1) • volume of nitrogen = 24 x 2.538 = 60.923… dm3 (1) • volume in cm3 = 60.923 x 1000 = 60923/ 61 000 cm3 (1)',
             markScheme:
-              'Marking points:\n61 000 / 60 923 cm3 with or without working scores 4\n• amount of sodium azide = 110/65\n= 1.692… mol (1)\n• amount of nitrogen = 3/2 x 1.692\n= 2.538… mol (1)\n• volume of nitrogen = 24 x 2.538\n= 60.923… dm3 (1)\n• volume in cm3 = 60.923 x 1000\n= 60923/ 61 000 cm3 (1)\n\nAdditional guidance:\nallow ecf and correct rounding at each stage\n110/130 does not score MP1 but\n110/130 x 3 = 2.538 scores MP1 and MP2\n130g NaN3 → 84g N2 then 110g NaN3 → 71g\nN2 scores MP1, then mark on\nMP3 for attempt at moles of nitrogen worked\nout using data in question x 24\nMP4 for attempt at volume of nitrogen\nworked out using data in question x 1000\nAllow 2 s.f. or more\n30462 scores 3\n40615 scores 3\n40.615 scores 2\n20308 scores 2\n20.308 scores 1\n\nTotal: 4 marks',
+              '61 000 / 60 923 cm3 with or without working scores 4\n• amount of sodium azide = 110/65\n= 1.692… mol [1]\n• amount of nitrogen = 3/2 x 1.692\n= 2.538… mol [1]\n• volume of nitrogen = 24 x 2.538\n= 60.923… dm3 [1]\n• volume in cm3 = 60.923 x 1000\n= 60923/ 61 000 cm3 [1]\n\nMarking notes:\nallow ecf and correct rounding at each stage\n110/130 does not score MP1 but\n110/130 x 3 = 2.538 scores MP1 and MP2\n130g NaN3 → 84g N2 then 110g NaN3 → 71g\nN2 scores MP1, then mark on\nMP3 for attempt at moles of nitrogen worked out using data in question x 24\nMP4 for attempt at volume of nitrogen worked out using data in question x 1000\nAllow 2 s.f. or more\n30462 scores 3\n40615 scores 3\n40.615 scores 2\n20308 scores 2\n20.308 scores 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -1025,7 +1025,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '7.015 x 1020 with or without working scores 3 • mass copper in g = 74 1000 = 0.074 / 7.4 x 10-2 g (1) • amount of copper = 0.074 63.5 = 0.001165./ 1.165. x 10-3 mol (1) • number of atoms = 0.001165 x 6.02 x 1023 = 7.015 x 1020',
             markScheme:
-              'Marking points:\n7.015 x 1020 with or without working scores 3\n• mass copper in g = 74\n1000\n= 0.074 / 7.4 x 10-2 g (1)\n• amount of copper = 0.074\n63.5\n= 0.001165…./ 1.165…. x 10-3 mol (1)\n• number of atoms = 0.001165… x 6.02 x 1023\n= 7.015 x 1020 (1)\n\nAdditional guidance:\nallow ecf for MP2 and MP3\nallow correct rounding at each stage\nMP2 for mass\n63.5\nMP3 for number using 74 and 63.5 x Avogadro\ncorrectly worked out\nallow 1 or more sig fig.\n7.015 x 1023 scores 2\n7.015 x 1026 scores 2\n2.829 x 1024 scores 2\n2.829 x 1027 scores 1\n\nTotal: 3 marks',
+              '7.015 x 1020 with or without working scores 3\n• mass copper in g = 74\n1000\n= 0.074 / 7.4 x 10-2 g [1]\n• amount of copper = 0.074\n63.5\n= 0.001165…./ 1.165…. x 10-3 mol [1]\n• number of atoms = 0.001165… x 6.02 x 1023\n= 7.015 x 1020 [1]\n\nMarking notes:\nallow ecf for MP2 and MP3\nallow correct rounding at each stage\nMP2 for mass\n63.5\nMP3 for number using 74 and 63.5 x Avogadro correctly worked out\nallow 1 or more sig fig.\n7.015 x 1023 scores 2\n7.015 x 1026 scores 2\n2.829 x 1024 scores 2\n2.829 x 1027 scores 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -1055,7 +1055,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '0.528/ 0.53 with or without working scores 2 • distance = Rf x solvent front distance/ 0.22 x 2.4 (1) • = 0.528/ 0.53 (cm) (1)',
             markScheme:
-              'Marking points:\n0.528/ 0.53 with or without working scores 2\n• distance = Rf x solvent front distance/ 0.22\nx 2.4 (1)\n• = 0.528/ 0.53 (cm) (1)\n\nAdditional guidance:\nMP1 for rearranged equation or values\nnote : any unambiguous wording accepted in formula\nIf additional calculation steps used, score 0 for whole\nquestion.\n0.5 scores 2 only with working\nNo ecf for MP2\n\nTotal: 2 marks',
+              '0.528/ 0.53 with or without working scores 2\n• distance = Rf x solvent front distance/ 0.22\nx 2.4 [1]\n• = 0.528/ 0.53 (cm) [1]\n\nMarking notes:\nMP1 for rearranged equation or values note : any unambiguous wording accepted in formula\nIf additional calculation steps used, score 0 for whole question.\n0.5 scores 2 only with working\nNo ecf for MP2',
             markSchemeDiagrams: [],
           },
         ],
@@ -1084,7 +1084,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Ammonia + nitric acid (1) ammonium nitrate',
             markScheme:
-              'Marking points:\nammonia + nitric acid (1)\nammonium nitrate (1)\n\nAdditional guidance:\nallow reactants in either order\nif symbol equation given, formulae must be fully\ncorrect\nif both word and symbol equations are given, ignore\nsymbols\n\nTotal: 2 marks',
+              'ammonia + nitric acid [1]\nammonium nitrate [1]\n\nMarking notes:\nallow reactants in either order\nif symbol equation given, formulae must be fully correct if both word and symbol equations are given, ignore symbols',
             markSchemeDiagrams: [],
           },
         ],
@@ -1114,7 +1114,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '342 + 18 = 360 / 4x46 + 4x44 = 360 and 4 x 46 (1) (=184) (4 x 46) x 100 (1) (= 51.111) 360 51(%) (to 2 sig figs)',
             markScheme:
-              'Marking points:\n342 + 18 = 360 / 4x46 + 4x44 = 360\nand\n4 x 46 (1) (=184)\n(4 x 46) x 100 (1) (= 51.111…)\n360\n51(%) (to 2 sig figs) (1)\n\nAdditional guidance:\naward full marks for 51 with or without working\n0.5111 scores 1 mark\n12.8 or 12.78 or 12.778 scores 1 mark\n13 scores 2\n51.1 / 51.11 (or more sig figs) scores 2 marks\n25.555 scores 1\n26 scores 2 marks\nsig fig mark can still be awarded if answer from an incorrect\ncalculation has been given to 2 sig figs if using numbers from\nquestion\n\nTotal: 3 marks',
+              '342 + 18 = 360 / 4x46 + 4x44 = 360\nand\n4 x 46 [1] (=184)\n(4 x 46) x 100 [1] (= 51.111…)\n360\n51(%) (to 2 sig figs) [1]\n\nMarking notes:\naward full marks for 51 with or without working\n0.5111 scores 1 mark\n12.8 or 12.78 or 12.778 scores 1 mark\n13 scores 2\n51.1 / 51.11 (or more sig figs) scores 2 marks\n25.555 scores 1\n26 scores 2 marks sig fig mark can still be awarded if answer from an incorrect calculation has been given to 2 sig figs if using numbers from',
             markSchemeDiagrams: [],
           },
         ],
@@ -1143,7 +1143,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'To kill {bacteria / microorganisms / microbes / pathogens}',
             markScheme:
-              'Marking points:\nto kill {bacteria / microorganisms / microbes /\npathogens}\n\nAdditional guidance:\nignore germs / diseases\nallow viruses\nallow ‘remove’ / ‘get rid of’ / eliminate for kill\nallow to sterilise / disinfect (the water)\nignore to clean / purify / bleach / make water clear\n\nTotal: 1 mark',
+              'to kill {bacteria / microorganisms / microbes / pathogens}\n\nMarking notes:\nignore germs / diseases\nallow viruses\nallow ‘remove’ / ‘get rid of’ / eliminate for kill\nallow to sterilise / disinfect (the water)\nignore to clean / purify / bleach / make water clear',
             markSchemeDiagrams: [],
           },
         ],
@@ -1173,7 +1173,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Number of electrons = 13 (1) number of neutrons = 14 (1) number of protons = 13',
             markScheme:
-              'Marking points:\nnumber of electrons = 13 (1)\nnumber of neutrons = 14 (1)\nnumber of protons = 13 (1)\n\nAdditional guidance:\nallow 27-13 (=14)\n\nTotal: 3 marks',
+              'number of electrons = 13 [1]\nnumber of neutrons = 14 [1]\nnumber of protons = 13 [1]\n\nMarking notes:\nallow 27-13 (=14)',
             markSchemeDiagrams: [],
           },
         ],
@@ -1203,7 +1203,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Fractions 1.35 and 12.00 (1) 27 80 ratios derived from two fractions into simplest whole number ratio (0.05 0.15) 1 3 (1) whole number ratio to formula AlBr3',
             markScheme:
-              'Marking points:\nfractions\n1.35 and 12.00 (1)\n27 80\nratios derived from two fractions into simplest\nwhole number ratio\n(0.05 0.15)\n1 3 (1)\nwhole number ratio to formula\nAlBr3 (1)\n\nAdditional guidance:\nanswer with no working scores 0\nMP2 depends fractions being shown to give ratio\nallow ECF for MP2 and MP3\ninverted fractions correctly followed through to Al3Br\nscores 2\nallow Al1Br3\nallow errors in case or using superscript e.g. albr3\n\nTotal: 3 marks',
+              'fractions\n1.35 and 12.00 [1]\n27 80\nratios derived from two fractions into simplest\nwhole number ratio\n(0.05 0.15)\n1 3 [1]\nwhole number ratio to formula\nAlBr3 [1]\n\nMarking notes:\nanswer with no working scores 0\nMP2 depends fractions being shown to give ratio\nallow ECF for MP2 and MP3 inverted fractions correctly followed through to Al3Br scores 2\nallow Al1Br3\nallow errors in case or using superscript e.g. albr3',
             markSchemeDiagrams: [],
           },
         ],
@@ -1233,7 +1233,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '12.56 with or without working scores 2 3.14 (1) (= 0.01256) 250 0.01256 x 1000 (1) (= 12.56) OR 250 (1) (= 0.250) 1000 3.14 (1) (= 12.56) 0.250',
             markScheme:
-              'Marking points:\n12.56 with or without working scores 2\n3.14 (1) (= 0.01256)\n250\n0.01256 x 1000 (1) (= 12.56)\nOR\n250 (1) (= 0.250)\n1000\n3.14 (1) (= 12.56)\n0.250\n\nAdditional guidance:\n0.01256 / 0.0126 / 0.013 scores 1\nECF for MP2\nfinal answer of:\n12.6 scores 2\n13 with working scores 2\n200.96 scores 1\n0.0796 scores 1\n2.0096 x 10-4 scores 1\n2.0096 x 10-7 scores 0\n\nTotal: 2 marks',
+              '12.56 with or without working scores 2\n3.14 [1] (= 0.01256)\n250\n0.01256 x 1000 [1] (= 12.56)\nOR\n250 [1] (= 0.250)\n1000\n3.14 [1] (= 12.56)\n0.250\n\nMarking notes:\n0.01256 / 0.0126 / 0.013 scores 1\nECF for MP2 final answer of:\n12.6 scores 2\n13 with working scores 2\n200.96 scores 1\n0.0796 scores 1\n2.0096 x 10-4 scores 1\n2.0096 x 10-7 scores 0',
             markSchemeDiagrams: [],
           },
         ],
@@ -1262,7 +1262,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '2NaOH + CuSO4 → Cu(OH)2 + Na2SO4',
             markScheme:
-              'Marking points:\n2NaOH + CuSO4 → Cu(OH)2 + Na2SO4\n\nAdditional guidance:\nreject answer if numbers before any other substance\n\nTotal: 1 mark',
+              '2NaOH + CuSO4 → Cu(OH)2 + Na2SO4\n\nMarking notes:\nreject answer if numbers before any other substance',
             markSchemeDiagrams: [],
           },
         ],
@@ -1292,7 +1292,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B 2.8 is the only correct answer A is incorrect as there are too few electrons C and D are incorrect as there are too many electrons',
             markScheme:
-              'Marking points:\nB 2.8 is the only correct answer\nA is incorrect as there are too few electrons\nC and D are incorrect as there are too many electrons\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA is incorrect as there are too few electrons\nC and D are incorrect as there are too many electrons',
             markSchemeDiagrams: [],
           },
         ],
@@ -1322,7 +1322,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'MP1 – relative formula mass MgCO3 24.0 + 12.0 + 3x16.0 (1) (= 84.0) MP2 – division 24(.0) (1) (= 0.28571429) 84(.0) MP3 – conversion to percentage (0.28571429) x 100 (= 28.57 / 28.6 / 29) (1)',
             markScheme:
-              'Marking points:\nMP1 – relative formula mass MgCO3\n24.0 + 12.0 + 3x16.0 (1) (= 84.0)\nMP2 – division\n24(.0) (1) (= 0.28571429)\n84(.0)\nMP3 – conversion to percentage\n(0.28571429) x 100\n(= 28.57 / 28.6 / 29) (1)\n28.57 / 28.6 / 29 with or without working gains 3 marks.\nallow ECF for MP2 and MP3\nmust have 2 or more sig figs for MP2\ne.g Mr = 52 (0)\n24= 0.4615 (1)\n52\nx 100 = 46.2 (1)\nMP3 - x 100 mark only if using all 3 pieces of data in\ncalculation\nallow any number of sig figs except 1 correctly rounded\nallow 84(.0) x 100 = 350 (2)\n24(.0)\nMP1 – relative formula mass MgCO3\n24.0 + 12.0 + 3x16.0 (1) (= 84.0)\nMP2 – division\nMP3 – conversion to percentage\n(0.28571429) x 100\n(= 28.57 / 28.6 / 29) (1)\nAO2-1\n\nTotal: 3 marks',
+              'MP1 – relative formula mass MgCO3\n24.0 + 12.0 + 3x16.0 [1] (= 84.0)\nMP2 – division\n24(.0) [1] (= 0.28571429)\n84(.0)\nMP3 – conversion to percentage\n(0.28571429) x 100\n(= 28.57 / 28.6 / 29) [1]\n28.57 / 28.6 / 29 with or without working gains 3 marks.\nallow ECF for MP2 and MP3\nmust have 2 or more sig figs for MP2\ne.g Mr = 52 [0]\n24= 0.4615 [1]\n52\nx 100 = 46.2 [1]\nMP3 - x 100 mark only if using all 3 pieces of data in calculation\nallow any number of sig figs except 1 correctly rounded\nallow 84(.0) x 100 = 350 [2]\n24(.0)\nMP1 – relative formula mass MgCO3\n24.0 + 12.0 + 3x16.0 [1] (= 84.0)\nMP2 – division\nMP3 – conversion to percentage\n(0.28571429) x 100\n(= 28.57 / 28.6 / 29) [1]\nAO2-1',
             markSchemeDiagrams: [],
           },
         ],
@@ -1352,7 +1352,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: AO1 (3 marks) AO3 (3 marks) magnesium carbonate • bubbles / fizzing / effervescence • magnesium carbonate gets smaller / disappears (allow ‘dissolves’) • metal carbonate + acid → metal salt + carbon dioxide + water • magnesium carbonate + sulfuric acid → magnesium sulfate + carbon dioxide + water • therefore, gas is carbon dioxide • test using limewater • limewater will turn cloudy magnesium • bubbles / fizzing / effervescence • metal gets smaller / disappears (allow ‘dissolves’) • gas is hydrogen • metal + acid → salt + hydrogen • test gas with a lit splint • (lit splint) burns with a squeaky pop • magnesium + sulfuric acid → magnesium sulfate + hydrogen Credit symbol equations. Incorrect/ incomplete equations could be partially credited for identifying product(s).',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's deployment of knowledge and understanding of the material in relation\nto the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated\nas relevant.\nAdditional content included in the response must be scientific and\nrelevant.\nAO1 (3 marks) AO3 (3 marks)\nmagnesium carbonate\n• bubbles / fizzing / effervescence\n• magnesium carbonate gets smaller / disappears (allow ‘dissolves’)\n• metal carbonate + acid → metal salt + carbon dioxide + water\n• magnesium carbonate + sulfuric acid → magnesium sulfate + carbon dioxide + water\n• therefore, gas is carbon dioxide\n• test using limewater\n• limewater will turn cloudy\nmagnesium\n• bubbles / fizzing / effervescence\n• metal gets smaller / disappears (allow ‘dissolves’)\n• gas is hydrogen\n• metal + acid → salt + hydrogen\n• test gas with a lit splint\n• (lit splint) burns with a squeaky pop\n• magnesium + sulfuric acid → magnesium sulfate + hydrogen\nCredit symbol equations.\nIncorrect/ incomplete equations could be partially credited for identifying product(s).\nLevel | Mark | Descriptor\n0 | • No rewardable material.\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific, enquiry, techniques and procedures lacks\ndetail. (AO1)\n• Analyses the scientific information but understanding and connections are flawed. (AO3)\n• Analyses the scientific information but understanding and connections are flawed. (AO3)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies. Understanding of scientific ideas, enquiry,\ntechniques and procedures is not fully detailed and/or developed. (AO1)\n• Analyses the scientific information and provides some logical connections between scientific enquiry, techniques and procedures. (AO3)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas, enquiry, techniques and procedures\nis detailed and fully developed. (AO1)\n• Analyses the scientific information and provide logical connections between scientific enquiry, techniques and procedures throughout. (AO3)\nLevel | Mark | Descriptor | Possible candidate response\nRead whole answer. Ignore all incorrect material and discard any contradictory material.\n0 | No rewardable material.\nLevel\n1 | 1–2 | Candidate gives about one substance:\nbrief description of observations / an\nobservation and gas test /identification\nof two products for one reaction\nOR\ntwo bare facts about one or both\nsubstances | Possible candidate responses\nOne / both bubble (1)\nMagnesium fizzes (1)\nMagnesium gives off hydrogen (1)\nMagnesium gives off hydrogen which gives a squeaky pop when lit (2)\nOne correct word equation (2)\nMagnesium gives hydrogen and magnesium carbonate gives carbon dioxide (2)\nTest hydrogen: lit splint, squeaky pop; test carbon dioxide: limewater milky (2)\nLevel\n2 | 3–4 | Candidate gives about both substances:\nbrief description of observations / an\nobservation and gas test / the word\nequation\nOR\nCandidate gives about one substance:\ndetailed description of observations with\neither gas test or the word equation | Possible candidate responses\nMagnesium gives hydrogen and magnesium carbonate gives carbon dioxide\nwhich turns limewater milky (3)\nMagnesium bubbles and disappears. The test for hydrogen is a lit splint which\ngives a squeaky pop. (3)\nMagnesium bubbles and disappears, the bubbles are hydrogen, the test for\nhydrogen is a lit splint which gives a squeaky pop. (4)\nmagnesium produces hydrogen because metal + acid → salt + hydrogen, test\nhydrogen with lit splint which will give a squeaky pop (4)\nTwo fully complete word equations (4)\nLevel\n3 | 5–6 | Candidate gives about both substances:\nat least two from:\ntwo observations\ngas test\ncomplete word equation\nOR\na detailed description of observations\nwith either gas test or the word | Possible candidate responses\nmagnesium produces hydrogen and fizzes, magnesium + sulfuric acid →\nmagnesium sulfate + hydrogen ; Magnesium carbonate produces carbon\ndioxide because it is a carbonate, so test the carbon dioxide with limewater\nand the limewater will turn cloudy (5)\nmagnesium produces hydrogen and fizzes, magnesium + sulfuric acid →\nmagnesium sulfate + hydrogen ; Magnesium carbonate disappears and | Possible candidate responses\nmagnesium produces hydrogen and fizzes, magnesium + sulfuric acid →\nmagnesium sulfate + hydrogen ; Magnesium carbonate produces carbon\ndioxide because it is a carbonate, so test the carbon dioxide with limewater\nand the limewater will turn cloudy (5)\nmagnesium produces hydrogen and fizzes, magnesium + sulfuric acid →\nmagnesium sulfate + hydrogen ; Magnesium carbonate disappears and\nequation for one and observations, gas\ntest or word equation for the other | produces carbon dioxide because it is a carbonate, so test the carbon dioxide\nwith limewater and the limewater will turn cloudy (6)\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and relevant.\nAO1 (3 marks) AO3 (3 marks)\nmagnesium carbonate\n• bubbles / fizzing / effervescence\n• magnesium carbonate gets smaller / disappears (allow ‘dissolves’)\n• metal carbonate + acid → metal salt + carbon dioxide + water\n• magnesium carbonate + sulfuric acid → magnesium sulfate + carbon dioxide + water\n• therefore, gas is carbon dioxide\n• test using limewater\n• limewater will turn cloudy\nmagnesium\n• bubbles / fizzing / effervescence\n• metal gets smaller / disappears (allow ‘dissolves’)\n• gas is hydrogen\n• metal + acid → salt + hydrogen\n• test gas with a lit splint\n• (lit splint) burns with a squeaky pop\n• magnesium + sulfuric acid → magnesium sulfate + hydrogen\nCredit symbol equations.\nIncorrect/ incomplete equations could be partially credited for identifying product(s).\nLevel | Mark | Descriptor\n0 | • No rewardable material.\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific, enquiry, techniques and procedures lacks detail. (AO1)\n• Analyses the scientific information but understanding and connections are flawed. (AO3)\n• Analyses the scientific information but understanding and connections are flawed. (AO3)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies. Understanding of scientific ideas, enquiry, techniques and procedures is not fully detailed and/or developed. (AO1)\n• Analyses the scientific information and provides some logical connections between scientific enquiry, techniques and procedures. (AO3)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas, enquiry, techniques and procedures is detailed and fully developed. (AO1)\n• Analyses the scientific information and provide logical connections between scientific enquiry, techniques and procedures throughout. (AO3)\nLevel | Mark | Descriptor | Possible candidate response\nRead whole answer. Ignore all incorrect material and discard any contradictory material.\n0 | No rewardable material.\nLevel\n1 | 1–2 | Candidate gives about one substance:\nbrief description of observations / an\nobservation and gas test /identification\nof two products for one reaction\nOR\ntwo bare facts about one or both\nsubstances | Possible candidate responses\nOne / both bubble [1]\nMagnesium fizzes [1]\nMagnesium gives off hydrogen [1]\nMagnesium gives off hydrogen which gives a squeaky pop when lit [2]\nOne correct word equation [2]\nMagnesium gives hydrogen and magnesium carbonate gives carbon dioxide [2]\nTest hydrogen: lit splint, squeaky pop; test carbon dioxide: limewater milky [2]\nLevel\n2 | 3–4 | Candidate gives about both substances:\nbrief description of observations / an\nobservation and gas test / the word\nequation\nOR\nCandidate gives about one substance:\ndetailed description of observations with\neither gas test or the word equation | Possible candidate responses\nMagnesium gives hydrogen and magnesium carbonate gives carbon dioxide which turns limewater milky [3]\nMagnesium bubbles and disappears. The test for hydrogen is a lit splint which gives a squeaky pop. [3]\nMagnesium bubbles and disappears, the bubbles are hydrogen, the test for hydrogen is a lit splint which gives a squeaky pop. [4]\nmagnesium produces hydrogen because metal + acid → salt + hydrogen, test hydrogen with lit splint which will give a squeaky pop [4]\nTwo fully complete word equations [4]\nLevel\n3 | 5–6 | Candidate gives about both substances:\nat least two from:\ntwo observations\ngas test\ncomplete word equation\nOR\na detailed description of observations\nwith either gas test or the word | Possible candidate responses magnesium produces hydrogen and fizzes, magnesium + sulfuric acid → magnesium sulfate + hydrogen ; Magnesium carbonate produces carbon dioxide because it is a carbonate, so test the carbon dioxide with limewater and the limewater will turn cloudy [5]\nmagnesium produces hydrogen and fizzes, magnesium + sulfuric acid → magnesium sulfate + hydrogen ; Magnesium carbonate disappears and | Possible candidate responses magnesium produces hydrogen and fizzes, magnesium + sulfuric acid → magnesium sulfate + hydrogen ; Magnesium carbonate produces carbon dioxide because it is a carbonate, so test the carbon dioxide with limewater and the limewater will turn cloudy [5]\nmagnesium produces hydrogen and fizzes, magnesium + sulfuric acid → magnesium sulfate + hydrogen ; Magnesium carbonate disappears and equation for one and observations, gas test or word equation for the other | produces carbon dioxide because it is a carbonate, so test the carbon dioxide with limewater and the limewater will turn cloudy [6]",
             markSchemeDiagrams: [],
           },
         ],
@@ -1382,7 +1382,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B copper has a high melting point is the only correct answer A, C and D are incorrect as they are not typical properties of transition metals',
             markScheme:
-              'Marking points:\nB copper has a high melting point is the only correct answer\nA, C and D are incorrect as they are not typical properties of transition metals\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect as they are not typical properties of transition metals',
             markSchemeDiagrams: [],
           },
         ],
@@ -1412,7 +1412,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C 2.56 x 10-10 is the only correct answer A, B and D are mathematically incorrect',
             markScheme:
-              'Marking points:\nC 2.56 x 10-10 is the only correct answer\nA, B and D are mathematically incorrect\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are mathematically incorrect',
             markSchemeDiagrams: [],
           },
         ],
@@ -1441,7 +1441,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'MgCO3 + 2HCl → MgCl2 + H2O + CO2 (1)',
             markScheme:
-              'Marking points:\nMgCO3 + 2HCl → MgCl2 + H2O + CO2 (1)\n\nAdditional guidance:\nreject any number in front of MgCl2\nreject upper case {G / L} / lower case m\nallow non-subscript 2 but reject superscript 2.\nignore correct charges\n\nTotal: 1 mark',
+              'MgCO3 + 2HCl → MgCl2 + H2O + CO2 [1]\n\nMarking notes:\nreject any number in front of MgCl2\nreject upper case {G / L} / lower case m\nallow non-subscript 2 but reject superscript 2.\nignore correct charges',
             markSchemeDiagrams: [],
           },
         ],
@@ -1471,7 +1471,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Formula mass Al2(SO4)3 = 2x27 + 3x(32 + 16x4) (1) (= 342) moles of Al2(SO4)3 = 5.13 (1) (= 0.015) 342 no of atoms in formula Al2(SO4)3 = 17 no of atoms in 0.015 moles = 17 x 0.015 x 6.02 x 1023 (1) = 1.5351 x 1023',
             markScheme:
-              'Marking points:\nformula mass Al2(SO4)3\n= 2x27 + 3x(32 + 16x4) (1) (= 342)\nmoles of Al2(SO4)3\n= 5.13 (1) (= 0.015)\n342\nno of atoms in formula Al2(SO4)3 = 17\nno of atoms in 0.015 moles = 17 x 0.015 x 6.02 x 1023 (1)\n= 1.5351 x 1023 (1)\n\nAdditional guidance:\nfinal answer of 1.5351 x 1023 scores full marks\nallow ECF from formula mass\n0.015 scores 2 marks\nallow any number of sig figs except one\n3.1 x 1024 scores 1 (mass x L)\n1.0234 x 1025 scores 1 (no of atoms x L)\n2.05884 x 1026 scores 2 (Mr x L)\n9.03 x 1021 scores 3 (moles x L)\n\nTotal: 4 marks',
+              'formula mass Al2(SO4)3\n= 2x27 + 3x(32 + 16x4) [1] (= 342)\nmoles of Al2(SO4)3\n= 5.13 [1] (= 0.015)\n342\nno of atoms in formula Al2(SO4)3 = 17\nno of atoms in 0.015 moles = 17 x 0.015 x 6.02 x 1023 [1]\n= 1.5351 x 1023 [1]\n\nMarking notes:\nfinal answer of 1.5351 x 1023 scores full marks\nallow ECF from formula mass\n0.015 scores 2 marks\nallow any number of sig figs except one\n3.1 x 1024 scores 1 (mass x L)\n1.0234 x 1025 scores 1 (no of atoms x L)\n2.05884 x 1026 scores 2 (Mr x L)\n9.03 x 1021 scores 3 (moles x L)',
             markSchemeDiagrams: [],
           },
         ],
@@ -1501,7 +1501,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'moles Fe = 4.48 (1) (= 0.08 ) 56.0 moles Pb = 24.84 (1) (= 0.12 ) 207 ratio moles Fe : moles Pb = 2 : 3 or 1 : 1.5 so equation 2 (1) OR mass ratio ratio equation 1 = 56 : 207 (1) ratio equation 2 = 112 : 621 (1) 112 : 621 = 4.48 : 24.84 so equation 2 (1) OR equation 1 mass of Pb (207/56) x 4.48 = 16.56 (2) OR equation 2 mass of Pb (621/112) x 4.48 = 24.84 (2) so equation 2 is correct (1)',
             markScheme:
-              'Marking points:\nmoles Fe = 4.48 (1) (= 0.08 )\n56.0\nmoles Pb = 24.84 (1) (= 0.12 )\n207\nratio moles Fe : moles Pb = 2 : 3\nor 1 : 1.5\nso equation 2 (1)\nOR\nmass ratio\nratio equation 1 = 56 : 207 (1)\nratio equation 2 = 112 : 621 (1)\n112 : 621 = 4.48 : 24.84 so equation 2 (1)\nOR\nequation 1 mass of Pb\n(207/56) x 4.48 = 16.56 (2)\nOR\nequation 2 mass of Pb\n(621/112) x 4.48 = 24.84 (2)\nso equation 2 is correct (1)\n\nAdditional guidance:\nThere may be other methods – need to check calculation carefully\nallow shows that it is not 1:1 for final mark\nstating Equation 2 with no calculation to justify, scores 0\n\nTotal: 3 marks',
+              'moles Fe = 4.48 [1] (= 0.08 )\n56.0\nmoles Pb = 24.84 [1] (= 0.12 )\n207\nratio moles Fe : moles Pb = 2 : 3\nor 1 : 1.5\nso equation 2 [1]\nOR\nmass ratio\nratio equation 1 = 56 : 207 [1]\nratio equation 2 = 112 : 621 [1]\n112 : 621 = 4.48 : 24.84 so equation 2 [1]\nOR\nequation 1 mass of Pb\n(207/56) x 4.48 = 16.56 [2]\nOR\nequation 2 mass of Pb\n(621/112) x 4.48 = 24.84 [2]\nso equation 2 is correct [1]\n\nMarking notes:\nThere may be other methods – need to check calculation carefully\nallow shows that it is not 1:1 for final mark stating Equation 2 with no calculation to justify, scores 0',
             markSchemeDiagrams: [],
           },
         ],
@@ -1529,8 +1529,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Freezing / solidifying / solidification',
-            markScheme:
-              'Marking points:\nfreezing / solidifying / solidification\n\nAdditional guidance:\nignore frozen\n\nTotal: 1 mark',
+            markScheme: 'freezing / solidifying / solidification\n\nMarking notes:\nignore frozen',
             markSchemeDiagrams: [],
           },
         ],
@@ -1560,7 +1559,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Two ticks: the molecules move faster in water than in ice (1); the molecules are arranged regularly in ice but not in water (1)',
             markScheme:
-              'Marking points:\nthe molecules move faster in water than in ice\n✓ (1)\nthe molecules are more randomly arranged in ice than in\nwater\nthe molecules start moving when water becomes ice\nthe molecules are arranged regularly in ice but not in\nwater ✓ (1)\nthe molecules have more energy in ice than in water\nAllow any marks in the boxes.\nIf three boxes are ticked, give one mark only if both correct boxes are\nticked\nIf four or five boxes ticked, no marks awarded\nthe molecules move faster in water than in ice | ✓ (1)\nthe molecules are more randomly arranged in ice than in\nwater\nthe molecules start moving when water becomes ice\nthe molecules are arranged regularly in ice but not in\nwater | ✓ (1)\nthe molecules have more energy in ice than in water\n\nTotal: 2 marks',
+              'the molecules move faster in water than in ice\n✓ [1]\nthe molecules are more randomly arranged in ice than in water the molecules start moving when water becomes ice the molecules are arranged regularly in ice but not in water ✓ [1]\nthe molecules have more energy in ice than in water\nAllow any marks in the boxes.\nIf three boxes are ticked, give one mark only if both correct boxes are ticked\nIf four or five boxes ticked, no marks awarded\nthe molecules move faster in water than in ice | ✓ [1]\nthe molecules are more randomly arranged in ice than in water the molecules start moving when water becomes ice the molecules are arranged regularly in ice but not in water | ✓ [1]\nthe molecules have more energy in ice than in water',
             markSchemeDiagrams: [],
           },
         ],
@@ -1588,7 +1587,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Chromium + oxygen → chromium oxide',
-            markScheme: 'Marking points:\nchromium + oxygen → chromium oxide\n\nTotal: 1 mark',
+            markScheme: 'chromium + oxygen → chromium oxide',
             markSchemeDiagrams: [],
           },
         ],
@@ -1616,8 +1615,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '152 with or without working scores 2. (52 x 2) + (16 x 3) (1) = 152',
-            markScheme:
-              'Marking points:\n152 with or without working scores 2.\n(52 x 2) + (16 x 3) (1)\n= 152 (1)\n\nTotal: 2 marks',
+            markScheme: '152 with or without working scores 2.\n(52 x 2) + (16 x 3) [1]\n= 152 [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -1645,7 +1643,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Malleable / malleability',
-            markScheme: 'Marking points:\nmalleable / malleability\n\nTotal: 1 mark',
+            markScheme: 'malleable / malleability',
             markSchemeDiagrams: [],
           },
         ],
@@ -1675,7 +1673,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two from (in modern model) • atoms are formed of sub-atomic particles (1) • atoms have a nucleus (1) • atoms contain protons (1) • atoms contain neutrons (1) • atoms contain (shells of) electrons (1) • atoms of same element can have different numbers of neutrons / isotopes exist',
             markScheme:
-              'Marking points:\nAny two from (in modern model)\n• atoms are formed of sub-atomic\nparticles (1)\n• atoms have a nucleus (1)\n• atoms contain protons (1)\n• atoms contain neutrons (1)\n• atoms contain (shells of)\nelectrons (1)\n• atoms of same element can have\ndifferent numbers of neutrons /\nisotopes exist (1)\n\nAdditional guidance:\nallow (for Dalton’s model) atoms are\nindivisible\nignore statements that are simply the\nnegative of those in the question\nreject each comparison with\n‘plum pudding model’\n\nTotal: 2 marks',
+              'Any two from (in modern model)\n• atoms are formed of sub-atomic\nparticles [1]\n• atoms have a nucleus [1]\n• atoms contain protons [1]\n• atoms contain neutrons [1]\n• atoms contain (shells of)\nelectrons [1]\n• atoms of same element can have\ndifferent numbers of neutrons / isotopes exist [1]\n\nMarking notes:\nallow (for Dalton’s model) atoms are indivisible\nignore statements that are simply the negative of those in the question\nreject each comparison with\n‘plum pudding model’',
             markSchemeDiagrams: [],
           },
         ],
@@ -1704,7 +1702,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Cl2(g) + H2O(l) HCl(aq) + HClO(aq) (3) ⇌',
             markScheme:
-              'Marking points:\nCl2(g) + H2O(l) HCl(aq) +\nHClO(aq) (3)\n⇌\n\nAdditional guidance:\nall three formulae (only) on correct sides of\nequation with no incorrect balancing (2)\ntwo formulae correct regardless of any other\nerror (1)\nall three state symbols (1)\nDo not allow incorrect symbols or non\nsubscripts eg CL2\n\nTotal: 3 marks',
+              'Cl2(g) + H2O(l) HCl(aq) +\nHClO(aq) [3]\n⇌\n\nMarking notes:\nall three formulae (only) on correct sides of equation with no incorrect balancing (2) two formulae correct regardless of any other error (1) all three state symbols (1)\nDo not allow incorrect symbols or non subscripts eg CL2',
             markSchemeDiagrams: [],
           },
         ],
@@ -1734,7 +1732,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C the impurities are harmless C is the only correct answer. A, B and D are incorrect as the properties are not relevant',
             markScheme:
-              'Marking points:\nC the impurities are harmless C is the only correct answer.\nA, B and D are incorrect as the properties are not relevant\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect as the properties are not relevant',
             markSchemeDiagrams: [],
           },
         ],
@@ -1764,7 +1762,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C the impurities in the waste water settle to the bottom of their container C is the only correct answer. A, B and D are incorrect because no sediment is formed',
             markScheme:
-              'Marking points:\nC the impurities in the waste water settle to the bottom of their container\nC is the only correct answer.\nA, B and D are incorrect because no sediment is formed\n\nTotal: 1 mark',
+              'Correct answer: C (the impurities in the waste water settle to the bottom of their container)\n\nMarking notes:\nC is the only correct answer.\nA, B and D are incorrect because no sediment is formed',
             markSchemeDiagrams: [],
           },
         ],
@@ -1793,7 +1791,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'To remove {insoluble substances / solids}',
             markScheme:
-              'Marking points:\nto remove {insoluble substances /\nsolids}\n\nAdditional guidance:\nallow named solid substances eg sand\nignore materials removed by initial\nscreening eg twigs, debris etc\nignore to produce clean/pure water\nreject remove bacteria\n\nTotal: 1 mark',
+              'to remove {insoluble substances / solids}\n\nMarking notes:\nallow named solid substances eg sand\nignore materials removed by initial screening eg twigs, debris etc\nignore to produce clean/pure water\nreject remove bacteria',
             markSchemeDiagrams: [],
           },
         ],
@@ -1822,7 +1820,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'To kill {bacteria / microorganisms}',
             markScheme:
-              'Marking points:\nto kill {bacteria /\nmicroorganisms}\n\nAdditional guidance:\nignore to cleanse, purify, clean, make safe\nallow to remove bacteria / germs\n\nTotal: 1 mark',
+              'to kill {bacteria / microorganisms}\n\nMarking notes:\nignore to cleanse, purify, clean, make safe\nallow to remove bacteria / germs',
             markSchemeDiagrams: [],
           },
         ],
@@ -1851,7 +1849,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '1.63 (1) (= 0.876) 1.86 0.876 x 100 (1) (= 87.6 (%))',
             markScheme:
-              'Marking points:\n1.63 (1) (= 0.876)\n1.86\n0.876 x 100 (1) (= 87.6 (%))\n\nAdditional guidance:\naward full marks for correct final answer without\nworking\nallow 2 or more sig figs\nMP2 depends on MP1\n\nTotal: 2 marks',
+              '1.63 [1] (= 0.876)\n1.86\n0.876 x 100 [1] (= 87.6 (%))\n\nMarking notes:\naward full marks for correct final answer without working\nallow 2 or more sig figs\nMP2 depends on MP1',
             markSchemeDiagrams: [],
           },
         ],
@@ -1881,7 +1879,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Suggestions to include any three from • make the potassium hydroxide solution using a volumetric flask (1) • use distilled / deionised water (to make up solution) (1) • make solution of total volume 250 cm3 (rather than adding 250 cm3 water to the solid) (1) • use of pipette to measure out the potassium hydroxide solution (1) • repeat until titres within ±0.2(0) cm3 of each other / concordant titres and use to calculate the mean titre',
             markScheme:
-              'Marking points:\nSuggestions to include any three from\n• make the potassium hydroxide solution using a\nvolumetric flask (1)\n• use distilled / deionised water (to make up solution)\n(1)\n• make solution of total volume 250 cm3 (rather than\nadding 250 cm3 water to the solid) (1)\n• use of pipette to measure out the potassium\nhydroxide solution (1)\n• repeat until titres within ±0.2(0) cm3 of each other /\nconcordant titres and use to calculate the mean titre\n(1)\n\nAdditional guidance:\nallow add solution from burette dropwise only near end\npoint (1)\nallow conduct rough titration first (1)\n\nTotal: 3 marks',
+              'Suggestions to include any three from\n• make the potassium hydroxide solution using a\nvolumetric flask [1]\n• use distilled / deionised water (to make up solution)\n[1]\n• make solution of total volume 250 cm3 (rather than adding 250 cm3 water to the solid) [1]\n• use of pipette to measure out the potassium\nhydroxide solution [1]\n• repeat until titres within ±0.2 [0] cm3 of each other / concordant titres and use to calculate the mean titre\n[1]\n\nMarking notes:\nallow add solution from burette dropwise only near end point (1)\nallow conduct rough titration first (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -1911,7 +1909,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Moles of sulfuric acid = 0.140 x 12.15 (1) 1000 (= 0.001701 mol) ratio 2 : 1 KOH to H 2 SO 4 (1) moles of KOH = 2 x 0.001701 (1) (= 0.003402 mol) concentration of KOH = 0.003402 x 1000 (1) 25.00 -3 (= 0.136 mol dm )',
             markScheme:
-              'Marking points:\nmoles of sulfuric acid = 0.140 x 12.15 (1)\n1000\n(= 0.001701 mol)\nratio 2 : 1 KOH to H2SO4 (1)\nmoles of KOH = 2 x 0.001701 (1)\n(= 0.003402 mol)\nconcentration of KOH = 0.003402 x 1000 (1)\n25.00\n(= 0.136 mol dm-3)\n\nAdditional guidance:\naward full marks for correct final answer without\nworking\nallow ecf from moles of sulfuric acid\nallow ecf from moles of KOH\n\nTotal: 4 marks',
+              'moles of sulfuric acid = 0.140 x 12.15 [1]\n1000\n(= 0.001701 mol)\nratio 2 : 1 KOH to H2SO4 [1]\nmoles of KOH = 2 x 0.001701 [1]\n(= 0.003402 mol)\nconcentration of KOH = 0.003402 x 1000 [1]\n25.00\n(= 0.136 mol dm-3)\n\nMarking notes:\naward full marks for correct final answer without working\nallow ecf from moles of sulfuric acid\nallow ecf from moles of KOH',
             markSchemeDiagrams: [],
           },
         ],
@@ -1940,7 +1938,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Al3+ + PO43- → AlPO4 (2) Al3+ (1) AlPO4 (1)',
             markScheme:
-              'Marking points:\nAl3+ + PO43- → AlPO4 (2)\nAl3+ (1)\nAlPO4 (1)\n\nAdditional guidance:\nallow any neutral aluminium phosphate formula based\non their aluminium ion.\nallow Al3+PO43-\n\nTotal: 2 marks',
+              'Al3+ + PO43- → AlPO4 [2]\nAl3+ [1]\nAlPO4 [1]\n\nMarking notes:\nallow any neutral aluminium phosphate formula based on their aluminium ion.\nallow Al3+PO43-',
             markSchemeDiagrams: [],
           },
         ],
@@ -1970,7 +1968,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Mr H2O = 18.0 (1) then moles of H2O = 4.5 / 18.0 (= 0.25) (1) moles CuSO4.5H2O = 1/5 x 0.25 (= 0.05) (1) mass CuSO4.5H2O = 0.05 x 249.5 (= 12.475 g) (1) OR 5 H2O : 1 CuSO4.5H2O (1) 5 x 18 : 249.5 (1) mass CuSO4.5H2O = 249.5 / 90 x 4.5 (= 12.475 g) (1)',
             markScheme:
-              'Marking points:\nMr H2O = 18.0 (1)\nthen\nmoles of H2O = 4.5 / 18.0 (= 0.25) (1)\nmoles CuSO4.5H2O = 1/5 x 0.25 (= 0.05) (1)\nmass CuSO4.5H2O = 0.05 x 249.5 (= 12.475 g) (1)\nOR\n5 H2O : 1 CuSO4.5H2O (1)\n5 x 18 : 249.5 (1)\nmass CuSO4.5H2O = 249.5 / 90 x 4.5 (= 12.475 g) (1)\n\nAdditional guidance:\n12.475 / 12.48 (g) with or without working scores 4\nAllow TE throughout\nAnswer must be to 2 or more sig figs\n\nTotal: 4 marks',
+              'Mr H2O = 18.0 [1]\nthen\nmoles of H2O = 4.5 / 18.0 (= 0.25) [1]\nmoles CuSO4.5H2O = 1/5 x 0.25 (= 0.05) [1]\nmass CuSO4.5H2O = 0.05 x 249.5 (= 12.475 g) [1]\nOR\n5 H2O : 1 CuSO4.5H2O [1]\n5 x 18 : 249.5 [1]\nmass CuSO4.5H2O = 249.5 / 90 x 4.5 (= 12.475 g) [1]\n\nMarking notes:\n12.475 / 12.48 (g) with or without working scores 4\nAllow TE throughout\nAnswer must be to 2 or more sig figs',
             markSchemeDiagrams: [],
           },
         ],
@@ -2000,7 +1998,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Mr TiCl4 = 48.0 + (4 x 35.5) (1) (= 190) moles of TiCl4 = 45 000/190 = 236.8 (1)',
             markScheme:
-              'Marking points:\nMr TiCl4 = 48.0 + (4 x 35.5) (1) (= 190)\nmoles of TiCl4 = 45 000/190 = 236.8 (1)\n\nAdditional guidance:\necf\nallow two or more sig figs\n\nTotal: 2 marks',
+              'Mr TiCl4 = 48.0 + (4 x 35.5) [1] (= 190)\nmoles of TiCl4 = 45 000/190 = 236.8 [1]\n\nMarking notes:\necf\nallow two or more sig figs',
             markSchemeDiagrams: [],
           },
         ],
@@ -2030,7 +2028,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '(minimum) moles of Mg needed = 236.8 x 2 = 473.6 (1) 500 moles of Mg added > minimum 473.6 moles required',
             markScheme:
-              'Marking points:\n(minimum) moles of Mg needed = 236.8 x 2 = 473.6 (1)\n500 moles of Mg added > minimum 473.6 moles required\n\nAdditional guidance:\nallow ecf from 7d(i) for moles of TiCl4\n\nTotal: 1 mark',
+              '(minimum) moles of Mg needed = 236.8 x 2 = 473.6 [1]\n500 moles of Mg added > minimum 473.6 moles required\n\nMarking notes:\nallow ecf from 7d(i) for moles of TiCl4',
             markSchemeDiagrams: [],
           },
         ],
@@ -2060,7 +2058,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include either • add dilute hydrochloric acid (to solid mixture sample to react with the magnesium to form magnesium chloride solution) (1) • filter the mixture (to remove titanium) / filter off the titanium (1) or • filter the mixture (to remove titanium) / filter off the titanium (1) • wash the titanium',
             markScheme:
-              'Marking points:\nA description to include\neither\n• add dilute hydrochloric acid (to solid mixture sample to\nreact with the magnesium to form magnesium chloride\nsolution) (1)\n• filter the mixture (to remove titanium) / filter off the\ntitanium (1)\nor\n• filter the mixture (to remove titanium) / filter off the\ntitanium (1)\n• wash the titanium (1)\n\nTotal: 2 marks',
+              'A description to include\neither\n• add dilute hydrochloric acid (to solid mixture sample to react with the magnesium to form magnesium chloride solution) [1]\n• filter the mixture (to remove titanium) / filter off the titanium [1]\nor\n• filter the mixture (to remove titanium) / filter off the titanium [1]\n• wash the titanium [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -2090,7 +2088,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'moles of oxygen = 48/32 (1) (= 1.5 mol) volume of oxygen = 1.5 x 24.0 dm3 (= 36 dm3) (1)',
             markScheme:
-              'Marking points:\nmoles of oxygen = 48/32 (1) (= 1.5 mol)\nvolume of oxygen = 1.5 x 24.0 dm3\n(= 36 dm3) (1)\n\nAdditional guidance:\naward full marks for correct final answer without\nworking\nallow ecf on incorrect number of moles\n\nTotal: 2 marks',
+              'moles of oxygen = 48/32 [1] (= 1.5 mol)\nvolume of oxygen = 1.5 x 24.0 dm3\n(= 36 dm3) [1]\n\nMarking notes:\naward full marks for correct final answer without working\nallow ecf on incorrect number of moles',
             markSchemeDiagrams: [],
           },
         ],
@@ -2120,7 +2118,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Number of protons = 52 (1) number of neutrons = 125 - number of protons (1) (= 73)',
             markScheme:
-              'Marking points:\nnumber of protons = 52 (1)\nn umber of neutrons = 125 - number of protons (1) (= 73)\n\nTotal: 2 marks',
+              'number of protons = 52 [1]\nn umber of neutrons = 125 - number of protons [1] (= 73)',
             markSchemeDiagrams: [],
           },
         ],
@@ -2149,7 +2147,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '(isotopes of same element) have the same number of protons',
             markScheme:
-              'Marking points:\n(isotopes of same element) have the same number of\nprotons\n\nAdditional guidance:\nallow same number of electrons\nreject same number of neutrons\n\nTotal: 1 mark',
+              '(isotopes of same element) have the same number of protons\n\nMarking notes:\nallow same number of electrons\nreject same number of neutrons',
             markSchemeDiagrams: [],
           },
         ],
@@ -2179,7 +2177,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'total mass of 100 atoms = (28 x 92) + (29 x 5) + (30 x 3) (1) (= 2811) relative atomic mass = 2811 (= 28.11) (1) 100',
             markScheme:
-              'Marking points:\ntotal mass of 100 atoms =\n(28 x 92) + (29 x 5) + (30 x 3) (1) (= 2811)\nrelative atomic mass = 2811 (= 28.11) (1)\n100\n\nAdditional guidance:\ncorrect final answer without working (2)\nfinal answer must contain at least one decimal place\n\nTotal: 2 marks',
+              'total mass of 100 atoms =\n(28 x 92) + (29 x 5) + (30 x 3) [1] (= 2811)\nrelative atomic mass = 2811 (= 28.11) [1]\n100\n\nMarking notes:\ncorrect final answer without working (2) final answer must contain at least one decimal place',
             markSchemeDiagrams: [],
           },
         ],
@@ -2208,7 +2206,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'C dissolving A, B, D – these answers are about different processes',
             markScheme:
-              'Marking points:\nC dissolving\nA, B, D – these answers are about different processes\n\nTotal: 1 mark',
+              'Correct answer: C (dissolving)\n\nMarking notes:\nA, B, D – these answers are about different processes',
             markSchemeDiagrams: [],
           },
         ],
@@ -2237,7 +2235,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Sodium + hydrochloric acid (1) → sodium chloride + hydrogen',
             markScheme:
-              'Marking points:\nsodium + hydrochloric acid (1) →\nsodium chloride + hydrogen (1)\n\nAdditional guidance:\nallow reactants either way round\nallow products either way round\nreject ‘sodium chlorine’\nallow\nNa + HCl → NaCl + H2 (1)\n2Na + 2HCl → 2NaCl + H2 (2)\n\nTotal: 2 marks',
+              'sodium + hydrochloric acid [1] →\nsodium chloride + hydrogen [1]\n\nMarking notes:\nallow reactants either way round\nallow products either way round\nreject ‘sodium chlorine’\nallow\nNa + HCl → NaCl + H2 (1)\n2Na + 2HCl → 2NaCl + H2 (2)',
             markSchemeDiagrams: [],
           },
         ],
@@ -2267,7 +2265,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • solution from titration contains an indicator (1) • therefore second solution used with no indicator / indicator would contaminate salt',
             markScheme:
-              'Marking points:\nAn explanation linking\n• solution from titration contains an\nindicator (1)\n• therefore second solution used\nwith no indicator / indicator would\ncontaminate salt (1)\n\nAdditional guidance:\nMP2 dependent on MP1\nallow original mixture was\ncontaminated by indicator so\ndoesn’t form a pure salt (2)\n\nTotal: 2 marks',
+              'An explanation linking\n• solution from titration contains an\nindicator [1]\n• therefore second solution used\nwith no indicator / indicator would\ncontaminate salt [1]\n\nMarking notes:\nMP2 dependent on MP1\nallow original mixture was contaminated by indicator so doesn’t form a pure salt (2)',
             markSchemeDiagrams: [],
           },
         ],
@@ -2297,7 +2295,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Final answer of 120% with or without working (2) OR 0.84 (=1.2) (1) 0.70 0.84 x 100 (=120(%)) (1) 0.70',
             markScheme:
-              'Marking points:\nfinal answer of 120% with or without\nworking (2)\nOR\n0.84 (=1.2) (1)\n0.70\n0.84 x 100 (=120(%)) (1)\n0.70\n\nAdditional guidance:\nallow any fraction x100 (1)\n\nTotal: 2 marks',
+              'final answer of 120% with or without\nworking [2]\nOR\n0.84 (=1.2) [1]\n0.70\n0.84 x 100 (=120(%)) [1]\n0.70\n\nMarking notes:\nallow any fraction x100 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -2327,7 +2325,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '{the salt/solid/potassium chloride} was still wet/ not all of the water had been evaporated off',
             markScheme:
-              'Marking points:\n{the salt/solid/potassium chloride}\nwas still wet/ not all of the water had\nbeen evaporated off\n\nTotal: 1 mark',
+              '{the salt/solid/potassium chloride}\nwas still wet/ not all of the water had\nbeen evaporated off',
             markSchemeDiagrams: [],
           },
         ],
@@ -2357,7 +2355,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'final answer of 80.5 with or without working (4) OR total mass: 56 + 36.5 (=92.5) / 74.5 + 18 (=92.5) (1) 74.5 (= 0.8054) (1) 92.5 74.5 x 100 (=80.540) (1) 92.5 = 80.5 (1)',
             markScheme:
-              'Marking points:\nfinal answer of 80.5 with or without working (4)\nOR\ntotal mass: 56 + 36.5 (=92.5) /\n74.5 + 18 (=92.5) (1)\n74.5 (= 0.8054) (1)\n92.5\n74.5 x 100 (=80.540) (1)\n92.5\n= 80.5 (1)\nAdditional\nguidance\n\nAdditional guidance:\nallow ECF\nthroughout\n92.5 seen (1)\nincorrect answer\nwith working to 1\ndecimal place (1)\n50.0/100.0 does\nnot score MP4\n\nTotal: 4 marks',
+              'final answer of 80.5 with or without working [4]\nOR\ntotal mass: 56 + 36.5 (=92.5) / 74.5 + 18 (=92.5) [1]\n74.5 (= 0.8054) [1]\n92.5\n74.5 x 100 (=80.540) [1]\n92.5\n= 80.5 [1]\nAdditional\nguidance\n\nMarking notes:\nallow ECF throughout\n92.5 seen (1)\nincorrect answer with working to 1 decimal place (1)\n50.0/100.0 does\nnot score MP4',
             markSchemeDiagrams: [],
           },
         ],
@@ -2386,7 +2384,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'One nitrogen (atom) and three hydrogen (atoms)',
             markScheme:
-              'Marking points:\none nitrogen (atom) and three\nhydrogen (atoms) (1)\n\nAdditional guidance:\nallow 1 N and 3 H (atoms) (1)\n\nTotal: 1 mark',
+              'one nitrogen (atom) and three\nhydrogen (atoms) [1]\n\nMarking notes:\nallow 1 N and 3 H (atoms) (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -2415,7 +2413,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'B gold A, C, D – these metals too reactive to exist as uncombined elements',
             markScheme:
-              'Marking points:\nB gold\nA, C, D – these metals too reactive to exist as uncombined elements\n\nTotal: 1 mark',
+              'Correct answer: B (gold)\n\nMarking notes:\nA, C, D – these metals too reactive to exist as uncombined elements',
             markSchemeDiagrams: [],
           },
         ],
@@ -2444,7 +2442,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Left : H2SO4 (1) Right : CuSO4',
             markScheme:
-              'Marking points:\nLeft : H2SO4 (1)\nRight : CuSO4 (1)\n\nAdditional guidance:\nreject superscript numbers\nreject superscript numbers\nincorrect balancing max 1\n\nTotal: 2 marks',
+              'Left : H2SO4 [1]\nRight : CuSO4 [1]\n\nMarking notes:\nreject superscript numbers\nreject superscript numbers\nincorrect balancing max 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -2472,7 +2470,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '63.5 + 12 + 3x16 (1) = 123.5',
-            markScheme: 'Marking points:\n63.5 + 12 + 3x16 (1)\n= 123.5 (1)\n\nTotal: 2 marks',
+            markScheme: '63.5 + 12 + 3x16 [1]\n= 123.5 [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -2502,7 +2500,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Final answer of 1.2(04) x 1022 with or without working (2) OR 3.94 = 0.02 (1) 197 0.02 x 6.02 x 1023 = 1.2(04) x 1022',
             markScheme:
-              'Marking points:\nfinal answer of 1.2(04) x 1022 with or\nwithout working (2)\nOR\n3.94 = 0.02 (1)\n197\n0.02 x 6.02 x 1023 = 1.2(04) x 1022 (1)\nAdditional\nguidance\n\nAdditional guidance:\nallow ECF\nallow 0.12(04) x 1023\n\nTotal: 2 marks',
+              'final answer of 1.2(04) x 1022 with or without working [2]\nOR\n3.94 = 0.02 [1]\n197\n0.02 x 6.02 x 1023 = 1.2(04) x 1022 [1]\nAdditional\nguidance\n\nMarking notes:\nallow ECF\nallow 0.12(04) x 1023',
             markSchemeDiagrams: [],
           },
         ],
@@ -2530,8 +2528,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'NH3 + HNO3 → NH4NO3 LHS (1) RHS',
-            markScheme:
-              'Marking points:\nNH3 + HNO3 → NH4NO3\nLHS (1)\nRHS (1)\n\nAdditional guidance:\nallow multiples\n\nTotal: 2 marks',
+            markScheme: 'NH3 + HNO3 → NH4NO3\nLHS [1]\nRHS [1]\n\nMarking notes:\nallow multiples',
             markSchemeDiagrams: [],
           },
         ],
@@ -2561,7 +2558,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D oxidation Answers A and B are physical processes rather than chemical reactions. C is wrong because it is not neutralisation.',
             markScheme:
-              'Marking points:\nD oxidation\nAnswers A and B are physical\nprocesses rather than chemical\nreactions.\nC is wrong because it is not\nneutralisation.\n\nTotal: 1 mark',
+              'Correct answer: D (oxidation)\n\nMarking notes:\nAnswers A and B are physical processes rather than chemical reactions.\nC is wrong because it is not neutralisation.',
             markSchemeDiagrams: [],
           },
         ],
@@ -2591,7 +2588,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2.24 = 0.04 and 0.96 = 0.06 (1) 56.0 16.0 1 : 1.5 / 2 : 3 (1) Fe2O3 (1) 4Fe + 3O2 → 2Fe2O3',
             markScheme:
-              'Marking points:\n2.24 = 0.04 and 0.96 = 0.06 (1)\n56.0 16.0\n1 : 1.5 / 2 : 3 (1)\nFe2O3 (1)\n4Fe + 3O2 → 2Fe2O3 (1)\n\nAdditional guidance:\nallow ECF for MP2 and MP3 only.\nallow\n2.24 = 0.04 and 0.96 = 0.03 (1)\n56.0 32.0\n1.33 : 1 / 4 : 3 (1)\nFe2O3 (1)\n4Fe + 3O2 → 2Fe2O3 (1)\nNOTE: equation alone gains no\nmarks.\n\nTotal: 4 marks',
+              '2.24 = 0.04 and 0.96 = 0.06 [1]\n56.0 16.0\n1 : 1.5 / 2 : 3 [1]\nFe2O3 [1]\n4Fe + 3O2 → 2Fe2O3 [1]\n\nMarking notes:\nallow ECF for MP2 and MP3 only.\nallow\n2.24 = 0.04 and 0.96 = 0.03 (1)\n56.0 32.0\n1.33 : 1 / 4 : 3 (1)\nFe2O3 (1)\n4Fe + 3O2 → 2Fe2O3 (1)\nNOTE: equation alone gains no marks.',
             markSchemeDiagrams: [],
           },
         ],
@@ -2621,7 +2618,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'final answer of 2.4 with or without working (3) OR 0.4 = 0.025 (1) 16 0.025 x 4 = 0.1 (1) 0.1 x 24 = 2.4 (1)',
             markScheme:
-              'Marking points:\nfinal answer of 2.4 with or without\nworking (3)\nOR\n0.4 = 0.025 (1)\n16\n0.025 x 4 = 0.1 (1)\n0.1 x 24 = 2.4 (1)\n\nTotal: 3 marks',
+              'final answer of 2.4 with or without\nworking [3]\nOR\n0.4 = 0.025 [1]\n16\n0.025 x 4 = 0.1 [1]\n0.1 x 24 = 2.4 [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -2650,7 +2647,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'MgO + 2H+ → Mg2++ H2O LHS (1) RHS (1) balancing of correct formulae',
             markScheme:
-              'Marking points:\nMgO + 2H+ → Mg2++ H2O\nLHS (1)\nRHS (1)\nbalancing of correct formulae (1)\n\nAdditional guidance:\nallow two marks for\nO2- + 2H+ → H2O\n\nTotal: 3 marks',
+              'MgO + 2H+ → Mg2++ H2O\nLHS [1]\nRHS [1]\nbalancing of correct formulae [1]\n\nMarking notes:\nallow two marks for\nO2- + 2H+ → H2O',
             markSchemeDiagrams: [],
           },
         ],
@@ -2680,7 +2677,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2H2 + O2 → 2H2O (2) fully correct balanced equation (2) If not (2), then H2O as product in an equation format, regardless of any other errors',
             markScheme:
-              'Marking points:\n2H2 + O2 → 2H2O (2)\nfully correct balanced equation (2)\nIf not (2), then H2O as product in an equation\nformat, regardless of any other errors (1)\n\nAdditional guidance:\nAllow =, for →\nIgnore all words and state symbols\n⇌\nAllow multiples\nreject formulae with charges\nDo not penalise small letters e.g allow h2O\nIf H2O or H2O in otherwise fully correct equation, allow (1)\n\nTotal: 2 marks',
+              '2H2 + O2 → 2H2O [2]\nfully correct balanced equation [2]\nIf not [2], then H2O as product in an equation\nformat, regardless of any other errors [1]\n\nMarking notes:\nAllow =, for →\nIgnore all words and state symbols\n⇌\nAllow multiples\nreject formulae with charges\nDo not penalise small letters e.g allow h2O\nIf H2O or H2O in otherwise fully correct equation, allow (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -2710,7 +2707,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '97.3(%) with or without working scores 2 5.450 (1) x 100 5.600 = 97.3214. = 97.3(%)',
             markScheme:
-              'Marking points:\n97.3(%) with or without\nworking scores 2\n5.450 (1) x 100\n5.600\n= 97.3214….\n= 97.3(%) (1)\n\nAdditional guidance:\nif fraction inverted then x 100 = 102.75… (3 or more sig fig) allow (1)\nfor 0.973 allow (1)\nMP2 only for correctly x 100 some figure derived from the data given\nallow any sig fig except 1\n\nTotal: 2 marks',
+              '97.3(%) with or without\nworking scores 2\n5.450 [1] x 100\n5.600\n= 97.3214….\n= 97.3(%) [1]\n\nMarking notes:\nif fraction inverted then x 100 = 102.75… (3 or more sig fig) allow (1) for 0.973 allow (1)\nMP2 only for correctly x 100 some figure derived from the data given\nallow any sig fig except 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -2739,7 +2736,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '100 with or without working scores 2 40 + 12 + 3 x 16 (1) =100',
             markScheme:
-              'Marking points:\n100 with or without working scores 2 40 + 12 + 3 x 16 (1) =100\n\nAdditional guidance:\nignore any units\necf for MP2 if using 12,16 and 40, using addition\nand multiplication only\n\nTotal: 2 marks',
+              '100 with or without working scores 2 40 + 12 + 3 x 16 [1] =100\n\nMarking notes:\nignore any units\necf for MP2 if using 12,16 and 40, using addition and multiplication only',
             markSchemeDiagrams: [],
           },
         ],
@@ -2768,7 +2765,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '56% without working scores 0 56 (1) 100 (x 100) = 56 (%)',
             markScheme:
-              'Marking points:\n56% without working scores 0\n56 (1)\n100\n(x 100) = 56 (%) (1)\n\nAdditional guidance:\n56/answer to 4(d)(i) (1)\nx 100 (1)\nMP2 only for correctly x 100 some figure derived\nfrom the data given\n100% scores 0\n\nTotal: 2 marks',
+              '56% without working scores 0\n56 [1]\n100\n(x 100) = 56 (%) [1]\n\nMarking notes:\n56/answer to 4(d)(i) (1) x 100 (1)\nMP2 only for correctly x 100 some figure derived from the data given\n100% scores 0',
             markSchemeDiagrams: [],
           },
         ],
@@ -2798,7 +2795,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2NiS + 3O2 → 2NiO + 2SO2 (2) all four formulae (1) balancing correct formulae only',
             markScheme:
-              'Marking points:\n2NiS + 3O2 → 2NiO + 2SO2 (2)\nall four formulae (1)\nbalancing correct formulae only (1)\n\nAdditional guidance:\nallow = for →\nallow multiples\nif wrong subscript or misuse of capital/small letter e.g. O2, O2, niO,\nNIS, allow MP1 but cannot score MP2\nif more than 4 formulae, can score MP1 but not MP2\nignore state symbols\n\nTotal: 2 marks',
+              '2NiS + 3O2 → 2NiO + 2SO2 [2]\nall four formulae [1]\nbalancing correct formulae only [1]\n\nMarking notes:\nallow = for →\nallow multiples\nif wrong subscript or misuse of capital/small letter e.g. O2, O2, niO,\nNIS, allow MP1 but cannot score MP2\nif more than 4 formulae, can score MP1 but not MP2\nignore state symbols',
             markSchemeDiagrams: [],
           },
         ],
@@ -2828,7 +2825,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An answer that describes the following points answe of application of knowledge and understanding allow to provide a logical description: Fully heat • (fractional) distillation (1) • heat/ boil (1) • nickel tetracarbonyl {{boils/evaporates} off first / is obtained from top of column/ vapour is condensed by condenser} ORA',
             markScheme:
-              'Marking points:\nAn answer that describes the following points\nof application of knowledge and understanding\nto provide a logical description:\n• (fractional) distillation (1)\n• heat/ boil (1)\n• nickel tetracarbonyl {{boils/evaporates}\noff first / is obtained from top of\ncolumn/ vapour is condensed by\ncondenser} ORA (1)\n\nAdditional guidance:\nanswers describing simple or fractional distillation are\nallowed\nFully labelled correct diagram would score MP1 (and MP2 if\nheat indicated)\nallow ‘raise temp. to 50oC’ etc. (temp >42 and <90)\nallow lower boiling point liquid for nickel tetracarbonyl\n\nTotal: 3 marks',
+              'An answer that describes the following points\nof application of knowledge and understanding\nto provide a logical description:\n• (fractional) distillation [1]\n• heat/ boil [1]\n• nickel tetracarbonyl {{boils/evaporates}\noff first / is obtained from top of\ncolumn/ vapour is condensed by\ncondenser} ORA [1]\n\nMarking notes:\nanswers describing simple or fractional distillation are\nallowed\nFully labelled correct diagram would score MP1 (and MP2 if heat indicated)\nallow ‘raise temp. to 50oC’ etc. (temp >42 and <90)\nallow lower boiling point liquid for nickel tetracarbonyl',
             markSchemeDiagrams: [],
           },
         ],
@@ -2858,7 +2855,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '1.8… x 1024 with or without working scores 2 • 3 x 6.02 x 1023 (1) • = 1.8 x 1024 (1)',
             markScheme:
-              'Marking points:\n1.8… x 1024 with or without working scores 2\n• 3 x 6.02 x 1023 (1)\n• = 1.8 x 1024 (1)\n\nAdditional guidance:\nallow 18 x 1023 , 1.81 x 1024 , 1.806 x 1024\nor any other form of correct answer to 2-4 sig figs\nallow 2 x 6.02 x 1023 = 1.2 x 1024 (1)\n\nTotal: 2 marks',
+              '1.8… x 1024 with or without working scores 2\n• 3 x 6.02 x 1023 [1]\n• = 1.8 x 1024 [1]\n\nMarking notes:\nallow 18 x 1023 , 1.81 x 1024 , 1.806 x 1024 or any other form of correct answer to 2-4 sig figs\nallow 2 x 6.02 x 1023 = 1.2 x 1024 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -2888,7 +2885,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '0.005/ 5 x 10-3 mol with or without working scores 3 Mr = 63.5 + 32 + 4 x 16 (1) (=159.5) AND EITHER mass of copper sulfate = 50/1000 x 15.95 (1) (= 0.7975 g) moles = 0.7975/159.5 (1) (= 0.005 mol) OR conc = 15.95/159.5 (1) (=0.1 moldm-3) moles = 50/1000 x 0.1 = (0.005 mol)',
             markScheme:
-              'Marking points:\n0.005/ 5 x 10-3 mol with or without working\nscores 3\nMr = 63.5 + 32 + 4 x 16 (1) (=159.5)\nAND EITHER\nmass of copper sulfate =\n50/1000 x 15.95 (1) (= 0.7975 g)\nmoles = 0.7975/159.5 (1) (= 0.005 mol)\nOR\nconc = 15.95/159.5 (1) (=0.1 moldm-3)\nmoles = 50/1000 x 0.1 = (0.005 mol)\n\nAdditional guidance:\n2 marks for (MUST show working):\n5\n0.1\necf in all stages\n\nTotal: 3 marks',
+              '0.005/ 5 x 10-3 mol with or without working\nscores 3\nMr = 63.5 + 32 + 4 x 16 [1] (=159.5)\nAND EITHER\nmass of copper sulfate =\n50/1000 x 15.95 [1] (= 0.7975 g)\nmoles = 0.7975/159.5 [1] (= 0.005 mol)\nOR\nconc = 15.95/159.5 [1] (=0.1 moldm-3)\nmoles = 50/1000 x 0.1 = (0.005 mol)\n\nMarking notes:\n2 marks for (MUST show working):\n5\n0.1\necf in all stages',
             markSchemeDiagrams: [],
           },
         ],
@@ -2918,7 +2915,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D ten times higher A is incorrect because a pH difference in 1 reflects a 10 fold difference in [H+] B is incorrect because a pH difference in 1 reflects a 10 fold difference in [H+] C is incorrect because a lower pH means a higher [H+]',
             markScheme:
-              'Marking points:\nD ten times higher\nA is incorrect because a pH difference in 1 reflects a 10 fold difference in [H+]\nB is incorrect because a pH difference in 1 reflects a 10 fold difference in [H+]\nC is incorrect because a lower pH means a higher [H+]\n\nTotal: 1 mark',
+              'Correct answer: D (ten times higher)\n\nMarking notes:\nA is incorrect because a pH difference in 1 reflects a 10 fold difference in [H+]\nB is incorrect because a pH difference in 1 reflects a 10 fold difference in [H+]\nC is incorrect because a lower pH means a higher [H+]',
             markSchemeDiagrams: [],
           },
         ],
@@ -2948,7 +2945,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'All atoms in the reactants are present in the product / only one product is formed',
             markScheme:
-              'Marking points:\nall atoms in the reactants\nare present in the product /\nonly one product is formed\n\nAdditional guidance:\nallow no atoms are wasted (in\nthe reaction) / no waste\nproducts / nothing is wasted\nallow total mass of reactants =\nmass of useful products\nallow complete calculation to\nshow that atom economy is\n100%\nignore equation is balanced /\nsame number of atoms on\nboth sides\n\nTotal: 1 mark',
+              'all atoms in the reactants\nare present in the product / only one product is formed\n\nMarking notes:\nallow no atoms are wasted (in\nthe reaction) / no waste products / nothing is wasted\nallow total mass of reactants = mass of useful products\nallow complete calculation to show that atom economy is\n100%\nignore equation is balanced / same number of atoms on\nboth sides',
             markSchemeDiagrams: [],
           },
         ],
@@ -2978,7 +2975,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Final answer of 90 with or without working (4) OR total mass : 2x223 + 12 / (2 x 207) + 44 (= 458) (1) mass of useful products : 2 x 207 = 414 414 (1) x 100 (1) (= 90.39) 458 = 90',
             markScheme:
-              'Marking points:\nfinal answer of 90 with or\nwithout working (4)\nOR\ntotal mass : 2x223 + 12 /\n(2 x 207) + 44 (= 458) (1)\nmass of useful products : 2\nx 207 = 414\n414 (1) x 100 (1) (=\n90.39)\n458\n= 90 (1)\n\nAdditional guidance:\nallow ECF throughout\n458 seen (1)\n90.39 / 90.4 for 3 marks\n110.628… / 111 (2)\n110 (3)\ncorrect rounding of an answer\nwith working to 2 sig fig (1)\n\nTotal: 4 marks',
+              'final answer of 90 with or without working [4]\nOR\ntotal mass : 2x223 + 12 / (2 x 207) + 44 (= 458) [1]\nmass of useful products : 2\nx 207 = 414\n414 [1] x 100 [1] (=\n90.39)\n458\n= 90 [1]\n\nMarking notes:\nallow ECF throughout\n458 seen (1)\n90.39 / 90.4 for 3 marks\n110.628… / 111 (2)\n110 (3) correct rounding of an answer with working to 2 sig fig (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -3008,7 +3005,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Final answer of 65(%) with or without working (2) OR 7.67 (= 0.65) (1) 11.80 7.67 x 100 (=65(%)) (1) 11.80',
             markScheme:
-              'Marking points:\nfinal answer of 65(%) with\nor without working (2)\nOR\n7.67 (= 0.65) (1)\n11.80\n7.67 x 100 (=65(%)) (1)\n11.80\n\nAdditional guidance:\nallow any fraction x 100 (1)\n153.84…. scores 1\n\nTotal: 2 marks',
+              'final answer of 65(%) with\nor without working [2]\nOR\n7.67 (= 0.65) [1]\n11.80\n7.67 x 100 (=65(%)) [1]\n11.80\n\nMarking notes:\nallow any fraction x 100 (1)\n153.84…. scores 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -3038,7 +3035,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'any two from • incomplete / reversible reactions • competing/unwanted/side reactions • practical losses during the experiment / loss on transfer from one piece of equipment to another (Total',
             markScheme:
-              'Marking points:\nany two from\n• incomplete / reversible\nreactions\n• competing/unwanted/side\nreactions\n• practical losses during the\nexperiment / loss on transfer\nfrom one piece of equipment to\nanother\n\nAdditional guidance:\nignore\ngases formed / impure\nsubstances / losses\nthrough incompetence /\nproducts not used up\n\nTotal: 2 marks',
+              'any two from\n• incomplete / reversible\nreactions\n• competing/unwanted/side\nreactions\n• practical losses during the\nexperiment / loss on transfer\nfrom one piece of equipment to\nanother\n\nMarking notes:\nignore gases formed / impure substances / losses through incompetence / products not used up',
             markSchemeDiagrams: [],
           },
         ],
@@ -3067,7 +3064,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '3 correct = 2 marks 1 correct = 1 mark',
             markScheme:
-              'Marking points:\n3 correct = 2 marks\n1 correct = 1 mark\ndo not allow\nmore than 1\nline from\nany particle\n\nTotal: 2 marks',
+              '3 correct = 2 marks\n1 correct = 1 mark\ndo not allow\nmore than 1\nline from\nany particle',
             markSchemeDiagrams: [],
           },
         ],
@@ -3097,7 +3094,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C 1 1. The only correct answer is C A is not correct because mass is 1 B is not correct because this is relative mass of electron D is not correct because mass cannot be negative',
             markScheme:
-              'Marking points:\nC 1\n1. The only correct answer is C\nA is not correct because mass is 1\nB is not correct because this is relative mass of electron\nD is not correct because mass cannot be negative\n\nTotal: 1 mark',
+              'Correct answer: C (1)\n\nMarking notes:\n1. The only correct answer is C\nA is not correct because mass is 1\nB is not correct because this is relative mass of electron\nD is not correct because mass cannot be negative',
             markSchemeDiagrams: [],
           },
         ],
@@ -3127,7 +3124,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B CH2 1. The only correct answer is B A is not correct because there are not equal C and H C is not correct because it is not simplest ratio D is not correct because it is not simplest ratio',
             markScheme:
-              'Marking points:\nB CH2\n1. The only correct answer is B\nA is not correct because there are not equal C and H\nC is not correct because it is not simplest ratio\nD is not correct because it is not simplest ratio\n\nTotal: 1 mark',
+              'Correct answer: B (CH2)\n\nMarking notes:\n1. The only correct answer is B\nA is not correct because there are not equal C and H\nC is not correct because it is not simplest ratio\nD is not correct because it is not simplest ratio',
             markSchemeDiagrams: [],
           },
         ],
@@ -3156,7 +3153,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '56 with or without working (2) OR (4 x 12) + (8 x 1) = (1) = 56',
             markScheme:
-              'Marking points:\n56 with or without working (2)\nOR\n(4 x 12) + (8 x 1) = (1)\n= 56 (1)\n\nAdditional guidance:\nallow for ONE mark\ncorrectly evaluated\nexpression of form:\n(4 x 12)+(Y x 1) = …\n(X x 12)+(8 x 1) = …\nOR\n(8 x 12) + (4 x 1) =\n100\n[In each case working\nand correctly evaluated\nanswer required]\n\nTotal: 2 marks',
+              '56 with or without working [2]\nOR\n(4 x 12) + (8 x 1) = [1]\n= 56 [1]\n\nMarking notes:\nallow for ONE mark correctly evaluated expression of form:\n(4 x 12)+(Y x 1) = … (X x 12)+(8 x 1) = …\nOR (8 x 12) + (4 x 1) =\n100\n[In each case working and correctly evaluated\nanswer required]',
             markSchemeDiagrams: [],
           },
         ],
@@ -3184,8 +3181,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'C4H8 + 6O2 4CO2 + 4H2O 4CO2 (1) 4H2O',
-            markScheme:
-              'Marking points:\nC4H8 + 6O2 → 4CO2 + 4H2O\n4CO2 (1)\n4H2O (1)\n\nTotal: 2 marks',
+            markScheme: 'C4H8 + 6O2 → 4CO2 + 4H2O\n4CO2 [1]\n4H2O [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -3215,7 +3211,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A chromatography The only correct answer is A B is not correct this would not separate colours C is not correct because this would not separate colours D is not correct because this would not separate colours in best way',
             markScheme:
-              'Marking points:\nA chromatography\nThe only correct answer is A\nB is not correct this would not separate colours\nC is not correct because this would not separate colours\nD is not correct because this would not separate colours in\nbest way\n\nTotal: 1 mark',
+              'Correct answer: A (chromatography)\n\nMarking notes:\nThe only correct answer is A\nB is not correct this would not separate colours\nC is not correct because this would not separate colours\nD is not correct because this would not separate colours in best way',
             markSchemeDiagrams: [],
           },
         ],
@@ -3244,7 +3240,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two of the following • high melting points (1) • high boiling points (1) • malleable (1) • conduct electricity (1) • conduct heat (1) • high density (1) • shiny (1) • ductile (1) • strong (1) • sonorous',
             markScheme:
-              'Marking points:\nany two of the following\n• high melting points (1)\n• high boiling points (1)\n• malleable (1)\n• conduct electricity (1)\n• conduct heat (1)\n• high density (1)\n• shiny (1)\n• ductile (1)\n• strong (1)\n• sonorous (1)\n\nAdditional guidance:\nallow bendy as alternative\nto malleable\nignore solid\nignore hard\nallow good conductor for 1\nmark\n\nTotal: 2 marks',
+              'any two of the following\n• high melting points [1]\n• high boiling points [1]\n• malleable [1]\n• conduct electricity [1]\n• conduct heat [1]\n• high density [1]\n• shiny [1]\n• ductile [1]\n• strong [1]\n• sonorous [1]\n\nMarking notes:\nallow bendy as alternative to malleable\nignore solid\nignore hard\nallow good conductor for 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -3274,7 +3270,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Final answer of 94 (g dm-3) with or without working (2) OR 23.5 (1) (= 0.094) 250 0.094 x 1000 (1) OR 250 (dm3) (1) (= 0.25 (dm3)) 1000 23.5 (1) 0.25 OR 1000 (1) = 4 250 4 x 23.5',
             markScheme:
-              'Marking points:\nfinal answer of 94 (g dm-3) with\nor without working (2)\nOR\n23.5 (1) (= 0.094)\n250\n0.094 x 1000 (1)\nOR\n250 (dm3) (1) (= 0.25 (dm3))\n1000\n23.5 (1)\n0.25\nOR\n1000 (1) = 4\n250\n4 x 23.5 (1)\n\nAdditional guidance:\nallow ECF (error carried\nforward) throughout\nother final answers:\n0.094 / 9.4 (1)\n0.000094 or 9.4 x 10-5 (1)\n0.25 (dm3) (1)\nallow 250 x 1000 or\n10638(.3) (1)\n23.5\n\nTotal: 2 marks',
+              'final answer of 94 (g dm-3) with\nor without working [2]\nOR\n23.5 [1] (= 0.094)\n250\n0.094 x 1000 [1]\nOR\n250 (dm3) [1] (= 0.25 (dm3))\n1000\n23.5 [1]\n0.25\nOR\n1000 [1] = 4\n250\n4 x 23.5 [1]\n\nMarking notes:\nallow ECF (error carried forward) throughout other final answers:\n0.094 / 9.4 (1)\n0.000094 or 9.4 x 10-5 (1)\n0.25 (dm3) (1)\nallow 250 x 1000 or\n10638(.3) (1)\n23.5',
             markSchemeDiagrams: [],
           },
         ],
@@ -3304,7 +3300,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking two of the following points • {metal ions / cations} surrounded by (delocalised) electrons (1) • strong {forces of attraction / bonding} (between (delocalised) electrons and {metal ions / cations}) (1) • needs lots of energy to {separate the particles / break bonds / break forces of attraction} (1)',
             markScheme:
-              'Marking points:\nAn explanation linking two of the\nfollowing points\n• {metal ions / cations}\nsurrounded by (delocalised)\nelectrons (1)\n• strong {forces of attraction /\nbonding} (between (delocalised)\nelectrons and {metal ions /\ncations}) (1)\n• needs lots of energy to {separate\nthe particles / break bonds /\nbreak forces of attraction} (1)\n\nAdditional guidance:\nignore metal nuclei\nallow electrostatic bonds /\nmetallic bonds\nignore separating electrons\nany mention of intermolecular\nforces / covalent bonding /\nmolecules / ionic bonding /\natoms – max 1 mark\nmarking points independent\n\nTotal: 2 marks',
+              'An explanation linking two of the\nfollowing points\n• {metal ions / cations}\nsurrounded by (delocalised)\nelectrons [1]\n• strong {forces of attraction / bonding} (between (delocalised)\nelectrons and {metal ions / cations}) [1]\n• needs lots of energy to {separate\nthe particles / break bonds / break forces of attraction} [1]\n\nMarking notes:\nignore metal nuclei\nallow electrostatic bonds / metallic bonds\nignore separating electrons\nany mention of intermolecular forces / covalent bonding / molecules / ionic bonding / atoms – max 1 mark marking points independent',
             markSchemeDiagrams: [],
           },
         ],
@@ -3334,7 +3330,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '24.5 (g dm-3) with or without working (2) OR concentration = 98 x 0.25 (1) = 24.5 (1) (g dm-3)',
             markScheme:
-              'Marking points:\n24.5 (g dm-3) with or without\nworking (2)\nOR\nconcentration = 98 x 0.25 (1)\n= 24.5 (1) (g dm-3)\n\nAdditional guidance:\nallow 2.45 / 24500 (1)\n\nTotal: 2 marks',
+              '24.5 (g dm-3) with or without\nworking [2]\nOR\nconcentration = 98 x 0.25 [1]\n= 24.5 [1] (g dm-3)\n\nMarking notes:\nallow 2.45 / 24500 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -3364,7 +3360,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'All atoms in the reactants are present in the product / only one product is formed',
             markScheme:
-              'Marking points:\nall atoms in the reactants are\npresent in the product / only one\nproduct is formed\n\nAdditional guidance:\nallow no atoms are wasted (in the\nreaction) / no waste products /\nnothing is wasted\nallow total mass of reactants =\nmass of useful products\nallow complete calculation to show\nthat atom economy is 100%\nignore equation is balanced /\nsame number of atoms on both\nsides\n\nTotal: 1 mark',
+              'all atoms in the reactants are\npresent in the product / only one\nproduct is formed\n\nMarking notes:\nallow no atoms are wasted (in the reaction) / no waste products / nothing is wasted\nallow total mass of reactants = mass of useful products\nallow complete calculation to show that atom economy is 100%\nignore equation is balanced / same number of atoms on both sides',
             markSchemeDiagrams: [],
           },
         ],
@@ -3394,7 +3390,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C 30 2403 The only correct answer is C A is not correct because it will be a solid above 80 oC B is not correct because it will be a liquid at 20 oC and gas at 80 oC D is not correct because it will be a liquid at 20 oC and gas at 80 oC',
             markScheme:
-              'Marking points:\nC 30 2403\nThe only correct answer is C\nA is not correct because it will be a solid above 80 oC\nB is not correct because it will be a liquid at 20 oC and gas at 80 oC\nD is not correct because it will be a liquid at 20 oC and gas at 80 oC\n\nTotal: 1 mark',
+              'Correct answer: C (30 2403)\n\nMarking notes:\nThe only correct answer is C\nA is not correct because it will be a solid above 80 oC\nB is not correct because it will be a liquid at 20 oC and gas at 80 oC\nD is not correct because it will be a liquid at 20 oC and gas at 80 oC',
             markSchemeDiagrams: [],
           },
         ],
@@ -3424,7 +3420,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Iron 10.00 = 0.179 / 0.18 / 0.2 and 56 copper 11.34 = 0.179 / 0.18 / 0.2 (1) 63.5 (ratio 1:1) so reaction A',
             markScheme:
-              'Marking points:\niron 10.00 = 0.179 / 0.18 /\n0.2 and\n56\ncopper 11.34 = 0.179 / 0.18 /\n0.2 (1)\n63.5\n(ratio 1:1) so reaction A (1)\n\nAdditional guidance:\nallow max 1 mark for\nFe : 56 = 5.6\n10.00\nCu : 63.5 = 5.6\n11.34 so reaction A\nother methods of calculation\ninclude\n10.00 g Fe forms 10.00 x 63.5 (1)\ng copper\n56\n= 11.34 g\ncopper\nso reaction A (1)\nsecond mark dependent on first\n\nTotal: 2 marks',
+              'iron 10.00 = 0.179 / 0.18 / 0.2 and 56\ncopper 11.34 = 0.179 / 0.18 / 0.2 [1]\n63.5\n(ratio 1:1) so reaction A [1]\n\nMarking notes:\nallow max 1 mark for\nFe : 56 = 5.6\n10.00\nCu : 63.5 = 5.6\n11.34 so reaction A other methods of calculation include\n10.00 g Fe forms 10.00 x 63.5 (1) g copper\n56\n= 11.34 g copper so reaction A (1) second mark dependent on first',
             markSchemeDiagrams: [],
           },
         ],
@@ -3453,7 +3449,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '2Al + 6H+ → 2Al3+ + 3H2',
             markScheme:
-              'Marking points:\n2Al + 6H+ → 2Al3+ +\n3H2 (2)\n\nAdditional guidance:\nAl and H2 (1)\nbalancing of correct species (1)\nallow multiples\n\nTotal: 2 marks',
+              '2Al + 6H+ → 2Al3+ +\n3H2 [2]\n\nMarking notes:\nAl and H2 (1) balancing of correct species (1)\nallow multiples',
             markSchemeDiagrams: [],
           },
         ],
@@ -3483,7 +3479,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '1 mol of hydrogen atoms = a mass of 1.00 g = 6.02 x 1023 atoms 6.02 x 1023 H atoms has mass = 1.00 g (1) mass of 1 H atom = 1.00 (1) 6.02 x 1023 = 1.66 x 10-24 (g) (1)',
             markScheme:
-              'Marking points:\n1 mol of hydrogen atoms = a\nmass of 1.00 g = 6.02 x 1023\natoms\n6.02 x 1023 H atoms has mass =\n1.00 g (1)\nmass of 1 H atom = 1.00\n(1)\n6.02 x 1023\n= 1.66 x 10-24\n(g) (1)\n\nAdditional guidance:\ncorrect answer alone (3)\nif 1 x 6.02 x 1023 is followed by\natoms or particles, then award 1st\nmarking point\non answer line\n3.32 x 10-24 (g) (2)\ni g nore sig figs except for one\n\nTotal: 3 marks',
+              '1 mol of hydrogen atoms = a\nmass of 1.00 g = 6.02 x 1023\natoms\n6.02 x 1023 H atoms has mass =\n1.00 g [1]\nmass of 1 H atom = 1.00\n[1]\n6.02 x 1023\n= 1.66 x 10-24\n(g) [1]\n\nMarking notes:\ncorrect answer alone (3)\nif 1 x 6.02 x 1023 is followed by atoms or particles, then award 1st marking point on answer line\n3.32 x 10-24 (g) (2) i g nore sig figs except for one',
             markSchemeDiagrams: [],
           },
         ],
@@ -3511,8 +3507,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'At',
-            markScheme:
-              'Marking points:\nAt\n\nAdditional guidance:\nallow AT/ at / aT\n\nTotal: 1 mark',
+            markScheme: 'At\n\nMarking notes:\nallow AT/ at / aT',
             markSchemeDiagrams: [],
           },
         ],
@@ -3542,7 +3537,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C 42 is the only correct answer A, B and D are not correct because they are not 42',
             markScheme:
-              'Marking points:\nC 42 is the only correct answer\nA, B and D are not correct because they are not 42\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are not correct because they are not 42',
             markSchemeDiagrams: [],
           },
         ],
@@ -3571,7 +3566,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Ratio 3 x 75 (=225) and 2 x 18 (=36) (1) 105 x 36 = 16.8 (1) 225',
             markScheme:
-              'Marking points:\nratio\n3 x 75 (=225) and 2 x 18 (=36) (1)\n105 x 36 = 16.8 (1)\n225\n\nAdditional guidance:\n16.8 / 17 with or without working scores 2.\nallow 225 and 36 seen (1)\n105 (= 1.4) moles amino acid and 2 x 1.4 = 0.933 moles H2O (1)\n75 3\nso mass of water = 0.933… x 18 = 16.8 (1)\nallow with working\n0.467 / 8.4 / 8.57 / 25.2 / 37.80 / 50.4 / 3780 (1)\n\nTotal: 2 marks',
+              'ratio\n3 x 75 (=225) and 2 x 18 (=36) [1]\n105 x 36 = 16.8 [1]\n225\n\nMarking notes:\n16.8 / 17 with or without working scores 2.\nallow 225 and 36 seen (1)\n105 (= 1.4) moles amino acid and 2 x 1.4 = 0.933 moles H2O (1)\n75 3 so mass of water = 0.933… x 18 = 16.8 (1)\nallow with working\n0.467 / 8.4 / 8.57 / 25.2 / 37.80 / 50.4 / 3780 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -3601,7 +3596,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Potassium hydroxide copper hydroxide (+) → (+) copper chloride potassium chloride LHS (1) RHS',
             markScheme:
-              'Marking points:\npotassium hydroxide copper hydroxide\n(+) → (+)\ncopper chloride potassium chloride\nLHS (1)\nRHS (1)\n\nAdditional guidance:\nreject chlorine for chloride in each case\nreactants can be in either order\nproducts can be in either order\nignore state symbols\n\nTotal: 2 marks',
+              'potassium hydroxide copper hydroxide\n(+) → (+)\ncopper chloride potassium chloride\nLHS [1]\nRHS [1]\n\nMarking notes:\nreject chlorine for chloride in each case reactants can be in either order products can be in either order\nignore state symbols',
             markSchemeDiagrams: [],
           },
         ],
@@ -3630,7 +3625,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'To make the {magnesium chloride / solid} dissolve',
             markScheme:
-              'Marking points:\nto make the {magnesium chloride / solid} dissolve\n\nAdditional guidance:\nallow ‘so it dissolves’\nallow to increase the rate of the reaction\nallow to {mix / spread / distribute} the reactants\nallow so it reacts\nallow to help ‘break up’ the {magnesium chloride\n/ solid}\nallow to get an even temperature\nignore to make it more accurate / more reliable\n\nTotal: 1 mark',
+              'to make the {magnesium chloride / solid} dissolve\n\nMarking notes:\nallow ‘so it dissolves’\nallow to increase the rate of the reaction\nallow to {mix / spread / distribute} the reactants\nallow so it reacts\nallow to help ‘break up’ the {magnesium chloride / solid}\nallow to get an even temperature\nignore to make it more accurate / more reliable',
             markSchemeDiagrams: [],
           },
         ],
@@ -3659,7 +3654,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '(moderate) hazard',
             markScheme:
-              'Marking points:\n(moderate) hazard\n\nAdditional guidance:\nallow harmful\nallow irritant\nallow hazardous\nallow hazardous to the ozone layer\nignore dangerous\nignore caution\nreject names of other hazard symbols e. g\ncorrosive / toxic / explosive / flammable\n\nTotal: 1 mark',
+              '(moderate) hazard\n\nMarking notes:\nallow harmful\nallow irritant\nallow hazardous\nallow hazardous to the ozone layer\nignore dangerous\nignore caution\nreject names of other hazard symbols e. g corrosive / toxic / explosive / flammable',
             markSchemeDiagrams: [],
           },
         ],
@@ -3688,7 +3683,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Bromine (water / solution)',
             markScheme:
-              'Marking points:\nbromine (water / solution)\n\nAdditional guidance:\nallow aqueous bromine\nignore symbols\n\nTotal: 1 mark',
+              'bromine (water / solution)\n\nMarking notes:\nallow aqueous bromine\nignore symbols',
             markSchemeDiagrams: [],
           },
         ],
@@ -3718,7 +3713,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '4.166666…correctly rounded with or without working scores 3 7 + 16 + 1 = 24 (1) 1 (= 0.0416666666) (1) 24 0.0417 x 100 = 4.2 (1)',
             markScheme:
-              'Marking points:\n4.166666…correctly rounded with or without\nworking scores 3\n7 + 16 + 1 = 24 (1)\n1 (= 0.0416666666) (1)\n24\n0.0417 x 100 = 4.2 (1)\n\nAdditional guidance:\n4.1 scores 3 marks with or without working\n6̇\n24 seen scores 1\nallow ECF from Mr calculated by adding at least two\nAr with working\nallow ECF to MP3 using 1 x 100 or 2 x 100 only\nMr Mr\n\nTotal: 3 marks',
+              '4.166666…correctly rounded with or without\nworking scores 3\n7 + 16 + 1 = 24 [1]\n1 (= 0.0416666666) [1]\n24\n0.0417 x 100 = 4.2 [1]\n\nMarking notes:\n4.1 scores 3 marks with or without working\n6̇\n24 seen scores 1\nallow ECF from Mr calculated by adding at least two\nAr with working\nallow ECF to MP3 using 1 x 100 or 2 x 100 only\nMr Mr',
             markSchemeDiagrams: [],
           },
         ],
@@ -3747,7 +3742,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Measuring cylinder',
             markScheme:
-              'Marking points:\nmeasuring cylinder\n\nAdditional guidance:\nallow (graduated) pipette / burette\nreject dropping pipette\n\nTotal: 1 mark',
+              'measuring cylinder\n\nMarking notes:\nallow (graduated) pipette / burette\nreject dropping pipette',
             markSchemeDiagrams: [],
           },
         ],
@@ -3777,7 +3772,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '0.67 with or without working scores 2 25 cm3 = 25 = 0.025 dm3 (1) 1000 0.025 x 26.8 = 0.67 (1) or 26.8 x 25 = 670 (1) 670 = 0.67 (1) 1000 or 1000/25 = 40 (1) 26.8 / 40 = 0.67',
             markScheme:
-              'Marking points:\n0.67 with or without working scores 2\n25 cm3 = 25 = 0.025 dm3 (1)\n1000\n0.025 x 26.8 = 0.67 (1)\nor\n26.8 x 25 = 670 (1)\n670 = 0.67 (1)\n1000\nor\n1000/25 = 40 (1)\n26.8 / 40 = 0.67 (1)\n\nAdditional guidance:\n0.67 to any other power of 10 scores 1 e.g. 6.7\nallow with working\n(26.8 / 0.025 =) 1072 (1)\n(0.025/26.8 =) 0.0009328… correctly rounded (1)\n\nTotal: 2 marks',
+              '0.67 with or without working scores 2\n25 cm3 = 25 = 0.025 dm3 [1]\n1000\n0.025 x 26.8 = 0.67 [1]\nor\n26.8 x 25 = 670 [1]\n670 = 0.67 [1]\n1000\nor\n1000/25 = 40 [1]\n26.8 / 40 = 0.67 [1]\n\nMarking notes:\n0.67 to any other power of 10 scores 1 e.g. 6.7\nallow with working (26.8 / 0.025 =) 1072 (1) (0.025/26.8 =) 0.0009328… correctly rounded (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -3807,7 +3802,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2H2O2 (aq) → 2H2O (l) + O2 (g) 1 mark for 2 with no other numbers added 1 mark for l',
             markScheme:
-              'Marking points:\n2H2O2 (aq) → 2H2O (l) + O2 (g)\n1 mark for 2 with no other numbers added\n1 mark for l\n\nAdditional guidance:\nallow L\nreject liquid\n\nTotal: 2 marks',
+              '2H2O2 (aq) → 2H2O (l) + O2 (g)\n1 mark for 2 with no other numbers added\n1 mark for l\n\nMarking notes:\nallow L\nreject liquid',
             markSchemeDiagrams: [],
           },
         ],
@@ -3837,7 +3832,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'CH4 without working (0) carbon 0.96 (= 0.08) and hydrogen 0.32 (= 0.32) (1) 12 1 simplest whole number ratio 1 : 4 (1) empirical formula CH4 (1)',
             markScheme:
-              'Marking points:\nCH4 without working (0)\ncarbon 0.96 (= 0.08) and hydrogen 0.32 (= 0.32) (1)\n12 1\nsimplest whole number ratio\n1 : 4 (1)\nempirical formula\nCH4 (1)\n\nAdditional guidance:\nmarks awarded for working using the\nmasses from the question\nMP2 for MP1 converted to simplest whole\nnumber ratio\nMP3 for whole number ratio from MP2\ncorrectly converted to formula\nallow C1H4 / CH4 (3 with working)\nallow C4H / C4H1 (2 with working, scores\nMP2 and 3 only)\n\nTotal: 3 marks',
+              'CH4 without working [0]\ncarbon 0.96 (= 0.08) and hydrogen 0.32 (= 0.32) [1]\n12 1\nsimplest whole number ratio\n1 : 4 [1]\nempirical formula\nCH4 [1]\n\nMarking notes:\nmarks awarded for working using the masses from the question\nMP2 for MP1 converted to simplest whole number ratio\nMP3 for whole number ratio from MP2 correctly converted to formula\nallow C1H4 / CH4 (3 with working)\nallow C4H / C4H1 (2 with working, scores\nMP2 and 3 only)',
             markSchemeDiagrams: [],
           },
         ],
@@ -3867,7 +3862,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking any three from • lithium has fewer (electron) shells (1) • (because) outer electron closer to nucleus (1) • (because) (outer electron) more strongly attracted to nucleus / has greater electrostatic attraction to nucleus • (because) (outer) electron harder to remove (1) • (because) less shielding in lithium (than K) (1) Answer',
             markScheme:
-              'Marking points:\nAn explanation linking any three from\n• lithium has fewer (electron) shells (1)\n• (because) outer electron closer to nucleus (1)\n• (because) (outer electron) more strongly attracted to\nnucleus / has greater electrostatic attraction to\nnucleus\n• (because) (outer) electron harder to remove (1)\n• (because) less shielding in lithium (than K) (1)\nAnswer | Additional guidance | Mark\n\nAdditional guidance:\nallow reverse argument for potassium\ncorrect electronic configurations score MP1 for Li and\nK\nreject ‘outer shells’ for mp1\nallow outer shell is closer to nucleus\nallow smaller atom (for Li)\nallow ‘attractive forces’ in place of electrostatic\nattraction\nreject any incorrect forces or intermolecular forces for\nMP3&4\n\nTotal: 3 marks',
+              'An explanation linking any three from\n• lithium has fewer (electron) shells [1]\n• (because) outer electron closer to nucleus [1]\n• (because) (outer electron) more strongly attracted to nucleus / has greater electrostatic attraction to nucleus\n• (because) (outer) electron harder to remove [1]\n• (because) less shielding in lithium (than K) [1]\nAnswer | Additional guidance | Mark\n\nMarking notes:\nallow reverse argument for potassium correct electronic configurations score MP1 for Li and\nK\nreject ‘outer shells’ for mp1\nallow outer shell is closer to nucleus\nallow smaller atom (for Li)\nallow ‘attractive forces’ in place of electrostatic attraction\nreject any incorrect forces or intermolecular forces for\nMP3&4',
             markSchemeDiagrams: [],
           },
         ],
@@ -3897,7 +3892,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • atoms have full outer (electron) shell (1) • (so) do not need to { gain / lose / share } electron(s)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• atoms have full outer (electron) shell (1)\n• (so) do not need to { gain / lose / share }\nelectron(s) (1)\n\nAdditional guidance:\nallow (electron) shells are full\nignore hard to remove electrons\n\nTotal: 2 marks',
+              'An explanation linking\n• atoms have full outer (electron) shell [1]\n• (so) do not need to { gain / lose / share }\nelectron(s) [1]\n\nMarking notes:\nallow (electron) shells are full\nignore hard to remove electrons',
             markSchemeDiagrams: [],
           },
         ],
@@ -3926,7 +3921,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Xe + 2F2 → XeF4',
             markScheme:
-              'Marking points:\nXe + 2F2 → XeF4 (1)\n\nAdditional guidance:\nallow multiples\nignore any state symbols even if incorrect\nreject non-subscripted {2 / 4} and ‘E’\nreject Fl / f for fluorine\n\nTotal: 1 mark',
+              'Xe + 2F2 → XeF4 [1]\n\nMarking notes:\nallow multiples\nignore any state symbols even if incorrect\nreject non-subscripted {2 / 4} and ‘E’\nreject Fl / f for fluorine',
             markSchemeDiagrams: [],
           },
         ],
@@ -3954,8 +3949,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'Gas syringe',
-            markScheme:
-              'Marking points:\ngas syringe\n\nAdditional guidance:\nupturned burette over water\n\nTotal: 1 mark',
+            markScheme: 'gas syringe\n\nMarking notes:\nupturned burette over water',
             markSchemeDiagrams: [],
           },
         ],
@@ -3985,7 +3979,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B 106 is the only correct answer A, C and D are incorrect because 2 x 53 = 106',
             markScheme:
-              'Marking points:\nB 106 is the only correct answer\nA, C and D are incorrect because 2 x 53 = 106\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect because 2 x 53 = 106',
             markSchemeDiagrams: [],
           },
         ],
@@ -4015,7 +4009,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Cl2 + 2 KBr → 2 KCl + Br2 (3) reactant formulae: Cl2 + KBr → (1) product formulae: → KCl + Br2 (1) balancing correct formulae',
             markScheme:
-              'Marking points:\nCl2 + 2 KBr → 2 KCl + Br2 (3)\nreactant formulae: Cl2 + KBr → (1)\nproduct formulae: → KCl + Br2 (1)\nbalancing correct formulae (1)\n\nAdditional guidance:\nallow correct balanced ionic equation (3)\nallow ClK\nignore correct charges on KCl & KBr\nignore state symbols even if incorrect\n\nTotal: 3 marks',
+              'Cl2 + 2 KBr → 2 KCl + Br2 [3]\nreactant formulae: Cl2 + KBr → [1]\nproduct formulae: → KCl + Br2 [1]\nbalancing correct formulae [1]\n\nMarking notes:\nallow correct balanced ionic equation (3)\nallow ClK\nignore correct charges on KCl & KBr\nignore state symbols even if incorrect',
             markSchemeDiagrams: [],
           },
         ],
@@ -4045,7 +4039,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including • (dissolve the solids and) add {sodium / potassium} hydroxide solution (1) • white precipitate/solid forms (1) • aluminium (hydroxide) precipitate does dissolve in excess sodium hydroxide • calcium (hydroxide) precipitate does not dissolve in excess sodium hydroxide',
             markScheme:
-              'Marking points:\nA description including\n• (dissolve the solids and) add {sodium / potassium}\nhydroxide solution (1)\n• white precipitate/solid forms (1)\n• aluminium (hydroxide) precipitate does dissolve in\nexcess sodium hydroxide\n• calcium (hydroxide) precipitate does not dissolve in\nexcess sodium hydroxide (1)\n\nAdditional guidance:\nplease read the whole answer first.\nTesting for chloride ion BEFORE the metal ions:\nIf candidate has described a test to identify the chloride\nAND THEN used a fresh sample of the solids to identify\nthe Al3+and Ca2+, then IGNORE the halide test.\nIf candidate has described a test to identify the chloride\nBUT then adds NaOH(aq) (to identify the metal ions) to\nthe mixture, score 0.\nTesting for chloride ion AFTER the metal ions:\nNo change to marking\nadding incorrect reagent eg dil HCl score 0 for whole\nanswer\nNote : observations of EACH test are required to score\nMP3 and MP4\nFlame test:\nclean the flame test wire / use of damp wood splint (1)\ndescription of flame test : hold in {blue / hottest part\nof} flame (1)\ncalcium chloride would give a orange-red / brick-red /\ndull red flame colour (1)\naluminium chloride – no flame colour (1)\n\nTotal: 4 marks',
+              'A description including\n• (dissolve the solids and) add {sodium / potassium} hydroxide solution [1]\n• white precipitate/solid forms [1]\n• aluminium (hydroxide) precipitate does dissolve in excess sodium hydroxide\n• calcium (hydroxide) precipitate does not dissolve in excess sodium hydroxide [1]\n\nMarking notes:\nplease read the whole answer first.\nTesting for chloride ion BEFORE the metal ions:\nIf candidate has described a test to identify the chloride\nAND THEN used a fresh sample of the solids to identify the Al3+and Ca2+, then IGNORE the halide test.\nIf candidate has described a test to identify the chloride\nBUT then adds NaOH(aq) (to identify the metal ions) to the mixture, score 0.\nTesting for chloride ion AFTER the metal ions:\nNo change to marking adding incorrect reagent eg dil HCl score 0 for whole\nNote : observations of EACH test are required to score\nMP3 and MP4\nFlame test:\nclean the flame test wire / use of damp wood splint (1) description of flame test : hold in {blue / hottest part of} flame (1) calcium chloride would give a orange-red / brick-red / dull red flame colour (1) aluminium chloride – no flame colour (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -4075,7 +4069,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Na2CO3 + 2HCl → 2NaCl + H2O + CO2 (3) fully correct, balanced equation (3) all three formulae only (2) any two correct formulae',
             markScheme:
-              'Marking points:\nNa2CO3 + 2HCl → 2NaCl + H2O + CO2 (3)\nfully correct, balanced equation (3)\nall three formulae only (2)\nany two correct formulae (1)\n\nAdditional guidance:\nallow incorrect cases/ subscripts\n\nTotal: 3 marks',
+              'Na2CO3 + 2HCl → 2NaCl + H2O + CO2 [3]\nfully correct, balanced equation [3]\nall three formulae only [2]\nany two correct formulae [1]\n\nMarking notes:\nallow incorrect cases/ subscripts',
             markSchemeDiagrams: [],
           },
         ],
@@ -4105,7 +4099,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '85 with or without working scores 2 CO3 = 12 + 3 x 16 = 60 (1) 230 – 60 = 85 (1) 2',
             markScheme:
-              'Marking points:\n85 with or without working scores 2\nCO3 = 12 + 3 x 16 = 60 (1)\n230 – 60 = 85 (1)\n2\n\nAdditional guidance:\nfinal answer of\n85 2 marks\n170 1 mark\nallow ecf for MP2 from C+ O value worked out\nusing 12 and 16\n\nTotal: 2 marks',
+              '85 with or without working scores 2\nCO3 = 12 + 3 x 16 = 60 [1]\n230 – 60 = 85 [1] [2]\n\nMarking notes:\nfinal answer of\n85 2 marks\n170 1 mark\nallow ecf for MP2 from C+ O value worked out using 12 and 16',
             markSchemeDiagrams: [],
           },
         ],
@@ -4135,7 +4129,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Colour: red-brown / reddish-brown / brownish-red / dark red (1) physical state: liquid',
             markScheme:
-              'Marking points:\ncolour: red-brown / reddish-brown /\nbrownish-red /\ndark red (1)\nphysical state: liquid (1)\n\nAdditional guidance:\nignore orange / brown / red (alone)\n\nTotal: 2 marks',
+              'colour: red-brown / reddish-brown / brownish-red / dark red [1]\nphysical state: liquid [1]\n\nMarking notes:\nignore orange / brown / red (alone)',
             markSchemeDiagrams: [],
           },
         ],
@@ -4165,7 +4159,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Hydrogen + bromine → hydrogen bromide (2) hydrogen + bromine → (1) → hydrogen bromide (only)',
             markScheme:
-              'Marking points:\nhydrogen + bromine → hydrogen bromide (2)\nhydrogen + bromine → (1)\n→ hydrogen bromide (only) (1)\n\nAdditional guidance:\nif balanced equation attempted, must have\ncorrect formulae and correct balancing: H2 + Br2\n→ 2 HBr (2)\n\nTotal: 2 marks',
+              'hydrogen + bromine → hydrogen bromide [2]\nhydrogen + bromine → [1]\n→ hydrogen bromide (only) [1]\n\nMarking notes:\nif balanced equation attempted, must have correct formulae and correct balancing: H2 + Br2\n→ 2 HBr (2)',
             markSchemeDiagrams: [],
           },
         ],
@@ -4195,7 +4189,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B using acid of a lower concentration is the only correct answer C is incorrect because the reactants are not changed A and D are incorrect because the reaction will be faster',
             markScheme:
-              'Marking points:\nB using acid of a lower concentration is the only correct answer\nC is incorrect because the reactants are not changed\nA and D are incorrect because the reaction will be faster\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nC is incorrect because the reactants are not changed\nA and D are incorrect because the reaction will be faster',
             markSchemeDiagrams: [],
           },
         ],
@@ -4224,7 +4218,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Measure mass (of flask)',
             markScheme:
-              'Marking points:\nmeasure mass (of flask)\n\nAdditional guidance:\nallow weigh the flask / use {a balance / scales}\nignore scale alone / syringe\n\nTotal: 1 mark',
+              'measure mass (of flask)\n\nMarking notes:\nallow weigh the flask / use {a balance / scales}\nignore scale alone / syringe',
             markSchemeDiagrams: [],
           },
         ],
@@ -4254,7 +4248,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '• moles of carbon = 26.4 = 0.6 (1) allow moles of carbon dioxide = 0.6 44 • moles of hydrogen = (2 x 5.4) = 0.6 (1) moles of water/ hydrogen = 0.3 scores 0 for MP2 18 • ratio = 1 : 1 / allow ECF for MP3 only depending on calculated empirical formula = CH / x = y (1) moles 0.6: 0.3 (from MP2) = 2: 1 / C2H / x = 2y scores MP1 and MP3 allow ratio of moles CO2 : H2O = 2:1 for MP3 • C6H6 (1) no ECF for MP4 C6H6 or H6C6 is a stand alone mark for MP4 only the other 3 marks must be shown to be scored',
             markScheme:
-              'Marking points:\n• moles of carbon = 26.4 = 0.6 (1)\n44\n• moles of hydrogen = (2 x 5.4) = 0.6 (1)\n18\n• ratio = 1 : 1 /\nempirical formula = CH / x = y (1)\n• C6H6 (1)\nallow moles of carbon dioxide = 0.6\nmoles of water/ hydrogen = 0.3 scores 0 for MP2\nallow ECF for MP3 only depending on calculated\nmoles\n0.6: 0.3 (from MP2) = 2: 1 / C2H / x = 2y scores\nMP1 and MP3\nallow ratio of moles CO2 : H2O = 2:1 for MP3\nno ECF for MP4\nC6H6 or H6C6 is a stand alone mark for MP4 only\nthe other 3 marks must be shown to be scored\n\nTotal: 4 marks',
+              '• moles of carbon = 26.4 = 0.6 [1]\n44\n• moles of hydrogen = (2 x 5.4) = 0.6 [1]\n18\n• ratio = 1 : 1 / empirical formula = CH / x = y [1]\n• C6H6 [1]\nallow moles of carbon dioxide = 0.6\nmoles of water/ hydrogen = 0.3 scores 0 for MP2\nallow ECF for MP3 only depending on calculated\nmoles\n0.6: 0.3 (from MP2) = 2: 1 / C2H / x = 2y scores\nMP1 and MP3\nallow ratio of moles CO2 : H2O = 2:1 for MP3\nno ECF for MP4\nC6H6 or H6C6 is a stand alone mark for MP4 only\nthe other 3 marks must be shown to be scored',
             markSchemeDiagrams: [],
           },
         ],
@@ -4283,7 +4277,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Proton atom molecule nanoparticle in the correct order',
             markScheme:
-              'Marking points:\nproton\natom\nmolecule\nnanoparticle in the correct order (2)\n\nAdditional guidance:\nallow\nproton\nmolecule\natom\nnanoparticle (1)\n\nTotal: 2 marks',
+              'proton\natom\nmolecule\nnanoparticle in the correct order [2]\n\nMarking notes:\nallow proton molecule atom nanoparticle (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -4312,7 +4306,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'B 5 A, C and D are not correct because the equation would not balance',
             markScheme:
-              'Marking points:\nB 5\nA, C and D are not correct because the equation would not balance\n\nTotal: 1 mark',
+              'Correct answer: B (5)\n\nMarking notes:\nA, C and D are not correct because the equation would not balance',
             markSchemeDiagrams: [],
           },
         ],
@@ -4342,7 +4336,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2.1 scores 3 with or without working 25 = 0.025 (1) 1000 0.025 x 83 = 2.075 (1) = 2.1',
             markScheme:
-              'Marking points:\n2.1 scores 3 with or without working\n25 = 0.025 (1)\n1000\n0.025 x 83 = 2.075 (1)\n= 2.1 (1)\n\nAdditional guidance:\nallow ECF throughout\n\nTotal: 3 marks',
+              '2.1 scores 3 with or without working\n25 = 0.025 [1]\n1000\n0.025 x 83 = 2.075 [1]\n= 2.1 [1]\n\nMarking notes:\nallow ECF throughout',
             markSchemeDiagrams: [],
           },
         ],
@@ -4371,7 +4365,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Ba2+ + SO42-→ BaSO4 (3) Ba2+ (1) SO42- (1) → BaSO4',
             markScheme:
-              'Marking points:\nBa2+ + SO42-→ BaSO4 (3)\nBa2+ (1)\nSO42- (1)\n→ BaSO4 (1)\n\nAdditional guidance:\nallow 3Ba2+ + 3SO42- → 3BaSO4\nincorrect balancing of correct species max 2\nreject Cl-\nreject Al3+\nreject AlCl3\nignore any state symbols even if incorrect\n\nTotal: 3 marks',
+              'Ba2+ + SO42-→ BaSO4 [3]\nBa2+ [1]\nSO42- [1]\n→ BaSO4 [1]\n\nMarking notes:\nallow 3Ba2+ + 3SO42- → 3BaSO4\nincorrect balancing of correct species max 2\nreject Cl-\nreject Al3+\nreject AlCl3\nignore any state symbols even if incorrect',
             markSchemeDiagrams: [],
           },
         ],
@@ -4401,7 +4395,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking one pair from : • use {sulfuric / sulfurous} acid (rather than hydrochloric acid) (1) • because acid rain contains {sulfuric / sulfurous} acid / does not contain hydrochloric acid (1) OR • use rainwater rather than pure water (1) • because rainwater {does not have a pH 7 of / is not pure water} (1) OR • use acid with a higher pH / a pH between pH 4 and pH 6 (1) • because acid rain has a higher pH than 2',
             markScheme:
-              'Marking points:\nAn explanation linking one pair from :\n• use {sulfuric / sulfurous} acid (rather than\nhydrochloric acid) (1)\n• because acid rain contains {sulfuric / sulfurous}\nacid / does not contain hydrochloric acid (1)\nOR\n• use rainwater rather than pure water (1)\n• because rainwater {does not have a pH 7 of / is\nnot pure water} (1)\nOR\n• use acid with a higher pH / a pH between pH 4\nand pH 6 (1)\n• because acid rain has a higher pH than 2 (1)\n\nAdditional guidance:\nallow formulae\nallow use a less concentrated acid\nallow use a range of pH values (1)\nso that the effect of different pH can be found (1)\nallow a specific control variable\ne.g: kept at same light levels (1)\nbecause the plants may grow faster in different\nlight conditions (1)\nignore:\nuse more plants/ use a variety of plants / leave for\na longer time / have several sets of the experiment\n/ repeat the experiment / water every day\n\nTotal: 2 marks',
+              'An explanation linking one pair from :\n• use {sulfuric / sulfurous} acid (rather than\nhydrochloric acid) [1]\n• because acid rain contains {sulfuric / sulfurous} acid / does not contain hydrochloric acid [1]\nOR\n• use rainwater rather than pure water [1]\n• because rainwater {does not have a pH 7 of / is\nnot pure water} [1]\nOR\n• use acid with a higher pH / a pH between pH 4\nand pH 6 [1]\n• because acid rain has a higher pH than 2 [1]\n\nMarking notes:\nallow formulae\nallow use a less concentrated acid\nallow use a range of pH values (1) so that the effect of different pH can be found (1)\nallow a specific control variable\ne.g: kept at same light levels (1) because the plants may grow faster in different light conditions (1)\nignore:\nuse more plants/ use a variety of plants / leave for a longer time / have several sets of the experiment / repeat the experiment / water every day',
             markSchemeDiagrams: [],
           },
         ],
@@ -4431,7 +4425,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D 82% is the only correct answer A is not correct as this is percentage of hydrogen in ammonia B is not correct as this is the mass of hydrogen multiplied by the mass of nitrogen C is not correct as this is the mass of hydrogen multiplied by the mass of ammonia',
             markScheme:
-              'Marking points:\nD 82% is the only correct answer\nA is not correct as this is percentage of hydrogen in ammonia\nB is not correct as this is the mass of hydrogen multiplied by the mass of nitrogen\nC is not correct as this is the mass of hydrogen multiplied by the mass of ammonia\n\nTotal: 1 mark',
+              'Correct answer: D\n\nMarking notes:\nA is not correct as this is percentage of hydrogen in ammonia\nB is not correct as this is the mass of hydrogen multiplied by the mass of nitrogen\nC is not correct as this is the mass of hydrogen multiplied by the mass of ammonia',
             markSchemeDiagrams: [],
           },
         ],
@@ -4461,7 +4455,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking AMMONIA ammonia {is simple molecular / has weak intermolecular forces} SILICON DIOXIDE silicon dioxide is {giant covalent / has strong covalent bonds} (1) DIFFERENCE more {heat / energy} to break bonds in silicon dioxide than intermolecular forces in ammonia',
             markScheme:
-              'Marking points:\nan explanation linking\nAMMONIA\nammonia {is simple molecular / has weak\nintermolecular forces}\nSILICON DIOXIDE\nsilicon dioxide is {giant covalent / has strong\ncovalent bonds} (1)\nDIFFERENCE\nmore {heat / energy} to break bonds in silicon\ndioxide than intermolecular forces in ammonia\n\nAdditional guidance:\nMark independently\nallow weak {forces / bonds} between molecules\nallow intermolecular bonds\nreject anything ionic for MP1\nallow macromolecular\nreject anything ionic / simple molecular for MP2\nin MP3 mark is for saying more energy/ heat needed\nto break the ‘attractions’ in silicon dioxide than in\nammonia. The ‘attractions’ do not have to be correct.\nallow the energy required to break the attractions in\nammonia is small and the energy required to break\nthe attractions in silicon dioxide is large\n\nTotal: 3 marks',
+              'an explanation linking\nAMMONIA\nammonia {is simple molecular / has weak\nintermolecular forces}\nSILICON DIOXIDE\nsilicon dioxide is {giant covalent / has strong\ncovalent bonds} [1]\nDIFFERENCE\nmore {heat / energy} to break bonds in silicon\ndioxide than intermolecular forces in ammonia\n\nMarking notes:\nMark independently\nallow weak {forces / bonds} between molecules\nallow intermolecular bonds\nreject anything ionic for MP1\nallow macromolecular\nreject anything ionic / simple molecular for MP2 in MP3 mark is for saying more energy/ heat needed to break the ‘attractions’ in silicon dioxide than in ammonia. The ‘attractions’ do not have to be correct.\nallow the energy required to break the attractions in ammonia is small and the energy required to break the attractions in silicon dioxide is large',
             markSchemeDiagrams: [],
           },
         ],
@@ -4491,7 +4485,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Mr of CH2 = 12 + (2x1) = 14 (1) 56 = 4 (1) 14 formula of Y = 4 x CH2 = C4H8 (1) formula of X = (C6H14 + C4H8 =) C10H22 (1)',
             markScheme:
-              'Marking points:\nMr of CH2 = 12 + (2x1) = 14 (1)\n56 = 4 (1)\n14\nformula of Y = 4 x CH2 = C4H8 (1)\nformula of X = (C6H14 + C4H8 =) C10H22 (1)\n\nAdditional guidance:\nallow ecf throughout\nMP1 must be for CH2\nallow 14 x 4 = 56\nallow Y has 4C and 8H\nC4H8 without working scores MP3 only.\nC4H8 = (4 x 12) + (8 x 1) = 56 scores MP1, 2 and 3\nfor MP4 must be written as formula\nC10H22 without working scores MP4 only\necf can be awarded for MP4 as long as working for\nalkene to be added is seen\nignore formula of X = (C6H14 + CH2 =) C7H16\n\nTotal: 4 marks',
+              'Mr of CH2 = 12 + (2x1) = 14 [1]\n56 = 4 [1]\n14\nformula of Y = 4 x CH2 = C4H8 [1]\nformula of X = (C6H14 + C4H8 =) C10H22 [1]\n\nMarking notes:\nallow ecf throughout\nMP1 must be for CH2\nallow 14 x 4 = 56\nallow Y has 4C and 8H\nC4H8 without working scores MP3 only.\nC4H8 = (4 x 12) + (8 x 1) = 56 scores MP1, 2 and 3 for MP4 must be written as formula\nC10H22 without working scores MP4 only\necf can be awarded for MP4 as long as working for alkene to be added is seen\nignore formula of X = (C6H14 + CH2 =) C7H16',
             markSchemeDiagrams: [],
           },
         ],
@@ -4521,7 +4515,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '20 x 5/1000 x 219 (2) (= 21.9 g) • 5/1000 (= 0.005) (1) • 20 x 0.005 x 219 (1) (= 21.9 g)',
             markScheme:
-              'Marking points:\n20 x 5/1000 x 219 (2) (= 21.9 g)\n• 5/1000 (= 0.005) (1)\n• 20 x 0.005 x 219 (1) (= 21.9 g)\n\nAdditional guidance:\noverall calculation is 5 x 219 x 20 / 1000\ndeduct 1 mark per error\nallow ECF for MP2\n21900 scores 1 (has not /1000)\n219 with working scores 1 (has used 100 not 1000)\n\nTotal: 2 marks',
+              '20 x 5/1000 x 219 [2] (= 21.9 g)\n• 5/1000 (= 0.005) [1]\n• 20 x 0.005 x 219 [1] (= 21.9 g)\n\nMarking notes:\noverall calculation is 5 x 219 x 20 / 1000 deduct 1 mark per error\nallow ECF for MP2\n21900 scores 1 (has not /1000)\n219 with working scores 1 (has used 100 not 1000)',
             markSchemeDiagrams: [],
           },
         ],
@@ -4551,7 +4545,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation to include three from : HCl • goes red (1) • (HCl) is an acid (1) SO2 • goes red (1) • (SO2 solution) is an acid',
             markScheme:
-              'Marking points:\nAn explanation to include three from :\nHCl\n• goes red (1)\n• (HCl) is an acid (1)\nSO2\n• goes red (1)\n• (SO2 solution) is an acid (1)\n\nAdditional guidance:\nall MPs are marked independently\nallow pink for red\nreject other colours for MP1\nreject references to test for chlorine/ bleaching for MP1\nallow hydrogen chloride for HCl\nallow pink for red\nreject other colours for MP3\nreject references to test for chlorine/ bleaching for MP3\nboth go red/ they go red (2) for MP1 and MP3\nboth are acids (2) for MP2 and MP4\n\nTotal: 3 marks',
+              'An explanation to include three from :\nHCl\n• goes red [1]\n• (HCl) is an acid [1]\nSO2\n• goes red [1]\n• (SO2 solution) is an acid [1]\n\nMarking notes:\nall MPs are marked independently\nallow pink for red\nreject other colours for MP1\nreject references to test for chlorine/ bleaching for MP1\nallow hydrogen chloride for HCl\nallow pink for red\nreject other colours for MP3\nreject references to test for chlorine/ bleaching for MP3 both go red/ they go red (2) for MP1 and MP3 both are acids (2) for MP2 and MP4',
             markSchemeDiagrams: [],
           },
         ],
@@ -4581,7 +4575,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '4.214 x 1024 with or without working scores (2) 2 x 3.5 (1) (= 7(.0)) 7(.0) x 6.02 x 1023 (1) (= 4.214 x 1024) OR 3.5 x 6.02 x 1023 (1) (= 2.107 x 1024) 2 x 2.107 x 1024 (1) (= 4.214 x 1024)',
             markScheme:
-              'Marking points:\n4.214 x 1024 with or without working scores (2)\n2 x 3.5 (1) (= 7(.0))\n7(.0) x 6.02 x 1023 (1) (= 4.214 x 1024)\nOR\n3.5 x 6.02 x 1023 (1) (= 2.107 x 1024)\n2 x 2.107 x 1024 (1) (= 4.214 x 1024)\n\nAdditional guidance:\nallow any number of sig figs except 1 for full marks\nallow answer not in standard form\n\nTotal: 2 marks',
+              '4.214 x 1024 with or without working scores [2]\n2 x 3.5 [1] (= 7(.0))\n7(.0) x 6.02 x 1023 [1] (= 4.214 x 1024)\nOR\n3.5 x 6.02 x 1023 [1] (= 2.107 x 1024)\n2 x 2.107 x 1024 [1] (= 4.214 x 1024)\n\nMarking notes:\nallow any number of sig figs except 1 for full marks\nallow answer not in standard form',
             markSchemeDiagrams: [],
           },
         ],
@@ -4610,7 +4604,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2 C8H18 + 25 O2 → 16 CO2 + 18 H2O LHS formulae → (1) → RHS formulae (1) balancing correct formulae',
             markScheme:
-              'Marking points:\n2 C8H18 + 25 O2 → 16 CO2 + 18 H2O\nLHS formulae → (1)\n→ RHS formulae (1)\nbalancing correct formulae (1)\n\nAdditional guidance:\nallow multiples including halves\nignore any state symbols\n\nTotal: 3 marks',
+              '2 C8H18 + 25 O2 → 16 CO2 + 18 H2O\nLHS formulae → [1]\n→ RHS formulae [1]\nbalancing correct formulae [1]\n\nMarking notes:\nallow multiples including halves\nignore any state symbols',
             markSchemeDiagrams: [],
           },
         ],
@@ -4640,7 +4634,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • reheat (and record the mass) (1) • until mass remains constant',
             markScheme:
-              'Marking points:\nan explanation linking\n• reheat (and record the mass) (1)\n• until mass remains constant (1)\n\nAdditional guidance:\nallow burn\nignore continue heating the magnesium until it no\nlonger glows / all turned white\n‘heat to constant mass’ = 2 marks\n\nTotal: 2 marks',
+              'an explanation linking\n• reheat (and record the mass) [1]\n• until mass remains constant [1]\n\nMarking notes:\nallow burn\nignore continue heating the magnesium until it no longer glows / all turned white\n‘heat to constant mass’ = 2 marks',
             markSchemeDiagrams: [],
           },
         ],
@@ -4670,7 +4664,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '1.24 P (= 0.04) and 1.6 O (= 0.1) (1) 31 16 ratio = 2:5 OR empirical formula = P2O5 (1) relative formula mass P2O5 = 142 (1) molecular formula = P4O10',
             markScheme:
-              'Marking points:\n1.24 P (= 0.04) and 1.6 O (= 0.1) (1)\n31 16\nratio = 2:5 OR empirical formula = P2O5 (1)\nrelative formula mass P2O5 = 142 (1)\nmolecular formula = P4O10 (1)\n\nAdditional guidance:\nfull marks can only be obtained with working shown\nallow elements in either order in any formula\nallow ECF from moles of elements calculated\nallow 1:2.5\nallow 4 : 10 (1)\nallow 31 P = 25 and 16 O = 10 (0)\n1.24 1.6\nratio = 2.5:1 or 5:2 or empirical formula = P5O2 (1)\nrelative formula mass P5O2 = 187 (1)\n\nTotal: 4 marks',
+              '1.24 P (= 0.04) and 1.6 O (= 0.1) [1]\n31 16\nratio = 2:5 OR empirical formula = P2O5 [1]\nrelative formula mass P2O5 = 142 [1]\nmolecular formula = P4O10 [1]\n\nMarking notes:\nfull marks can only be obtained with working shown\nallow elements in either order in any formula\nallow ECF from moles of elements calculated\nallow 1:2.5\nallow 4 : 10 (1)\nallow 31 P = 25 and 16 O = 10 (0)\n1.24 1.6 ratio = 2.5:1 or 5:2 or empirical formula = P5O2 (1) relative formula mass P5O2 = 187 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -4698,7 +4692,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '(outer shell is) full/ complete',
-            markScheme: 'Marking points:\n(outer shell is) full/ complete\n\nTotal: 1 mark',
+            markScheme: '(outer shell is) full/ complete',
             markSchemeDiagrams: [],
           },
         ],
@@ -4726,8 +4720,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: '63.5 ( = 0.39811912) (1) 159.5 0.398 x 100 (= 39.811912) (1) 40',
-            markScheme:
-              'Marking points:\n63.5 ( = 0.39811912) (1)\n159.5\n0.398 x 100 (= 39.811912) (1)\n40 (1)\n\nTotal: 3 marks',
+            markScheme: '63.5 ( = 0.39811912) [1]\n159.5\n0.398 x 100 (= 39.811912) [1]\n40 [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -4757,7 +4750,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '46.25 / 46 with or without working scores 2 marks 200 (1)= 0.200 (dm3) 1000 9.25 (1) = 46.25 / 46 0.200 OR 9.25 = (0.04625) (1) 200 0.04625 x 1000 = 46.25',
             markScheme:
-              'Marking points:\n46.25 / 46 with or without\nworking scores 2 marks\n200 (1)= 0.200 (dm3)\n1000\n9.25 (1) = 46.25 / 46\n0.200\nOR\n9.25 = (0.04625) (1)\n200\n0.04625 x 1000 = 46.25 (1)\n\nAdditional guidance:\nanswer to 2 or more sig fig\n\nTotal: 2 marks',
+              '46.25 / 46 with or without\nworking scores 2 marks\n200 [1]= 0.200 (dm3)\n1000\n9.25 [1] = 46.25 / 46\n0.200\nOR\n9.25 = (0.04625) [1]\n200\n0.04625 x 1000 = 46.25 [1]\n\nMarking notes:\nanswer to 2 or more sig fig',
             markSchemeDiagrams: [],
           },
         ],
@@ -4787,7 +4780,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C they have the same general formula A, B and D not correct as compounds in homologous series have different chemical, empirical and molecular formulae.',
             markScheme:
-              'Marking points:\nC they have the same general formula\nA, B and D not correct as compounds in homologous series have\ndifferent chemical, empirical and molecular formulae.\n\nTotal: 1 mark',
+              'Correct answer: C (they have the same general formula)\n\nMarking notes:\nA, B and D not correct as compounds in homologous series have different chemical, empirical and molecular formulae.',
             markSchemeDiagrams: [],
           },
         ],
@@ -4817,7 +4810,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Moles of sucrose = moles of ethanol (1) (= 26.9 = 0.146) 4 4 x 46 mass of sucrose = moles of ethanol x 342 (1) (= 26.9 x 342 = 49.999 g) 4 4 x 46 allow 50 g for 2 marks',
             markScheme:
-              'Marking points:\nmoles of sucrose = moles of ethanol (1) (= 26.9 = 0.146)\n4 4 x 46\nmass of sucrose = moles of ethanol x 342 (1) (= 26.9 x 342 = 49.999 g)\n4 4 x 46\nallow 50 g for 2 marks\n\nTotal: 2 marks',
+              'moles of sucrose = moles of ethanol [1] (= 26.9 = 0.146)\n4 4 x 46\nmass of sucrose = moles of ethanol x 342 [1] (= 26.9 x 342 = 49.999 g)\n4 4 x 46\nallow 50 g for 2 marks',
             markSchemeDiagrams: [],
           },
         ],
@@ -4847,7 +4840,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'moles sucrose = 10.0 (1) (=0.029) 342 number of atoms = 10.0 x 45 x 6.02 x 1023 (1) 342 (= 7.92 x 1023)',
             markScheme:
-              'Marking points:\nmoles sucrose = 10.0 (1) (=0.029)\n342\nnumber of atoms = 10.0 x 45 x 6.02 x 1023 (1)\n342\n(= 7.92 x 1023)\n\nTotal: 2 marks',
+              'moles sucrose = 10.0 [1] (=0.029)\n342\nnumber of atoms = 10.0 x 45 x 6.02 x 1023 [1]\n342\n(= 7.92 x 1023)',
             markSchemeDiagrams: [],
           },
         ],
@@ -4877,7 +4870,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C 63 °C Is the only answer. A would be a gas at room temperature B would be a liquid at room temperature D alkali metals have low melting points – this is too high',
             markScheme:
-              'Marking points:\nC 63 °C Is the only answer.\nA would be a gas at room temperature\nB would be a liquid at room temperature\nD alkali metals have low melting points – this is too high\n\nTotal: 1 mark',
+              'Correct answer: C (63 °C Is the only answer.)\n\nMarking notes:\nA would be a gas at room temperature\nB would be a liquid at room temperature\nD alkali metals have low melting points – this is too high',
             markSchemeDiagrams: [],
           },
         ],
@@ -4906,7 +4899,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Potassium ion: 2.8.8 (1) oxide ion: 2.8',
             markScheme:
-              'Marking points:\npotassium ion: 2.8.8 (1)\noxide ion: 2.8 (1)\n\nAdditional guidance:\nAllow other separators between the numbers\nincluding spaces\n\nTotal: 2 marks',
+              'potassium ion: 2.8.8 [1]\noxide ion: 2.8 [1]\n\nMarking notes:\nAllow other separators between the numbers including spaces',
             markSchemeDiagrams: [],
           },
         ],
@@ -4934,8 +4927,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'Reading of concentration from graph (1) (about 0.070 - 0.080 mol dm-3)',
-            markScheme:
-              'Marking points:\nreading of concentration from graph (1)\n(about 0.070 - 0.080 mol dm-3)\n\nTotal: 1 mark',
+            markScheme: 'reading of concentration from graph [1]\n(about 0.070 - 0.080 mol dm-3)',
             markSchemeDiagrams: [],
           },
         ],
@@ -4963,8 +4955,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'C2H4',
-            markScheme:
-              'Marking points:\nC2H4\n\nAdditional guidance:\nAllow H4C2\n\nTotal: 1 mark',
+            markScheme: 'C2H4\n\nMarking notes:\nAllow H4C2',
             markSchemeDiagrams: [],
           },
         ],
@@ -4994,7 +4985,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Potassium + lead (1) → lead + potassium (1) iodide nitrate iodide nitrate left hand side (1) right hand side',
             markScheme:
-              'Marking points:\npotassium + lead (1) → lead + potassium (1)\niodide nitrate iodide nitrate\nleft hand side (1)\nright hand side (1)\nignore\nformulae\n\nTotal: 2 marks',
+              'potassium + lead [1] → lead + potassium [1]\niodide nitrate iodide nitrate\nleft hand side [1]\nright hand side [1]\nignore\nformulae',
             markSchemeDiagrams: [],
           },
         ],
@@ -5024,7 +5015,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'allow 2 for correct answer with or without working 170 (g) dodecane forms 114 (g) octane 1 (g) dodecane forms 114 (g) octane (1) 170 340 (g) dodecane forms 114 x 340 (1) 170 (= 228(g)) (Total',
             markScheme:
-              'Marking points:\nallow 2 for correct answer with or\nwithout working\n170 (g) dodecane forms 114 (g) octane\n1 (g) dodecane forms 114 (g) octane (1)\n170\n340 (g) dodecane forms 114 x 340 (1)\n170\n(= 228(g))\n\nAdditional guidance:\nOR\n340 (1) (= 2)\n170\n2 x 114 (1) (= 228 (g))\n\nTotal: 2 marks',
+              'allow 2 for correct answer with or without working\n170 (g) dodecane forms 114 (g) octane\n1 (g) dodecane forms 114 (g) octane [1]\n170\n340 (g) dodecane forms 114 x 340 [1]\n170\n(= 228(g))\n\nMarking notes:\nOR\n340 (1) (= 2)\n170\n2 x 114 (1) (= 228 (g))',
             markSchemeDiagrams: [],
           },
         ],
@@ -5053,7 +5044,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '2.8.8.1',
             markScheme:
-              'Marking points:\n2.8.8.1\n\nAdditional guidance:\nallow any separator including gaps\ne.g. 2 8 8 1\nsend to review any diagrams\n\nTotal: 1 mark',
+              '2.8.8.1\n\nMarking notes:\nallow any separator including gaps\ne.g. 2 8 8 1 send to review any diagrams',
             markSchemeDiagrams: [],
           },
         ],
@@ -5083,7 +5074,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • (intermolecular) forces are weak (1) • little energy needed (to overcome forces)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• (intermolecular) forces are\nweak (1)\n• little energy needed (to\novercome forces) (1)\n\nAdditional guidance:\nallow intermolecular bonds /\nweak bonds between molecules\nignore needs a low temperature\nto break\n\nTotal: 2 marks',
+              'An explanation linking\n• (intermolecular) forces are\nweak [1]\n• little energy needed (to\novercome forces) [1]\n\nMarking notes:\nallow intermolecular bonds / weak bonds between molecules\nignore needs a low temperature to break',
             markSchemeDiagrams: [],
           },
         ],
@@ -5111,8 +5102,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: '2K (s) + F2 (g) → 2KF (s) 2 K (1) 2 KF (1) s, s',
-            markScheme:
-              'Marking points:\n2K (s) + F2 (g) → 2KF (s)\n2 K (1)\n2 KF (1)\ns, s (1)\nignore words\n\nTotal: 3 marks',
+            markScheme: '2K (s) + F2 (g) → 2KF (s)\n2 K [1]\n2 KF [1]\ns, s [1]\nignore words',
             markSchemeDiagrams: [],
           },
         ],
@@ -5142,7 +5132,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: A plan to include some of the following points • measure equal masses of zinc using balance • measure equal volumes of acid using measuring cylinder/pipette/suitable named piece of apparatus • pour acid in suitable container • record initial temperature • use of thermometer • add zinc to acid • place bung with delivery tube in container / reaction vessel immediately after the zinc is added • use of timer • start timer on addition of zinc • measure volume of gas evolved using a delivery tube and inverted measuring cylinder/burette over water OR delivery tube and (gas) syringe • record time to collect fixed volume of gas • record final/highest temperature • calculate the temperature increase • repeat for procedure • same initial temperature • same size pieces of zinc • same volume of acid credit use a suitable labelled diagram of apparatus for rate measurement/ temperature of acid',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's\ndeployment of knowledge and understanding of the material\nin relation to the qualities and skills outlined in the generic\nmark scheme.\nThe indicative content below is not prescriptive and\ncandidates are not required to include all the material that\nis indicated as relevant.\nAdditional content included in the response must be\nscientific and relevant.\nA plan to include some of the following points\n• measure equal masses of zinc using balance\n• measure equal volumes of acid using measuring\ncylinder/pipette/suitable named piece of apparatus\n• pour acid in suitable container\n• record initial temperature\n• use of thermometer\n• add zinc to acid\n• place bung with delivery tube in container / reaction\nvessel immediately after the zinc is added\n• use of timer\n• start timer on addition of zinc\n• measure volume of gas evolved using a delivery tube and\ninverted measuring cylinder/burette over water OR\ndelivery tube and (gas) syringe\n• record time to collect fixed volume of gas\n• record final/highest temperature\n• calculate the temperature increase\n• repeat for procedure\n• same initial temperature\n• same size pieces of zinc\n• same volume of acid\ncredit use a suitable labelled diagram of apparatus for rate\nmeasurement/ temperature of acid\nLevel | Mark | Additional Guidance | General additional guidance – the decision within levels\nEg - At each level, as well as content, the scientific coherency\nof what is stated backed up by planning detail will help place\nthe answer at the top, or the bottom, of that level.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional guidance\nIdentifies relevant practical operations such as\n• carries out basic reaction – add zinc to acid\n• measures at least one of mass, time, volume,\ntemperature | Possible candidate responses\n• put zinc in test tube and add some acid\n• find the mass of zinc\n• measure volume of the acid\n• carries out basic reaction or measures at least one factor\nwith details scores upper part of level\nLevel 2 | 3–4 | Additional guidance\nSome correct sequencing of correct operations\n• carries out basic reaction with dilute acid and\nrepeat with the more concentrated acid and\n• carries out reaction makes some relevant\nobservation or obtains a result or\n• measures at least two of mass, time, volume,\ntemperature | Possible candidate responses\n• put zinc in test tube, add acid and time the reaction\n• put zinc in test tube, add dilute acid, then repeat\nexperiment and add more concentrated acid\n• measures mass of zinc and measures volume of acid before\nadding together\n• measures temperature of acid before adding to zinc and\nmeasures temperature at end of reaction\n• a similar description, but with detail of apparatus scores the\nupper part of the level\nLevel 3 | 5–6 | Additional guidance\nSequence of operations of an experiment\nto include two from\n• measures temperature and volume of acid, and\nmass of zinc\n• repeats expt but with more concentrated acid\n• measure temperature of reaction mixture at end\nand finds temperature rise | Possible candidate responses\n• record temperature of 25 cm3 dilute acid, add to known\nmass of zinc, record temperature after reaction\n• using suitable apparatus measure volume of gas every\nminute\n• repeat experiment using same conditions but using the\nmore concentrated acid\n• work out temperature rises for both reactions\n• descriptions with detail or workable method scores upper\npart of level\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and relevant.\nA plan to include some of the following points\n• measure equal masses of zinc using balance\n• measure equal volumes of acid using measuring\ncylinder/pipette/suitable named piece of apparatus\n• pour acid in suitable container\n• record initial temperature\n• use of thermometer\n• add zinc to acid\n• place bung with delivery tube in container / reaction vessel immediately after the zinc is added\n• use of timer\n• start timer on addition of zinc\n• measure volume of gas evolved using a delivery tube and inverted measuring cylinder/burette over water OR delivery tube and (gas) syringe\n• record time to collect fixed volume of gas\n• record final/highest temperature\n• calculate the temperature increase\n• repeat for procedure\n• same initial temperature\n• same size pieces of zinc\n• same volume of acid\ncredit use a suitable labelled diagram of apparatus for rate measurement/ temperature of acid\nLevel | Mark | Additional Guidance | General additional guidance – the decision within levels\nEg - At each level, as well as content, the scientific coherency of what is stated backed up by planning detail will help place the answer at the top, or the bottom, of that level.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional guidance\nIdentifies relevant practical operations such as\n• carries out basic reaction – add zinc to acid\n• measures at least one of mass, time, volume, temperature | Possible candidate responses\n• put zinc in test tube and add some acid\n• find the mass of zinc\n• measure volume of the acid\n• carries out basic reaction or measures at least one factor with details scores upper part of level\nLevel 2 | 3–4 | Additional guidance\nSome correct sequencing of correct operations\n• carries out basic reaction with dilute acid and repeat with the more concentrated acid and • carries out reaction makes some relevant\nobservation or obtains a result or • measures at least two of mass, time, volume, temperature | Possible candidate responses\n• put zinc in test tube, add acid and time the reaction\n• put zinc in test tube, add dilute acid, then repeat experiment and add more concentrated acid\n• measures mass of zinc and measures volume of acid before adding together\n• measures temperature of acid before adding to zinc and measures temperature at end of reaction\n• a similar description, but with detail of apparatus scores the upper part of the level\nLevel 3 | 5–6 | Additional guidance\nSequence of operations of an experiment\nto include two from\n• measures temperature and volume of acid, and mass of zinc\n• repeats expt but with more concentrated acid\n• measure temperature of reaction mixture at end and finds temperature rise | Possible candidate responses\n• record temperature of 25 cm3 dilute acid, add to known mass of zinc, record temperature after reaction\n• using suitable apparatus measure volume of gas every minute\n• repeat experiment using same conditions but using the more concentrated acid\n• work out temperature rises for both reactions\n• descriptions with detail or workable method scores upper part of level",
             markSchemeDiagrams: [],
           },
         ],
@@ -5172,7 +5162,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '66 (g) as final answer with or without working scores 3 • mol carbohydrate = 135/180 = 0.75 mol (1) • mol of carbon dioxide = 0.75 x 2 = 1.5 mol (1) • mass = 1.5 x 44 = 66(g) (1) OR • 180g carbohydrate → 2 x 44g (=88g) carbon dioxide (1) • 135g carbohydrate → 135/180 x 2 x 44g carbon dioxide (1) • = 66(g) (1)',
             markScheme:
-              'Marking points:\n66 (g) as final answer with or without working scores 3\n• mol carbohydrate = 135/180 = 0.75 mol (1)\n• mol of carbon dioxide = 0.75 x 2 = 1.5 mol (1)\n• mass = 1.5 x 44 = 66(g) (1)\nOR\n• 180g carbohydrate → 2 x 44g (=88g) carbon\ndioxide (1)\n• 135g carbohydrate → 135/180 x 2 x 44g carbon\ndioxide (1)\n• = 66(g) (1)\n\nAdditional guidance:\n33 scores 2.\n\nTotal: 3 marks',
+              '66 (g) as final answer with or without working scores 3\n• mol carbohydrate = 135/180 = 0.75 mol [1]\n• mol of carbon dioxide = 0.75 x 2 = 1.5 mol [1]\n• mass = 1.5 x 44 = 66(g) [1]\nOR\n• 180g carbohydrate → 2 x 44g (=88g) carbon\ndioxide [1]\n• 135g carbohydrate → 135/180 x 2 x 44g carbon\ndioxide [1]\n• = 66(g) [1]\n\nMarking notes:\n33 scores 2.',
             markSchemeDiagrams: [],
           },
         ],
@@ -5202,7 +5192,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Structure of but-1-ene (1) name of but-1-ene (1) structure or formula and name of water',
             markScheme:
-              'Marking points:\nstructure of but-1-ene (1)\nname of but-1-ene (1)\nstructure or formula and name of water (1)\n\nTotal: 3 marks',
+              'structure of but-1-ene [1]\nname of but-1-ene [1]\nstructure or formula and name of water [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -5232,7 +5222,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • flask placed {over/in front of} cross (1) • measure time (1) • when cross is obscured',
             markScheme:
-              'Marking points:\nA description to include\n• flask placed {over/in front of} cross (1)\n• measure time (1)\n• when cross is obscured (1)\n\nAdditional guidance:\nMP2 dependent on MP1\nallow measure how long reaction takes for MP2\n\nTotal: 3 marks',
+              'A description to include\n• flask placed {over/in front of} cross [1]\n• measure time [1]\n• when cross is obscured [1]\n\nMarking notes:\nMP2 dependent on MP1\nallow measure how long reaction takes for MP2',
             markSchemeDiagrams: [],
           },
         ],
@@ -5262,7 +5252,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B 150 cm3 is the only correct answer. A is incorrect because this makes 16.7 g dm-3 HCl C is incorrect because this makes 25.0 g dm-3 HCl D is incorrect because this makes 33.3 g dm-3 HCl',
             markScheme:
-              'Marking points:\nB 150 cm3 is the only correct answer.\nA is incorrect because this makes 16.7 g dm-3 HCl\nC is incorrect because this makes 25.0 g dm-3 HCl\nD is incorrect because this makes 33.3 g dm-3 HCl\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA is incorrect because this makes 16.7 g dm-3 HCl\nC is incorrect because this makes 25.0 g dm-3 HCl\nD is incorrect because this makes 33.3 g dm-3 HCl',
             markSchemeDiagrams: [],
           },
         ],
@@ -5290,8 +5280,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'Iodine',
-            markScheme:
-              'Marking points:\niodine\n\nAdditional guidance:\nreject iodide; ignore formulae\n\nTotal: 1 mark',
+            markScheme: 'iodine\n\nMarking notes:\nreject iodide; ignore formulae',
             markSchemeDiagrams: [],
           },
         ],
@@ -5320,7 +5309,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'helium, neon, argon, krypton (2)',
             markScheme:
-              'Marking points:\nhelium, neon, argon, krypton (2)\n\nAdditional guidance:\nkrypton, argon, neon, helium (1)\nif order correct except that two adjacent elements transposed allow 1\nallow formulae\n\nTotal: 2 marks',
+              'helium, neon, argon, krypton [2]\n\nMarking notes:\nkrypton, argon, neon, helium (1)\nif order correct except that two adjacent elements transposed allow 1\nallow formulae',
             markSchemeDiagrams: [],
           },
         ],
@@ -5349,7 +5338,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '1 mark for each line',
             markScheme:
-              'Marking points:\n1 mark for each line\nEach line 1 mark\nDo not award mark if more than one line joins the\nleft hand boxes with those on the right\n\nTotal: 2 marks',
+              '1 mark for each line\nEach line 1 mark\nDo not award mark if more than one line joins the left hand boxes with those on the right',
             markSchemeDiagrams: [],
           },
         ],
@@ -5379,7 +5368,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'MP1 : calculation 24 600 x 42 (1) (=1 033 200) MP2 : answer to 3 sig figs = 1 030 000 / 1.03 x 106 (1) (to 3 sig figs)',
             markScheme:
-              'Marking points:\nMP1 : calculation\n24 600 x 42 (1) (=1 033 200)\nMP2 : answer to 3 sig figs\n= 1 030 000 / 1.03 x 106 (1) (to 3 sig figs)\n\nAdditional guidance:\nwithout working:\n1 030 000 – 2 marks\n1 033 200 – 1 mark\nallow 24600/42 = 586 (1)\n\nTotal: 2 marks',
+              'MP1 : calculation\n24 600 x 42 [1] (=1 033 200)\nMP2 : answer to 3 sig figs\n= 1 030 000 / 1.03 x 106 [1] (to 3 sig figs)\n\nMarking notes:\nwithout working:\n1 030 000 – 2 marks\n1 033 200 – 1 mark\nallow 24600/42 = 586 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -5409,7 +5398,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2.25/ 2.3 with or without working scores 3 MgO = 24 + 16 = 40 (1) THEN 1 g Mg forms 40 (1) = 1.67 (g) MgO 24 1.35 g Mg forms 40 x 1.35 (1) MgO 24 = 2.25 (g) OR Mg 1.35 (1) = 0.05625 24 MgO 0.05625 x 40 (1) = 2.25 (g)',
             markScheme:
-              'Marking points:\n2.25/ 2.3 with or without working scores 3\nMgO = 24 + 16 = 40 (1)\nTHEN\n1 g Mg forms 40 (1) = 1.67 (g) MgO\n24\n1.35 g Mg forms 40 x 1.35 (1) MgO\n24\n= 2.25 (g)\nOR\nMg 1.35 (1) = 0.05625\n24\nMgO 0.05625 x 40 (1) = 2.25 (g)\n\nAdditional guidance:\nallow ecf for incorrect formula mass\nallow\n48 g Mg forms 80 g MgO (1)\n(could be under the equation)\nTHEN\n1 g Mg forms 80 (1) = 1.67 g MgO\n48\n1.35 g Mg forms 80 x 1.35 (1) MgO\n48\n= 2.25 (g)\nOR\nMg 1.35 (1) = 0.028125\n48\nMgO 0.028125 x 80 (1) = 2.25 (g)\nNote 40 x 1.35 = 54 (2) or 80 x 1.35 = 108 (2)\n\nTotal: 3 marks',
+              '2.25/ 2.3 with or without working scores 3\nMgO = 24 + 16 = 40 [1]\nTHEN\n1 g Mg forms 40 [1] = 1.67 (g) MgO\n24\n1.35 g Mg forms 40 x 1.35 [1] MgO\n24\n= 2.25 (g)\nOR\nMg 1.35 [1] = 0.05625\n24\nMgO 0.05625 x 40 [1] = 2.25 (g)\n\nMarking notes:\nallow ecf for incorrect formula mass\nallow\n48 g Mg forms 80 g MgO (1) (could be under the equation)\nTHEN\n1 g Mg forms 80 (1) = 1.67 g MgO\n48\n1.35 g Mg forms 80 x 1.35 (1) MgO\n48\n= 2.25 (g)\nOR\nMg 1.35 (1) = 0.028125\n48\nMgO 0.028125 x 80 (1) = 2.25 (g)\nNote 40 x 1.35 = 54 (2) or 80 x 1.35 = 108 (2)',
             markSchemeDiagrams: [],
           },
         ],
@@ -5438,7 +5427,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Cl2 + H2 → 2HCl (3) Cl2 + H2 → (1) → HCl (1) balancing of correct formulae',
             markScheme:
-              'Marking points:\nCl2 + H2 → 2HCl (3)\nCl2 + H2 → (1)\n→ HCl (1)\nbalancing of correct formulae (1)\n\nAdditional guidance:\ndo not penalise incorrect small/ capital letters\nfor left hand side formulae, do not allow Cl2 or Cl2, but allow\nMP3 if correctly balanced\nallow reactants in either order\nallow ClH for HCl\nallow = for →\nallow multiples\nignore state symbols\nif molecules have a + or – charge do not allow mark for\nformulae but allow MP3 for correct balancing\n\nTotal: 3 marks',
+              'Cl2 + H2 → 2HCl [3]\nCl2 + H2 → [1]\n→ HCl [1]\nbalancing of correct formulae [1]\n\nMarking notes:\ndo not penalise incorrect small/ capital letters for left hand side formulae, do not allow Cl2 or Cl2, but allow\nMP3 if correctly balanced\nallow reactants in either order\nallow ClH for HCl\nallow = for →\nallow multiples\nignore state symbols\nif molecules have a + or – charge do not allow mark for formulae but allow MP3 for correct balancing',
             markSchemeDiagrams: [],
           },
         ],
@@ -5467,7 +5456,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Na+ 2.8 (1) Cl- 2.8.8',
             markScheme:
-              'Marking points:\nNa+ 2.8 (1)\nCl- 2.8.8 (1)\n\nAdditional guidance:\nallow any separator e.g 2,8\nsend any atom diagrams to review\nallow\nNa+ 2.8.0 (1)\nCl- 2.8.8.0 (1)\n\nTotal: 2 marks',
+              'Na+ 2.8 [1]\nCl- 2.8.8 [1]\n\nMarking notes:\nallow any separator e.g 2,8 send any atom diagrams to review\nallow\nNa+ 2.8.0 (1)\nCl- 2.8.8.0 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -5497,7 +5486,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '1.5 x 1021 with or without working scores 3 0.11 (1) (= 0.0025) 44 0.0025 x 6.02 x 1023 (1) = 1.5 x 1021 (1) OR 44g contains 6.02 x 1023 molecules (1) 0.11g contains 0.11 x 6.02 x 1023 44 molecules (1) (=1.505 x 1021 ) = 1.5 x 1021 (1)',
             markScheme:
-              'Marking points:\n1.5 x 1021 with or without working scores 3\n0.11 (1) (= 0.0025)\n44\n0.0025 x 6.02 x 1023 (1)\n= 1.5 x 1021 (1)\nOR\n44g contains 6.02 x 1023 molecules (1)\nallow 15 x 1020\nallow ecf in MP2 and MP3 if using 0.11 and/or 44 and\nAvogadro constant\n0.11g contains 0.11 x 6.02 x 1023\n44\nmolecules (1) (=1.505 x 1021 )\n= 1.5 x 1021 (1)\n\nAdditional guidance:\nallow 15 x 1020\nallow ecf in MP2 and MP3 if using 0.11 and/or 44 and\nAvogadro constant\n\nTotal: 3 marks',
+              '1.5 x 1021 with or without working scores 3\n0.11 [1] (= 0.0025)\n44\n0.0025 x 6.02 x 1023 [1]\n= 1.5 x 1021 [1]\nOR\n44g contains 6.02 x 1023 molecules [1]\nallow 15 x 1020\nallow ecf in MP2 and MP3 if using 0.11 and/or 44 and Avogadro constant\n0.11g contains 0.11 x 6.02 x 1023\n44\nmolecules [1] (=1.505 x 1021 )\n= 1.5 x 1021 [1]\n\nMarking notes:\nallow 15 x 1020\nallow ecf in MP2 and MP3 if using 0.11 and/or 44 and\nAvogadro constant',
             markSchemeDiagrams: [],
           },
         ],
@@ -5527,7 +5516,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C6H12 with or without working gains 3 marks relative mass CH2 = 12 + (2x1) (1) (= 14) CH2 units in hydrocarbon = 84 (1) (=6) 14 molecular formula is C6H12',
             markScheme:
-              'Marking points:\nC6H12 with or without working gains 3 marks\nrelative mass CH2 = 12 + (2x1) (1) (= 14)\nCH2 units in hydrocarbon = 84 (1) (=6)\n14\nmolecular formula is C6H12 (1)\n\nAdditional guidance:\nallow ECF\n\nTotal: 3 marks',
+              'C6H12 with or without working gains 3 marks\nrelative mass CH2 = 12 + (2x1) [1] (= 14)\nCH2 units in hydrocarbon = 84 [1] (=6)\n14\nmolecular formula is C6H12 [1]\n\nMarking notes:\nallow ECF',
             markSchemeDiagrams: [],
           },
         ],
@@ -5555,7 +5544,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '35',
-            markScheme: 'Marking points:\n35\n\nAdditional guidance:\nreject 35.5\n\nTotal: 1 mark',
+            markScheme: '35\n\nMarking notes:\nreject 35.5',
             markSchemeDiagrams: [],
           },
         ],
@@ -5584,7 +5573,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '2.8.7',
             markScheme:
-              'Marking points:\n2.8.7\n\nAdditional guidance:\nallow any separator including gaps\ne.g. 2 8 7\nsend to review any diagrams\n\nTotal: 1 mark',
+              '2.8.7\n\nMarking notes:\nallow any separator including gaps\ne.g. 2 8 7 send to review any diagrams',
             markSchemeDiagrams: [],
           },
         ],
@@ -5614,7 +5603,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including the following points : • (potassium bromide solution) colourless (1) • (mixture) turns yellow / brown / orange / red',
             markScheme:
-              'Marking points:\nA description including the following points :\n• (potassium bromide solution) colourless (1)\n• (mixture) turns yellow / brown / orange / red (1)\n\nAdditional guidance:\nignore clear\nignore reference to colour of chlorine water /change in\ncolour\nallow colour combinations e.g. yellow-orange\nreject additional incorrect observations for MP2 but ignore\nyellow/orange/red/brown vapours\n\nTotal: 2 marks',
+              'A description including the following points :\n• (potassium bromide solution) colourless [1]\n• (mixture) turns yellow / brown / orange / red [1]\n\nMarking notes:\nignore clear\nignore reference to colour of chlorine water /change in colour\nallow colour combinations e.g. yellow-orange\nreject additional incorrect observations for MP2 but ignore yellow/orange/red/brown vapours',
             markSchemeDiagrams: [],
           },
         ],
@@ -5643,7 +5632,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '2Al + 3Cl2 → 2AlCl3 (3) LHS (1) RHS (1) balancing of correct formulae',
             markScheme:
-              'Marking points:\n2Al + 3Cl2 → 2AlCl3 (3)\nLHS (1)\nRHS (1)\nbalancing of correct formulae (1)\n\nAdditional guidance:\npenalise the use of ‘CL’ or ‘AL’ once only\nignore state symbols\nallow multiples\nignore use of capital L for MP3\n\nTotal: 3 marks',
+              '2Al + 3Cl2 → 2AlCl3 [3]\nLHS [1]\nRHS [1]\nbalancing of correct formulae [1]\n\nMarking notes:\npenalise the use of ‘CL’ or ‘AL’ once only\nignore state symbols\nallow multiples\nignore use of capital L for MP3',
             markSchemeDiagrams: [],
           },
         ],
@@ -5673,7 +5662,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Fe2+ + 2OH- → Fe(OH)2 left hand side (1) right hand side (1) balancing of correct species',
             markScheme:
-              'Marking points:\nFe2+ + 2OH- → Fe(OH)2\nleft hand side (1)\nright hand side (1)\nbalancing of correct species (1)\n\nAdditional guidance:\nallow multiples\nignore incorrect state symbols\n\nTotal: 3 marks',
+              'Fe2+ + 2OH- → Fe(OH)2\nleft hand side [1]\nright hand side [1]\nbalancing of correct species [1]\n\nMarking notes:\nallow multiples\nignore incorrect state symbols',
             markSchemeDiagrams: [],
           },
         ],
@@ -5702,7 +5691,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Number of moles = 0.1 /24 = 0.0042 or 4.2 x 10-3',
             markScheme:
-              'Marking points:\nnumber of moles = 0.1 /24 = 0.0042 or 4.2 x 10-3\n(1)\n\nAdditional guidance:\nignore answer left as fraction 1/240\nrounding must be correct:\nreject 0.00416 (no dot)\nallow 0.00416 (with dot above the 6)\nallow 0.004\ṅ\n\nTotal: 1 mark',
+              'number of moles = 0.1 /24 = 0.0042 or 4.2 x 10-3\n[1]\n\nMarking notes:\nignore answer left as fraction 1/240 rounding must be correct:\nreject 0.00416 (no dot)\nallow 0.00416 (with dot above the 6)\nallow 0.004\ṅ',
             markSchemeDiagrams: [],
           },
         ],
@@ -5731,7 +5720,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'the equation shows two HCl reacting with one Mg',
             markScheme:
-              'Marking points:\nthe equation shows two HCl reacting with one Mg\n\nAdditional guidance:\nallow ratio is 2:1\nallow 1 mol HCl reacts with 0.5 mol of Mg\nallow 0.5 mol HCl reacts with 0.25 mol Mg\n\nTotal: 1 mark',
+              'the equation shows two HCl reacting with one Mg\n\nMarking notes:\nallow ratio is 2:1\nallow 1 mol HCl reacts with 0.5 mol of Mg\nallow 0.5 mol HCl reacts with 0.25 mol Mg',
             markSchemeDiagrams: [],
           },
         ],
@@ -5763,7 +5752,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D red is the only correct answer A is incorrect because litmus does not turn colourless B is incorrect because litmus is red in acid C is incorrect because litmus is red in acid',
             markScheme:
-              'Marking points:\nD red is the only correct answer\nA is incorrect because litmus does not turn colourless\nB is incorrect because litmus is red in acid\nC is incorrect because litmus is red in acid\n\nTotal: 1 mark',
+              'Correct answer: D\n\nMarking notes:\nA is incorrect because litmus does not turn colourless\nB is incorrect because litmus is red in acid\nC is incorrect because litmus is red in acid',
             markSchemeDiagrams: [],
           },
         ],
@@ -5792,7 +5781,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Does not give a {number / value} / does not give a range of colours',
             markScheme:
-              'Marking points:\ndoes not give a {number / value} / does not give a\nrange of colours (1)\n\nAdditional guidance:\nallow not precise, ‘can’t tell the pH value/ number, does\nnot say how acidic/ alkaline, only says if acid or alkali,\nonly has 2 (or 3) colours, only red or blue\nignore not accurate, ‘you can’t tell the pH’\nignore how pH should be measured\n\nTotal: 1 mark',
+              'does not give a {number / value} / does not give a range of colours [1]\n\nMarking notes:\nallow not precise, ‘can’t tell the pH value/ number, does\nnot say how acidic/ alkaline, only says if acid or alkali, only has 2 (or 3) colours, only red or blue\nignore not accurate, ‘you can’t tell the pH’\nignore how pH should be measured',
             markSchemeDiagrams: [],
           },
         ],
@@ -5822,7 +5811,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'One electrode: ‘magnesium’ / Mg one electrode: ‘iron’/ Fe liquid: label ‘salt solution’ / ‘electrolyte’ all 3 labels correct (2) 1 or 2 labels correct',
             markScheme:
-              'Marking points:\none electrode: ‘magnesium’ / Mg\none electrode: ‘iron’/ Fe\nliquid: label ‘salt solution’ / ‘electrolyte’\nall 3 labels correct (2)\n1 or 2 labels correct (1)\nn umber\n\nAdditional guidance:\nallow incorrect case e.g. MG\nallow incorrect case e.g. fe\nignore chemical name/ formula for liquid label\n\nTotal: 2 marks',
+              'one electrode: ‘magnesium’ / Mg\none electrode: ‘iron’/ Fe\nliquid: label ‘salt solution’ / ‘electrolyte’\nall 3 labels correct [2]\n1 or 2 labels correct [1]\nn umber\n\nMarking notes:\nallow incorrect case e.g. MG\nallow incorrect case e.g. fe\nignore chemical name/ formula for liquid label',
             markSchemeDiagrams: [],
           },
         ],
@@ -5852,7 +5841,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C ammonia solution and dilute sulfuric acid is the only correct answer A & B are not correct because concentrated sulfuric acid would not be used in a titration D is not correct because ammonium solution is not the correct name for ammonia solution',
             markScheme:
-              'Marking points:\nC ammonia solution and dilute sulfuric acid is the only correct answer\nA & B are not correct because concentrated sulfuric acid would not be used in a titration\nD is not correct because ammonium solution is not the correct name for ammonia solution\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA & B are not correct because concentrated sulfuric acid would not be used in a titration\nD is not correct because ammonium solution is not the correct name for ammonia solution',
             markSchemeDiagrams: [],
           },
         ],
@@ -5882,7 +5871,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • colour change (1) • (to show that) the acid has been neutralised / shows when neutralisation occurs / at end point',
             markScheme:
-              'Marking points:\nAn explanation linking\n• colour change (1)\n• (to show that) the acid has been neutralised /\nshows when neutralisation occurs / at end point\n(1)\n\nAdditional guidance:\nallow it is a different colour in acid and alkali / to see if it is\nan acid or alkali\nallow goes from colour 1 to colour 2 even if colours incorrect\nallow to see when {reaction/ titration} finished\n\nTotal: 2 marks',
+              'An explanation linking\n• colour change [1]\n• (to show that) the acid has been neutralised / shows when neutralisation occurs / at end point\n[1]\n\nMarking notes:\nallow it is a different colour in acid and alkali / to see if it is an acid or alkali\nallow goes from colour 1 to colour 2 even if colours incorrect\nallow to see when {reaction/ titration} finished',
             markSchemeDiagrams: [],
           },
         ],
@@ -5911,7 +5900,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Mark depends on (e)(i), which if correct: (20.00 + 20.10) / 2 = 20.05 (1)',
             markScheme:
-              'Marking points:\nMark depends on (e)(i), which if correct:\n(20.00 + 20.10) / 2 = 20.05 (1)\n\nAdditional guidance:\nmust mark answer depending on 5(e)(i)\nif only no or one value circled in 5(e)(i) only 20.05 scores\nif two values circled in 5(e)(i), then:\n1 and 2: mean = 20.05 scores\n1 and 3: mean = 20.125/ 20.13 scores\n2 and 3: mean = 20.175/ 20.18 scores\nif all three value circled in 5(e)(i)\nmean = 20.1166666666....= 20.12/ 20.117 scores\nanswers in every case must be 2 or more d.p.\n\nTotal: 1 mark',
+              'Mark depends on (e)(i), which if correct:\n(20.00 + 20.10) / 2 = 20.05 [1]\n\nMarking notes:\nmust mark answer depending on 5(e)(i)\nif only no or one value circled in 5(e)(i) only 20.05 scores if two values circled in 5(e)(i), then:\n1 and 2: mean = 20.05 scores\n1 and 3: mean = 20.125/ 20.13 scores\n2 and 3: mean = 20.175/ 20.18 scores\nif all three value circled in 5(e)(i) mean = 20.1166666666....= 20.12/ 20.117 scores\nanswers in every case must be 2 or more d.p.',
             markSchemeDiagrams: [],
           },
         ],
@@ -5941,7 +5930,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B gold is the only correct answer A, C and D are incorrect because these metals are too high in reactivity to be found as the uncombined element',
             markScheme:
-              'Marking points:\nB gold is the only correct answer\nA, C and D are incorrect because these metals are too high in reactivity to be found as the uncombined element\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect because these metals are too high in reactivity to be found as the uncombined element',
             markSchemeDiagrams: [],
           },
         ],
@@ -5970,7 +5959,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Sodium / magnesium / aluminium / zinc',
             markScheme:
-              'Marking points:\nsodium / magnesium / aluminium / zinc\n\nAdditional guidance:\nreject answer including any other metals\nallow Na / Mg / Al / Zn\n\nTotal: 1 mark',
+              'sodium / magnesium / aluminium / zinc\n\nMarking notes:\nreject answer including any other metals\nallow Na / Mg / Al / Zn',
             markSchemeDiagrams: [],
           },
         ],
@@ -5999,7 +5988,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Silver chloride',
             markScheme:
-              'Marking points:\nsilver chloride\n\nAdditional guidance:\nreject silver chlorine\nignore solid / precipitate / ppt\n\nTotal: 1 mark',
+              'silver chloride\n\nMarking notes:\nreject silver chlorine\nignore solid / precipitate / ppt',
             markSchemeDiagrams: [],
           },
         ],
@@ -6029,7 +6018,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation including any 3 from • filtration (1) • pour mixture through {filter funnel / filter paper} (1) • {precipitate / residue / solid / AgCl} stays on the paper (1) • {solution / filtrate / liquid} goes through (the paper)',
             markScheme:
-              'Marking points:\nAn explanation including any 3 from\n• filtration (1)\n• pour mixture through {filter funnel / filter paper} (1)\n• {precipitate / residue / solid / AgCl} stays on the\npaper (1)\n• {solution / filtrate / liquid} goes through (the paper)\n(1)\n\nAdditional guidance:\nallow to filter (mixture)\nallow pour mixture through {filter / funnel}\nallow precipitate left behind (in filter / funnel)\nallow particles too big to go through\nignore mixture goes through\nignore any additional processes after filtration step\nif filtration occurs after any other process, e.g. heating,\nMP1 and MP2 do not score but MP3 and MP4 can be\nscored\ndiagram can score all MPs\n\nTotal: 3 marks',
+              'An explanation including any 3 from\n• filtration [1]\n• pour mixture through {filter funnel / filter paper} [1]\n• {precipitate / residue / solid / AgCl} stays on the paper [1]\n• {solution / filtrate / liquid} goes through (the paper)\n[1]\n\nMarking notes:\nallow to filter (mixture)\nallow pour mixture through {filter / funnel}\nallow precipitate left behind (in filter / funnel)\nallow particles too big to go through\nignore mixture goes through\nignore any additional processes after filtration step if filtration occurs after any other process, e.g. heating,\nMP1 and MP2 do not score but MP3 and MP4 can be scored diagram can score all MPs',
             markSchemeDiagrams: [],
           },
         ],
@@ -6059,7 +6048,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • (left over water will) decrease the concentration of the sulfuric acid (1) • so more acid would be needed / concentration of sodium hydroxide will appear higher',
             markScheme:
-              'Marking points:\nan explanation linking\n• (left over water will) decrease the concentration\nof the sulfuric acid (1)\n• so more acid would be needed / concentration\nof sodium hydroxide will appear higher (1)\n\nAdditional guidance:\nallow dilute the acid (more)\nignore references to changing pH\nallow H+ (ions) for acid\n\nTotal: 2 marks',
+              'an explanation linking\n• (left over water will) decrease the concentration of the sulfuric acid [1]\n• so more acid would be needed / concentration\nof sodium hydroxide will appear higher [1]\n\nMarking notes:\nallow dilute the acid (more)\nignore references to changing pH\nallow H+ (ions) for acid',
             markSchemeDiagrams: [],
           },
         ],
@@ -6088,7 +6077,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'rinse (inside of burette) with (sulfuric) acid',
             markScheme:
-              'Marking points:\nrinse (inside of burette) with (sulfuric) acid\n\nAdditional guidance:\nignore any reference to drying\nignore use a different burette\n\nTotal: 1 mark',
+              'rinse (inside of burette) with (sulfuric) acid\n\nMarking notes:\nignore any reference to drying\nignore use a different burette',
             markSchemeDiagrams: [],
           },
         ],
@@ -6118,7 +6107,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'an explanation linking • as a fertiliser (1) • to help their crops grow (1) allow to help plant production / increase yield allow to put (fixed) nitrogen back into the soil / source of nitrogen for the plants / provides nutrients (for the plants) reject protects from disease / kills pests for MP2',
             markScheme:
-              'Marking points:\nan explanation linking\n• as a fertiliser (1)\n• to help their crops grow (1)\nallow to help plant production / increase yield\nallow to put (fixed) nitrogen back into the soil /\nsource of nitrogen for the plants / provides\nnutrients (for the plants)\nreject protects from disease / kills pests for MP2\n\nTotal: 2 marks',
+              'an explanation linking\n• as a fertiliser [1]\n• to help their crops grow [1]\nallow to help plant production / increase yield\nallow to put (fixed) nitrogen back into the soil / source of nitrogen for the plants / provides nutrients (for the plants)\nreject protects from disease / kills pests for MP2',
             markSchemeDiagrams: [],
           },
         ],
@@ -6148,7 +6137,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D to kill any bacteria in the water is the only correct answer A, B, C are not reasons why chlorine is added',
             markScheme:
-              'Marking points:\nD to kill any bacteria in the water is the only correct answer\nA, B, C are not reasons why chlorine is added\n\nTotal: 1 mark',
+              'Correct answer: D\n\nMarking notes:\nA, B, C are not reasons why chlorine is added',
             markSchemeDiagrams: [],
           },
         ],
@@ -6178,7 +6167,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'One from ns {present / make test invalid} the water is impure tap water would interfere with analysis',
             markScheme:
-              'Marking points:\nany one from\n• ions {present / make test invalid}\n• the water is impure\n• tap water would interfere with analysis\n\nAdditional guidance:\nallow named substances that could be present in tap water eg\ncalcium ions / chlorine / chloride ions / magnesium ions /\nminerals\nallow (water) is not pure\nignore ‘sterile’ / ‘contains chemicals’ / ‘not clean’ / ‘contains\nbacteria’\nignore any substances not found in tap water\n\nTotal: 1 mark',
+              'any one from\n• ions {present / make test invalid}\n• the water is impure\n• tap water would interfere with analysis\n\nMarking notes:\nallow named substances that could be present in tap water eg calcium ions / chlorine / chloride ions / magnesium ions / minerals\nallow (water) is not pure\nignore ‘sterile’ / ‘contains chemicals’ / ‘not clean’ / ‘contains bacteria’\nignore any substances not found in tap water',
             markSchemeDiagrams: [],
           },
         ],
@@ -6208,7 +6197,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two advantages of recycling metals • preserves ore reserves/ ores are finite (1) • prevents waste of the metal (1) • uses less energy (1) • less fossil fuels burned (1) • less {carbon dioxide/ greenhouse gases} emitted (1) • less waste material formed (1) • mining causes {loss of habitat/ noise/ dust} • doesn’t fill up landfill',
             markScheme:
-              'Marking points:\nAny two advantages of recycling metals\n• preserves ore reserves/ ores are finite (1)\n• prevents waste of the metal (1)\n• uses less energy (1)\n• less fossil fuels burned (1)\n• less {carbon dioxide/ greenhouse gases} emitted (1)\n• less waste material formed (1)\n• mining causes {loss of habitat/ noise/ dust}\n• doesn’t fill up landfill (1)\n\nAdditional guidance:\nallow uses less electricity\nignore less land used for mining/ visual pollution\nignore cost arguments\nignore vague statements about ‘environment’ or\n‘pollution’ or ‘sustainable’\n\nTotal: 2 marks',
+              'Any two advantages of recycling metals\n• preserves ore reserves/ ores are finite [1]\n• prevents waste of the metal [1]\n• uses less energy [1]\n• less fossil fuels burned [1]\n• less {carbon dioxide/ greenhouse gases} emitted [1]\n• less waste material formed [1]\n• mining causes {loss of habitat/ noise/ dust}\n• doesn’t fill up landfill [1]\n\nMarking notes:\nallow uses less electricity\nignore less land used for mining/ visual pollution\nignore cost arguments\nignore vague statements about ‘environment’ or\n‘pollution’ or ‘sustainable’',
             markSchemeDiagrams: [],
           },
         ],
@@ -6238,7 +6227,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • reduction and oxidation occurring (1) • {Zinc (atoms)/ Zn} lose electrons and are oxidised (1) • {Cadmium ions/ Cd2+} gain electrons and are reduced',
             markScheme:
-              'Marking points:\nAn explanation linking\n• reduction and oxidation occurring (1)\n• {Zinc (atoms)/ Zn} lose electrons\nand are oxidised (1)\n• {Cadmium ions/ Cd2+} gain electrons\nand are reduced (1)\n\nAdditional guidance:\nignore numbers of electrons correct or otherwise\nMP1 scores even if wrong (or no) species identified\nreject zinc ions\nreject cadmium (atoms) gains electrons\nallow half-equations for gain/loss of electrons part of answer\nFor MP2 and MP3 if both marks not scored:\n{Zinc (atoms)/ Zn} lose electrons and {Cadmium ions/ Cd2+} gain electrons\n(1)\nOR\n{Zinc (atoms)/ Zn} are oxidised and {Cadmium ions/ Cd2+} are reduced (1)\n\nTotal: 3 marks',
+              'An explanation linking\n• reduction and oxidation occurring [1]\n• {Zinc (atoms)/ Zn} lose electrons\nand are oxidised [1]\n• {Cadmium ions/ Cd2+} gain electrons\nand are reduced [1]\n\nMarking notes:\nignore numbers of electrons correct or otherwise\nMP1 scores even if wrong (or no) species identified\nreject zinc ions\nreject cadmium (atoms) gains electrons\nallow half-equations for gain/loss of electrons part of answer\nFor MP2 and MP3 if both marks not scored:\n{Zinc (atoms)/ Zn} lose electrons and {Cadmium ions/ Cd2+} gain electrons (1)\nOR {Zinc (atoms)/ Zn} are oxidised and {Cadmium ions/ Cd2+} are reduced (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -6268,7 +6257,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C Cd3(PO4)2 is the only correct answer A, B and D are incorrect formulae of cadmium phosphate',
             markScheme:
-              'Marking points:\nC Cd3(PO4)2 is the only correct answer\nA, B and D are incorrect formulae of cadmium phosphate\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect formulae of cadmium phosphate',
             markSchemeDiagrams: [],
           },
         ],
@@ -6298,7 +6287,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Very slow / low yield / {toxic substances / acids / sulfuric acid} can be produced / (leachate) needs further processing',
             markScheme:
-              'Marking points:\nvery slow / low yield /\n{toxic substances / acids / sulfuric acid} can be produced /\n(leachate) needs further processing\n\nAdditional guidance:\nallow time consuming\nallow inefficient\nignore vague statements such as ‘damages the\nenvironment’ or ‘causes pollution’ or ‘produces harmful\nsubstances’\nignore cost\n\nTotal: 1 mark',
+              'very slow / low yield / {toxic substances / acids / sulfuric acid} can be produced / (leachate) needs further processing\n\nMarking notes:\nallow time consuming\nallow inefficient\nignore vague statements such as ‘damages the environment’ or ‘causes pollution’ or ‘produces harmful substances’\nignore cost',
             markSchemeDiagrams: [],
           },
         ],
@@ -6328,7 +6317,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A plan to include a suitable method • add {carbon / hydrogen / methane} (1) • and heat (1) OR • electrolyse (1) • solution formed with acid (1)',
             markScheme:
-              'Marking points:\nA plan to include a suitable method\n• add {carbon / hydrogen / methane} (1)\n• and heat (1)\nOR\n• electrolyse (1)\n• solution formed with acid (1)\n\nAdditional guidance:\nMP2 depends on MP1\nallow ‘more reactive {metal / element} ’ or sensible named\nmetal e.g. zinc but not sodium\nallow any named acid\nallow {liquid / molten} lead oxide / after melting (1)\n\nTotal: 2 marks',
+              'A plan to include a suitable method\n• add {carbon / hydrogen / methane} [1]\n• and heat [1]\nOR\n• electrolyse [1]\n• solution formed with acid [1]\n\nMarking notes:\nMP2 depends on MP1\nallow ‘more reactive {metal / element} ’ or sensible named metal e.g. zinc but not sodium\nallow any named acid\nallow {liquid / molten} lead oxide / after melting (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -6358,7 +6347,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking pipette: • water causes barium hydroxide solution to be more dilute (1) • titration result is then decreased (1) conical flask: • any water present does not affect amount of barium hydroxide present (1) • no effect (on titration result)',
             markScheme:
-              'Marking points:\nAn explanation linking\npipette:\n• water causes barium hydroxide solution to be more dilute (1)\n• titration result is then decreased (1)\nconical flask:\n• any water present does not affect amount of barium hydroxide\npresent (1)\n• no effect (on titration result) (1)\n\nAdditional guidance:\nmark independently\nreject acid is more dilute\nallow less concentrated\nallow fewer hydroxide ions\nallow alkali more dilute\nallow less {barium hydroxide / alkali}\nallow less acid needed\nallow number of hydroxide ions unchanged\nallow same volume of acid needed\n\nTotal: 4 marks',
+              'An explanation linking\npipette:\n• water causes barium hydroxide solution to be more dilute [1]\n• titration result is then decreased [1]\nconical flask:\n• any water present does not affect amount of barium hydroxide present [1]\n• no effect (on titration result) [1]\n\nMarking notes:\nmark independently\nreject acid is more dilute\nallow less concentrated\nallow fewer hydroxide ions\nallow alkali more dilute\nallow less {barium hydroxide / alkali}\nallow less acid needed\nallow number of hydroxide ions unchanged\nallow same volume of acid needed',
             markSchemeDiagrams: [],
           },
         ],
@@ -6387,7 +6376,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'From {magenta / pink} to colourless',
             markScheme:
-              'Marking points:\nfrom {magenta / pink} to colourless\n\nAdditional guidance:\nboth starting and final colours needed\nallow other shades of magenta / pink / purple-pink for\nstarting colour\nignore clear for final colour\nreject red for starting colour\n\nTotal: 1 mark',
+              'from {magenta / pink} to colourless\n\nMarking notes:\nboth starting and final colours needed\nallow other shades of magenta / pink / purple-pink for starting colour\nignore clear for final colour\nreject red for starting colour',
             markSchemeDiagrams: [],
           },
         ],
@@ -6416,7 +6405,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'H+ + OH- → H2O (2) left side : H+ + OH- → (1) right side : → H2O',
             markScheme:
-              'Marking points:\nH+ + OH- → H2O (2)\nleft side : H+ + OH- → (1)\nright side : → H2O (1)\n\nAdditional guidance:\nreject spectator ions on each side\nignore state symbols even if incorrect\nreject lower case H\nreject superscript 2\nincorrect balancing of correct species scores 1 max\n\nTotal: 2 marks',
+              'H+ + OH- → H2O [2]\nleft side : H+ + OH- → [1]\nright side : → H2O [1]\n\nMarking notes:\nreject spectator ions on each side\nignore state symbols even if incorrect\nreject lower case H\nreject superscript 2\nincorrect balancing of correct species scores 1 max',
             markSchemeDiagrams: [],
           },
         ],
@@ -6446,7 +6435,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A plan to include • filter (barium sulfate / precipitate) (1) AND • wash (barium sulfate / precipitate on filter paper) (1) • leave (to dry) in a warm place (1)',
             markScheme:
-              'Marking points:\nA plan to include\n• filter (barium sulfate / precipitate) (1)\nAND\n• wash (barium sulfate / precipitate on filter paper) (1)\n• leave (to dry) in a warm place (1)\n\nAdditional guidance:\nreject crystallisation\nMP2 and MP3 are dependent on MP1\nallow any method to dry\nreject washing after MP3\n\nTotal: 3 marks',
+              'A plan to include\n• filter (barium sulfate / precipitate) [1]\nAND\n• wash (barium sulfate / precipitate on filter paper) [1]\n• leave (to dry) in a warm place [1]\n\nMarking notes:\nreject crystallisation\nMP2 and MP3 are dependent on MP1\nallow any method to dry\nreject washing after MP3',
             markSchemeDiagrams: [],
           },
         ],
@@ -6476,7 +6465,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'moles Fe = 2.24 = 0.04 (1) 56.0 moles Cu = 3.81 = 0.06 (1) 63.5 ratio moles Fe : moles Cu = 2 : 3 or 1 : 1.5 and so equation 2 (1) OR moles Fe = 2.24 = 0.04 (1) 56.0 moles Cu if equation 1 = 0.04 (1) expected mass Cu equation 1 = 0.04 x 63.5 = 2.54g and so not equation 1, equation 2 (1) OR moles Fe = 2.24 = 0.04 (1) 56.0 moles Cu if equation 2 = 0.04 x 3/2 = 0.06 (1) expected mass Cu equation 2 =0.06 x 63.5 = 3.81g and so equation 2 (1)',
             markScheme:
-              'Marking points:\nmoles Fe = 2.24 = 0.04 (1)\n56.0\nmoles Cu = 3.81 = 0.06 (1)\n63.5\nratio moles Fe : moles Cu = 2 : 3\nor 1 : 1.5\nand so equation 2 (1)\nOR\nmoles Fe = 2.24 = 0.04 (1)\n56.0\nmoles Cu if equation 1 = 0.04 (1)\nexpected mass Cu equation 1 = 0.04 x 63.5 = 2.54g\nand so not equation 1, equation 2 (1)\nOR\nmoles Fe = 2.24 = 0.04 (1)\n56.0\nmoles Cu if equation 2 = 0.04 x 3/2 = 0.06 (1)\nexpected mass Cu equation 2 =0.06 x 63.5 = 3.81g\nand so equation 2 (1)\n\nAdditional guidance:\nmust state Equation 2 to score MP3\nstating Equation 2, with no calculation to justify, scores 0\nNo ECF in this question\nmoles of “2Fe” = 2.24 = 0.02 scores 0, BUT:\n112\nwith either:\nmoles of “3Cu” = 3.81 = 0.02\n190.5\nthese are same so equation 2, scores 3\nor:\nmass of Cu = 3 x 63.5 x 0.02 = 3.81g\nso equation 2, scores 3\n\nTotal: 3 marks',
+              'moles Fe = 2.24 = 0.04 [1]\n56.0\nmoles Cu = 3.81 = 0.06 [1]\n63.5\nratio moles Fe : moles Cu = 2 : 3\nor 1 : 1.5\nand so equation 2 [1]\nOR\nmoles Fe = 2.24 = 0.04 [1]\n56.0\nmoles Cu if equation 1 = 0.04 [1]\nexpected mass Cu equation 1 = 0.04 x 63.5 = 2.54g and so not equation 1, equation 2 [1]\nOR\nmoles Fe = 2.24 = 0.04 [1]\n56.0\nmoles Cu if equation 2 = 0.04 x 3/2 = 0.06 [1]\nexpected mass Cu equation 2 =0.06 x 63.5 = 3.81g and so equation 2 [1]\n\nMarking notes:\nmust state Equation 2 to score MP3 stating Equation 2, with no calculation to justify, scores 0\nNo ECF in this question moles of “2Fe” = 2.24 = 0.02 scores 0, BUT:\n112 with either:\nmoles of “3Cu” = 3.81 = 0.02\n190.5\nthese are same so equation 2, scores 3 or:\nmass of Cu = 3 x 63.5 x 0.02 = 3.81g so equation 2, scores 3',
             markSchemeDiagrams: [],
           },
         ],
@@ -6506,7 +6495,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'an explanation linking a property with a suitable reason • (gold is) unreactive (1) • so will not react with skin / will not corrode (1) OR • malleable (1) • so can be shaped (1) OR • shiny (1) • looks attractive owtte (1)',
             markScheme:
-              'Marking points:\nan explanation linking a property with a suitable\nreason\n• (gold is) unreactive (1)\n• so will not react with skin / will not corrode (1)\nOR\n• malleable (1)\n• so can be shaped (1)\nOR\n• shiny (1)\n• looks attractive owtte (1)\n\nAdditional guidance:\nmark independently\nignore references to cost and irrelevant properties\nallow will not react with oxygen / water / other\nhousehold substances\nallow will not tarnish\nignore rust\nignore corrosive\nallow ductile in place of malleable\nignore references to colour\n\nTotal: 2 marks',
+              'an explanation linking a property with a suitable reason\n• (gold is) unreactive [1]\n• so will not react with skin / will not corrode [1]\nOR\n• malleable [1]\n• so can be shaped [1]\nOR\n• shiny [1]\n• looks attractive owtte [1]\n\nMarking notes:\nmark independently\nignore references to cost and irrelevant properties\nallow will not react with oxygen / water / other household substances\nallow will not tarnish\nignore rust\nignore corrosive\nallow ductile in place of malleable\nignore references to colour',
             markSchemeDiagrams: [],
           },
         ],
@@ -6536,7 +6525,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D oxygen is the only correct answer A, B and C are incorrect because they are not required for corrosion to occur.',
             markScheme:
-              'Marking points:\nD oxygen is the only correct answer\nA, B and C are incorrect because they are not required for corrosion to occur.\n\nTotal: 1 mark',
+              'Correct answer: D\n\nMarking notes:\nA, B and C are incorrect because they are not required for corrosion to occur.',
             markSchemeDiagrams: [],
           },
         ],
@@ -6566,7 +6555,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C the iron has been oxidised is the only correct answer A, B and D are incorrect because in corrosion the metal is oxidised.',
             markScheme:
-              'Marking points:\nC the iron has been oxidised is the only correct answer\nA, B and D are incorrect because in corrosion the metal is oxidised.\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect because in corrosion the metal is oxidised.',
             markSchemeDiagrams: [],
           },
         ],
@@ -6596,7 +6585,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'a plan to include • put nails in boiling tubes with water (1) • leave for some time (1) • observe which nail forms rust {first / most} (1)',
             markScheme:
-              'Marking points:\na plan to include\n• put nails in boiling tubes with water (1)\n• leave for some time (1)\n• observe which nail forms rust {first / most} (1)\n\nAdditional guidance:\nif answers introduce further variables to one tube\nthen MP1 cannot score.\nallow any idea of time passing – even if too short\nfor corrosion\nallow colour change for rust\n\nTotal: 3 marks',
+              'a plan to include\n• put nails in boiling tubes with water [1]\n• leave for some time [1]\n• observe which nail forms rust {first / most} [1]\n\nMarking notes:\nif answers introduce further variables to one tube then MP1 cannot score.\nallow any idea of time passing – even if too short for corrosion\nallow colour change for rust',
             markSchemeDiagrams: [],
           },
         ],
@@ -6625,7 +6614,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Stir/ swirl/ shake (the beaker)',
             markScheme:
-              'Marking points:\nstir/ swirl/ shake (the beaker)\n\nAdditional guidance:\nallow mix, warm/ heat\nignore wait (until reaction over/ until powder\ndisappears)\n\nTotal: 1 mark',
+              'stir/ swirl/ shake (the beaker)\n\nMarking notes:\nallow mix, warm/ heat\nignore wait (until reaction over/ until powder disappears)',
             markSchemeDiagrams: [],
           },
         ],
@@ -6654,7 +6643,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'PH meter / pH probe',
             markScheme:
-              'Marking points:\npH meter / pH probe\n\nAdditional guidance:\nallow universal indicator / pH paper\nignore pH scale\ndo not allow any other named indicator, or ‘indicator’ alone.\n\nTotal: 1 mark',
+              'pH meter / pH probe\n\nMarking notes:\nallow universal indicator / pH paper\nignore pH scale\ndo not allow any other named indicator, or ‘indicator’ alone.',
             markSchemeDiagrams: [],
           },
         ],
@@ -6683,7 +6672,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'A description to include • reaction of a metal (1) • with oxygen/ oxidation',
             markScheme:
-              'Marking points:\na description to include\n• reaction of a metal (1)\n• with oxygen/ oxidation (1)\n\nAdditional guidance:\nallow specified metals\nignore ‘rusting’\nallow to form oxide/ air for oxygen\nignore mention of water\noxidation of a metal scores 2\nwhen a metal oxide forms scores 2\n\nTotal: 2 marks',
+              'a description to include\n• reaction of a metal [1]\n• with oxygen/ oxidation [1]\n\nMarking notes:\nallow specified metals\nignore ‘rusting’\nallow to form oxide/ air for oxygen\nignore mention of water oxidation of a metal scores 2 when a metal oxide forms scores 2',
             markSchemeDiagrams: [],
           },
         ],
@@ -6713,7 +6702,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: Marks can be awarded for suitable diagrams. AO1 (6 marks) METAL PROPERTIES • good conductors of heat • good conductors of electricity • malleable • ductile • shiny (when pure) • copper is unreactive • aluminium samples are resistant to corrosion due to oxide layer • aluminium has low density ALLOY PROPERTIES • good conductors of heat • good conductors of electricity • malleability is lower than pure metal • ductility lower than pure metal • specific properties of magnalium e.g. low density (ignore light) • specific properties of brass METAL USES • aluminium for cooking foil, food trays • copper for water pipes, electrical wires, roofing ALLOY USES • aluminium alloys for aircraft parts, vehicles, ladders • copper alloys for coins, brass instruments, jewellery, plug prongs COMPARE/ SIMILARITIES between metal and alloy • both exist as lattices of ions with delocalised electrons • conduct heat because delocalised electrons in both to carry thermal energy • conduct electricity because delocalised electrons in both can move • high melting and boiling points due to strong metallic bonds CONTRAST/ DIFFERENCES between metal and alloy • layers of ions/ atoms/ particles in alloys disrupted • harder for layers to slide • therefore alloys typically stronger, less malleable and less ductile • alloys can be more corrosion resistant • pure aluminium used (e.g. cooking foil) where conducting heat required but strength not needed • aluminium alloy used (e.g aircraft, ladders) where low density required but greater strength of alloy needed • pure copper used (e.g. electrical wires) where conducting electricity needed but high strength not required • copper alloys used (e.g.plug pins) where conducting electricity needed but needs to be harder than pure copper • metals have fixed melting point but alloys a range as a mixture',
             markScheme:
-              'Marking points:\nAnswers will be credited according to candidate’s deployment of knowledge and understanding of\nthe material in relation to the qualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the\nmaterial which is indicated as relevant. Additional content included in the response must be\nscientific and relevant.\nMarks can be awarded for suitable diagrams.\nAO1 (6 marks)\nMETAL PROPERTIES\n• good conductors of heat\n• good conductors of electricity\n• malleable\n• ductile\n• shiny (when pure)\n• copper is unreactive\n• aluminium samples are resistant to corrosion due to oxide layer\n• aluminium has low density\nALLOY PROPERTIES\n• good conductors of heat\n• good conductors of electricity\n• malleability is lower than pure metal\n• ductility lower than pure metal\n• specific properties of magnalium e.g. low density (ignore light)\n• specific properties of brass\nMETAL USES\n• aluminium for cooking foil, food trays\n• copper for water pipes, electrical wires, roofing\nALLOY USES\n• aluminium alloys for aircraft parts, vehicles, ladders\n• copper alloys for coins, brass instruments, jewellery, plug prongs\nCOMPARE/ SIMILARITIES between metal and alloy\n• both exist as lattices of ions with delocalised electrons\n• conduct heat because delocalised electrons in both to carry thermal energy\n• conduct electricity because delocalised electrons in both can move\n• high melting and boiling points due to strong metallic bonds\nCONTRAST/ DIFFERENCES between metal and alloy\n• layers of ions/ atoms/ particles in alloys disrupted\n• harder for layers to slide\n• therefore alloys typically stronger, less malleable and less ductile\n• alloys can be more corrosion resistant\n• pure aluminium used (e.g. cooking foil) where conducting heat required but strength not\nneeded\n• aluminium alloy used (e.g aircraft, ladders) where low density required but greater\nstrength of alloy needed\n• pure copper used (e.g. electrical wires) where conducting electricity needed but high\nstrength not required\n• copper alloys used (e.g.plug pins) where conducting electricity needed but needs to be\nharder than pure copper\n• metals have fixed melting point but alloys a range as a mixture\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of\nscientific ideas lacks detail. (AO1)\n• Presents an explanation with some structure and coherence. (AO1)\nLevel 2 | 3–4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas is not fully detailed and/or developed. (AO1)\n• Presents an explanation that has a structure which is mostly clear, coherent and logical.\n(AO1)\nLevel 3 | 5–6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the\nscientific ideas is detailed and fully developed. (AO1)\n• Presents an explanation that has a well-developed structure which is clear, coherent and\nlogical. (AO1)\nLevel | Mark | Descriptor | Additional Guidance\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any contradictory material then:\nLevel 1 | 1–2 | Additional Guidance | Possible candidate response\n(Descriptions) | Aluminium (alloy) is used to make aircraft (1)\nA basic description of at least | Copper alloys are used to make coins (1)\nthree different properties | Alloys are stronger than pure metals (1)\nand/or uses of either aluminium, | Copper and aluminium have high melting points. (1)\ncopper and/or their alloys\nOR | Copper and aluminium conduct electricity and are malleable, and copper is used to make water\nA basic description of the | pipes. (2)\nstructure of a metal and/or or | Alloys have different sized atoms in their structure so are strong (2)\nalloy\nLevel 2 | 3–4 | Additional Guidance | Possible candidate response\nMetals are malleable. Alloys are strong. Alloys and metals have high melting points because\nthey have strong metallic bonds. Copper is used to make pipes. (3)\nAlloys are stronger than metals. This is because alloys have different sized atoms in their\nstructure which stops the layers from sliding. Copper is a good conductor so is used in wires.\nCopper is also used to make trumpets. Aluminium alloys have low density and are used to make\naircraft bodies. (4) | Possible candidate response\n(Similarity or difference) | Metals are malleable. Alloys are strong. Alloys and metals have high melting points because\nA description covering (a) | they have strong metallic bonds. Copper is used to make pipes. (3)\nproperty of metals,\n(b) a different property of alloys, | Alloys are stronger than metals. This is because alloys have different sized atoms in their\n(c) three uses including at least | structure which stops the layers from sliding. Copper is a good conductor so is used in wires.\none metal and at least one | Copper is also used to make trumpets. Aluminium alloys have low density and are used to make\nalloy. | aircraft bodies. (4)\nAND\nAn explanation of a similarity or\ndifference.\nLevel 3 | 5–6 | Additional Guidance | Possible candidate response\nMetals and alloys conduct electricity, but alloys are stronger than metals. This is because alloys\nhave different sized atoms in their structure. Ladders and aircraft are made from aluminium and\ncopper alloys make coins. (5)\nMetals and alloys conduct electricity, but alloys are stronger than metals. This is because alloys\nhave different sized atoms in their structure which stops the layers from sliding. Copper alloys\nare used to make coins and brass instruments and aluminium us used to make cooking foil. (6)\n(Similarity AND difference)\nOne description and one\nexplanation covering at least\n(a) one similar property of pure\nmetals and alloys, and\n(b) one difference.\nThree uses including at least\none metal and an at least one\nalloy given.\nPossible candidate response\nMetals and alloys conduct electricity, but alloys are stronger than metals. This is because alloys\nhave different sized atoms in their structure. Ladders and aircraft are made from aluminium and\ncopper alloys make coins. (5)\nMetals and alloys conduct electricity, but alloys are stronger than metals. This is because alloys\nhave different sized atoms in their structure which stops the layers from sliding. Copper alloys\nare used to make coins and brass instruments and aluminium us used to make cooking foil. (6)\n\nTotal: 6 marks',
+              'Answers will be credited according to candidate’s deployment of knowledge and understanding of the material in relation to the qualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material which is indicated as relevant. Additional content included in the response must be scientific and relevant.\nMarks can be awarded for suitable diagrams.\nAO1 (6 marks)\nMETAL PROPERTIES\n• good conductors of heat\n• good conductors of electricity\n• malleable\n• ductile\n• shiny (when pure)\n• copper is unreactive\n• aluminium samples are resistant to corrosion due to oxide layer\n• aluminium has low density\nALLOY PROPERTIES\n• good conductors of heat\n• good conductors of electricity\n• malleability is lower than pure metal\n• ductility lower than pure metal\n• specific properties of magnalium e.g. low density (ignore light)\n• specific properties of brass\nMETAL USES\n• aluminium for cooking foil, food trays\n• copper for water pipes, electrical wires, roofing\nALLOY USES\n• aluminium alloys for aircraft parts, vehicles, ladders\n• copper alloys for coins, brass instruments, jewellery, plug prongs\nCOMPARE/ SIMILARITIES between metal and alloy\n• both exist as lattices of ions with delocalised electrons\n• conduct heat because delocalised electrons in both to carry thermal energy\n• conduct electricity because delocalised electrons in both can move\n• high melting and boiling points due to strong metallic bonds\nCONTRAST/ DIFFERENCES between metal and alloy\n• layers of ions/ atoms/ particles in alloys disrupted\n• harder for layers to slide\n• therefore alloys typically stronger, less malleable and less ductile\n• alloys can be more corrosion resistant\n• pure aluminium used (e.g. cooking foil) where conducting heat required but strength not needed\n• aluminium alloy used (e.g aircraft, ladders) where low density required but greater strength of alloy needed\n• pure copper used (e.g. electrical wires) where conducting electricity needed but high strength not required\n• copper alloys used (e.g.plug pins) where conducting electricity needed but needs to be harder than pure copper\n• metals have fixed melting point but alloys a range as a mixture\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific ideas lacks detail. (AO1)\n• Presents an explanation with some structure and coherence. (AO1)\nLevel 2 | 3–4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas is not fully detailed and/or developed. (AO1)\n• Presents an explanation that has a structure which is mostly clear, coherent and logical. (AO1)\nLevel 3 | 5–6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas is detailed and fully developed. (AO1)\n• Presents an explanation that has a well-developed structure which is clear, coherent and logical. (AO1)\nLevel | Mark | Descriptor | Additional Guidance\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any contradictory material then:\nLevel 1 | 1–2 | Additional Guidance | Possible candidate response (Descriptions) | Aluminium (alloy) is used to make aircraft [1]\nA basic description of at least | Copper alloys are used to make coins [1]\nthree different properties | Alloys are stronger than pure metals [1]\nand/or uses of either aluminium, | Copper and aluminium have high melting points. [1]\ncopper and/or their alloys\nOR | Copper and aluminium conduct electricity and are malleable, and copper is used to make water\nA basic description of the | pipes. [2]\nstructure of a metal and/or or | Alloys have different sized atoms in their structure so are strong [2]\nalloy\nLevel 2 | 3–4 | Additional Guidance | Possible candidate response\nMetals are malleable. Alloys are strong. Alloys and metals have high melting points because they have strong metallic bonds. Copper is used to make pipes. [3]\nAlloys are stronger than metals. This is because alloys have different sized atoms in their structure which stops the layers from sliding. Copper is a good conductor so is used in wires.\nCopper is also used to make trumpets. Aluminium alloys have low density and are used to make aircraft bodies. [4] | Possible candidate response (Similarity or difference) | Metals are malleable. Alloys are strong. Alloys and metals have high melting points because\nA description covering (a) | they have strong metallic bonds. Copper is used to make pipes. [3]\nproperty of metals, (b) a different property of alloys, | Alloys are stronger than metals. This is because alloys have different sized atoms in their (c) three uses including at least | structure which stops the layers from sliding. Copper is a good conductor so is used in wires. one metal and at least one | Copper is also used to make trumpets. Aluminium alloys have low density and are used to make alloy. | aircraft bodies. [4]\nAND\nAn explanation of a similarity or difference.\nLevel 3 | 5–6 | Additional Guidance | Possible candidate response\nMetals and alloys conduct electricity, but alloys are stronger than metals. This is because alloys have different sized atoms in their structure. Ladders and aircraft are made from aluminium and copper alloys make coins. [5]\nMetals and alloys conduct electricity, but alloys are stronger than metals. This is because alloys have different sized atoms in their structure which stops the layers from sliding. Copper alloys are used to make coins and brass instruments and aluminium us used to make cooking foil. [6]\n(Similarity AND difference)\nOne description and one\nexplanation covering at least\n(a) one similar property of pure\nmetals and alloys, and (b) one difference.\nThree uses including at least\none metal and an at least one\nalloy given.\nPossible candidate response\nMetals and alloys conduct electricity, but alloys are stronger than metals. This is because alloys have different sized atoms in their structure. Ladders and aircraft are made from aluminium and copper alloys make coins. [5]\nMetals and alloys conduct electricity, but alloys are stronger than metals. This is because alloys have different sized atoms in their structure which stops the layers from sliding. Copper alloys are used to make coins and brass instruments and aluminium us used to make cooking foil. [6]',
             markSchemeDiagrams: [],
           },
         ],
@@ -6742,7 +6731,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Water',
             markScheme:
-              'Marking points:\nwater\n\nAdditional guidance:\nallow H2O\n2 must be subscript\nH and O must be capitals\nignore copper sulfate/ CuSO4\n\nTotal: 1 mark',
+              'water\n\nMarking notes:\nallow H2O\n2 must be subscript\nH and O must be capitals\nignore copper sulfate/ CuSO4',
             markSchemeDiagrams: [],
           },
         ],
@@ -6772,7 +6761,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation including OBSERVATION • when some powder remains in the beaker (after stirring) (1) COPPER OXIDE • there is an excess of copper oxide (1) ACID • all the acid {is neutralised/ has reacted}/ no acid remains',
             markScheme:
-              'Marking points:\nAn explanation including\nOBSERVATION\n• when some powder remains in the beaker\n(after stirring) (1)\nCOPPER OXIDE\n• there is an excess of copper oxide (1)\nACID\n• all the acid {is neutralised/ has reacted}/ no\nacid remains (1)\n\nAdditional guidance:\nMP1, 2 and 3 are independent\nallow {mixture/ solution} turns black/ copper oxide\ndoes not ‘dissolve’/ copper oxide remains / solution\ngets no darker blue\nignore fizzing stops\nignore copper oxide precipitate\nallow acid used up\nallow acid is the limiting reactant\nignore reaction complete\n\nTotal: 3 marks',
+              'An explanation including\nOBSERVATION\n• when some powder remains in the beaker\n(after stirring) [1]\nCOPPER OXIDE\n• there is an excess of copper oxide [1]\nACID\n• all the acid {is neutralised/ has reacted}/ no acid remains [1]\n\nMarking notes:\nMP1, 2 and 3 are independent\nallow {mixture/ solution} turns black/ copper oxide does not ‘dissolve’/ copper oxide remains / solution gets no darker blue\nignore fizzing stops\nignore copper oxide precipitate\nallow acid used up\nallow acid is the limiting reactant\nignore reaction complete',
             markSchemeDiagrams: [],
           },
         ],
@@ -6802,7 +6791,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C heat the solution with a water bath is the only correct answer. A is incorrect because the solution will not be separated. B is incorrect because a powder forms instead of crystals. D is incorrect because the method would be very slow.',
             markScheme:
-              'Marking points:\nC heat the solution with a water bath is the only correct answer.\nA is incorrect because the solution will not be separated.\nB is incorrect because a powder forms instead of crystals.\nD is incorrect because the method would be very slow.\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA is incorrect because the solution will not be separated.\nB is incorrect because a powder forms instead of crystals.\nD is incorrect because the method would be very slow.',
             markSchemeDiagrams: [],
           },
         ],
@@ -6832,7 +6821,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including any three from: SOLUTION • (the ions) are (freely) moving (1) • (the ions) are randomly arranged (1) SOLID • (the ions) are fixed/ not moving/ vibrating (1) • (the ions) are in a regular arrangement/ lattice/ giant structure',
             markScheme:
-              'Marking points:\nA description including any three from:\nSOLUTION\n• (the ions) are (freely) moving (1)\n• (the ions) are randomly arranged (1)\nSOLID\n• (the ions) are fixed/ not moving/ vibrating (1)\n• (the ions) are in a regular arrangement/ lattice/\ngiant structure (1)\n\nAdditional guidance:\nallow atoms or particles for ions\nreject molecules once\nallow suitable diagrams (could score MP2, MP4)\nignore any reference to bonding\nallow liquid for solution\nignore flowing\nignore have less energy\nallow in rows/ tightly packed/ close together\n\nTotal: 3 marks',
+              'A description including any three from:\nSOLUTION\n• (the ions) are (freely) moving [1]\n• (the ions) are randomly arranged [1]\nSOLID\n• (the ions) are fixed/ not moving/ vibrating [1]\n• (the ions) are in a regular arrangement/ lattice/ giant structure [1]\n\nMarking notes:\nallow atoms or particles for ions\nreject molecules once\nallow suitable diagrams (could score MP2, MP4)\nignore any reference to bonding\nallow liquid for solution\nignore flowing\nignore have less energy\nallow in rows/ tightly packed/ close together',
             markSchemeDiagrams: [],
           },
         ],
@@ -6862,7 +6851,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation including: • the copper (ions are) neither oxidised nor reduced (1) • the copper (ions) do not lose or gain electrons/ Cu2+ present at start and end',
             markScheme:
-              'Marking points:\nAn explanation including:\n• the copper (ions are) neither oxidised nor reduced\n(1)\n• the copper (ions) do not lose or gain electrons/ Cu2+\npresent at start and end (1)\n\nAdditional guidance:\nmark independently with no ecf\nallow copper oxide not oxidised or reduced\nallow ‘neither’\nallow copper (ions) have same number of\nelectrons/ have same charge\nignore references to spectator ions\n\nTotal: 2 marks',
+              'An explanation including:\n• the copper (ions are) neither oxidised nor reduced\n[1]\n• the copper (ions) do not lose or gain electrons/ Cu2+ present at start and end [1]\n\nMarking notes:\nmark independently with no ecf\nallow copper oxide not oxidised or reduced\nallow ‘neither’\nallow copper (ions) have same number of electrons/ have same charge\nignore references to spectator ions',
             markSchemeDiagrams: [],
           },
         ],
@@ -6892,7 +6881,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Solid (forms) / (goes) cloudy / {solution/ liquid/ mixture} will go colourless',
             markScheme:
-              'Marking points:\nsolid (forms) / (goes) cloudy / {solution/ liquid/\nmixture} will go colourless\n\nAdditional guidance:\nignore crystals\nignore any colour given for solid\nignore liquid changes colour / colour change\nignore precipitate\nreject any answer including fizzing/ bubbles/\neffervescence\n\nTotal: 1 mark',
+              'solid (forms) / (goes) cloudy / {solution/ liquid/ mixture} will go colourless\n\nMarking notes:\nignore crystals\nignore any colour given for solid\nignore liquid changes colour / colour change\nignore precipitate\nreject any answer including fizzing/ bubbles/ effervescence',
             markSchemeDiagrams: [],
           },
         ],
@@ -6922,7 +6911,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include: • filter (1) • (residue is) rinsed / washed / has distilled water added (1) • leave in warm place / put in oven',
             markScheme:
-              'Marking points:\nA description to include:\n• filter (1)\n• (residue is) rinsed / washed / has distilled\nwater added (1)\n• leave in warm place / put in oven (1)\n\nAdditional guidance:\nif heating with Bunsen to evaporate all water before\nfiltration, score 0 for whole answer\nif heating to warm reaction mixture ignore\nif no filtering score 0 marks for whole answer\nallow leave for water to evaporate / pat dry (with\nfilter paper/ paper towel) / leave on windowsill\nallow heat (with Bunsen)\nignore just ‘leave’ / leave to dry\nignore ‘crystallisation’\n\nTotal: 3 marks',
+              'A description to include:\n• filter [1]\n• (residue is) rinsed / washed / has distilled\nwater added [1]\n• leave in warm place / put in oven [1]\n\nMarking notes:\nif heating with Bunsen to evaporate all water before filtration, score 0 for whole answer if heating to warm reaction mixture ignore if no filtering score 0 marks for whole answer\nallow leave for water to evaporate / pat dry (with filter paper/ paper towel) / leave on windowsill\nallow heat (with Bunsen)\nignore just ‘leave’ / leave to dry\nignore ‘crystallisation’',
             markSchemeDiagrams: [],
           },
         ],
@@ -6952,7 +6941,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C it is oxidised is the only correct answer A, B and D are not correct as the reaction of iron with oxygen is an oxidation reaction',
             markScheme:
-              'Marking points:\nC it is oxidised is the only correct answer\nA, B and D are not correct as the reaction of iron with oxygen is an oxidation reaction\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are not correct as the reaction of iron with oxygen is an oxidation reaction',
             markSchemeDiagrams: [],
           },
         ],
@@ -6982,7 +6971,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: AO1 (6 marks) • in an alloy another metal is added / a mixture of metals • in a pure metal, all atoms are of the same size • layers of atoms can slide over one another easily • so a pure metal is malleable / soft • alloys are stronger • because atoms of different sizes • disrupt layers of atoms in the alloy • layers cannot slide • alloys can be used e.g. in metal beams / airplanes parts / bridges • because the alloy is stronger than the pure metal • electroplating means that a (corrosion resistant) metal {coating / layer} is added on top of the (pure) metal / alloy • (more reactive) metals can corrode when exposed to air and water • (corrosion resistant) metal coating does not react with oxygen in air • therefore pure metal object does not corrode • object remains shiny • object looks more attractive • base metal is often cheaper e.g. copper plated with gold in jewellery • therefore object may be cheaper • electroplating involves creating a circuit • object to be plated is made the cathode • plating metal is the anode • electrolyte made from plating metal salt solution',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to\nthe qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as\nrelevant.\nAdditional content included in the response must be scientific and relevant.\nAO1 (6 marks)\n• in an alloy another metal is added / a mixture of metals\n• in a pure metal, all atoms are of the same size\n• layers of atoms can slide over one another easily\n• so a pure metal is malleable / soft\n• alloys are stronger\n• because atoms of different sizes\n• disrupt layers of atoms in the alloy\n• layers cannot slide\n• alloys can be used e.g. in metal beams / airplanes parts / bridges\n• because the alloy is stronger than the pure metal\n• electroplating means that a (corrosion resistant) metal {coating / layer} is added on top of the (pure) metal / alloy\n• (more reactive) metals can corrode when exposed to air and water\n• (corrosion resistant) metal coating does not react with oxygen in air\n• therefore pure metal object does not corrode\n• object remains shiny\n• object looks more attractive\n• base metal is often cheaper e.g. copper plated with gold in jewellery\n• therefore object may be cheaper\n• electroplating involves creating a circuit\n• object to be plated is made the cathode\n• plating metal is the anode\n• electrolyte made from plating metal salt solution\nLevel | Mark | Descriptor\n0 | • No rewardable material.\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific ideas lacks detail. (AO1)\n• Presents an explanation with some structure and coherence. (AO1)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies. Understanding of scientific ideas is not fully\ndetailed and/or developed. (AO1)\n• Presents an explanation that has a structure which is mostly clear, coherent and logical. (AO1)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas is detailed and fully developed. (AO1)\n• Presents an explanation that has a well-developed structure which is clear, coherent and logical. (AO1)\nLevel | Mark | Descriptor | Possible candidate response\nRead whole answer.\nIgnore all incorrect material and discard any contradictory material.\n0 | No rewardable material.\nLevel 1 | 1–2 | Candidate gives basic ideas about the uses\nof structure of alloys or electroplated\nmaterials:\nOR | Possible candidate responses\nalloys can be used for car parts (1)\nalloys are stronger than pure metals and cutlery is electroplated (2)\nLevel 2 | 3–4 | Candidate gives basic ideas about both\nprocesses:\nOR\nCandidate gives a detailed explanation\nabout one processes: | Possible candidate responses\nalloys make items stronger because the layers of atoms cannot slide,\nelectroplating helps prevent items corroding (3)\nelectroplating is used to coat cheaper metals in more expensive metals to make\nthem look shiny, alloys are a mixture of metals they are more resistant to\ncorrosion (4)\nalloys used in construction means that they are stronger as different sized atoms\nin the structure disrupt the layers of atoms so that they can no longer slide so\nthat the metal is now stronger (4)\nCutlery can be electroplated with a less corrosive metal so that the metal remains\nshiny, the layer of metal stops the iron coming into contact with oxygen and\nwater so that it does not rust (4)\nLevel 3 | 5–6 | Candidate explains ideas about both\nprocesses: | Possible candidate responses\nalloys used in construction means that they are stronger as different sized atoms\nin the structure disrupt the layers of atoms so that they can no longer slide so\nthat the metal is now stronger. Electroplating coats a cheaper metal in an\nexpensive metal (5)\nCutlery can be electroplated with a less corrosive metal so that the metal\nremains shiny, the layer of metal stops the iron coming into contact with oxygen\nand water so that it does not rust. Alloys can be used in car parts and in metal\nbeams for construction as it makes them stronger (6)\nPossible candidate responses\nalloys can be used for car parts (1)\nalloys are stronger than pure metals and cutlery is electroplated (2)\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and relevant.\nAO1 (6 marks)\n• in an alloy another metal is added / a mixture of metals\n• in a pure metal, all atoms are of the same size\n• layers of atoms can slide over one another easily\n• so a pure metal is malleable / soft\n• alloys are stronger\n• because atoms of different sizes\n• disrupt layers of atoms in the alloy\n• layers cannot slide\n• alloys can be used e.g. in metal beams / airplanes parts / bridges\n• because the alloy is stronger than the pure metal\n• electroplating means that a (corrosion resistant) metal {coating / layer} is added on top of the (pure) metal / alloy\n• (more reactive) metals can corrode when exposed to air and water\n• (corrosion resistant) metal coating does not react with oxygen in air\n• therefore pure metal object does not corrode\n• object remains shiny\n• object looks more attractive\n• base metal is often cheaper e.g. copper plated with gold in jewellery\n• therefore object may be cheaper\n• electroplating involves creating a circuit\n• object to be plated is made the cathode\n• plating metal is the anode\n• electrolyte made from plating metal salt solution\nLevel | Mark | Descriptor\n0 | • No rewardable material.\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific ideas lacks detail. (AO1)\n• Presents an explanation with some structure and coherence. (AO1)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies. Understanding of scientific ideas is not fully detailed and/or developed. (AO1)\n• Presents an explanation that has a structure which is mostly clear, coherent and logical. (AO1)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas is detailed and fully developed. (AO1)\n• Presents an explanation that has a well-developed structure which is clear, coherent and logical. (AO1)\nLevel | Mark | Descriptor | Possible candidate response\nRead whole answer.\nIgnore all incorrect material and discard any contradictory material.\n0 | No rewardable material.\nLevel 1 | 1–2 | Candidate gives basic ideas about the uses of structure of alloys or electroplated materials:\nOR | Possible candidate responses\nalloys can be used for car parts [1]\nalloys are stronger than pure metals and cutlery is electroplated [2]\nLevel 2 | 3–4 | Candidate gives basic ideas about both processes:\nOR\nCandidate gives a detailed explanation\nabout one processes: | Possible candidate responses alloys make items stronger because the layers of atoms cannot slide, electroplating helps prevent items corroding [3]\nelectroplating is used to coat cheaper metals in more expensive metals to make them look shiny, alloys are a mixture of metals they are more resistant to corrosion [4]\nalloys used in construction means that they are stronger as different sized atoms in the structure disrupt the layers of atoms so that they can no longer slide so that the metal is now stronger [4]\nCutlery can be electroplated with a less corrosive metal so that the metal remains shiny, the layer of metal stops the iron coming into contact with oxygen and water so that it does not rust [4]\nLevel 3 | 5–6 | Candidate explains ideas about both processes: | Possible candidate responses alloys used in construction means that they are stronger as different sized atoms in the structure disrupt the layers of atoms so that they can no longer slide so that the metal is now stronger. Electroplating coats a cheaper metal in an expensive metal [5]\nCutlery can be electroplated with a less corrosive metal so that the metal remains shiny, the layer of metal stops the iron coming into contact with oxygen and water so that it does not rust. Alloys can be used in car parts and in metal beams for construction as it makes them stronger [6]\nPossible candidate responses\nalloys can be used for car parts [1]\nalloys are stronger than pure metals and cutlery is electroplated [2]",
             markSchemeDiagrams: [],
           },
         ],
@@ -7012,7 +7001,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Burette / (volumetric/graduated) pipette allow syringe ignore any form of measuring cylinder / volumetric flask / dropping pipette',
             markScheme:
-              'Marking points:\nburette / (volumetric/graduated) pipette\nallow syringe\nignore any form of measuring cylinder / volumetric flask /\ndropping pipette\nAO3-3b\n\nTotal: 1 mark',
+              'burette / (volumetric/graduated) pipette\nallow syringe\nignore any form of measuring cylinder / volumetric flask / dropping pipette\nAO3-3b',
             markSchemeDiagrams: [],
           },
         ],
@@ -7042,7 +7031,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • (observe / look at) colour produced on (universal indicator) paper (1) • compare to pH {chart / scale}',
             markScheme:
-              'Marking points:\nA description to include\n• (observe / look at) colour produced on (universal\nindicator) paper (1)\n• compare to pH {chart / scale} (1)\n\nAdditional guidance:\nallow (paper/solution/mixture) changes colour / specific\ncolours given of UI\nignore incorrect linking colour to acidity\nignore reference to other indicators\nignore reference to pH meters\n\nTotal: 2 marks',
+              'A description to include\n• (observe / look at) colour produced on (universal indicator) paper [1]\n• compare to pH {chart / scale} [1]\n\nMarking notes:\nallow (paper/solution/mixture) changes colour / specific colours given of UI\nignore incorrect linking colour to acidity\nignore reference to other indicators\nignore reference to pH meters',
             markSchemeDiagrams: [],
           },
         ],
@@ -7072,7 +7061,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • aluminium is (very) high in the reactivity series / very reactive (1) • needs a lot of energy (to remove oxygen from the oxide)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• aluminium is (very) high in the reactivity series / very\nreactive (1)\n• needs a lot of energy (to remove oxygen from the\noxide) (1)\n\nAdditional guidance:\nallow aluminium more reactive than carbon\nallow cannot be {extracted by heating with / extracted\nby / reduced by} carbon\nallow cannot be displaced by carbon\n\nTotal: 2 marks',
+              'An explanation linking\n• aluminium is (very) high in the reactivity series / very reactive [1]\n• needs a lot of energy (to remove oxygen from the oxide) [1]\n\nMarking notes:\nallow aluminium more reactive than carbon\nallow cannot be {extracted by heating with / extracted by / reduced by} carbon\nallow cannot be displaced by carbon',
             markSchemeDiagrams: [],
           },
         ],
@@ -7102,7 +7091,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • (redox involves both) reduction and oxidation (1) • magnesium (atoms) loses electrons (and are oxidised) (1) • titanium ions accept electrons (and are reduced)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• (redox involves both) reduction and oxidation (1)\n• magnesium (atoms) loses electrons (and are oxidised)\n(1)\n• titanium ions accept electrons (and are reduced) (1)\n\nAdditional guidance:\nignore references to loss and gain of oxygen\nallow Mg → Mg2+ + 2e(-)\nallow Ti4+ + 4e(-) → Ti\nIf no other mark awarded, then\nallow description of what happens to both reactant\nparticles without mention of electrons (1)\nOR\nallow titanium gains electrons and magnesium loses\nelectrons (1)\n\nTotal: 3 marks',
+              'An explanation linking\n• (redox involves both) reduction and oxidation [1]\n• magnesium (atoms) loses electrons (and are oxidised)\n[1]\n• titanium ions accept electrons (and are reduced) [1]\n\nMarking notes:\nignore references to loss and gain of oxygen\nallow Mg → Mg2+ + 2e(-)\nallow Ti4+ + 4e(-) → Ti\nIf no other mark awarded, then\nallow description of what happens to both reactant particles without mention of electrons (1)\nOR\nallow titanium gains electrons and magnesium loses electrons (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -7130,8 +7119,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'C Ti(SO4)2 is the only correct answer A, B and D are incorrect formulae',
-            markScheme:
-              'Marking points:\nC Ti(SO4)2 is the only correct answer\nA, B and D are incorrect formulae\n\nTotal: 1 mark',
+            markScheme: 'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect formulae',
             markSchemeDiagrams: [],
           },
         ],
@@ -7161,7 +7149,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Slow process / large area of land required / only extracts metal from the ground surface / metals need further extraction',
             markScheme:
-              'Marking points:\nslow process / large area of land required / only extracts\nmetal from the ground surface / metals need further\nextraction\n\nAdditional guidance:\nignore expensive / cost implications\nignore { carbon dioxide / greenhouse gases } evolved\nignore references to bioleaching\nallow {harmful / toxic} gas released on burning plants\nallow specific environmental effect\n\nTotal: 1 mark',
+              'slow process / large area of land required / only extracts metal from the ground surface / metals need further extraction\n\nMarking notes:\nignore expensive / cost implications\nignore { carbon dioxide / greenhouse gases } evolved\nignore references to bioleaching\nallow {harmful / toxic} gas released on burning plants\nallow specific environmental effect',
             markSchemeDiagrams: [],
           },
         ],
@@ -7191,7 +7179,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A method to include • mix copper oxide with {carbon / powdered charcoal} (in a suitable container) (1) • heat (with carbon) (strongly until no further change) (1) OR • react copper oxide with dilute {sulfuric / hydrochloric} acid (1) • electrolyse the solution formed (1) OR • pass hydrogen (or methane) (1) • over heated copper oxide (1)',
             markScheme:
-              'Marking points:\nA method to include\n• mix copper oxide with {carbon / powdered charcoal}\n(in a suitable container) (1)\n• heat (with carbon) (strongly until no further change)\n(1)\nOR\n• react copper oxide with dilute {sulfuric / hydrochloric}\nacid (1)\n• electrolyse the solution formed (1)\nOR\n• pass hydrogen (or methane) (1)\n• over heated copper oxide (1)\n\nAdditional guidance:\nIn each the 2nd MP depends on the 1st\nreject burn / combust\nallow {react/displace} with carbon (alone) (1)\nallow heat with more reactive metal (1)\nsuitable method to isolate copper from other oxide (1)\n\nTotal: 2 marks',
+              'A method to include\n• mix copper oxide with {carbon / powdered charcoal} (in a suitable container) [1]\n• heat (with carbon) (strongly until no further change)\n[1]\nOR\n• react copper oxide with dilute {sulfuric / hydrochloric} acid [1]\n• electrolyse the solution formed [1]\nOR\n• pass hydrogen (or methane) [1]\n• over heated copper oxide [1]\n\nMarking notes:\nIn each the 2nd MP depends on the 1st\nreject burn / combust\nallow {react/displace} with carbon (alone) (1)\nallow heat with more reactive metal (1) suitable method to isolate copper from other oxide (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -7219,8 +7207,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'From yellow (1) to orange',
-            markScheme:
-              'Marking points:\nfrom yellow (1)\nto orange (1)\n\nAdditional guidance:\nAllow to pink\n\nTotal: 2 marks',
+            markScheme: 'from yellow [1]\nto orange [1]\n\nMarking notes:\nAllow to pink',
             markSchemeDiagrams: [],
           },
         ],
@@ -7250,7 +7237,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2 NH3 + H2SO4 → (NH4)2SO4 (2) MP1 : formula of product (1) MP2 : balancing (of correct formulae)',
             markScheme:
-              'Marking points:\n2 NH3 + H2SO4 → (NH4)2SO4 (2)\nMP1 : formula of product (1)\nMP2 : balancing (of correct formulae) (1)\n\nAdditional guidance:\nMP2 dependent on MP1\nallow correct multiples throughout\n\nTotal: 2 marks',
+              '2 NH3 + H2SO4 → (NH4)2SO4 [2]\nMP1 : formula of product [1]\nMP2 : balancing (of correct formulae) [1]\n\nMarking notes:\nMP2 dependent on MP1\nallow correct multiples throughout',
             markSchemeDiagrams: [],
           },
         ],
@@ -7280,7 +7267,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking two practical steps with reasons • use of white tile (1) • easier to see precisely when indicator changes colour (1) • (near to end point) {add (acid) slowly / in small quantities each time} (1) • easier to stop excess acid being added (when indicator changes colour) (1) • swirl flask when adding acid (1) • ensures complete mixing of both reactants (1) • touch tip of burette on inside wall of flask and/or rinse walls of flask (1) • ensures all acid takes part in reaction (1) • rinse burette (with acid)/ pipette (with ammonia)/flask (with water) beforehand (1) • no impurities to affect result (1) ▪ remove funnel from burette (1) ▪ to stop any extra drop of acid falling into burette',
             markScheme:
-              'Marking points:\nAn explanation linking two practical steps with reasons\n• use of white tile (1)\n• easier to see precisely when indicator changes colour (1)\n• (near to end point) {add (acid) slowly / in small quantities each time} (1)\n• easier to stop excess acid being added (when indicator changes colour) (1)\n• swirl flask when adding acid (1)\n• ensures complete mixing of both reactants (1)\n• touch tip of burette on inside wall of flask and/or rinse walls of flask (1)\n• ensures all acid takes part in reaction (1)\n• rinse burette (with acid)/ pipette (with ammonia)/flask (with water)\nbeforehand (1)\n• no impurities to affect result (1)\n▪ remove funnel from burette (1)\n▪ to stop any extra drop of acid falling into burette (1)\n\nAdditional guidance:\nignore any improvements to\nmeasuring volumes of solution.\nonly allow drop by drop if near end\npoint\nignore stir\nallow wash final drop from end of\nburette.\n\nTotal: 4 marks',
+              'An explanation linking two practical steps with reasons\n• use of white tile [1]\n• easier to see precisely when indicator changes colour [1]\n• (near to end point) {add (acid) slowly / in small quantities each time} [1]\n• easier to stop excess acid being added (when indicator changes colour) [1]\n• swirl flask when adding acid [1]\n• ensures complete mixing of both reactants [1]\n• touch tip of burette on inside wall of flask and/or rinse walls of flask [1]\n• ensures all acid takes part in reaction [1]\n• rinse burette (with acid)/ pipette (with ammonia)/flask (with water) beforehand [1]\n• no impurities to affect result [1]\n▪ remove funnel from burette [1]\n▪ to stop any extra drop of acid falling into burette [1]\n\nMarking notes:\nignore any improvements to measuring volumes of solution.\nonly allow drop by drop if near end point\nignore stir\nallow wash final drop from end of burette.',
             markSchemeDiagrams: [],
           },
         ],
@@ -7310,7 +7297,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A plan to include (stand alone marks) • heat solution (in an evaporating basin) (to concentrate) (1) • (cool and) crystallise (1) • dry ammonium sulfate crystals (between filter papers) (1)',
             markScheme:
-              'Marking points:\nA plan to include (stand alone marks)\n• heat solution (in an evaporating basin) (to\nconcentrate) (1)\n• (cool and) crystallise (1)\n• dry ammonium sulfate crystals (between filter\npapers) (1)\n\nAdditional guidance:\ndo not accept crucible\nreject heat to dryness\nallow leave in a warm place (to crystallise)\nallow other suitable methods of drying, e.g. warm in an\noven to dry\n\nTotal: 3 marks',
+              'A plan to include (stand alone marks)\n• heat solution (in an evaporating basin) (to\nconcentrate) [1]\n• (cool and) crystallise [1]\n• dry ammonium sulfate crystals (between filter\npapers) [1]\n\nMarking notes:\ndo not accept crucible\nreject heat to dryness\nallow leave in a warm place (to crystallise)\nallow other suitable methods of drying, e.g. warm in an oven to dry',
             markSchemeDiagrams: [],
           },
         ],
@@ -7340,7 +7327,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • (in pure aluminium all the atoms are the same (size) whereas) in alloy atoms are different sizes (1) • (in aluminium) {layers/rows/sheets} of atoms easily slide over each other (1) • (in alloy) {layers/rows/sheets} of atoms cannot easily slide over each other',
             markScheme:
-              'Marking points:\nAn explanation linking\n• (in pure aluminium all the atoms are\nthe same (size) whereas) in alloy\natoms are different sizes (1)\n• (in aluminium) {layers/rows/sheets}\nof atoms easily slide over each other\n(1)\n• (in alloy) {layers/rows/sheets} of\natoms cannot easily slide over each\nother (1)\n\nAdditional guidance:\nreject the use of ‘molecules’\nonce only\nallow ion/particle in place of\natom throughout\n\nTotal: 3 marks',
+              'An explanation linking\n• (in pure aluminium all the atoms are\nthe same (size) whereas) in alloy\natoms are different sizes [1]\n• (in aluminium) {layers/rows/sheets}\nof atoms easily slide over each other\n[1]\n• (in alloy) {layers/rows/sheets} of\natoms cannot easily slide over each\nother [1]\n\nMarking notes:\nreject the use of ‘molecules’ once only\nallow ion/particle in place of atom throughout',
             markSchemeDiagrams: [],
           },
         ],
@@ -7370,7 +7357,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2.00 x 695.0 (1) (= 13.9) 100 695.0 – 13.9 (1) (= 681.1 (g)) OR 98.00 (1) x 695.0 (1) (= 681.1 (g)) 100',
             markScheme:
-              'Marking points:\n2.00 x 695.0 (1) (= 13.9)\n100\n695.0 – 13.9 (1) (= 681.1 (g))\nOR\n98.00 (1) x 695.0 (1) (= 681.1 (g))\n100\n\nAdditional guidance:\naward full marks for correct final\nanswer without working\nallow 2 or more sig.fig.\n\nTotal: 2 marks',
+              '2.00 x 695.0 [1] (= 13.9)\n100\n695.0 – 13.9 [1] (= 681.1 (g))\nOR\n98.00 [1] x 695.0 [1] (= 681.1 (g))\n100\n\nMarking notes:\naward full marks for correct final\nanswer without working\nallow 2 or more sig.fig.',
             markSchemeDiagrams: [],
           },
         ],
@@ -7399,7 +7386,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation including any two from • air/oxygen excluded (1) • water excluded (1) • air/oxygen/water needed for corrosion',
             markScheme:
-              'Marking points:\nAn explanation including any two from\n• air/oxygen excluded (1)\n• water excluded (1)\n• air/oxygen/water needed for corrosion (1)\n\nTotal: 2 marks',
+              'An explanation including any two from\n• air/oxygen excluded [1]\n• water excluded [1]\n• air/oxygen/water needed for corrosion [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -7429,7 +7416,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation including • zinc is more reactive (than iron) (1) • so reacts instead',
             markScheme:
-              'Marking points:\nAn explanation including\n• zinc is more reactive (than iron) (1)\n• so reacts instead (1)\n\nTotal: 2 marks',
+              'An explanation including\n• zinc is more reactive (than iron) [1]\n• so reacts instead [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -7459,7 +7446,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D oxidation is the only correct answer. A, B are incorrect because these are physical changes. C is incorrect because there is no acid-base reaction.',
             markScheme:
-              'Marking points:\nD oxidation is the only correct answer.\nA, B are incorrect because these are physical changes.\nC is incorrect because there is no acid-base reaction.\n\nTotal: 1 mark',
+              'Correct answer: D\n\nMarking notes:\nA, B are incorrect because these are physical changes.\nC is incorrect because there is no acid-base reaction.',
             markSchemeDiagrams: [],
           },
         ],
@@ -7487,7 +7474,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Iron is less reactive (than carbon) ORA',
-            markScheme: 'Marking points:\niron is less reactive (than carbon) ORA\n\nTotal: 1 mark',
+            markScheme: 'iron is less reactive (than carbon) ORA',
             markSchemeDiagrams: [],
           },
         ],
@@ -7515,7 +7502,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Wear safety goggles/ gloves',
-            markScheme: 'Marking points:\nwear safety goggles/ gloves\n\nTotal: 1 mark',
+            markScheme: 'wear safety goggles/ gloves',
             markSchemeDiagrams: [],
           },
         ],
@@ -7544,7 +7531,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Measure mass of solid/ use a specified mass of solid',
             markScheme:
-              'Marking points:\nMeasure mass of solid/ use a\nspecified mass of solid\n\nAdditional guidance:\nignore changes to stirring\nignore use a full spatula\n\nTotal: 1 mark',
+              'Measure mass of solid/ use a\nspecified mass of solid\n\nMarking notes:\nignore changes to stirring\nignore use a full spatula',
             markSchemeDiagrams: [],
           },
         ],
@@ -7574,7 +7561,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B from 1 to 12 is the only correct answer. A and C are incorrect because the mixture does not start or end neutral D is incorrect because the pH is changing in the reverse direction',
             markScheme:
-              'Marking points:\nB from 1 to 12 is the only correct answer.\nA and C are incorrect because the mixture does not start or end neutral\nD is incorrect because the pH is changing in the reverse direction\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA and C are incorrect because the mixture does not start or end neutral\nD is incorrect because the pH is changing in the reverse direction',
             markSchemeDiagrams: [],
           },
         ],
@@ -7603,7 +7590,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Start: red/pink (1) end: yellow',
             markScheme:
-              'Marking points:\nstart: red/pink (1)\nend: yellow (1)\n\nAdditional guidance:\nallow (1) if colours reversed\n\nTotal: 2 marks',
+              'start: red/pink [1]\nend: yellow [1]\n\nMarking notes:\nallow (1) if colours reversed',
             markSchemeDiagrams: [],
           },
         ],
@@ -7632,7 +7619,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Does not corrode/ insoluble/ unreactive/ inert / non-toxic / hard',
             markScheme:
-              'Marking points:\ndoes not corrode/ insoluble/\nunreactive/ inert / non-toxic / hard\n\nAdditional guidance:\nignore references to appearance\n\nTotal: 1 mark',
+              'does not corrode/ insoluble/ unreactive/ inert / non-toxic / hard\n\nMarking notes:\nignore references to appearance',
             markSchemeDiagrams: [],
           },
         ],
@@ -7662,7 +7649,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '1560 with or without working scores 3 78 / 100 (1) 78 / 100 x 2.00 (1) (= 1.56 kg) 1.56 x 1000 (1) (= 1560 g)',
             markScheme:
-              'Marking points:\n1560 with or without working scores 3\n78 / 100 (1)\n78 / 100 x 2.00 (1) (= 1.56 kg)\n1.56 x 1000 (1) (= 1560 g)\n\nTotal: 3 marks',
+              '1560 with or without working scores 3\n78 / 100 [1]\n78 / 100 x 2.00 [1] (= 1.56 kg)\n1.56 x 1000 [1] (= 1560 g)',
             markSchemeDiagrams: [],
           },
         ],
@@ -7692,7 +7679,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Environmental hazard symbol (dead tree and fish) → hazardous to the environment (1); oxidising symbol (flame over a circle) → oxidising (1). Corrosive and flammable are not matched.',
             markScheme:
-              'Marking points:\n1 mark for\neach symbol.\nIf more than\none line\ncomes from a\nsymbol, that\nmark cannot\nbe scored\n\nTotal: 2 marks',
+              '1 mark for\neach symbol.\nIf more than\none line\ncomes from a\nsymbol, that\nmark cannot\nbe scored',
             markSchemeDiagrams: [],
           },
         ],
@@ -7720,8 +7707,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Neutralisation',
-            markScheme:
-              'Marking points:\nneutralisation\n\nAdditional guidance:\nallow exothermic\nreject endothermic\n\nTotal: 1 mark',
+            markScheme: 'neutralisation\n\nMarking notes:\nallow exothermic\nreject endothermic',
             markSchemeDiagrams: [],
           },
         ],
@@ -7751,7 +7737,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including any two from: • powder disappears (1) • effervescence/ bubbles/ fizzing (1) • blue solution forms',
             markScheme:
-              'Marking points:\nA description including any two from:\n• powder disappears (1)\n• effervescence/ bubbles/ fizzing (1)\n• blue solution forms (1)\n\nAdditional guidance:\nallow dissolves\n\nTotal: 2 marks',
+              'A description including any two from:\n• powder disappears [1]\n• effervescence/ bubbles/ fizzing [1]\n• blue solution forms [1]\n\nMarking notes:\nallow dissolves',
             markSchemeDiagrams: [],
           },
         ],
@@ -7780,7 +7766,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'The acid is in excess',
             markScheme:
-              'Marking points:\nthe acid is in excess\n\nAdditional guidance:\nallow exact quantity of acid used to react with the\ncarbonate\n\nTotal: 1 mark',
+              'the acid is in excess\n\nMarking notes:\nallow exact quantity of acid used to react with the carbonate',
             markSchemeDiagrams: [],
           },
         ],
@@ -7808,8 +7794,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'D 1/10 000 is the only correct answer. A, B and C are factually incorrect',
-            markScheme:
-              'Marking points:\nD 1/10 000 is the only correct answer.\nA, B and C are factually incorrect\n\nTotal: 1 mark',
+            markScheme: 'Correct answer: D\n\nMarking notes:\nA, B and C are factually incorrect',
             markSchemeDiagrams: [],
           },
         ],
@@ -7839,7 +7824,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • heat solution (to evaporate water and concentrate the ev salt solution) (1) • leave to cool',
             markScheme:
-              'Marking points:\nA description to include\n• heat solution (to evaporate water and concentrate the\nsalt solution) (1)\n• leave to cool (1)\n\nAdditional guidance:\nevaporating all water loses MP1\nallow\nleave {in warm place/on window sill} (for water to\nevaporate slowly) (1)\nfor several days (1)\n\nTotal: 2 marks',
+              'A description to include\n• heat solution (to evaporate water and concentrate the salt solution) [1]\n• leave to cool [1]\n\nMarking notes:\nevaporating all water loses MP1\nallow leave {in warm place/on window sill} (for water to evaporate slowly) (1) for several days (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -7869,7 +7854,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • place separate pieces of each metal into solutions of each of salt (in spotting tray/container) (1) • observe changes in appearance/colour of {metal/solution} (1) • the more reactive metal shows the greater number of reactions',
             markScheme:
-              'Marking points:\nA description to include\n• place separate pieces of each metal into solutions of\neach of salt (in spotting tray/container) (1)\n• observe changes in appearance/colour of\n{metal/solution} (1)\n• the more reactive metal shows the greater number of\nreactions (1)\n\nAdditional guidance:\ntwo reactions of different metals in different metal\nsulfate solutions plus conclusion about reactivity (2)\nAllow 1 mark for one correctly described reaction\nbetween a metal and a different metal sulfate solution\n\nTotal: 3 marks',
+              'A description to include\n• place separate pieces of each metal into solutions of each of salt (in spotting tray/container) [1]\n• observe changes in appearance/colour of {metal/solution} [1]\n• the more reactive metal shows the greater number of reactions [1]\n\nMarking notes:\ntwo reactions of different metals in different metal sulfate solutions plus conclusion about reactivity (2)\nAllow 1 mark for one correctly described reaction between a metal and a different metal sulfate solution',
             markSchemeDiagrams: [],
           },
         ],
@@ -7899,7 +7884,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking any two from • aluminium is more reactive than carbon (so electrolysis required) (1) • carbon cannot remove the oxygen / there is no reaction between carbon and aluminium oxide / carbon cannot displace aluminium (1) • electrolysis can be used to reduce aluminium ions',
             markScheme:
-              'Marking points:\nAn explanation linking any two from\n• aluminium is more reactive than carbon (so\nelectrolysis required) (1)\n• carbon cannot remove the oxygen / there is no\nreaction between carbon and aluminium oxide /\ncarbon cannot displace aluminium (1)\n• electrolysis can be used to reduce aluminium ions\n(1)\n\nAdditional guidance:\nallow electrolysis is a more powerful method of\nreduction (1)\n\nTotal: 2 marks',
+              'An explanation linking any two from\n• aluminium is more reactive than carbon (so\nelectrolysis required) [1]\n• carbon cannot remove the oxygen / there is no\nreaction between carbon and aluminium oxide / carbon cannot displace aluminium [1]\n• electrolysis can be used to reduce aluminium ions\n[1]\n\nMarking notes:\nallow electrolysis is a more powerful method of reduction (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -7927,8 +7912,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: '(simple) distillation',
-            markScheme:
-              'Marking points:\n(simple) distillation\n\nAdditional guidance:\nallow fractional distillation\n\nTotal: 1 mark',
+            markScheme: '(simple) distillation\n\nMarking notes:\nallow fractional distillation',
             markSchemeDiagrams: [],
           },
         ],
@@ -7957,7 +7941,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'PH meter',
             markScheme:
-              'Marking points:\npH meter\n\nAdditional guidance:\nallow universal indicator / pH\npaper\nignore datalogger alone\nignore pH scale / pH strip\nignore indicator alone\n\nTotal: 1 mark',
+              'pH meter\n\nMarking notes:\nallow universal indicator / pH paper\nignore datalogger alone\nignore pH scale / pH strip\nignore indicator alone',
             markSchemeDiagrams: [],
           },
         ],
@@ -7985,8 +7969,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '7 / seven Total',
-            markScheme:
-              'Marking points:\n7 / seven\n\nAdditional guidance:\nallow pH7 / PH7\n\nTotal: 1 mark',
+            markScheme: '7 / seven\n\nMarking notes:\nallow pH7 / PH7',
             markSchemeDiagrams: [],
           },
         ],
@@ -8014,7 +7997,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'K, L, J, N, M',
-            markScheme: 'Marking points:\nK, L, J, N, M\n\nTotal: 1 mark',
+            markScheme: 'K, L, J, N, M',
             markSchemeDiagrams: [],
           },
         ],
@@ -8043,7 +8026,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'C ammonium nitrate A, B, D are incorrect names',
             markScheme:
-              'Marking points:\nC ammonium nitrate\nA, B, D are incorrect names\n\nTotal: 1 mark',
+              'Correct answer: C (ammonium nitrate)\n\nMarking notes:\nA, B, D are incorrect names',
             markSchemeDiagrams: [],
           },
         ],
@@ -8071,8 +8054,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Aluminium chloride',
-            markScheme:
-              'Marking points:\naluminium chloride\n\nAdditional guidance:\nreject ‘aluminium chlorine’\n\nTotal: 1 mark',
+            markScheme: 'aluminium chloride\n\nMarking notes:\nreject ‘aluminium chlorine’',
             markSchemeDiagrams: [],
           },
         ],
@@ -8101,7 +8083,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Neutralisation',
             markScheme:
-              'Marking points:\nneutralisation\n\nAdditional guidance:\nallow acid + base\nallow ‘acid-base’\nallow ‘exothermic’\n\nTotal: 1 mark',
+              'neutralisation\n\nMarking notes:\nallow acid + base\nallow ‘acid-base’\nallow ‘exothermic’',
             markSchemeDiagrams: [],
           },
         ],
@@ -8130,7 +8112,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Alloys stronger / pure metals weaker / alloys more corrosion resistant',
             markScheme:
-              'Marking points:\nalloys stronger / pure metals weaker /\nalloys more corrosion resistant\n\nAdditional guidance:\nignore harder\nignore ‘more desirable\nproperties’\n\nTotal: 1 mark',
+              'alloys stronger / pure metals weaker / alloys more corrosion resistant\n\nMarking notes:\nignore harder\nignore ‘more desirable properties’',
             markSchemeDiagrams: [],
           },
         ],
@@ -8159,7 +8141,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '0.40 x 30 (1) (= 12) 12 (1) (= 0.12)(g) 100',
             markScheme:
-              'Marking points:\n0.40 x 30 (1) (= 12)\n12 (1) (= 0.12)(g)\n100\n\nAdditional guidance:\n0.12 (g) without working (2)\n\nTotal: 2 marks',
+              '0.40 x 30 [1] (= 12)\n12 [1] (= 0.12)(g)\n100\n\nMarking notes:\n0.12 (g) without working (2)',
             markSchemeDiagrams: [],
           },
         ],
@@ -8189,7 +8171,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two from preserves ore reserves / reduces waste / reduces energy needed for metal extraction / preserves {habitats/ landscape / resources}',
             markScheme:
-              'Marking points:\nAny two from\npreserves ore reserves / reduces waste\n/ reduces energy needed for metal\nextraction / preserves {habitats/\nlandscape / resources}\n\nAdditional guidance:\nallow reduces carbon emissions\nignore cheaper\n\nTotal: 2 marks',
+              'Any two from\npreserves ore reserves / reduces waste\n/ reduces energy needed for metal\nextraction / preserves {habitats/ landscape / resources}\n\nMarking notes:\nallow reduces carbon emissions\nignore cheaper',
             markSchemeDiagrams: [],
           },
         ],
@@ -8217,7 +8199,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '2Fe2O3 + 3 C → 4 Fe + 3 CO2',
-            markScheme: 'Marking points:\n2Fe2O3 + 3 C → 4 Fe + 3 CO2\n\nTotal: 1 mark',
+            markScheme: '2Fe2O3 + 3 C → 4 Fe + 3 CO2',
             markSchemeDiagrams: [],
           },
         ],
@@ -8245,8 +8227,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '42.5 (1) x 100 (1) (= 0.85) 5000',
-            markScheme:
-              'Marking points:\n42.5 (1) x 100 (1) (= 0.85)\n5000\n\nAdditional guidance:\n0.85 alone scores 2\n\nTotal: 2 marks',
+            markScheme: '42.5 [1] x 100 [1] (= 0.85)\n5000\n\nMarking notes:\n0.85 alone scores 2',
             markSchemeDiagrams: [],
           },
         ],
@@ -8276,7 +8257,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • carbon / C (1) • gained oxygen (to form carbon dioxide)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• carbon / C (1)\n• gained oxygen (to form carbon\ndioxide) (1)\n\nAdditional guidance:\nreject other elements for MP1\nallow oxidation is gain of oxygen\n/ oxidation is loss of electrons (1)\n\nTotal: 2 marks',
+              'An explanation linking\n• carbon / C [1]\n• gained oxygen (to form carbon\ndioxide) [1]\n\nMarking notes:\nreject other elements for MP1\nallow oxidation is gain of oxygen / oxidation is loss of electrons (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -8306,7 +8287,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C the iron is oxidised The only correct answer is C A is not correct – hydration is a different reaction B is not correct – neutralisation involves an acid D is not correct – reduction is loss of oxygen or gain of electrons which does not happen here',
             markScheme:
-              'Marking points:\nC the iron is oxidised\nThe only correct answer is C\nA is not correct – hydration is a different reaction\nB is not correct – neutralisation involves an acid\nD is not correct – reduction is loss of oxygen or gain of electrons which\ndoes not happen here\n\nTotal: 1 mark',
+              'Correct answer: C (the iron is oxidised)\n\nMarking notes:\nThe only correct answer is C\nA is not correct – hydration is a different reaction\nB is not correct – neutralisation involves an acid\nD is not correct – reduction is loss of oxygen or gain of electrons which does not happen here',
             markSchemeDiagrams: [],
           },
         ],
@@ -8336,7 +8317,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: AO1 (6 marks) • suitable use of aluminium eg cooking foil • related property – malleable, low toxicity, low reactivity • suitable use of copper eg water pipes • related property – low reactivity • suitable use of gold eg electronic contacts • related property – does not corrode, good electrical conductor • suitable use of brass eg pins for electric plugs • related property – strong and hard wearing • suitable use of magnalium eg aircraft parts • related property – low density',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's deployment of\nknowledge and understanding of the material in relation to the\nqualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not\nrequired to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and\nrelevant.\nAO1 (6 marks)\n• suitable use of aluminium eg cooking foil\n• related property – malleable, low toxicity, low reactivity\n• suitable use of copper eg water pipes\n• related property – low reactivity\n• suitable use of gold eg electronic contacts\n• related property – does not corrode, good electrical conductor\n• suitable use of brass eg pins for electric plugs\n• related property – strong and hard wearing\n• suitable use of magnalium eg aircraft parts\n• related property – low density\nLevel | Mark | Additional Guidance | General additional guidance – the decision within levels\nEg - At each level, as well as content, the scientific coherency\nof what is stated backed up by planning detail will help place\nthe answer at the top, or the bottom, of that level.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional guidance\nIdentifies at least one property OR use of at least\none metal or alloy and attempts to relate it to a\nsuitable use. | Possible candidate responses\n• aluminium has a low density (alone)\n• gold can be used in jewellery (alone)\n• copper is used in wiring because it is a good conductor of\nelectricity (upper part of level)\nLevel 2 | 3–4 | Additional guidance\nIdentifies at least one property of two metals OR\nalloys and links this to their uses. | Possible candidate responses\n• copper and gold are both used in electrical wiring because\nthey are good conductors of electricity\n• copper is used in wiring because it is a good conductor of\nelectricity. Gold is used in jewellery\n• magnalium has a low density so can be used in aircraft\nparts. Gold can be used in jewellery because it is unreactive\n– upper part of level\nLevel 3 | 5–6 | Additional guidance\nIdentifies properties of at least one metal AND one\nalloy and explains their uses related to these\nproperties. | Possible candidate responses\n• copper is used in electrical wiring because it is a good\nconductor of electricity so a current can pass through it.\nMagnalium is used in aircraft parts because it has a low\ndensity\n• gold is used in jewellery because it is unreactive and so will\nnot cause irritation to the wearer. Brass is used for making\nelectrical plug pins because it is strong, so will not break\neasily – upper part of level\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and relevant.\nAO1 (6 marks)\n• suitable use of aluminium eg cooking foil\n• related property – malleable, low toxicity, low reactivity\n• suitable use of copper eg water pipes\n• related property – low reactivity\n• suitable use of gold eg electronic contacts\n• related property – does not corrode, good electrical conductor\n• suitable use of brass eg pins for electric plugs\n• related property – strong and hard wearing\n• suitable use of magnalium eg aircraft parts\n• related property – low density\nLevel | Mark | Additional Guidance | General additional guidance – the decision within levels\nEg - At each level, as well as content, the scientific coherency of what is stated backed up by planning detail will help place the answer at the top, or the bottom, of that level.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional guidance\nIdentifies at least one property OR use of at least one metal or alloy and attempts to relate it to a suitable use. | Possible candidate responses\n• aluminium has a low density (alone)\n• gold can be used in jewellery (alone)\n• copper is used in wiring because it is a good conductor of electricity (upper part of level)\nLevel 2 | 3–4 | Additional guidance\nIdentifies at least one property of two metals OR alloys and links this to their uses. | Possible candidate responses\n• copper and gold are both used in electrical wiring because they are good conductors of electricity\n• copper is used in wiring because it is a good conductor of electricity. Gold is used in jewellery\n• magnalium has a low density so can be used in aircraft parts. Gold can be used in jewellery because it is unreactive\n– upper part of level\nLevel 3 | 5–6 | Additional guidance\nIdentifies properties of at least one metal AND one alloy and explains their uses related to these properties. | Possible candidate responses\n• copper is used in electrical wiring because it is a good conductor of electricity so a current can pass through it.\nMagnalium is used in aircraft parts because it has a low density\n• gold is used in jewellery because it is unreactive and so will\nnot cause irritation to the wearer. Brass is used for making electrical plug pins because it is strong, so will not break easily – upper part of level",
             markSchemeDiagrams: [],
           },
         ],
@@ -8364,8 +8345,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'Both are {soluble/will dissolve} (in water)',
-            markScheme:
-              'Marking points:\nboth are {soluble/will\ndissolve} (in water)\n\nTotal: 1 mark',
+            markScheme: 'both are {soluble/will\ndissolve} (in water)',
             markSchemeDiagrams: [],
           },
         ],
@@ -8395,7 +8375,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A similarity from : both use sulfuric acid (1) ignore both produce ammonium sulfate allow both use same reactants both (are examples of) neutralisation (1) allow both give out heat energy / exothermic (1) and a difference from : the industrial process is on a much allow laboratory larger scale than the laboratory preparation is a batch process / ORA (1) process, industrial preparation is continuous process (1) the industrial process involves more stages than the laboratory process / ORA (1) ammonia is a gas in the industrial process but a solution in the laboratory process (1) laboratory preparation uses ignore industrial is more titration and crystallisation (1) dangerous',
             markScheme:
-              'Marking points:\na similarity from :\nboth use sulfuric acid (1)\nboth (are examples of)\nneutralisation (1)\nand a difference from :\nthe industrial process is on a much\nlarger scale than the laboratory\nprocess / ORA (1)\nthe industrial process involves\nmore stages than the laboratory\nprocess / ORA (1)\nammonia is a gas in the industrial\nprocess but a solution in the\nlaboratory process (1)\nlaboratory preparation uses\ntitration and crystallisation (1)\nignore both produce\nammonium sulfate\nallow both use same\nreactants\nallow both give out heat\nenergy / exothermic (1)\nallow laboratory\npreparation is a batch\nprocess, industrial\npreparation is continuous\nprocess (1)\nignore industrial is more\ndangerous\n\nTotal: 2 marks',
+              'a similarity from :\nboth use sulfuric acid [1]\nboth (are examples of)\nneutralisation [1]\nand a difference from :\nthe industrial process is on a much\nlarger scale than the laboratory\nprocess / ORA [1]\nthe industrial process involves\nmore stages than the laboratory\nprocess / ORA [1]\nammonia is a gas in the industrial\nprocess but a solution in the\nlaboratory process [1]\nlaboratory preparation uses\ntitration and crystallisation [1]\nignore both produce\nammonium sulfate\nallow both use same\nreactants\nallow both give out heat\nenergy / exothermic [1]\nallow laboratory\npreparation is a batch\nprocess, industrial\npreparation is continuous\nprocess [1]\nignore industrial is more\ndangerous',
             markSchemeDiagrams: [],
           },
         ],
@@ -8425,7 +8405,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including any three from: • heat solution (to concentrate) (1) then either • leave solution {in warm place / to crystallise} (1) • scrape crystals (from container) / pat dry between filter papers (1) OR • leave solution {to crystallise / to cool} (1) • filter off crystals / decant liquid from the crystals / pat dry between filter papers / dry in oven',
             markScheme:
-              'Marking points:\na description including any three from:\n• heat solution (to concentrate) (1)\nthen either\n• leave solution {in warm place / to\ncrystallise} (1)\n• scrape crystals (from container) / pat\ndry between filter papers (1)\nOR\n• leave solution {to crystallise / to cool}\n(1)\n• filter off crystals / decant liquid from the\ncrystals / pat dry between filter papers /\ndry in oven (1)\nAdditional\nguidance\n\nAdditional guidance:\nif no other marks\nare scored , allow\nmax 1 for\ncrystallisation (1)\n\nTotal: 3 marks',
+              'a description including any three from:\n• heat solution (to concentrate) [1]\nthen either\n• leave solution {in warm place / to\ncrystallise} [1]\n• scrape crystals (from container) / pat\ndry between filter papers [1]\nOR\n• leave solution {to crystallise / to cool}\n[1]\n• filter off crystals / decant liquid from the\ncrystals / pat dry between filter papers / dry in oven [1]\nAdditional\nguidance\n\nMarking notes:\nif no other marks are scored , allow\nmax 1 for crystallisation (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -8454,7 +8434,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Both form a hydroxide',
             markScheme:
-              'Marking points:\nboth form a hydroxide\n\nAdditional guidance:\nallow formulae\nignore observations\n\nTotal: 1 mark',
+              'both form a hydroxide\n\nMarking notes:\nallow formulae\nignore observations',
             markSchemeDiagrams: [],
           },
         ],
@@ -8483,7 +8463,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'potassium {forms cations / loses (outer) electron} more easily ORA',
             markScheme:
-              'Marking points:\npotassium {forms cations / loses\n(outer) electron} more easily ORA\n\nAdditional guidance:\nignore speed of\nelectron loss / sizes of\natoms / number of\nshells / distance of\nelectrons from nucleus\n/ number of electrons\nin outer shell\n\nTotal: 1 mark',
+              'potassium {forms cations / loses\n(outer) electron} more easily ORA\n\nMarking notes:\nignore speed of electron loss / sizes of atoms / number of shells / distance of electrons from nucleus / number of electrons in outer shell',
             markSchemeDiagrams: [],
           },
         ],
@@ -8512,7 +8492,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'An explanation linking • fully dissociates (1) • to form {H+/hydrogen} ions',
             markScheme:
-              'Marking points:\nan explanation linking\n• fully dissociates (1)\n• to form {H+/hydrogen} ions (1)\nAdditional\nguidance\n\nAdditional guidance:\nallow ionises/splits up\n\nTotal: 2 marks',
+              'an explanation linking\n• fully dissociates [1]\n• to form {H+/hydrogen} ions [1]\nAdditional\nguidance\n\nMarking notes:\nallow ionises/splits up',
             markSchemeDiagrams: [],
           },
         ],
@@ -8540,7 +8520,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: '3 / pH 3',
-            markScheme: 'Marking points:\n3 / pH 3\n\nTotal: 1 mark',
+            markScheme: '3 / pH 3',
             markSchemeDiagrams: [],
           },
         ],
@@ -8569,7 +8549,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'PH meter/ pH probe',
             markScheme:
-              'Marking points:\npH meter/ pH probe\nAdditional\nguidance\n\nAdditional guidance:\nignore data logger\nalone\nreject litmus /\nphenolphthalein /\nuniversal indicator\nsolution / pH paper\n\nTotal: 1 mark',
+              'pH meter/ pH probe\nAdditional\nguidance\n\nMarking notes:\nignore data logger alone\nreject litmus / phenolphthalein / universal indicator solution / pH paper',
             markSchemeDiagrams: [],
           },
         ],
@@ -8599,7 +8579,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '• increases pH (1) • until pH above 7 (1) and an explanation linking REACTION • {magnesium hydroxide / base / alkali / OH- ions} {reacts with / neutralises} {the acid / the H+ ions} IONS REMAINING • so the hydrogen ions concentration is reduced / all hydrogen ions reacted / there is an excess of hydroxide ions',
             markScheme:
-              'Marking points:\n• increases pH (1)\n• until pH above 7 (1)\nand an explanation linking\nREACTION\n• {magnesium hydroxide / base /\nalkali / OH- ions} {reacts with /\nneutralises} {the acid / the H+\nions}\nIONS REMAINING\n• so the hydrogen ions\nconcentration is reduced / all\nhydrogen ions reacted / there is\nan excess of hydroxide ions (1)\n\nAdditional guidance:\nallow until pH = 7\nignore until neutral\nignore there is an\nexcess of magnesium\nhydroxide\n\nTotal: 4 marks',
+              '• increases pH [1]\n• until pH above 7 [1]\nand an explanation linking\nREACTION\n• {magnesium hydroxide / base / alkali / OH- ions} {reacts with / neutralises} {the acid / the H+\nions}\nIONS REMAINING\n• so the hydrogen ions\nconcentration is reduced / all\nhydrogen ions reacted / there is\nan excess of hydroxide ions [1]\n\nMarking notes:\nallow until pH = 7\nignore until neutral\nignore there is an excess of magnesium hydroxide',
             markSchemeDiagrams: [],
           },
         ],
@@ -8629,7 +8609,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Iron rusts/ corrodes/ reacts {with oxygen/ water} / iron oxidises / forms iron oxide',
             markScheme:
-              'Marking points:\niron rusts/ corrodes/ reacts {with oxygen/ water} /\niron oxidises / forms iron oxide\n\nAdditional guidance:\nignore erodes/ corrosive\n\nTotal: 1 mark',
+              'iron rusts/ corrodes/ reacts {with oxygen/ water} / iron oxidises / forms iron oxide\n\nMarking notes:\nignore erodes/ corrosive',
             markSchemeDiagrams: [],
           },
         ],
@@ -8659,7 +8639,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '14(.2) with or without working scores 3 1kg = 1000g (1) 142 (1) 1000 x 100% =14(.2)',
             markScheme:
-              'Marking points:\n14(.2) with or without working scores 3\n1kg = 1000g (1)\n142 (1)\n1000\nx 100% =14(.2) (1)\n\nAdditional guidance:\nIf the percentage of non nickel compounds is calculated to give\n85.8%/86% score 2\n142 or 0.142 will score MP1 and MP2\n1000\n142 x 100 = 14200 scores (1)\n1\n\nTotal: 3 marks',
+              '14(.2) with or without working scores 3\n1kg = 1000g [1]\n142 [1]\n1000\nx 100% =14(.2) [1]\n\nMarking notes:\nIf the percentage of non nickel compounds is calculated to give\n85.8%/86% score 2\n142 or 0.142 will score MP1 and MP2\n1000\n142 x 100 = 14200 scores (1)\n1',
             markSchemeDiagrams: [],
           },
         ],
@@ -8689,7 +8669,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Decontaminates ground / conserves {nickel / nickel ores / ores} / allows use of low-grade ore / specified environmental reason: e.g. less noise due to mining / carbon neutral / less carbon dioxide',
             markScheme:
-              'Marking points:\ndecontaminates ground / conserves\n{nickel / nickel ores / ores} / allows use\nof low-grade ore /\nspecified environmental reason: e.g.\nless noise due to mining / carbon\nneutral / less carbon dioxide\n\nAdditional guidance:\nIgnore any reference to cost/ better for environment etc. / time /\nenergy\n\nTotal: 1 mark',
+              'decontaminates ground / conserves {nickel / nickel ores / ores} / allows use\nof low-grade ore / specified environmental reason: e.g.\nless noise due to mining / carbon\nneutral / less carbon dioxide\n\nMarking notes:\nIgnore any reference to cost/ better for environment etc. / time / energy',
             markSchemeDiagrams: [],
           },
         ],
@@ -8719,7 +8699,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D the metal is oxidised A is incorrect because the reaction is with oxygen B is incorrect because the reaction is with oxygen C is incorrect because the metal does not decompose',
             markScheme:
-              'Marking points:\nD the metal is oxidised\nA is incorrect because the reaction is with oxygen\nB is incorrect because the reaction is with oxygen\nC is incorrect because the metal does not decompose\n\nTotal: 1 mark',
+              'Correct answer: D (the metal is oxidised)\n\nMarking notes:\nA is incorrect because the reaction is with oxygen\nB is incorrect because the reaction is with oxygen\nC is incorrect because the metal does not decompose',
             markSchemeDiagrams: [],
           },
         ],
@@ -8749,7 +8729,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • {less oxygen / no oxygen / oxygen is removed} by the hydrazine (1) • oxygen is needed for {rusting / reaction} / corrosion/so oxidation prevented',
             markScheme:
-              'Marking points:\nAn explanation linking\n• {less oxygen / no oxygen / oxygen is removed} by\nthe hydrazine (1)\n• oxygen is needed for {rusting / reaction} /\ncorrosion/so oxidation prevented (1)\n\nAdditional guidance:\nFor MP1 allow ‘oxygen reacts with hydrazine instead of\nthe metal’ (1)\nignore hydrazine {displaces/ more reactive than} oxygen\nno oxygen so no rusting scores 2\n\nTotal: 2 marks',
+              'An explanation linking\n• {less oxygen / no oxygen / oxygen is removed} by the hydrazine [1]\n• oxygen is needed for {rusting / reaction} / corrosion/so oxidation prevented [1]\n\nMarking notes:\nFor MP1 allow ‘oxygen reacts with hydrazine instead of the metal’ (1)\nignore hydrazine {displaces/ more reactive than} oxygen no oxygen so no rusting scores 2',
             markSchemeDiagrams: [],
           },
         ],
@@ -8779,7 +8759,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two from: • {(red-)brown / orange / pink} solid formed (1) • (some) {grey/silver} solid remains (1) • (blue solution) becomes colourless',
             markScheme:
-              'Marking points:\nAny two from:\n• {(red-)brown / orange / pink} solid\nformed (1)\n• (some) {grey/silver} solid remains\n(1)\n• (blue solution) becomes colourless\n(1)\n\nAdditional guidance:\nIgnore substance names – descriptions are required\nallow {grey/silver} solid disappears / reduces / dissolves\nAnswers that include fizzing/ effervescence/ bubbles in addition to\ncorrect response have max score of 1.\n\nTotal: 2 marks',
+              'Any two from:\n• {(red-)brown / orange / pink} solid\nformed [1]\n• (some) {grey/silver} solid remains\n[1]\n• (blue solution) becomes colourless\n[1]\n\nMarking notes:\nIgnore substance names – descriptions are required\nallow {grey/silver} solid disappears / reduces / dissolves\nAnswers that include fizzing/ effervescence/ bubbles in addition to correct response have max score of 1.',
             markSchemeDiagrams: [],
           },
         ],
@@ -8809,7 +8789,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • zinc oxidised (1) • because (zinc) lose electrons/ half equation (1) • copper (ions) reduced (1) • because copper (ions) gained electrons/ half equation',
             markScheme:
-              'Marking points:\nAn explanation linking\n• zinc oxidised (1)\n• because (zinc) lose electrons/ half\nequation (1)\n• copper (ions) reduced (1)\n• because copper (ions) gained\nelectrons/ half equation (1)\nIf no other mark scored allow one mark for oxidation is the loss of\nelectrons and reduction is the gain of electrons\n\nAdditional guidance:\nignore copper sulfate is reduced\nignore copper sulfate gains electrons\nmarks are independent\ne.g zinc is reduced because it loses electrons = 1\nzinc is oxidised because it gains electrons = 1\n\nTotal: 4 marks',
+              'An explanation linking\n• zinc oxidised [1]\n• because (zinc) lose electrons/ half\nequation [1]\n• copper (ions) reduced [1]\n• because copper (ions) gained\nelectrons/ half equation [1]\nIf no other mark scored allow one mark for oxidation is the loss of electrons and reduction is the gain of electrons\n\nMarking notes:\nignore copper sulfate is reduced\nignore copper sulfate gains electrons marks are independent\ne.g zinc is reduced because it loses electrons = 1 zinc is oxidised because it gains electrons = 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -8838,7 +8818,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '2.8g with or without working scores 2 0.043 x 65 (1) (=2.795) = 2.8 g',
             markScheme:
-              'Marking points:\n2.8g with or without working scores 2\n0.043 x 65 (1) (=2.795)\n= 2.8 g (1)\n\nAdditional guidance:\nallow 1 mark for a different calculation using 65 and 0.043 , correctly\nevaluated, with working, rounded to 1 decimal place\n\nTotal: 2 marks',
+              '2.8g with or without working scores 2\n0.043 x 65 [1] (=2.795)\n= 2.8 g [1]\n\nMarking notes:\nallow 1 mark for a different calculation using 65 and 0.043 , correctly evaluated, with working, rounded to 1 decimal place',
             markSchemeDiagrams: [],
           },
         ],
@@ -8867,7 +8847,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Use pH meter/ pH probe',
             markScheme:
-              'Marking points:\nuse pH meter/ pH probe (1)\n\nAdditional guidance:\nallow pH paper / Universal indicator\nreject other named indicators / ‘just ‘indicator’\n\nTotal: 1 mark',
+              'use pH meter/ pH probe [1]\n\nMarking notes:\nallow pH paper / Universal indicator\nreject other named indicators / ‘just ‘indicator’',
             markSchemeDiagrams: [],
           },
         ],
@@ -8897,7 +8877,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'ACID use measuring cylinder / pipette / burette (1) BASE balance / scales / weigh out amount',
             markScheme:
-              'Marking points:\nACID\nuse measuring cylinder / pipette / burette (1)\nBASE\nbalance / scales / weigh out amount (1)\n\nAdditional guidance:\nmust name apparatus\nignore weigh the liquid\nallow use portion of known mass / use measured\namount in g / specific mass given [from 0.1 to 10g]\nallow weight for mass\n\nTotal: 2 marks',
+              'ACID\nuse measuring cylinder / pipette / burette [1]\nBASE\nbalance / scales / weigh out amount [1]\n\nMarking notes:\nmust name apparatus\nignore weigh the liquid\nallow use portion of known mass / use measured amount in g / specific mass given [from 0.1 to 10g]\nallow weight for mass',
             markSchemeDiagrams: [],
           },
         ],
@@ -8926,7 +8906,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'START colourless END pink / magenta',
             markScheme:
-              'Marking points:\nSTART colourless\nEND pink / magenta\n\nAdditional guidance:\nboth START and END required for mark\nignore clear\n\nTotal: 1 mark',
+              'START colourless\nEND pink / magenta\n\nMarking notes:\nboth START and END required for mark\nignore clear',
             markSchemeDiagrams: [],
           },
         ],
@@ -8956,7 +8936,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • {hydrogen ions/ H+} {reacted / neutralised} (1) • {concentration falls/ fewer} H+ / {concentration rises/ more} OH- (1)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• {hydrogen ions/ H+} {reacted / neutralised} (1)\n• {concentration falls/ fewer} H+ / {concentration rises/\nmore} OH- (1)\n\nAdditional guidance:\nallow\nH+ + OH-  H2O (1) for MP1\n\nTotal: 2 marks',
+              'An explanation linking\n• {hydrogen ions/ H+} {reacted / neutralised} [1]\n• {concentration falls/ fewer} H+ / {concentration rises/ more} OH- [1]\n\nMarking notes:\nallow\nH+ + OH- → H2O (1) for MP1',
             markSchemeDiagrams: [],
           },
         ],
@@ -8986,7 +8966,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including any two from : • use a pipette filler (1) • wash pipette with sodium hydroxide solution (1) • draw the liquid up so (the bottom of the meniscus) touches the line',
             markScheme:
-              'Marking points:\nA description including any two from :\n• use a pipette filler (1)\n• wash pipette with sodium hydroxide\nsolution (1)\n• draw the liquid up so (the bottom\nof the meniscus) touches the line\n(1)\n\nTotal: 2 marks',
+              'A description including any two from :\n• use a pipette filler [1]\n• wash pipette with sodium hydroxide\nsolution [1]\n• draw the liquid up so (the bottom\nof the meniscus) touches the line\n[1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -9016,7 +8996,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking any two from : • to remove water from the burette (1) • because this would dilute the original acid (1) • this will give an inaccurate result / ORA',
             markScheme:
-              'Marking points:\nAn explanation linking any two from :\n• to remove water from the\nburette (1)\n• because this would dilute the\noriginal acid (1)\n• this will give an inaccurate\nresult / ORA (1)\n\nAdditional guidance:\nignore to avoid\ncontamination\nignore to kill\nbacteria\n\nTotal: 2 marks',
+              'An explanation linking any two from :\n• to remove water from the\nburette [1]\n• because this would dilute the\noriginal acid [1]\n• this will give an inaccurate\nresult / ORA [1]\n\nMarking notes:\nignore to avoid contamination\nignore to kill bacteria',
             markSchemeDiagrams: [],
           },
         ],
@@ -9045,7 +9025,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Phenolphthalein /methyl orange',
             markScheme:
-              'Marking points:\nphenolphthalein /methyl orange\n\nAdditional guidance:\nallow litmus /\nscreened methyl\norange / methyl red\nignore litmus paper\nignore pH\nmeter/probe\n\nTotal: 1 mark',
+              'phenolphthalein /methyl orange\n\nMarking notes:\nallow litmus / screened methyl orange / methyl red\nignore litmus paper\nignore pH meter/probe',
             markSchemeDiagrams: [],
           },
         ],
@@ -9075,7 +9055,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'It does not show sharp colour change at end point / not known which colour change gives correct end point',
             markScheme:
-              'Marking points:\nit does not show sharp colour\nchange at end point / not known\nwhich colour change gives correct\nend point\nNumber | guidance\n\nAdditional guidance:\nignore goes through a\nseries of gradual\ncolour changes\nallow does not have a\ndefinite end point\n\nTotal: 1 mark',
+              'it does not show sharp colour\nchange at end point / not known\nwhich colour change gives correct\nend point\nNumber | guidance\n\nMarking notes:\nignore goes through a series of gradual colour changes\nallow does not have a definite end point',
             markSchemeDiagrams: [],
           },
         ],
@@ -9104,7 +9084,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Gain of oxygen',
             markScheme:
-              'Marking points:\ngain of oxygen\n\nAdditional guidance:\nallow loss of electrons\nallow addition of oxygen\nignore oxygen reacts with\nmetal/substance\n\nTotal: 1 mark',
+              'gain of oxygen\n\nMarking notes:\nallow loss of electrons\nallow addition of oxygen\nignore oxygen reacts with metal/substance',
             markSchemeDiagrams: [],
           },
         ],
@@ -9134,7 +9114,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • the paint {excludes/acts as a barrier/protective layer/shield} (1) • (excludes) air / oxygen / water',
             markScheme:
-              'Marking points:\nAn explanation linking\n• the paint {excludes/acts as a\nbarrier/protective\nlayer/shield} (1)\n• (excludes) air / oxygen /\nwater (1)\n\nAdditional guidance:\nallow rain or moisture\nfor water\n\nTotal: 2 marks',
+              'An explanation linking\n• the paint {excludes/acts as a\nbarrier/protective\nlayer/shield} [1]\n• (excludes) air / oxygen / water [1]\n\nMarking notes:\nallow rain or moisture for water',
             markSchemeDiagrams: [],
           },
         ],
@@ -9163,7 +9143,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Sacrificial protection',
             markScheme:
-              'Marking points:\nsacrificial protection\n\nAdditional guidance:\nallow coat with plastic / oil /\ngrease\nallow galvanising\nallow add a more reactive\nmetal\nignore to make an alloy\nignore painting\nignore electroplating\nignore add another metal\nalone\nignore keep away from\nwater/air/oxygen\n\nTotal: 1 mark',
+              'sacrificial protection\n\nMarking notes:\nallow coat with plastic / oil / grease\nallow galvanising\nallow add a more reactive metal\nignore to make an alloy\nignore painting\nignore electroplating\nignore add another metal alone\nignore keep away from water/air/oxygen',
             markSchemeDiagrams: [],
           },
         ],
@@ -9191,7 +9171,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Hydrochloric (acid)',
             markScheme:
-              'Marking points:\nhydrochloric (acid)\n\nAdditional guidance:\nallow HCl\nignore HCL, hCl, HCL2 etc\n\nTotal: 1 mark',
+              'hydrochloric (acid)\n\nMarking notes:\nallow HCl\nignore HCL, hCl, HCL2 etc',
             markSchemeDiagrams: [],
           },
         ],
@@ -9220,7 +9200,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'A description including • apply lighted splint (1) • (squeaky) pop',
             markScheme:
-              'Marking points:\nA description including\n• apply lighted splint (1)\n• (squeaky) pop (1)\n\nAdditional guidance:\nallow flame / ignite gas /\nfire\nignore ‘squeaky pop test’ /\nglowing splint\nsecond mark is dependent\non first\n\nTotal: 2 marks',
+              'A description including\n• apply lighted splint [1]\n• (squeaky) pop [1]\n\nMarking notes:\nallow flame / ignite gas / fire\nignore ‘squeaky pop test’ / glowing splint second mark is dependent on first',
             markSchemeDiagrams: [],
           },
         ],
@@ -9249,7 +9229,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'An explanation linking • loss of electron(s) (1) • two electrons',
             markScheme:
-              'Marking points:\nAn explanation linking\n• loss of electron(s) (1)\n• two electrons (1)\n\nAdditional guidance:\nallow gains two electrons\nfor 1 mark\nzero marks overall if\nsharing of electrons / gain\nor loss of protons /\npositive electrons\nmarks can be awarded for\nsuitably drawn diagram /\nhalf equation\n\nTotal: 2 marks',
+              'An explanation linking\n• loss of electron(s) [1]\n• two electrons [1]\n\nMarking notes:\nallow gains two electrons for 1 mark zero marks overall if sharing of electrons / gain or loss of protons / positive electrons marks can be awarded for suitably drawn diagram / half equation',
             markSchemeDiagrams: [],
           },
         ],
@@ -9279,7 +9259,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • filter (1) and two in a logical order from • crystallisation (1) • heat solution (to concentrate) (1) • allow to cool (1) • dry crystals between filter papers',
             markScheme:
-              'Marking points:\nA description to include\n• filter (1)\nand two in a logical order from\n• crystallisation (1)\n• heat solution (to concentrate)\n(1)\n• allow to cool (1)\n• dry crystals between filter\npapers (1)\n\nAdditional guidance:\nif filtration not first stage,\nignore it and give\nmaximum 2 marks\nallow description of\nfiltration\nignore filtration to obtain\nnickel sulfate (crystals)\nallow ‘leave until water\nevaporates’ / use of\nwater bath / evaporate\n{water/the solution}\nallow leave {until crystals\nform / for a few hours /\nin a warm place / on a\nwindow sill}\nallow ‘dry crystals in\n(warm) oven’\nif alternative methods of\nmaking nickel sulfate\nsolution described, max 1\nmark from last four\nmarking points\n\nTotal: 3 marks',
+              'A description to include\n• filter [1]\nand two in a logical order from\n• crystallisation [1]\n• heat solution (to concentrate)\n[1]\n• allow to cool [1]\n• dry crystals between filter\npapers [1]\n\nMarking notes:\nif filtration not first stage,\nignore it and give maximum 2 marks\nallow description of filtration\nignore filtration to obtain nickel sulfate (crystals)\nallow ‘leave until water evaporates’ / use of water bath / evaporate {water/the solution}\nallow leave {until crystals form / for a few hours / in a warm place / on a window sill}\nallow ‘dry crystals in (warm) oven’\nif alternative methods of making nickel sulfate solution described, max 1\nmark from last four marking points',
             markSchemeDiagrams: [],
           },
         ],
@@ -9309,7 +9289,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • zinc corrodes {easier than / in preference to / OWTTE} iron / zinc reacts with air and water instead (1) • zinc is more reactive than iron / zinc is sacrificial / zinc has a higher tendency to form ions',
             markScheme:
-              'Marking points:\nAn explanation linking\n• zinc corrodes {easier than / in\npreference to / OWTTE} iron /\nzinc reacts with air and water\ninstead (1)\n• zinc is more reactive than iron /\nzinc is sacrificial / zinc has a\nhigher tendency to form ions (1)\n\nAdditional guidance:\nreject zinc rusts\n\nTotal: 2 marks',
+              'An explanation linking\n• zinc corrodes {easier than / in\npreference to / OWTTE} iron / zinc reacts with air and water\ninstead [1]\n• zinc is more reactive than iron / zinc is sacrificial / zinc has a\nhigher tendency to form ions [1]\n\nMarking notes:\nreject zinc rusts',
             markSchemeDiagrams: [],
           },
         ],
@@ -9337,7 +9317,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'From pink / red to orange / yellow',
-            markScheme: 'Marking points:\nfrom pink / red to orange / yellow\n\nTotal: 1 mark',
+            markScheme: 'from pink / red to orange / yellow',
             markSchemeDiagrams: [],
           },
         ],
@@ -9367,7 +9347,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two linked explanations Any two suitable precautions to make use of pipette or burette as accurate as possible or to carry out the titration as accurate as possible (1) linked explanation (1) e.g. read bottom of the meniscus on the burette/pipette scale / read burette/pipette at eye-level (1) to obtain accurate volume of sodium hydroxide solution / sulfuric acid added (1) add {solution from burette / alkali} one drop at a time near end point (1) to identify exactly when colour change of indicator takes place (1) use a white tile (1) to make it easier to see exactly when colour change of indicator takes place (1) make sure no air bubbles in burette or pipette when measuring volumes (1) so exact volumes are recorded (1) continually swirl flask (1) to ensure complete mixing of acid with alkali (1) wash inside of conical flask with a little deionised/distilled water (1) to wash reactants into reaction mixture (1) wash burette / pipette with appropriate solution before titration (1) to ensure burette / pipette is not contaminated (1) do not award marks for concordancy / reliability / changes of indicator',
             markScheme:
-              'Marking points:\nAny two linked explanations\nAny two suitable precautions to make use of pipette or burette as\naccurate as possible or to carry out the titration as accurate as\npossible (1)\nlinked explanation (1)\ne.g.\nread bottom of the meniscus on the burette/pipette scale / read\nburette/pipette at eye-level (1)\nto obtain accurate volume of sodium hydroxide solution / sulfuric acid\nadded (1)\nadd {solution from burette / alkali} one drop at a time near end point\n(1)\nto identify exactly when colour change of indicator takes place (1)\nuse a white tile (1)\nto make it easier to see exactly when colour change of indicator takes\nplace (1)\nmake sure no air bubbles in burette or pipette when measuring\nvolumes (1)\nso exact volumes are recorded (1)\ncontinually swirl flask (1)\nto ensure complete mixing of acid with alkali (1)\nwash inside of conical flask with a little deionised/distilled water (1)\nto wash reactants into reaction mixture (1)\nwash burette / pipette with appropriate solution before titration (1)\nto ensure burette / pipette is not contaminated (1)\ndo not award marks for concordancy / reliability / changes of indicator\n\nTotal: 4 marks',
+              'Any two linked explanations\nAny two suitable precautions to make use of pipette or burette as accurate as possible or to carry out the titration as accurate as possible [1]\nlinked explanation [1]\ne.g.\nread bottom of the meniscus on the burette/pipette scale / read burette/pipette at eye-level [1]\nto obtain accurate volume of sodium hydroxide solution / sulfuric acid added [1]\nadd {solution from burette / alkali} one drop at a time near end point\n[1]\nto identify exactly when colour change of indicator takes place [1]\nuse a white tile [1]\nto make it easier to see exactly when colour change of indicator takes place [1]\nmake sure no air bubbles in burette or pipette when measuring volumes [1]\nso exact volumes are recorded [1]\ncontinually swirl flask [1]\nto ensure complete mixing of acid with alkali [1]\nwash inside of conical flask with a little deionised/distilled water [1]\nto wash reactants into reaction mixture [1]\nwash burette / pipette with appropriate solution before titration [1]\nto ensure burette / pipette is not contaminated [1]\ndo not award marks for concordancy / reliability / changes of indicator',
             markSchemeDiagrams: [],
           },
         ],
@@ -9397,7 +9377,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • filter (1) and two in a logical order from • crystallisation (1) • heat solution (to concentrate) (1) • allow to cool (1) • dry crystals between filter papers (1)',
             markScheme:
-              'Marking points:\nA description to include\n• filter (1)\nand two in a logical order from\n• crystallisation (1)\n• heat solution (to concentrate)\n(1)\n• allow to cool (1)\n• dry crystals between filter\npapers (1)\n\nAdditional guidance:\nif filtration not first stage,\nignore it and give maximum 2\nmarks\nallow description of filtration\nignore filtration to obtain nickel\nsulfate (crystals)\nallow ‘leave until water\nevaporates’ / use of water bath\n/ evaporate {water/the\nsolution}\nallow leave {until crystals form\n/ for a few hours / in a warm\nplace / on a window sill}\nallow ‘dry crystals in (warm)\noven’\nif alternative methods of\nmaking nickel sulfate solution\ndescribed, max 1 mark from\nlast four marking points\n\nTotal: 3 marks',
+              'A description to include\n• filter [1]\nand two in a logical order from\n• crystallisation [1]\n• heat solution (to concentrate)\n[1]\n• allow to cool [1]\n• dry crystals between filter\npapers [1]\n\nMarking notes:\nif filtration not first stage,\nignore it and give maximum 2 marks\nallow description of filtration\nignore filtration to obtain nickel sulfate (crystals)\nallow ‘leave until water evaporates’ / use of water bath / evaporate {water/the solution}\nallow leave {until crystals form / for a few hours / in a warm place / on a window sill}\nallow ‘dry crystals in (warm) oven’\nif alternative methods of making nickel sulfate solution described, max 1 mark from last four marking points',
             markSchemeDiagrams: [],
           },
         ],
@@ -9426,7 +9406,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'PH {increases / goes up} by one / moves 1 closer to neutral',
             markScheme:
-              'Marking points:\npH {increases / goes up} by one /\nmoves 1 closer to neutral\n\nAdditional guidance:\nignore {increases / goes up}\nalone\n\nTotal: 1 mark',
+              'pH {increases / goes up} by one / moves 1 closer to neutral\n\nMarking notes:\nignore {increases / goes up} alone',
             markSchemeDiagrams: [],
           },
         ],
@@ -9456,7 +9436,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D blue is the only correct answer A, B and C are incorrect because copper hydroxide is blue',
             markScheme:
-              'Marking points:\nD blue is the only correct answer\nA, B and C are incorrect because copper hydroxide is blue\n\nTotal: 1 mark',
+              'Correct answer: D\n\nMarking notes:\nA, B and C are incorrect because copper hydroxide is blue',
             markSchemeDiagrams: [],
           },
         ],
@@ -9484,7 +9464,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '2 / two',
-            markScheme: 'Marking points:\n2 / two\n\nTotal: 1 mark',
+            markScheme: '2 / two',
             markSchemeDiagrams: [],
           },
         ],
@@ -9513,7 +9493,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'From green to {purple / blue}',
             markScheme:
-              'Marking points:\nfrom green to {purple / blue}\n\nAdditional guidance:\nreject colours in reverse order\nallow named shades e.g. light green, dark blue\nreject any other colours given\n\nTotal: 1 mark',
+              'from green to {purple / blue}\n\nMarking notes:\nreject colours in reverse order\nallow named shades e.g. light green, dark blue\nreject any other colours given',
             markSchemeDiagrams: [],
           },
         ],
@@ -9543,7 +9523,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Two ticks: effervescence is seen (1); the lithium gets smaller and disappears (1)',
             markScheme:
-              'Marking points:\nTwo ticks: effervescence is seen (1); the lithium gets smaller and disappears (1)\n\nAdditional guidance:\nif 1-2 ticks: 1 mark per correct tick\nif 3 ticks: 1 mark only if both correct ticks\nincluded\nif 4-5 ticks: 0 marks\n\nTotal: 2 marks',
+              'Two ticks: effervescence is seen [1]; the lithium gets smaller and disappears [1]\n\nMarking notes:\nif 1-2 ticks: 1 mark per correct tick\nif 3 ticks: 1 mark only if both correct ticks included\nif 4-5 ticks: 0 marks',
             markSchemeDiagrams: [],
           },
         ],
@@ -9573,7 +9553,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: AO1 (3 marks) AO3 (3 marks) ATOMS similarities • both contain carbon atom, hydrogen atoms and oxygen atoms • both have an oxygen joined to a hydrogen • both contain one carbon differences • J contains two hydrogens, K contains four • J contains two oxygens, K contains one STRUCTURE AND BONDING similarities • both have 5 bonds • both have covalent bonds differences • J contains a (carbon-oxygen) double bond and K has all single bonds • Functional group for K is OH • K is methanol • Functional group for J is COOH • J is methanoic acid PROPERTIES similarities • both have low melting points differences • solution of K has a neutral pH • solution of J is acidic • J shows acidic properties',
             markScheme:
-              'Marking points:\nAnswers will be credited according to candidate’s deployment of knowledge and understanding of the\nmaterial in relation to the qualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the\nmaterial which is indicated as relevant. Additional content included in the response must be scientific\nand relevant.\nAO1 (3 marks) AO3 (3 marks)\nATOMS\nsimilarities\n• both contain carbon atom, hydrogen atoms and oxygen atoms\n• both have an oxygen joined to a hydrogen\n• both contain one carbon\ndifferences\n• J contains two hydrogens, K contains four\n• J contains two oxygens, K contains one\nSTRUCTURE AND BONDING\nsimilarities\n• both have 5 bonds\n• both have covalent bonds\ndifferences\n• J contains a (carbon-oxygen) double bond and K has all single bonds\n• Functional group for K is OH\n• K is methanol\n• Functional group for J is COOH\n• J is methanoic acid\nPROPERTIES\nsimilarities\n• both have low melting points\ndifferences\n• solution of K has a neutral pH\n• solution of J is acidic\n• J shows acidic properties\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of\nscientific, enquiry, techniques and procedures lacks detail. (AO1)\n• Presents a description which is not logically ordered and with significant gaps. (AO1)\n• Interpretation and evaluation of the information attempted but will be limited with a focus on mainly\njust one variable. Demonstrates limited synthesis of understanding. (AO3)\nLevel 2 | 3–4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas, enquiry, techniques and procedures is not fully detailed and/or\ndeveloped. (AO1)\n• Presents a description of the procedure that has a structure which is mostly clear, coherent and logical\nwith minor steps missing. (AO1)\n• Interpretation and evaluation of the information on both variables, synthesising mostly relevant\nunderstanding. (AO3)\nLevel 3 | 5–6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific\nideas, enquiry, techniques and procedures is detailed and fully developed. (AO1)\n• Presents a description that has a well-developed structure which is clear, coherent and logical. (AO1)\n• Interpretation and evaluation of the information, demonstrating throughout the skills of synthesising\nrelevant understanding. (AO3)\nLevel | Mark | Descriptor | Additional Guidance\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any contradictory material then:\nLevel 1 | 1–2 | Additional Guidance | Possible candidate response\nFully describes one aspect in | • K is neutral (1)\nterms of similarities and/or | • K has all single bonds, whereas J has a double bond (1)\ndifferences | • Both contain carbon, hydrogen and oxygen atoms (1)\nor | • K has 3 more hydrogens and one more oxygen than J (2)\nStates two similarities and/or | • Both contain one carbon (2)\ndifferences | • J acid is acidic whereas K is neutral (2)\n• Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds (2)\nLevel 2 | 3–4 | Additional Guidance | Possible candidate response\n• J acid is acidic whereas K is neutral and J is has a double bond whereas K has only single bonds (3)\n• Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds, they both have\nlow melting points (3)\n• K is neutral and has a all single bonds covalent bonds, whereas J acid is acidic and a double\ncovalent bond (4)\n• Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds but K is called\nmethanol, whereas J is called methanoic acid (4) | Possible candidate response\nFully describes two aspects in | • J acid is acidic whereas K is neutral and J is has a double bond whereas K has only single bonds (3)\nterms of similarities and/or | • Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds, they both have\ndifferences. | low melting points (3)\nOR | • K is neutral and has a all single bonds covalent bonds, whereas J acid is acidic and a double\nFully describes one aspect in | covalent bond (4)\nterms and partially describes | • Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds but K is called\ntwo of similarities and/or | methanol, whereas J is called methanoic acid (4)\ndifferences\nOR\nFully describes one aspect in\nterms of similarities AND\ndifferences.\nLevel 3 | 5–6 | Additional Guidance\nFully describes from all three\naspects including similarities\nAND differences | Additional Guidance | Possible candidate response\nFully describes from all three | • K has 3 more hydrogens than J. K is called methanol, is neutral and only has single bonds, whereas\naspects including similarities | J is called methanoic acid, is acidic and has a double bond. K has the functional group OH whereas\nAND differences | J has the functional group COOH (5)\n• Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds but K has 3 more\nhydrogens than J. K is called methanol, is neutral and only has single bonds, whereas J is called\nmethanoic acid is acidic (6)\n\nTotal: 6 marks',
+              'Answers will be credited according to candidate’s deployment of knowledge and understanding of the material in relation to the qualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material which is indicated as relevant. Additional content included in the response must be scientific and relevant.\nAO1 (3 marks) AO3 (3 marks)\nATOMS\nsimilarities\n• both contain carbon atom, hydrogen atoms and oxygen atoms\n• both have an oxygen joined to a hydrogen\n• both contain one carbon\ndifferences\n• J contains two hydrogens, K contains four\n• J contains two oxygens, K contains one\nSTRUCTURE AND BONDING\nsimilarities\n• both have 5 bonds\n• both have covalent bonds\ndifferences\n• J contains a (carbon-oxygen) double bond and K has all single bonds\n• Functional group for K is OH\n• K is methanol\n• Functional group for J is COOH\n• J is methanoic acid\nPROPERTIES\nsimilarities\n• both have low melting points\ndifferences\n• solution of K has a neutral pH\n• solution of J is acidic\n• J shows acidic properties\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific, enquiry, techniques and procedures lacks detail. (AO1)\n• Presents a description which is not logically ordered and with significant gaps. (AO1)\n• Interpretation and evaluation of the information attempted but will be limited with a focus on mainly just one variable. Demonstrates limited synthesis of understanding. (AO3)\nLevel 2 | 3–4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas, enquiry, techniques and procedures is not fully detailed and/or developed. (AO1)\n• Presents a description of the procedure that has a structure which is mostly clear, coherent and logical with minor steps missing. (AO1)\n• Interpretation and evaluation of the information on both variables, synthesising mostly relevant understanding. (AO3)\nLevel 3 | 5–6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas, enquiry, techniques and procedures is detailed and fully developed. (AO1)\n• Presents a description that has a well-developed structure which is clear, coherent and logical. (AO1)\n• Interpretation and evaluation of the information, demonstrating throughout the skills of synthesising relevant understanding. (AO3)\nLevel | Mark | Descriptor | Additional Guidance\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any contradictory material then:\nLevel 1 | 1–2 | Additional Guidance | Possible candidate response\nFully describes one aspect in | • K is neutral [1]\nterms of similarities and/or | • K has all single bonds, whereas J has a double bond [1]\ndifferences | • Both contain carbon, hydrogen and oxygen atoms [1]\nor | • K has 3 more hydrogens and one more oxygen than J [2]\nStates two similarities and/or | • Both contain one carbon [2]\ndifferences | • J acid is acidic whereas K is neutral [2]\n• Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds [2]\nLevel 2 | 3–4 | Additional Guidance | Possible candidate response\n• J acid is acidic whereas K is neutral and J is has a double bond whereas K has only single bonds [3]\n• Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds, they both have low melting points [3]\n• K is neutral and has a all single bonds covalent bonds, whereas J acid is acidic and a double covalent bond [4]\n• Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds but K is called methanol, whereas J is called methanoic acid [4] | Possible candidate response\nFully describes two aspects in | • J acid is acidic whereas K is neutral and J is has a double bond whereas K has only single bonds [3]\nterms of similarities and/or | • Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds, they both have differences. | low melting points [3]\nOR | • K is neutral and has a all single bonds covalent bonds, whereas J acid is acidic and a double\nFully describes one aspect in | covalent bond [4]\nterms and partially describes | • Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds but K is called two of similarities and/or | methanol, whereas J is called methanoic acid [4]\ndifferences\nOR\nFully describes one aspect in\nterms of similarities AND\ndifferences.\nLevel 3 | 5–6 | Additional Guidance\nFully describes from all three\naspects including similarities\nAND differences | Additional Guidance | Possible candidate response\nFully describes from all three | • K has 3 more hydrogens than J. K is called methanol, is neutral and only has single bonds, whereas aspects including similarities | J is called methanoic acid, is acidic and has a double bond. K has the functional group OH whereas\nAND differences | J has the functional group COOH [5]\n• Both contain carbon, hydrogen and oxygen atoms joined by covalent bonds but K has 3 more hydrogens than J. K is called methanol, is neutral and only has single bonds, whereas J is called methanoic acid is acidic [6]',
             markSchemeDiagrams: [],
           },
         ],
@@ -9603,7 +9583,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C Na+ is the only correct answer. A (brick red), B (green blue) and D (red) are not correct as these ions do not give a yellow flame.',
             markScheme:
-              'Marking points:\nC Na+ is the only correct answer.\nA (brick red), B (green blue) and D (red) are not correct as these ions do not give a yellow flame.\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA (brick red), B (green blue) and D (red) are not correct as these ions do not give a yellow flame.',
             markSchemeDiagrams: [],
           },
         ],
@@ -9633,7 +9613,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2 OH- + CO2 → CO32- + H2O (2) both formulae of CO2 and H2O (1) balancing correct formulae only',
             markScheme:
-              'Marking points:\n2 OH- + CO2 → CO32- + H2O (2)\nboth formulae of CO2 and H2O (1)\nbalancing correct formulae only (1) | allow multiples\nreject equation if Na+ in front of OH-\n\nTotal: 2 marks',
+              '2 OH- + CO2 → CO32- + H2O [2]\nboth formulae of CO2 and H2O [1]\nbalancing correct formulae only [1] | allow multiples\nreject equation if Na+ in front of OH-',
             markSchemeDiagrams: [],
           },
         ],
@@ -9663,7 +9643,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'overall conclusion: • solution contains carbonate (ions) AND does not contain bromide (ions) (1) and any two of (conclusion from test 1) • precipitate could be silver carbonate or silver bromide (conclusion from test 2) • fizzing is carbon dioxide (1) • carbonate has reacted with acid (1)',
             markScheme:
-              'Marking points:\noverall conclusion:\n• solution contains carbonate (ions) AND does not\ncontain bromide (ions) (1)\nand any two of\n(conclusion from test 1)\n• precipitate could be silver carbonate or silver\nbromide\n(conclusion from test 2)\n• fizzing is carbon dioxide (1)\n• carbonate has reacted with acid (1)\n\nAdditional guidance:\nallow precipitate (in test 1) is silver carbonate (1)\nallow halide ion in place of bromide ion in MP1\ndo not allow bromine ions\nAllow acid reacts with carbonate to form CO2\nallow acid removes carbonate ions\n\nTotal: 3 marks',
+              'overall conclusion:\n• solution contains carbonate (ions) AND does not contain bromide (ions) [1]\nand any two of\n(conclusion from test 1)\n• precipitate could be silver carbonate or silver bromide (conclusion from test 2)\n• fizzing is carbon dioxide [1]\n• carbonate has reacted with acid [1]\n\nMarking notes:\nallow precipitate (in test 1) is silver carbonate (1)\nallow halide ion in place of bromide ion in MP1\ndo not allow bromine ions\nAllow acid reacts with carbonate to form CO2\nallow acid removes carbonate ions',
             markSchemeDiagrams: [],
           },
         ],
@@ -9691,8 +9671,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Neutralisation',
-            markScheme:
-              'Marking points:\nneutralisation\n\nAdditional guidance:\nallow exothermic / acid-base\n\nTotal: 1 mark',
+            markScheme: 'neutralisation\n\nMarking notes:\nallow exothermic / acid-base',
             markSchemeDiagrams: [],
           },
         ],
@@ -9722,7 +9701,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'KOH AND H2 allow formulae in either order allow KHO ignore HOK / OHK / HKO / OKH allow incorrect case and subscript reject 2H',
             markScheme:
-              'Marking points:\nKOH AND H2\n\nAdditional guidance:\nallow formulae in either order\nallow KHO\nignore HOK / OHK / HKO / OKH\nallow incorrect case and subscript\nreject 2H\n\nTotal: 1 mark',
+              'KOH AND H2\n\nMarking notes:\nallow formulae in either order\nallow KHO\nignore HOK / OHK / HKO / OKH\nallow incorrect case and subscript\nreject 2H',
             markSchemeDiagrams: [],
           },
         ],
@@ -9752,7 +9731,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C red-brown precipitate is the only correct answer. A, B and D are incorrect results for this test',
             markScheme:
-              'Marking points:\nC red-brown precipitate is the only correct answer.\nA, B and D are incorrect results for this test\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect results for this test',
             markSchemeDiagrams: [],
           },
         ],
@@ -9780,8 +9759,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Carbon dioxide',
-            markScheme:
-              'Marking points:\ncarbon dioxide\n\nAdditional guidance:\nallow CO2\ndo not accept CO2\n\nTotal: 1 mark',
+            markScheme: 'carbon dioxide\n\nMarking notes:\nallow CO2\ndo not accept CO2',
             markSchemeDiagrams: [],
           },
         ],
@@ -9811,7 +9789,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C pentane is oxidised A, B and D are not correct as these are different processes',
             markScheme:
-              'Marking points:\nC pentane is oxidised\nA, B and D are not correct as these are different processes\n\nTotal: 1 mark',
+              'Correct answer: C (pentane is oxidised)\n\nMarking notes:\nA, B and D are not correct as these are different processes',
             markSchemeDiagrams: [],
           },
         ],
@@ -9840,7 +9818,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'PH meter',
             markScheme:
-              'Marking points:\npH meter\n\nAdditional guidance:\nallow pH probe\nallow universal indicator/ UI\nreject any other indicators\nignore pH paper/ pH strips/ pH scale/ pH indicator\n\nTotal: 1 mark',
+              'pH meter\n\nMarking notes:\nallow pH probe\nallow universal indicator/ UI\nreject any other indicators\nignore pH paper/ pH strips/ pH scale/ pH indicator',
             markSchemeDiagrams: [],
           },
         ],
@@ -9870,7 +9848,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B effervescence is seen is the only correct answer. A, C and D are incorrect as they are not linked to gas production',
             markScheme:
-              'Marking points:\nB effervescence is seen is the only correct answer.\nA, C and D are incorrect as they are not linked to gas production\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect as they are not linked to gas production',
             markSchemeDiagrams: [],
           },
         ],
@@ -9900,7 +9878,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B solid forms in the solution is the only correct answer. A, C, and D are incorrect because a precipitate is a solid (of any colour)',
             markScheme:
-              'Marking points:\nB solid forms in the solution is the only correct answer.\nA, C, and D are incorrect because a precipitate is a solid (of any colour)\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C, and D are incorrect because a precipitate is a solid (of any colour)',
             markSchemeDiagrams: [],
           },
         ],
@@ -9930,7 +9908,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A plan including • add named alkaline solution / sodium hydroxide (solution) / potassium hydroxide (solution) (1) • white precipitate forms (in both) (1) • white precipitate dissolves with excess (alkali) indicates Al3+ (1) • white precipitate does not dissolve in excess (alkali) indicates Ca2+ (1)',
             markScheme:
-              'Marking points:\nA plan including\n• add named alkaline solution / sodium hydroxide\n(solution) / potassium hydroxide (solution) (1)\n• white precipitate forms (in both) (1)\n• white precipitate dissolves with excess (alkali)\nindicates Al3+ (1)\n• white precipitate does not dissolve in excess (alkali)\nindicates Ca2+ (1)\n\nAdditional guidance:\naccept correct formulae\nignore ‘alkaline solution’\naccept Al / Ca without charges\nmark independently\nas alternative tests allow\n• flame test\n• will show orange red / brick red for Ca(2+)\nfor max 2 marks\nor\n• sulfuric acid\n• white precipitate for calcium ions\nfor max 2 marks\n\nTotal: 4 marks',
+              'A plan including\n• add named alkaline solution / sodium hydroxide (solution) / potassium hydroxide (solution) [1]\n• white precipitate forms (in both) [1]\n• white precipitate dissolves with excess (alkali) indicates Al3+ [1]\n• white precipitate does not dissolve in excess (alkali) indicates Ca2+ [1]\n\nMarking notes:\naccept correct formulae\nignore ‘alkaline solution’\naccept Al / Ca without charges\nmark independently as alternative tests allow\n• flame test\n• will show orange red / brick red for Ca(2+) for max 2 marks or\n• sulfuric acid\n• white precipitate for calcium ions for max 2 marks',
             markSchemeDiagrams: [],
           },
         ],
@@ -9960,7 +9938,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two from: concentration of acid (1) {size / shape / surface area / length} area of magnesium ribbon (1) mass of magnesium',
             markScheme:
-              'Marking points:\nany two from:\nconcentration of acid (1)\n{size / shape / surface area / length} area of magnesium\nribbon (1)\nmass of magnesium (1)\n\nTotal: 2 marks',
+              'any two from:\nconcentration of acid [1]\n{size / shape / surface area / length} area of magnesium ribbon [1]\nmass of magnesium [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -9989,7 +9967,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'B measuring cylinder A, C and D do not measure volumes',
             markScheme:
-              'Marking points:\nB measuring cylinder\nA, C and D do not measure volumes\n\nTotal: 1 mark',
+              'Correct answer: B (measuring cylinder)\n\nMarking notes:\nA, C and D do not measure volumes',
             markSchemeDiagrams: [],
           },
         ],
@@ -10017,8 +9995,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'To clean the wire / to prevent contamination of sample',
-            markScheme:
-              'Marking points:\nto clean the wire / to prevent contamination of sample\n\nTotal: 1 mark',
+            markScheme: 'to clean the wire / to prevent contamination of sample',
             markSchemeDiagrams: [],
           },
         ],
@@ -10048,7 +10025,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'So that the solid vaporises more easily / so that the solid sticks onto the wire',
             markScheme:
-              'Marking points:\nso that the solid vaporises more easily / so that the solid\nsticks onto the wire\n\nTotal: 1 mark',
+              'so that the solid vaporises more easily / so that the solid sticks onto the wire',
             markSchemeDiagrams: [],
           },
         ],
@@ -10078,7 +10055,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking use hydrochloric acid (rather than sulfuric acid) (1) (as) sulfuric acid contains sulfate ions',
             markScheme:
-              'Marking points:\nAn explanation linking\nuse hydrochloric acid (rather\nthan sulfuric acid) (1)\n(as) sulfuric acid contains\nsulfate ions (1)\n\nAdditional guidance:\nAllow nitric acid\nallow use a different\nacid\n\nTotal: 2 marks',
+              'An explanation linking\nuse hydrochloric acid (rather\nthan sulfuric acid) [1]\n(as) sulfuric acid contains\nsulfate ions [1]\n\nMarking notes:\nAllow nitric acid\nallow use a different acid',
             markSchemeDiagrams: [],
           },
         ],
@@ -10107,7 +10084,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'C it is oxidised A, B and D are incorrect as this is an oxidation reaction.',
             markScheme:
-              'Marking points:\nC it is oxidised\nA, B and D are incorrect as this is an oxidation\nreaction.\n\nTotal: 1 mark',
+              'Correct answer: C (it is oxidised)\n\nMarking notes:\nA, B and D are incorrect as this is an oxidation reaction.',
             markSchemeDiagrams: [],
           },
         ],
@@ -10137,7 +10114,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D A is incorrect as it is the symbol for flammable substances. B is incorrect as it is the symbol for corrosive substances. C is incorrect as it is the symbol for substances that are harmful to health.',
             markScheme:
-              'Marking points:\nD\nA is incorrect as it is the symbol for flammable substances.\nB is incorrect as it is the symbol for corrosive substances.\nC is incorrect as it is the symbol for substances that are harmful to\nhealth.\n\nTotal: 1 mark',
+              'D\nA is incorrect as it is the symbol for flammable substances.\nB is incorrect as it is the symbol for corrosive substances.\nC is incorrect as it is the symbol for substances that are harmful to health.',
             markSchemeDiagrams: [],
           },
         ],
@@ -10166,7 +10143,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'B CaCO3 is the only correct answer A, C and D are incorrect formulae',
             markScheme:
-              'Marking points:\nB CaCO3\nis the only correct answer\nA, C and D are incorrect formulae\n\nTotal: 1 mark',
+              'Correct answer: B (CaCO3)\n\nMarking notes:\nis the only correct answer\nA, C and D are incorrect formulae',
             markSchemeDiagrams: [],
           },
         ],
@@ -10195,7 +10172,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Conical flask in water bath [could be shown on diagram]',
             markScheme:
-              'Marking points:\nconical flask in water bath\n[could be shown on diagram]\n\nAdditional guidance:\nReject heat with a Bunsen burner\nwarm water alone is not enough.\n\nTotal: 1 mark',
+              'conical flask in water bath\n[could be shown on diagram]\n\nMarking notes:\nReject heat with a Bunsen burner warm water alone is not enough.',
             markSchemeDiagrams: [],
           },
         ],
@@ -10225,7 +10202,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Particle size / concentration of acid / volume of acid / mass of calcium carbonate',
             markScheme:
-              'Marking points:\nparticle size / concentration of acid / volume of acid /\nmass of calcium carbonate\n\nAdditional guidance:\nallow marble chips for calcium carbonate\nallow amount of calcium carbonate\nignore size of container\n\nTotal: 1 mark',
+              'particle size / concentration of acid / volume of acid / mass of calcium carbonate\n\nMarking notes:\nallow marble chips for calcium carbonate\nallow amount of calcium carbonate\nignore size of container',
             markSchemeDiagrams: [],
           },
         ],
@@ -10255,7 +10232,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • fewer successful collisions (between acid and calcium carbonate particles) / fewer collisions with activation energy (1) and any two from • (because) decreasing temperature (of the acid) particles have lower energy (1) • (because) the particles move slower (1) • (so) rate of reaction decreases (1)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• fewer successful collisions (between acid and calcium carbonate particles) / fewer collisions with activation\nenergy (1)\nand any two from\n• (because) decreasing temperature (of the acid) particles have lower energy (1)\n• (because) the particles move slower (1)\n• (so) rate of reaction decreases (1)\n\nTotal: 3 marks',
+              'An explanation linking\n• fewer successful collisions (between acid and calcium carbonate particles) / fewer collisions with activation energy [1]\nand any two from\n• (because) decreasing temperature (of the acid) particles have lower energy [1]\n• (because) the particles move slower [1]\n• (so) rate of reaction decreases [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -10285,7 +10262,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: • ions present – NH4+, Fe2+, SO42- • dissolve solid in (distilled / deionised) water • add drops of sodium hydroxide solution • green / grey-green / dirty green • precipitate shows Fe2+ ion • precipitate is iron(II) hydroxide • Fe2+ + 2OH- → Fe(OH)2 • warm mixture of salt solution and sodium hydroxide solution • hold damp (red litmus / universal / pH indicator) paper above mixture • indicator paper turns (blue / purple) • test shows ammonia gas formed • ammonia gas comes from NH4+ ions present • NH4+ + OH- → NH3 + H2O • to second portion of salt solution add drops of dilute hydrochloric acid • add drops of barium chloride solution (or lead nitrate solution) • white • precipitate forms • precipitate is barium sulfate (or lead sulfate) • Ba2+(or Pb2+) + SO42- → Ba(or Pb)SO4',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's deployment of knowledge and understanding of the material in\nrelation to the qualities and skills outlined in the generic mark scheme. The indicative content below is not\nprescriptive and candidates are not required to include all the material that is indicated as relevant. Additional\ncontent included in the response must be scientific and\nrelevant.\n• ions present – NH4+, Fe2+, SO42-\n• dissolve solid in (distilled / deionised) water\n• add drops of sodium hydroxide solution\n• green / grey-green / dirty green\n• precipitate shows Fe2+ ion\n• precipitate is iron(II) hydroxide\n• Fe2+ + 2OH- → Fe(OH)2\n• warm mixture of salt solution and sodium hydroxide solution\n• hold damp (red litmus / universal / pH indicator) paper above mixture\n• indicator paper turns (blue / purple)\n• test shows ammonia gas formed\n• ammonia gas comes from NH4+ ions present\n• NH4+ + OH- → NH3 + H2O\n• to second portion of salt solution add drops of dilute hydrochloric acid\n• add drops of barium chloride solution (or lead nitrate solution)\n• white\n• precipitate forms\n• precipitate is barium sulfate (or lead sulfate)\n• Ba2+(or Pb2+) + SO42- → Ba(or Pb)SO4\nLevel | Mark | Additional Guidance | General additional guidance – the decision within levels\nEg - At each level, as well as content, the scientific coherency of what\nis stated backed up by detail will help place the answer at the top, or\nthe bottom, of that level.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional guidance\n• names an ion present in the\ncompound\nor\n• attempts test to identify an ion | Possible candidate responses\n• Ion present in compound NH4+ / Fe2+ / SO42-\n• Adds compound to water (to make a solution)\n• Adds sodium hydroxide solution to solution of compound\n• Adds barium chloride solution to solution of compound\nLevel 2 | 3–4 | Additional guidance\n• names at least two ions present\nAnd\n• describes at least one test to\nidentify one of those ions – with\npositive result | Possible candidate responses\n• Adds sodium hydroxide solution to solution of compound\n- green ppt shows Fe2+ ion present\nor\n• adds dilute hydrochloric acid and barium chloride solution to\nsolution of compound\n- white ppt shows SO42- ion present\nor\n• adds sodium hydroxide solution to solution of compound and\nwarms gently\n- pungent gas given which turns damp universal indicator purple\nshows presence of NH4+\nLevel 3 | 5–6 | Additional guidance\n• Identifies all 3 ions\nAnd\n• Describes at least two tests for\nthose ions – with positive results\nAnd\n• Suitable equations for at least two\ntests of ions | Possible candidate responses\n• adds sodium hydroxide solution to solution of compound\n- green ppt shows Fe2+ ion present\n• Fe2+ + 2 OH- → Fe(OH)2\n• adds dilute hydrochloric acid and barium chloride solution to\nsolution of compound\n- white ppt shows SO42- ion present\n• Ba2+ + SO42- → BaSO4\n• adds sodium hydroxide solution to solution of compound and\nwarms gently\n- pungent gas given which turns damp universal indicator purple\nshows presence of NH4+ ions in compound\n• NH4+ + OH- → NH3 + H2O\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • Demonstrates elements of chemical understanding, some of which is inaccurate.\nUnderstanding of scientific, enquiry, techniques and procedures lacks detail. (AO1)\n• Lines of reasoning are unsupported or unclear. (AO2)\nLevel 2 | 3–4 | • Demonstrates chemical understanding, which is mostly relevant but may include some\ninaccuracies. Understanding of scientific ideas, enquiry, techniques and procedures is not\nfully detailed and/or developed. (AO1)\n• Lines of reasoning mostly supported through the application of relevant evidence. (AO2)\nLevel 3 | 5–6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding\nof the scientific ideas, enquiry, techniques and procedures is detailed and fully developed.\n(AO1)\n• Lines of reasoning are supported by sustained application of relevant evidence. (AO2)\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme. The indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as relevant. Additional content included in the response must be scientific and relevant.\n• ions present – NH4+, Fe2+, SO42-\n• dissolve solid in (distilled / deionised) water\n• add drops of sodium hydroxide solution\n• green / grey-green / dirty green\n• precipitate shows Fe2+ ion\n• precipitate is iron(II) hydroxide\n• Fe2+ + 2OH- → Fe(OH)2\n• warm mixture of salt solution and sodium hydroxide solution\n• hold damp (red litmus / universal / pH indicator) paper above mixture\n• indicator paper turns (blue / purple)\n• test shows ammonia gas formed\n• ammonia gas comes from NH4+ ions present\n• NH4+ + OH- → NH3 + H2O\n• to second portion of salt solution add drops of dilute hydrochloric acid\n• add drops of barium chloride solution (or lead nitrate solution)\n• white\n• precipitate forms\n• precipitate is barium sulfate (or lead sulfate)\n• Ba2+(or Pb2+) + SO42- → Ba(or Pb)SO4\nLevel | Mark | Additional Guidance | General additional guidance – the decision within levels\nEg - At each level, as well as content, the scientific coherency of what is stated backed up by detail will help place the answer at the top, or the bottom, of that level.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional guidance\n• names an ion present in the\ncompound\nor\n• attempts test to identify an ion | Possible candidate responses\n• Ion present in compound NH4+ / Fe2+ / SO42-\n• Adds compound to water (to make a solution)\n• Adds sodium hydroxide solution to solution of compound\n• Adds barium chloride solution to solution of compound\nLevel 2 | 3–4 | Additional guidance\n• names at least two ions present\nAnd\n• describes at least one test to\nidentify one of those ions – with\npositive result | Possible candidate responses\n• Adds sodium hydroxide solution to solution of compound\n- green ppt shows Fe2+ ion present\nor\n• adds dilute hydrochloric acid and barium chloride solution to solution of compound\n- white ppt shows SO42- ion present\nor\n• adds sodium hydroxide solution to solution of compound and warms gently\n- pungent gas given which turns damp universal indicator purple shows presence of NH4+\nLevel 3 | 5–6 | Additional guidance\n• Identifies all 3 ions\nAnd\n• Describes at least two tests for\nthose ions – with positive results\nAnd\n• Suitable equations for at least two\ntests of ions | Possible candidate responses\n• adds sodium hydroxide solution to solution of compound\n- green ppt shows Fe2+ ion present\n• Fe2+ + 2 OH- → Fe(OH)2\n• adds dilute hydrochloric acid and barium chloride solution to solution of compound\n- white ppt shows SO42- ion present\n• Ba2+ + SO42- → BaSO4\n• adds sodium hydroxide solution to solution of compound and warms gently\n- pungent gas given which turns damp universal indicator purple shows presence of NH4+ ions in compound\n• NH4+ + OH- → NH3 + H2O\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • Demonstrates elements of chemical understanding, some of which is inaccurate.\nUnderstanding of scientific, enquiry, techniques and procedures lacks detail. (AO1)\n• Lines of reasoning are unsupported or unclear. (AO2)\nLevel 2 | 3–4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies. Understanding of scientific ideas, enquiry, techniques and procedures is not fully detailed and/or developed. (AO1)\n• Lines of reasoning mostly supported through the application of relevant evidence. (AO2)\nLevel 3 | 5–6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas, enquiry, techniques and procedures is detailed and fully developed. (AO1)\n• Lines of reasoning are supported by sustained application of relevant evidence. (AO2)",
             markSchemeDiagrams: [],
           },
         ],
@@ -10314,7 +10291,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '• green (1) • precipitate / (insoluble) solid',
             markScheme:
-              'Marking points:\n• green (1)\n• precipitate / (insoluble)\nsolid (1)\n\nAdditional guidance:\nallow any shades of green e.g.\nlight green, grey green, blue\ngreen but no other colours (1)\n\nTotal: 2 marks',
+              '• green [1]\n• precipitate / (insoluble)\nsolid [1]\n\nMarking notes:\nallow any shades of green e.g.\nlight green, grey green, blue green but no other colours (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -10344,7 +10321,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C sodium sulfate A,B and D are incorrect because they are not products of the reaction',
             markScheme:
-              'Marking points:\nC sodium sulfate\nA,B and D are incorrect because they are not products of the\nreaction\n\nTotal: 1 mark',
+              'Correct answer: C (sodium sulfate)\n\nMarking notes:\nA,B and D are incorrect because they are not products of the reaction',
             markSchemeDiagrams: [],
           },
         ],
@@ -10374,7 +10351,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation to include any two from • bromides give a cream (precipitate) (1) • iodides give a yellow (precipitate) (1) • other ions also may give these colours',
             markScheme:
-              'Marking points:\nAn explanation to include any two from\n• bromides give a cream (precipitate) (1)\n• iodides give a yellow (precipitate) (1)\n• other ions also may give these colours (1)\n\nAdditional guidance:\nallow ‘bromine’ for bromide\nallow ‘iodine’ for iodide\nallow there are {2 colours/ mix of colours} so\nthere is more than one ion (1)\nallow it could be bromide or iodide (1)\n\nTotal: 2 marks',
+              'An explanation to include any two from\n• bromides give a cream (precipitate) [1]\n• iodides give a yellow (precipitate) [1]\n• other ions also may give these colours [1]\n\nMarking notes:\nallow ‘bromine’ for bromide\nallow ‘iodine’ for iodide\nallow there are {2 colours/ mix of colours} so\nthere is more than one ion (1)\nallow it could be bromide or iodide (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -10404,7 +10381,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An answer to include, in either order • use red litmus paper (1) • make litmus paper damp',
             markScheme:
-              'Marking points:\nAn answer to include, in either order\n• use red litmus paper (1)\n• make litmus paper damp (1)\n\nTotal: 2 marks',
+              'An answer to include, in either order\n• use red litmus paper [1]\n• make litmus paper damp [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -10432,8 +10409,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'An explanation to include • a solid/ precipitate (1) • of sulfur',
-            markScheme:
-              'Marking points:\nAn explanation to include\n• a solid/ precipitate (1)\n• of sulfur (1)\n\nTotal: 2 marks',
+            markScheme: 'An explanation to include\n• a solid/ precipitate [1]\n• of sulfur [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -10462,7 +10438,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'An explanation to include: • bromine (1) • because electrons are gained',
             markScheme:
-              'Marking points:\nAn explanation to include:\n• bromine (1)\n• because electrons are gained (1)\n\nAdditional guidance:\nMark independently\nallow any number of electrons\n\nTotal: 2 marks',
+              'An explanation to include:\n• bromine [1]\n• because electrons are gained [1]\n\nMarking notes:\nMark independently\nallow any number of electrons',
             markSchemeDiagrams: [],
           },
         ],
@@ -10492,7 +10468,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C photosynthesis is the only correct answer A and B are processes that required oxygen D is a process that does not involve oxygen',
             markScheme:
-              'Marking points:\nC photosynthesis is the only correct answer\nA and B are processes that required oxygen\nD is a process that does not involve oxygen\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA and B are processes that required oxygen\nD is a process that does not involve oxygen',
             markSchemeDiagrams: [],
           },
         ],
@@ -10522,7 +10498,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • (blue litmus) (first turns) red (1) • (then) bleaches / turns white',
             markScheme:
-              'Marking points:\nA description to include\n• (blue litmus) (first turns) red\n(1)\n• (then) bleaches / turns white\n(1)\n\nAdditional guidance:\nallow shades of red and pink but\nnot other colours e.g. red-purple\nallow colour disappears/goes\ncolourless\nignore yellow/\ncolour fades\n/discolours\nwhite then red = 0; just ‘goes\nwhite’ = 1\n\nTotal: 2 marks',
+              'A description to include\n• (blue litmus) (first turns) red\n[1]\n• (then) bleaches / turns white\n[1]\n\nMarking notes:\nallow shades of red and pink but\nnot other colours e.g. red-purple\nallow colour disappears/goes colourless\nignore yellow/ colour fades /discolours white then red = 0; just ‘goes white’ = 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -10551,7 +10527,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '(the solution is) acid(ic) / contains {hydrogen ions/ H+} Answer',
             markScheme:
-              'Marking points:\n(the solution is) acid(ic) / contains\n{hydrogen ions/ H+}\nQuestio | Answer | Additional guidance | Mark\nn\n\nAdditional guidance:\nallow pH < 7\nallow hydrogen chloride is acidic\nIf incorrect identity of acidic\nsolution then 0 marks (e.g.\nchlorine is acidic = 0)\n\nTotal: 1 mark',
+              '(the solution is) acid(ic) / contains {hydrogen ions/ H+}\n\nMarking notes:\nallow pH < 7\nallow hydrogen chloride is acidic\nIf incorrect identity of acidic solution then 0 marks (e.g.\nchlorine is acidic = 0)',
             markSchemeDiagrams: [],
           },
         ],
@@ -10581,7 +10557,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • (chlorine) gains (an) electron(s) (1) • to form {a chloride (ion) / Cl– / negative ion} (1) MP2 dependent on MP1',
             markScheme:
-              'Marking points:\nAn explanation linking\n• (chlorine) gains (an) electron(s) (1)\n• to form {a chloride (ion) / Cl– / negative ion}\n(1)\nMP2 dependent on MP1\n\nAdditional guidance:\nreject chlorine gains an electron from potassium\nreject sharing of electrons\nallow Cl2 + 2e → 2Cl— even if unbalanced (2)\nignore chlorine ion\n\nTotal: 2 marks',
+              'An explanation linking\n• (chlorine) gains (an) electron(s) [1]\n• to form {a chloride (ion) / Cl– / negative ion}\n[1]\nMP2 dependent on MP1\n\nMarking notes:\nreject chlorine gains an electron from potassium\nreject sharing of electrons\nallow Cl2 + 2e → 2Cl— even if unbalanced (2)\nignore chlorine ion',
             markSchemeDiagrams: [],
           },
         ],
@@ -10610,7 +10586,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'More than one cation gives white precipitate',
             markScheme:
-              'Marking points:\nmore than one cation gives white precipitate\n\nAdditional guidance:\nallow answers referring to specified cations that give a\nwhite precipitate (aluminium, calcium, magnesium, zinc,\nlead). Ignore incorrect ionic charges.\nreject incorrect cations\n\nTotal: 1 mark',
+              'more than one cation gives white precipitate\n\nMarking notes:\nallow answers referring to specified cations that give a white precipitate (aluminium, calcium, magnesium, zinc, lead). Ignore incorrect ionic charges.\nreject incorrect cations',
             markSchemeDiagrams: [],
           },
         ],
@@ -10639,7 +10615,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '(sodium hydroxide) is not used to test for anions',
             markScheme:
-              'Marking points:\n(sodium hydroxide) is not used to test for anions\n\nAdditional guidance:\nallow (sodium hydroxide) (only) tests for cations\n\nTotal: 1 mark',
+              '(sodium hydroxide) is not used to test for anions\n\nMarking notes:\nallow (sodium hydroxide) (only) tests for cations',
             markSchemeDiagrams: [],
           },
         ],
@@ -10669,7 +10645,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • {iron(II) hydroxide / iron(II) ions / Fe2+} oxidised (by air) (1) • (it goes brown due to formation of) {iron(III) hydroxide / iron(III) ions / Fe3+}',
             markScheme:
-              'Marking points:\nAn explanation linking\n• {iron(II) hydroxide / iron(II) ions / Fe2+}\noxidised (by air) (1)\n• (it goes brown due to formation of)\n{iron(III) hydroxide / iron(III) ions / Fe3+} (1)\n\nAdditional guidance:\n‘it’ = iron(II) hydroxide\n‘precipitate’ = iron(II) hydroxide\nFe2+ is oxidised to Fe3+\nOR\nIron(II) is oxidised to iron(III)\nboth score 2\nFe2+ → Fe3+ + e- scores 1 mark for MP2\nignore rusting\n\nTotal: 2 marks',
+              'An explanation linking\n• {iron(II) hydroxide / iron(II) ions / Fe2+}\noxidised (by air) [1]\n• (it goes brown due to formation of) {iron(III) hydroxide / iron(III) ions / Fe3+} [1]\n\nMarking notes:\n‘it’ = iron(II) hydroxide\n‘precipitate’ = iron(II) hydroxide\nFe2+ is oxidised to Fe3+\nOR\nIron(II) is oxidised to iron(III)\nboth score 2\nFe2+ → Fe3+ + e- scores 1 mark for MP2\nignore rusting',
             markSchemeDiagrams: [],
           },
         ],
@@ -10701,7 +10677,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: (effect of using a catalyst) • increases rate of attainment of equilibrium • increasing rate of both forward and back reaction • lowers activation energy • provides an alternative reaction pathway • no effect on equilibrium yield (effects of using a temperature of 220°C rather than lower temperatures) • equilibrium attained in a shorter period of time / faster rate of attainment of equilibrium • because particles move faster/ have higher (kinetic) energy • increased collision frequency and more energetic collisions • equilibrium yield of hydrogen increases with higher temperatures • because heat energy is taken in the forward reaction (endothermic) • increasing the temperature shifts equilibrium further to the right-hand side',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's deployment of knowledge and understanding of the material in\nrelation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is\nindicated as relevant.\nAdditional content included in the response must be scientific and relevant.\n(effect of using a catalyst)\n• increases rate of attainment of equilibrium\n• increasing rate of both forward and back reaction\n• lowers activation energy\n• provides an alternative reaction pathway\n• no effect on equilibrium yield\n(effects of using a temperature of 220°C rather than lower temperatures)\n• equilibrium attained in a shorter period of time / faster rate of attainment of equilibrium\n• because particles move faster/ have higher (kinetic) energy\n• increased collision frequency and more energetic collisions\n• equilibrium yield of hydrogen increases with higher temperatures\n• because heat energy is taken in the forward reaction (endothermic)\n• increasing the temperature shifts equilibrium further to the right-hand side\nLevel | Mark | Additional Guidance | General additional guidance – the decision within levels\nEg - At each level, as well as content, the scientific coherency of\nwhat is stated backed up by detail will help place the answer at the\ntop, or the bottom, of that level.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional guidance\nIdentifies at least ONE way that use of a catalyst OR\ntemperature affects equilibrium.\nOR\nA simple explanation of one way that catalyst or\ntemperature affects equilibrium. | Possible candidate responses\n• Increasing temperature increases rate of attainment.\n• Increasing temperature shifts equilibrium to the right.\n• Using a catalyst has no effect on the equilibrium yield / position\nof equilibrium\n• Using a catalyst increases rate of attainment.\n• Increasing temperature increases the rate of attainment and\nproduces more hydrogen (2)\n• Using a catalyst lowers activation energy so equilibrium is\nreached faster (2)\nLevel 2 | 3–4 | Additional guidance\nA simple explanation of at least TWO ways that the\nuse of a catalyst OR temperature affects\nequilibrium.\nOR\nA detailed explanation of ONE way that equilibrium\nis affected | Possible candidate responses\n• Increasing temperature favours the endothermic reaction so\nmore hydrogen is produced.\n• A catalyst has no effect on the equilibrium yield but provides an\nalternative reaction pathway, so the rate of attainment of\nequilibrium increases.\n• Increasing temperature means that particles have more kinetic\nenergy, so there are more frequent, successful collisions and\nthe rate of attainment of equilibrium increases.\nLevel 3 | 5–6 | Additional guidance\nA detailed explanation of at least TWO ways that\nthe use of a catalyst AND temperature affects\nequilibrium | Possible candidate responses\n• Increasing the temperature favours the endothermic reaction\nand so a higher temperature will produce more hydrogen. A\ncatalyst has no effect on the equilibrium yield as it increases the\nrate of both the forward and reverse reaction.\n• Increasing temperature gives the particles more kinetic energy\nand increases the frequency of collisions, so the rate of\nattainment of equilibrium increases. Using a catalyst lowers the\nactivation energy, so more particles have the minimum energy\nrequired for a successful collision\nLevel | Mark | Descriptor\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific\nideas lacks detail. (AO1)\n• Presents an explanation with some structure and coherence. (AO1)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas is not fully detailed and/or developed. (AO1)\n• Presents an explanation that has a structure which is mostly clear, coherent and logical. (AO1)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas\nis detailed and fully developed. (AO1)\n• Presents an explanation that has a well-developed structure which is clear, coherent and logical. (AO1)\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and relevant. (effect of using a catalyst)\n• increases rate of attainment of equilibrium\n• increasing rate of both forward and back reaction\n• lowers activation energy\n• provides an alternative reaction pathway\n• no effect on equilibrium yield\n(effects of using a temperature of 220°C rather than lower temperatures)\n• equilibrium attained in a shorter period of time / faster rate of attainment of equilibrium\n• because particles move faster/ have higher (kinetic) energy\n• increased collision frequency and more energetic collisions\n• equilibrium yield of hydrogen increases with higher temperatures\n• because heat energy is taken in the forward reaction (endothermic)\n• increasing the temperature shifts equilibrium further to the right-hand side\nLevel | Mark | Additional Guidance | General additional guidance – the decision within levels\nEg - At each level, as well as content, the scientific coherency of what is stated backed up by detail will help place the answer at the top, or the bottom, of that level.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional guidance\nIdentifies at least ONE way that use of a catalyst OR temperature affects equilibrium.\nOR\nA simple explanation of one way that catalyst or temperature affects equilibrium. | Possible candidate responses\n• Increasing temperature increases rate of attainment.\n• Increasing temperature shifts equilibrium to the right.\n• Using a catalyst has no effect on the equilibrium yield / position of equilibrium\n• Using a catalyst increases rate of attainment.\n• Increasing temperature increases the rate of attainment and produces more hydrogen [2]\n• Using a catalyst lowers activation energy so equilibrium is reached faster [2]\nLevel 2 | 3–4 | Additional guidance\nA simple explanation of at least TWO ways that the use of a catalyst OR temperature affects equilibrium.\nOR\nA detailed explanation of ONE way that equilibrium is affected | Possible candidate responses\n• Increasing temperature favours the endothermic reaction so more hydrogen is produced.\n• A catalyst has no effect on the equilibrium yield but provides an alternative reaction pathway, so the rate of attainment of equilibrium increases.\n• Increasing temperature means that particles have more kinetic energy, so there are more frequent, successful collisions and the rate of attainment of equilibrium increases.\nLevel 3 | 5–6 | Additional guidance\nA detailed explanation of at least TWO ways that the use of a catalyst AND temperature affects equilibrium | Possible candidate responses\n• Increasing the temperature favours the endothermic reaction and so a higher temperature will produce more hydrogen. A catalyst has no effect on the equilibrium yield as it increases the rate of both the forward and reverse reaction.\n• Increasing temperature gives the particles more kinetic energy and increases the frequency of collisions, so the rate of attainment of equilibrium increases. Using a catalyst lowers the activation energy, so more particles have the minimum energy required for a successful collision\nLevel | Mark | Descriptor\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific ideas lacks detail. (AO1)\n• Presents an explanation with some structure and coherence. (AO1)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas is not fully detailed and/or developed. (AO1)\n• Presents an explanation that has a structure which is mostly clear, coherent and logical. (AO1)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas is detailed and fully developed. (AO1)\n• Presents an explanation that has a well-developed structure which is clear, coherent and logical. (AO1)",
             markSchemeDiagrams: [],
           },
         ],
@@ -10731,7 +10707,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • shift equilibrium to right / in forward direction (1) • increase yield of {product / hydrogen / carbon monoxide}',
             markScheme:
-              'Marking points:\nan explanation linking\n• shift equilibrium to right / in\nforward direction (1)\n• increase yield of {product /\nhydrogen / carbon monoxide} (1)\n\nAdditional guidance:\nallow favours\nforward/endothermic reaction\nignore references to decreasing\namounts of reactants.\nmarks are independent\n\nTotal: 2 marks',
+              'an explanation linking\n• shift equilibrium to right / in\nforward direction [1]\n• increase yield of {product / hydrogen / carbon monoxide} [1]\n\nMarking notes:\nallow favours forward/endothermic reaction\nignore references to decreasing amounts of reactants.\nmarks are independent',
             markSchemeDiagrams: [],
           },
         ],
@@ -10759,7 +10735,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Thermometer',
-            markScheme: 'Marking points:\nthermometer\n\nTotal: 1 mark',
+            markScheme: 'thermometer',
             markSchemeDiagrams: [],
           },
         ],
@@ -10788,7 +10764,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '• use a polystyrene cup / insulate the beaker (1) • add a lid to the beaker',
             markScheme:
-              'Marking points:\n• use a polystyrene cup / insulate the beaker (1)\n• add a lid to the beaker (1)\n\nAdditional guidance:\nallow any relevant wrapping e.g. foil, cotton wool\nignore draught shield\nignore ‘trap heat’\nignore close the beaker / use a bung / cover (the\nbeaker) / seal the beaker\nmax 1 mark if methods of keeping a constant\ntemperature e.g. water bath are given\n\nTotal: 2 marks',
+              '• use a polystyrene cup / insulate the beaker [1]\n• add a lid to the beaker [1]\n\nMarking notes:\nallow any relevant wrapping e.g. foil, cotton wool\nignore draught shield\nignore ‘trap heat’\nignore close the beaker / use a bung / cover (the beaker) / seal the beaker\nmax 1 mark if methods of keeping a constant temperature e.g. water bath are given',
             markSchemeDiagrams: [],
           },
         ],
@@ -10818,7 +10794,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '(3) axis: y axis ‘energy’ (1) shape: products line below reactants line with activation energy peak (1) labels: {energy change / ΔH / -400} and activation energy labelled with arrows (1)',
             markScheme:
-              'Marking points:\n(3)\naxis: y axis ‘energy’ (1)\nshape: products line below reactants line with activation\nenergy peak (1)\nlabels: {energy change / ΔH / -400} and activation\nenergy labelled with arrows (1)\n\nAdditional guidance:\naxis:\nallow heat energy / energy level. Ignore any units.\nreject ‘energy change’\nshape:\ncan consist of straight lines\nenergy levels do not need labelling but penalise if\nreactants & products are the wrong way round\nlabels:\nallow any unambiguous labelling of activation energy\nand energy change.\nignore direction of arrows.\nendothermic graph can score MP1 and MP3\n\nTotal: 3 marks',
+              '[3]\naxis: y axis ‘energy’ [1]\nshape: products line below reactants line with activation energy peak [1]\nlabels: {energy change / ΔH / -400} and activation energy labelled with arrows [1]\n\nMarking notes:\naxis:\nallow heat energy / energy level. Ignore any units.\nreject ‘energy change’ shape:\ncan consist of straight lines energy levels do not need labelling but penalise if reactants & products are the wrong way round labels:\nallow any unambiguous labelling of activation energy and energy change.\nignore direction of arrows.\nendothermic graph can score MP1 and MP3',
             markSchemeDiagrams: [],
           },
         ],
@@ -10848,7 +10824,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B endothermic is the only correct answer. A, C and D are incorrect as all endothermic reactions absorb heat.',
             markScheme:
-              'Marking points:\nB endothermic is the only correct answer.\nA, C and D are incorrect as all endothermic reactions absorb heat.\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect as all endothermic reactions absorb heat.',
             markSchemeDiagrams: [],
           },
         ],
@@ -10878,7 +10854,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • bond breaking {endothermic/ requires energy} (1) • bond forming {exothermic/ releases energy} (1) • less energy is released (forming bonds) than is required (to break bonds)',
             markScheme:
-              'Marking points:\nan explanation linking\n• bond breaking {endothermic/ requires\nenergy} (1)\n• bond forming {exothermic/ releases energy}\n(1)\n• less energy is released (forming bonds) than\nis required (to break bonds) (1)\n\nAdditional guidance:\nallow heat for energy\nignore number of bonds/ more bond breaking\netc.\nMP3 dependant on scoring MP1 AND MP2\nenergy needed to break bonds is more than\nenergy released forming bonds (3)\n\nTotal: 3 marks',
+              'an explanation linking\n• bond breaking {endothermic/ requires\nenergy} [1]\n• bond forming {exothermic/ releases energy}\n[1]\n• less energy is released (forming bonds) than\nis required (to break bonds) [1]\n\nMarking notes:\nallow heat for energy\nignore number of bonds/ more bond breaking etc.\nMP3 dependant on scoring MP1 AND MP2 energy needed to break bonds is more than energy released forming bonds (3)',
             markSchemeDiagrams: [],
           },
         ],
@@ -10908,7 +10884,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A Heat energy is the only correct answer. B, C and D are incorrect as all exothermic reactions give out heat',
             markScheme:
-              'Marking points:\nA Heat energy is the only correct answer.\nB, C and D are incorrect as all exothermic reactions give out heat\n\nTotal: 1 mark',
+              'Correct answer: A\n\nMarking notes:\nB, C and D are incorrect as all exothermic reactions give out heat',
             markSchemeDiagrams: [],
           },
         ],
@@ -10938,7 +10914,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C energy is absorbed energy is released is the only correct answer. B, C and D are incorrect because at least one energy change is reversed.',
             markScheme:
-              'Marking points:\nC energy is absorbed energy is released is the only correct answer.\nB, C and D are incorrect because at least one energy change is reversed.\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nB, C and D are incorrect because at least one energy change is reversed.',
             markSchemeDiagrams: [],
           },
         ],
@@ -10968,7 +10944,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: '300 (dm3)',
-            markScheme: 'Marking points:\n300 (dm3)\n\nTotal: 1 mark',
+            markScheme: '300 (dm3)',
             markSchemeDiagrams: [],
           },
         ],
@@ -10998,7 +10974,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '1 mol C3H8 produces 1 mol H2 (1) no moles propane = 900 (1) (= 37.5) 24 = no moles H2 mass of H2 = 37.5 x 2 g (1) (= 75.0 (g)) = 7.50 x 10-2 (kg) (1) (= 0.075)',
             markScheme:
-              'Marking points:\n1 mol C3H8 produces 1 mol H2 (1)\nno moles propane = 900 (1) (= 37.5)\n24\n= no moles H2\nmass of H2 = 37.5 x 2 g (1) (= 75.0 (g))\n= 7.50 x 10-2 (kg) (1) (= 0.075)\n\nAdditional guidance:\nAnswer of 0.075 with or without working scores full marks\nAllow ECF throughout\nallow 37.5 (moles) for 2 marks\nAllow 75.0 x 10-3 (kg) as a correct final answer\n0.0375 scores 3\n75(.0) scores 3\n\nTotal: 4 marks',
+              '1 mol C3H8 produces 1 mol H2 [1]\nno moles propane = 900 [1] (= 37.5)\n24\n= no moles H2\nmass of H2 = 37.5 x 2 g [1] (= 75.0 (g))\n= 7.50 x 10-2 (kg) [1] (= 0.075)\n\nMarking notes:\nAnswer of 0.075 with or without working scores full marks\nAllow ECF throughout\nallow 37.5 (moles) for 2 marks\nAllow 75.0 x 10-3 (kg) as a correct final answer\n0.0375 scores 3\n75(.0) scores 3',
             markSchemeDiagrams: [],
           },
         ],
@@ -11028,7 +11004,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking: • compound B (1) • (because) it contains a (carbon) double bond',
             markScheme:
-              'Marking points:\nan explanation linking:\n• compound B (1)\n• (because) it contains a (carbon) double bond (1)\n\nAdditional guidance:\nMP2 depends on MP1\nallow unsaturated\n\nTotal: 2 marks',
+              'an explanation linking:\n• compound B [1]\n• (because) it contains a (carbon) double bond [1]\n\nMarking notes:\nMP2 depends on MP1\nallow unsaturated',
             markSchemeDiagrams: [],
           },
         ],
@@ -11057,7 +11033,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Alkane(s)',
             markScheme:
-              'Marking points:\nalkane(s)\n\nAdditional guidance:\nignore saturated hydrocarbons\nreject alkenes\nreject unsaturated hydrocarbons\n\nTotal: 1 mark',
+              'alkane(s)\n\nMarking notes:\nignore saturated hydrocarbons\nreject alkenes\nreject unsaturated hydrocarbons',
             markSchemeDiagrams: [],
           },
         ],
@@ -11087,7 +11063,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B is the only correct answer A, C and D are not correct because they are not hydrocarbons',
             markScheme:
-              'Marking points:\nB is the only correct answer\nA, C and D are not correct because they are not hydrocarbons\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are not correct because they are not hydrocarbons',
             markSchemeDiagrams: [],
           },
         ],
@@ -11117,7 +11093,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: AO1 (6 marks) PROPERTY DIFFERENCES • boiling point of kerosene is lower (than fuel oil) • viscosity of kerosene is lower (than fuel oil) • ease of ignition of kerosene is greater (than fuel oil) • kerosene is more volatile / more flammable • kerosene is lighter in colour (than fuel oil) • kerosene burns with cleaner flame (than fuel oil) USES • kerosene used as jet fuel / in lamps / cooking etc. • fuel oil used as fuel for ships / power stations etc. CRACKING • process is known as cracking • using high temperature • and catalyst (of aluminium oxide / ceramic) • fewer carbon and hydrogen atoms in a molecule of kerosene • long chain hydrocarbons (fuel oil) broken into shorter chains (kerosene) • cracking also produces alkenes',
             markScheme:
-              'Marking points:\nAnswers will be credited according to candidate’s deployment of knowledge and understanding of the\nmaterial in relation to the qualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the\nmaterial which is indicated as relevant. Additional content included in the response must be scientific\nand relevant.\nAO1 (6 marks)\nPROPERTY DIFFERENCES\n• boiling point of kerosene is lower (than fuel oil)\n• viscosity of kerosene is lower (than fuel oil)\n• ease of ignition of kerosene is greater (than fuel oil)\n• kerosene is more volatile / more flammable\n• kerosene is lighter in colour (than fuel oil)\n• kerosene burns with cleaner flame (than fuel oil)\nUSES\n• kerosene used as jet fuel / in lamps / cooking etc.\n• fuel oil used as fuel for ships / power stations etc.\nCRACKING\n• process is known as cracking\n• using high temperature\n• and catalyst (of aluminium oxide / ceramic)\n• fewer carbon and hydrogen atoms in a molecule of kerosene\n• long chain hydrocarbons (fuel oil) broken into shorter chains (kerosene)\n• cracking also produces alkenes\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of\nscientific, enquiry, techniques and procedures lacks detail. (AO1)\n• Presents a description which is not logically ordered and with significant gaps. (AO1)\nLevel 2 | 3–4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas, enquiry, techniques and procedures is not fully detailed and/or\ndeveloped. (AO1)\n• Presents a description of the procedure that has a structure which is mostly clear, coherent and logical\nwith minor steps missing. (AO1)\nLevel 3 | 5–6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific\nideas, enquiry, techniques and procedures is detailed and fully developed. (AO1)\n• Presents a description that has a well-developed structure which is clear, coherent and logical. (AO1)\nLevel | Mark | Descriptor | Additional Guidance\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any contradictory material then:\nLevel 1 | 1–2 | Additional Guidance\nFull description of one\naspect\nOR\nDescription of two aspects | Possible candidate response\n• Fuel oil is more viscous than kerosene (1)\n• Fuel oil has a higher boiling point and viscosity (2)\n• Fuel oil is a used in ships and kerosene is used in planes (2)\n• Fuel oil is heated with a catalyst to form kerosene (2)\n• Kerosene has low bpt and fuel oil high bpt (1)\n• Kerosene is used as jet fuel and is easier to ignite than fuel oil (2)\n• Kerosene and fuel oil are fuels (1)\n• Kerosene is a fuel (0)\nLevel 2 | 3–4 | Additional Guidance | Possible candidate response\n• Fuel oil is cracked by passing it over a catalyst to form kerosene. Kerosene is\nthen used as jet fuel (3)\n• Fuel oil is a fuel in ships and kerosene in aeroplanes. Fuel oil is harder to ignite\nand is more viscous (4)\n• Kerosene is used in planes and fuel oil is used in ships. Fuel oil has a higher\nboiling point than kerosene, and can be cracked (4) | Possible candidate response\nFull description of two | • Fuel oil is cracked by passing it over a catalyst to form kerosene. Kerosene is\naspects | then used as jet fuel (3)\nOR | • Fuel oil is a fuel in ships and kerosene in aeroplanes. Fuel oil is harder to ignite\nFull description of one | and is more viscous (4)\naspect | • Kerosene is used in planes and fuel oil is used in ships. Fuel oil has a higher\nAND | boiling point than kerosene, and can be cracked (4)\ndescription of other two\naspects\nLevel 3 | 5–6 | Additional Guidance\nFull description of three\naspects | Additional Guidance | Possible candidate response\nFull description of three | • Fuel oil is a fuel in ships and kerosene in aeroplanes. Fuel oil is harder to ignite\naspects | and is more viscous. Fuel oil can be converted to kerosene using cracking (5)\n• Fuel oil is a fuel in ships and kerosene in aeroplanes. Fuel oil is harder to ignite\nand is more viscous. Fuel oil can be converted to kerosene using cracking with a\ncatalyst (6)\nAdditional Guidance\nFull description of one\naspect\nOR\nDescription of two aspects\n\nTotal: 6 marks',
+              'Answers will be credited according to candidate’s deployment of knowledge and understanding of the material in relation to the qualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material which is indicated as relevant. Additional content included in the response must be scientific and relevant.\nAO1 (6 marks)\nPROPERTY DIFFERENCES\n• boiling point of kerosene is lower (than fuel oil)\n• viscosity of kerosene is lower (than fuel oil)\n• ease of ignition of kerosene is greater (than fuel oil)\n• kerosene is more volatile / more flammable\n• kerosene is lighter in colour (than fuel oil)\n• kerosene burns with cleaner flame (than fuel oil)\nUSES\n• kerosene used as jet fuel / in lamps / cooking etc.\n• fuel oil used as fuel for ships / power stations etc.\nCRACKING\n• process is known as cracking\n• using high temperature\n• and catalyst (of aluminium oxide / ceramic)\n• fewer carbon and hydrogen atoms in a molecule of kerosene\n• long chain hydrocarbons (fuel oil) broken into shorter chains (kerosene)\n• cracking also produces alkenes\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific, enquiry, techniques and procedures lacks detail. (AO1)\n• Presents a description which is not logically ordered and with significant gaps. (AO1)\nLevel 2 | 3–4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas, enquiry, techniques and procedures is not fully detailed and/or developed. (AO1)\n• Presents a description of the procedure that has a structure which is mostly clear, coherent and logical with minor steps missing. (AO1)\nLevel 3 | 5–6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas, enquiry, techniques and procedures is detailed and fully developed. (AO1)\n• Presents a description that has a well-developed structure which is clear, coherent and logical. (AO1)\nLevel | Mark | Descriptor | Additional Guidance\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any contradictory material then:\nLevel 1 | 1–2 | Additional Guidance\nFull description of one\naspect\nOR\nDescription of two aspects | Possible candidate response\n• Fuel oil is more viscous than kerosene [1]\n• Fuel oil has a higher boiling point and viscosity [2]\n• Fuel oil is a used in ships and kerosene is used in planes [2]\n• Fuel oil is heated with a catalyst to form kerosene [2]\n• Kerosene has low bpt and fuel oil high bpt [1]\n• Kerosene is used as jet fuel and is easier to ignite than fuel oil [2]\n• Kerosene and fuel oil are fuels [1]\n• Kerosene is a fuel [0]\nLevel 2 | 3–4 | Additional Guidance | Possible candidate response\n• Fuel oil is cracked by passing it over a catalyst to form kerosene. Kerosene is then used as jet fuel [3]\n• Fuel oil is a fuel in ships and kerosene in aeroplanes. Fuel oil is harder to ignite and is more viscous [4]\n• Kerosene is used in planes and fuel oil is used in ships. Fuel oil has a higher boiling point than kerosene, and can be cracked [4] | Possible candidate response\nFull description of two | • Fuel oil is cracked by passing it over a catalyst to form kerosene. Kerosene is aspects | then used as jet fuel [3]\nOR | • Fuel oil is a fuel in ships and kerosene in aeroplanes. Fuel oil is harder to ignite\nFull description of one | and is more viscous [4]\naspect | • Kerosene is used in planes and fuel oil is used in ships. Fuel oil has a higher\nAND | boiling point than kerosene, and can be cracked [4]\ndescription of other two\naspects\nLevel 3 | 5–6 | Additional Guidance\nFull description of three\naspects | Additional Guidance | Possible candidate response\nFull description of three | • Fuel oil is a fuel in ships and kerosene in aeroplanes. Fuel oil is harder to ignite aspects | and is more viscous. Fuel oil can be converted to kerosene using cracking [5]\n• Fuel oil is a fuel in ships and kerosene in aeroplanes. Fuel oil is harder to ignite and is more viscous. Fuel oil can be converted to kerosene using cracking with a catalyst [6]\nAdditional Guidance\nFull description of one\naspect\nOR\nDescription of two aspects',
             markSchemeDiagrams: [],
           },
         ],
@@ -11147,7 +11123,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B C10H23N is the only correct answer A, C and D are incorrect because C10H23N is the only correct answer',
             markScheme:
-              'Marking points:\nB C10H23N is the only correct answer\nA, C and D are incorrect because C10H23N is the only correct answer\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect because C10H23N is the only correct answer',
             markSchemeDiagrams: [],
           },
         ],
@@ -11177,7 +11153,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking: • open the air hole (slightly) of the Bunsen / use a roaring / blue flame (1) • (because) to ensure complete combustion (1)',
             markScheme:
-              'Marking points:\nAn explanation linking:\n• open the air hole (slightly) of the Bunsen / use\na roaring / blue flame (1)\n• (because) to ensure complete combustion (1)\n\nAdditional guidance:\nallow more oxygen in / can mix with {methane / gas}\nallow to release carbon dioxide instead of carbon\nallow to prevent incomplete combustion\n\nTotal: 2 marks',
+              'An explanation linking:\n• open the air hole (slightly) of the Bunsen / use a roaring / blue flame [1]\n• (because) to ensure complete combustion [1]\n\nMarking notes:\nallow more oxygen in / can mix with {methane / gas}\nallow to release carbon dioxide instead of carbon\nallow to prevent incomplete combustion',
             markSchemeDiagrams: [],
           },
         ],
@@ -11207,7 +11183,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'an explanation of the reaction between solution W and sodium hydroxide solution linking: • (temperature increases because) it is exothermic (1) and any two from: • the pH goes down (towards 7) (1) • (because) {the sulfur dioxide (solution)/(solution) W} {is an acid / has a low pH / has a pH <7} (1) • which leads to a neutralisation reaction / reacts with sodium hydroxide solution (1)',
             markScheme:
-              'Marking points:\nan explanation of the reaction between solution W\nand sodium hydroxide solution linking:\n• (temperature increases because) it is\nexothermic (1)\nand any two from:\n• the pH goes down (towards 7) (1)\n• (because) {the sulfur dioxide\n(solution)/(solution) W} {is an acid / has a\nlow pH / has a pH <7} (1)\n• which leads to a neutralisation reaction /\nreacts with sodium hydroxide solution (1)\nMP4\n\nAdditional guidance:\n{heat / thermal energy} released\nallow pH becomes more acidic\nallow goes towards {neutral /pH7}\n‘neutralisation is exothermic’ scores for MP1 and\n\nTotal: 3 marks',
+              'an explanation of the reaction between solution W and sodium hydroxide solution linking:\n• (temperature increases because) it is\nexothermic [1]\nand any two from:\n• the pH goes down (towards 7) [1]\n• (because) {the sulfur dioxide\n(solution)/(solution) W} {is an acid / has a\nlow pH / has a pH <7} [1]\n• which leads to a neutralisation reaction / reacts with sodium hydroxide solution [1]\nMP4\n\nMarking notes:\n{heat / thermal energy} released\nallow pH becomes more acidic\nallow goes towards {neutral /pH7}\n‘neutralisation is exothermic’ scores for MP1 and',
             markSchemeDiagrams: [],
           },
         ],
@@ -11237,7 +11213,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including any two from • same general formula (1) • same functional group (1) • (neighbouring molecules) differ by CH2 (1) • similar {chemical properties/ reactions} (1) • trend in physical properties',
             markScheme:
-              'Marking points:\na description including any two from\n• same general formula (1)\n• same functional group (1)\n• (neighbouring molecules) differ by CH2 (1)\n• similar {chemical properties/ reactions} (1)\n• trend in physical properties (1)\n\nAdditional guidance:\nallow CnH2n+2\nignore any other specific general formula\nignore same (formula/ name ending}\nreject same {empirical / molecular} formula\nignore they are all hydrocarbons\nignore similar properties\nignore same {chemical properties/ reactions}\nignore similar properties/ similar physical\nproperties\nallow specific examples e.g. increasing melting\npoints\n\nTotal: 2 marks',
+              'a description including any two from\n• same general formula [1]\n• same functional group [1]\n• (neighbouring molecules) differ by CH2 [1]\n• similar {chemical properties/ reactions} [1]\n• trend in physical properties [1]\n\nMarking notes:\nallow CnH2n+2\nignore any other specific general formula\nignore same (formula/ name ending}\nreject same {empirical / molecular} formula\nignore they are all hydrocarbons\nignore similar properties\nignore same {chemical properties/ reactions}\nignore similar properties/ similar physical properties\nallow specific examples e.g. increasing melting points',
             markSchemeDiagrams: [],
           },
         ],
@@ -11265,8 +11241,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'C C8H18 is the only correct answer A, B and D are not alkanes',
-            markScheme:
-              'Marking points:\nC C8H18 is the only correct answer\nA, B and D are not alkanes\n\nTotal: 1 mark',
+            markScheme: 'Correct answer: C\n\nMarking notes:\nA, B and D are not alkanes',
             markSchemeDiagrams: [],
           },
         ],
@@ -11296,7 +11271,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking MP2 depends on MP1 for both gases ignore formation of water/ carbon CARBON – max 2 monoxide/ carbon • carbon dioxide / CO2 (1) • (carbon dioxide is a) greenhouse gas/ contributes allow causes climate change to global warming (1) allow specific effects of global warming SULFUR – max 2 • sulfur dioxide / SO2 (1) allow sulfur trioxide ignore sulfur oxide(s) but allow ECF for MP3 • (sulfur dioxide causes) acid rain (1) allow forms sulfuric acid allow specific environmental effects – kills fish/ kills trees / breathing problems',
             markScheme:
-              'Marking points:\nan explanation linking\nCARBON – max 2\n• carbon dioxide / CO2 (1)\n• (carbon dioxide is a) greenhouse gas/ contributes\nto global warming (1)\nSULFUR – max 2\n• sulfur dioxide / SO2 (1)\n• (sulfur dioxide causes) acid rain (1)\nMP2 depends on MP1 for both gases\nignore formation of water/ carbon\nmonoxide/ carbon\nallow causes climate change\nallow specific effects of global warming\nallow sulfur trioxide\nignore sulfur oxide(s) but allow ECF for\nMP3\nallow forms sulfuric acid\nallow specific environmental effects –\nkills fish/ kills trees / breathing problems\n\nTotal: 4 marks',
+              'an explanation linking\nCARBON – max 2\n• carbon dioxide / CO2 [1]\n• (carbon dioxide is a) greenhouse gas/ contributes to global warming [1]\nSULFUR – max 2\n• sulfur dioxide / SO2 [1]\n• (sulfur dioxide causes) acid rain [1]\nMP2 depends on MP1 for both gases\nignore formation of water/ carbon\nmonoxide/ carbon\nallow causes climate change\nallow specific effects of global warming\nallow sulfur trioxide\nignore sulfur oxide(s) but allow ECF for\nMP3\nallow forms sulfuric acid\nallow specific environmental effects –\nkills fish/ kills trees / breathing problems',
             markSchemeDiagrams: [],
           },
         ],
@@ -11326,7 +11301,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2C7H16 + 15O2 → 14CO + 16H2O (2) all formulae correct only (1) balancing correct formulae only (1)',
             markScheme:
-              'Marking points:\n2C7H16 + 15O2 → 14CO + 16H2O (2)\nall formulae correct only (1)\nbalancing correct formulae only (1)\n\nAdditional guidance:\nallow multiples inc. 7.5, 7, 8\nignore any state symbols\nallow incorrect cases or subscripts\nallow = for →\n\nTotal: 2 marks',
+              '2C7H16 + 15O2 → 14CO + 16H2O [2]\nall formulae correct only [1]\nbalancing correct formulae only [1]\n\nMarking notes:\nallow multiples inc. 7.5, 7, 8\nignore any state symbols\nallow incorrect cases or subscripts\nallow = for →',
             markSchemeDiagrams: [],
           },
         ],
@@ -11356,7 +11331,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking any 3 from: • sulfur/ S (is present as an impurity) (1) • (when fuel burns) {impurity/sulfur} is {burned/ combusted/ oxidised/ reacts with oxygen} (1) • sulfur dioxide/ SO2 (formed) (1) • sulfur dioxide dissolves in {rain/ water/ clouds} (1) • sulfuric acid is formed',
             markScheme:
-              'Marking points:\nAn explanation linking any 3 from:\n• sulfur/ S (is present as an impurity) (1)\n• (when fuel burns) {impurity/sulfur} is\n{burned/ combusted/ oxidised/ reacts with\noxygen} (1)\n• sulfur dioxide/ SO2 (formed) (1)\n• sulfur dioxide dissolves in {rain/ water/\nclouds} (1)\n• sulfuric acid is formed (1)\n\nAdditional guidance:\nignore any references to nitrogen oxides/ nitric\nacid\nS + O2 → SO2 scores MP1, MP2 and MP3\nallow sulfur dioxide reacts with {rain/ water/\nclouds}\nignore sulfur dioxide mixes with {rain/ water/\nclouds}\nallow forms sulfurous acid.\nsuitable equation forming H2SO3 or H2SO4 scores\nMP3, MP4 and MP5\n\nTotal: 3 marks',
+              'An explanation linking any 3 from:\n• sulfur/ S (is present as an impurity) [1]\n• (when fuel burns) {impurity/sulfur} is {burned/ combusted/ oxidised/ reacts with\noxygen} [1]\n• sulfur dioxide/ SO2 (formed) [1]\n• sulfur dioxide dissolves in {rain/ water/ clouds} [1]\n• sulfuric acid is formed [1]\n\nMarking notes:\nignore any references to nitrogen oxides/ nitric acid\nS + O2 → SO2 scores MP1, MP2 and MP3\nallow sulfur dioxide reacts with {rain/ water/ clouds}\nignore sulfur dioxide mixes with {rain/ water/ clouds}\nallow forms sulfurous acid.\nsuitable equation forming H2SO3 or H2SO4 scores\nMP3, MP4 and MP5',
             markSchemeDiagrams: [],
           },
         ],
@@ -11386,7 +11361,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'petrol → fuel for cars (1); kerosene → fuel for aircraft (1); bitumen → making road surfaces (1)',
             markScheme:
-              'Marking points:\npetrol → fuel for cars (1); kerosene → fuel for aircraft (1); bitumen → making road surfaces (1)\n\nAdditional guidance:\nreject more than one line from each fraction\n\nTotal: 3 marks',
+              'petrol → fuel for cars [1]; kerosene → fuel for aircraft [1]; bitumen → making road surfaces [1]\n\nMarking notes:\nreject more than one line from each fraction',
             markSchemeDiagrams: [],
           },
         ],
@@ -11415,8 +11390,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer:
               'D their viscosity increases as the molecules get larger is the only correct answer A, B, C are incorrect statements',
-            markScheme:
-              'Marking points:\nD their viscosity increases as the molecules get larger is the only correct answer\nA, B, C are incorrect statements\n\nTotal: 1 mark',
+            markScheme: 'Correct answer: D\n\nMarking notes:\nA, B, C are incorrect statements',
             markSchemeDiagrams: [],
           },
         ],
@@ -11444,8 +11418,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'C C4H10 is the only correct answer A, B and D are not alkanes',
-            markScheme:
-              'Marking points:\nC C4H10 is the only correct answer\nA, B and D are not alkanes\n\nTotal: 1 mark',
+            markScheme: 'Correct answer: C\n\nMarking notes:\nA, B and D are not alkanes',
             markSchemeDiagrams: [],
           },
         ],
@@ -11473,8 +11446,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'fractional distillation / fractionation (1)',
-            markScheme:
-              'Marking points:\nfractional distillation / fractionation (1)\n\nTotal: 1 mark',
+            markScheme: 'fractional distillation / fractionation [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -11503,7 +11475,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'N2 + 2O2 → 2NO2 (2) or NO2 (1)',
             markScheme:
-              'Marking points:\nN2 + 2O2 → 2NO2 (2)\nor\nNO2 (1)\nguidance\n\nAdditional guidance:\nother incorrect balancing max\n1\n\nTotal: 2 marks',
+              'N2 + 2O2 → 2NO2 [2]\nor\nNO2 [1]\nguidance\n\nMarking notes:\nother incorrect balancing max\n1',
             markSchemeDiagrams: [],
           },
         ],
@@ -11533,7 +11505,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: AO1 (3 marks) AO2 (3 marks) • sulfur burns at the same time as the hydrocarbon • sulfur reacts with oxygen • sulfur dioxide gas is formed • sulfur dioxide is an acidic gas • sulfur dioxide dissolves in clouds • to form sulfurous acid • which is then oxidised to form sulfuric acid • rain water becomes acidic • acid rain damages buildings / statues • damages plants/trees • runs into rivers / waterways • makes rivers/waterways acidic • kills fish/insects/waterlife • increases corrosion of metals',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's deployment of\nknowledge and understanding of the material in relation to the\nqualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are\nnot required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and\nrelevant.\nAO1 (3 marks) AO2 (3 marks)\n• sulfur burns at the same time as the hydrocarbon\n• sulfur reacts with oxygen\n• sulfur dioxide gas is formed\n• sulfur dioxide is an acidic gas\n• sulfur dioxide dissolves in clouds\n• to form sulfurous acid\n• which is then oxidised to form sulfuric acid\n• rain water becomes acidic\n• acid rain damages buildings / statues\n• damages plants/trees\n• runs into rivers / waterways\n• makes rivers/waterways acidic\n• kills fish/insects/waterlife\n• increases corrosion of metals\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | acid rain damages plants and erodes buildings\nLevel 2 | 3–4 | sulfur dioxide is formed which dissolves in clouds and then\nacid rain runs into waterways and kills fish\nLevel 3 | 5–6 | sulfur burns to form sulfur dioxide which dissolves in clouds\nto form sulfuric acid, the acid rains can erode limestone\nstatues and will increase corrosion of metals making them\nweaker.\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are\nnot required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and relevant.\nAO1 (3 marks) AO2 (3 marks)\n• sulfur burns at the same time as the hydrocarbon\n• sulfur reacts with oxygen\n• sulfur dioxide gas is formed\n• sulfur dioxide is an acidic gas\n• sulfur dioxide dissolves in clouds\n• to form sulfurous acid\n• which is then oxidised to form sulfuric acid\n• rain water becomes acidic\n• acid rain damages buildings / statues\n• damages plants/trees\n• runs into rivers / waterways\n• makes rivers/waterways acidic\n• kills fish/insects/waterlife\n• increases corrosion of metals\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | acid rain damages plants and erodes buildings\nLevel 2 | 3–4 | sulfur dioxide is formed which dissolves in clouds and then acid rain runs into waterways and kills fish\nLevel 3 | 5–6 | sulfur burns to form sulfur dioxide which dissolves in clouds to form sulfuric acid, the acid rains can erode limestone statues and will increase corrosion of metals making them weaker.",
             markSchemeDiagrams: [],
           },
         ],
@@ -11563,7 +11535,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • insufficient oxygen (1) • to oxidise all carbon to carbon dioxide',
             markScheme:
-              'Marking points:\nAn explanation linking\n• insufficient oxygen (1)\n• to oxidise all carbon to carbon dioxide (1)\n\nTotal: 2 marks',
+              'An explanation linking\n• insufficient oxygen [1]\n• to oxidise all carbon to carbon dioxide [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -11593,7 +11565,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • carbon monoxide reacts with {haemoglobin (in blood) / blood / red blood cells} (1) • stops oxygen being carried by {haemoglobin / blood / red blood cells} / so less oxygen reaches brain',
             markScheme:
-              'Marking points:\nAn explanation linking\n• carbon monoxide reacts with {haemoglobin (in blood) / blood / red blood cells} (1)\n• stops oxygen being carried by {haemoglobin / blood / red blood cells} / so less oxygen reaches brain (1)\n\nTotal: 2 marks',
+              'An explanation linking\n• carbon monoxide reacts with {haemoglobin (in blood) / blood / red blood cells} [1]\n• stops oxygen being carried by {haemoglobin / blood / red blood cells} / so less oxygen reaches brain [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -11622,7 +11594,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Methane + oxygen (1) → water + carbon dioxide',
             markScheme:
-              'Marking points:\nmethane + oxygen (1)\n→ water + carbon dioxide (1)\n\nAdditional guidance:\nignore symbols\nreject other substances on\neither side for that mark\n\nTotal: 2 marks',
+              'methane + oxygen [1]\n→ water + carbon dioxide [1]\n\nMarking notes:\nignore symbols\nreject other substances on either side for that mark',
             markSchemeDiagrams: [],
           },
         ],
@@ -11650,8 +11622,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Limited supply of oxygen',
-            markScheme:
-              'Marking points:\nlimited supply of oxygen\n\nAdditional guidance:\nignore air\n\nTotal: 1 mark',
+            markScheme: 'limited supply of oxygen\n\nMarking notes:\nignore air',
             markSchemeDiagrams: [],
           },
         ],
@@ -11679,7 +11650,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'X=6',
-            markScheme: 'Marking points:\nx = 6\n\nTotal: 1 mark',
+            markScheme: 'x = 6',
             markSchemeDiagrams: [],
           },
         ],
@@ -11709,7 +11680,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking any two of the following • A reacts with bromine (water) (1) • (therefore) A is unsaturated (1) OR • B does not react with bromine (water) (1) • (therefore) B is saturated (1)',
             markScheme:
-              'Marking points:\nAn explanation linking any two of the following\n A reacts with bromine (water) (1)\n (therefore) A is unsaturated (1)\nOR\n B does not react with bromine (water) (1)\n (therefore) B is saturated (1)\n\nAdditional guidance:\nallow A is alkene / B is alkane (1)\nallow alkane does not decolourise / alkene does\ndecolourise (1)\nallow A is unsaturated and B is saturated (2)\nallow A reacts and B does not react (2)\nignore bromine water turns clear / is discoloured\n\nTotal: 2 marks',
+              'An explanation linking any two of the following\n• A reacts with bromine (water) [1]\n• (therefore) A is unsaturated [1]\nOR\n• B does not react with bromine (water) [1]\n• (therefore) B is saturated [1]\n\nMarking notes:\nallow A is alkene / B is alkane (1)\nallow alkane does not decolourise / alkene does decolourise (1)\nallow A is unsaturated and B is saturated (2)\nallow A reacts and B does not react (2)\nignore bromine water turns clear / is discoloured',
             markSchemeDiagrams: [],
           },
         ],
@@ -11739,7 +11710,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B Crude oil is a mixture of hydrocarbons is the only correct answer Answer A, C and D are factually incorrect',
             markScheme:
-              'Marking points:\nB Crude oil is a mixture of hydrocarbons is the only correct answer\nAnswer A, C and D are factually incorrect\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nAnswer A, C and D are factually incorrect',
             markSchemeDiagrams: [],
           },
         ],
@@ -11769,7 +11740,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Kerosene: (fuel for) aircraft / jets / lamps / cooking / heaters / fire lighters / rocket fuel (1) diesel oil: (fuel for) cars / trains / trucks / lorries / vehicles / tractors / generators / boats',
             markScheme:
-              'Marking points:\nkerosene: (fuel for) aircraft / jets / lamps / cooking /\nheaters / fire lighters / rocket fuel (1)\ndiesel oil: (fuel for) cars / trains / trucks / lorries /\nvehicles / tractors / generators / boats (1)\n\nAdditional guidance:\nIgnore generic uses such as factories / machines /\nengines / fuel\nreject trains, boats\nallow ships\n\nTotal: 2 marks',
+              'kerosene: (fuel for) aircraft / jets / lamps / cooking / heaters / fire lighters / rocket fuel [1]\ndiesel oil: (fuel for) cars / trains / trucks / lorries / vehicles / tractors / generators / boats [1]\n\nMarking notes:\nIgnore generic uses such as factories / machines / engines / fuel\nreject trains, boats\nallow ships',
             markSchemeDiagrams: [],
           },
         ],
@@ -11799,7 +11770,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking contains hydrogen and carbon only (1) contains a {double / multiple} bond (between two carbon atoms)',
             markScheme:
-              'Marking points:\nan explanation linking\ncontains hydrogen and carbon only (1)\ncontains a {double / multiple} bond (between two carbon atoms) (1)\n\nAdditional guidance:\nreject is a mixture of carbon and hydrogen\nreject contains hydrogen and carbon molecules\nignore bonds that haven’t been used\n\nTotal: 2 marks',
+              'an explanation linking\ncontains hydrogen and carbon only [1]\ncontains a {double / multiple} bond (between two carbon atoms) [1]\n\nMarking notes:\nreject is a mixture of carbon and hydrogen\nreject contains hydrogen and carbon molecules\nignore bonds that haven’t been used',
             markSchemeDiagrams: [],
           },
         ],
@@ -11829,7 +11800,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C2H4 + 3O2 → 2CO2 + 2H2O (3) C2H4 + O2 → (1) → CO2 + 2H2O (1) balancing of correct formulae',
             markScheme:
-              'Marking points:\nC2H4 + 3O2 → 2CO2 + 2H2O (3)\nC2H4 + O2 → (1)\n→ CO2 + 2H2O (1)\nbalancing of correct formulae (1)\n\nAdditional guidance:\nallow correct multiples\nallow = for →\npenalise incorrect subscripts once only\n\nTotal: 3 marks',
+              'C2H4 + 3O2 → 2CO2 + 2H2O [3]\nC2H4 + O2 → [1]\n→ CO2 + 2H2O [1]\nbalancing of correct formulae [1]\n\nMarking notes:\nallow correct multiples\nallow = for →\npenalise incorrect subscripts once only',
             markSchemeDiagrams: [],
           },
         ],
@@ -11859,7 +11830,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include bromine water is {yellow / orange / red-brown} (1) ethene: becomes colourless /decolourises (1) poly(ethene): (remains) {yellow / orange / red-brown} / no colour change (1) ignore poly(ethene) tu red-brown}',
             markScheme:
-              'Marking points:\nA description to include\nbromine water is {yellow / orange / red-brown} (1)\nethene:\nbecomes colourless /decolourises (1)\npoly(ethene):\n(remains) {yellow / orange / red-brown} / no colour change (1)\nignore poly(ethene) turns {yellow / orange /\nred-brown}\n\nAdditional guidance:\nallow brown\nignore red alone\nignore clear /discolours\nallow no reaction\n\nTotal: 3 marks',
+              'A description to include\nbromine water is {yellow / orange / red-brown} [1]\nethene:\nbecomes colourless /decolourises [1]\npoly(ethene):\n(remains) {yellow / orange / red-brown} / no colour change [1]\nignore poly(ethene) turns {yellow / orange / red-brown}\n\nMarking notes:\nallow brown\nignore red alone\nignore clear /discolours\nallow no reaction',
             markSchemeDiagrams: [],
           },
         ],
@@ -11889,7 +11860,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A crude oil is a finite resource The only correct answer is A B is not correct because crude oil is a mixture of compounds C is not correct because most molecules are chains D is not correct because crude oil must be fractionated first',
             markScheme:
-              'Marking points:\nA crude oil is a finite resource\nThe only correct answer is A\nB is not correct because crude oil is a mixture of compounds\nC is not correct because most molecules are chains\nD is not correct because crude oil must be fractionated first\n\nTotal: 1 mark',
+              'Correct answer: A (crude oil is a finite resource)\n\nMarking notes:\nThe only correct answer is A\nB is not correct because crude oil is a mixture of compounds\nC is not correct because most molecules are chains\nD is not correct because crude oil must be fractionated first',
             markSchemeDiagrams: [],
           },
         ],
@@ -11919,7 +11890,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C are in the same homologous series The only correct answer is C A is not correct because they have different formulae B is not correct because they have different bpts D is not correct because they all form carbon dioxide and water',
             markScheme:
-              'Marking points:\nC are in the same homologous series\nThe only correct answer is C\nA is not correct because they have different formulae\nB is not correct because they have different bpts\nD is not correct because they all form carbon dioxide and water\n\nTotal: 1 mark',
+              'Correct answer: C (are in the same homologous series)\n\nMarking notes:\nThe only correct answer is C\nA is not correct because they have different formulae\nB is not correct because they have different bpts\nD is not correct because they all form carbon dioxide and water',
             markSchemeDiagrams: [],
           },
         ],
@@ -11947,7 +11918,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '• heated (1) • condensed',
-            markScheme: 'Marking points:\n• heated (1)\n• condensed (1)\n\nTotal: 2 marks',
+            markScheme: '• heated [1]\n• condensed [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -11976,7 +11947,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Has more carbon atoms per molecule',
             markScheme:
-              'Marking points:\nhas more carbon atoms per\nmolecule\n\nAdditional guidance:\nallow any way of indicating\nanswer e.g. circling\nreject any answer with two or\nmore underlinings\n\nTotal: 1 mark',
+              'has more carbon atoms per\nmolecule\n\nMarking notes:\nallow any way of indicating\nanswer e.g. circling\nreject any answer with two or more underlinings',
             markSchemeDiagrams: [],
           },
         ],
@@ -12006,7 +11977,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '380 000 with or without working scores 3 382 500 with or without working scores 2 OR 45 (1) = (0.45) 100 (0.45) x 850 000 (1) = (382 500) = 380 000 (1) OR 850 000 (1) (= 8500) 100 (8500) x 45 (1) (= 382 500) 380 000 (1) OR 4x10% = 340 000 and 1x5% = 42 500 (1) 340 000 + 42 500 (= 382 500) (1) 380 000 (1) (Total',
             markScheme:
-              'Marking points:\n380 000 with or without working scores 3 382 500 with or without working scores 2 OR 45 (1) = (0.45) 100 (0.45) x 850 000 (1) = (382 500) = 380 000 (1) OR 850 000 (1) (= 8500) 100 (8500) x 45 (1) (= 382 500) 380 000 (1) OR 4x10% = 340 000 and 1x5% = 42 500 (1) 340 000 + 42 500 (= 382 500) (1) 380 000 (1) (Total\n\nAdditional guidance:\nallow ECF throughout\n(answers based on 55%)\n470 000 scores 2\n467 500 scores 1\nallow alternative chunking\nmethods that add to 45%\nThe clear rounding of any\nworked out final answer (using\ndata provided) to 2 sig figs\nscores 1\n\nTotal: 3 marks',
+              '380 000 with or without working scores 3 382 500 with or without working scores 2 OR 45 [1] = (0.45) 100 (0.45) x 850 000 [1] = (382 500) = 380 000 [1] OR 850 000 [1] (= 8500) 100 (8500) x 45 [1] (= 382 500) 380 000 [1] OR 4x10% = 340 000 and 1x5% = 42 500 [1] 340 000 + 42 500 (= 382 500) [1] 380 000 [1] (Total\n\nMarking notes:\nallow ECF throughout (answers based on 55%)\n470 000 scores 2\n467 500 scores 1\nallow alternative chunking methods that add to 45%\nThe clear rounding of any worked out final answer (using data provided) to 2 sig figs scores 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -12036,7 +12007,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: Aspect 1: MANUFACTURE • crude oil is a raw material • crude oil is finite • cracking requires a lot of energy • generation of energy for fractional distillation and cracking may cause release of carbon dioxide • carbon dioxide is a greenhouse gas and may lead to global warming Aspect 2: DISPOSAL • some polymers disposed of in landfill sites • non-biodegradable • persists in landfill • landfill space runs out • some plastic ends up as litter/ in oceans • this may be hazardous to wildlife • some polymers are recycled • polymers must be sorted into different types • public must make effort to sort/ recycle • some polymers are burnt • produces carbon dioxide • carbon dioxide is a greenhouse gas • greenhouse gases may cause global warming • toxic gases may be produced Ignore all irrelevant material Ignore general statements such as ‘disposal of polymers is harmful to the environment’ If carbon dioxide/ greenhouse effect etc. mentioned in both aspects, only credit once',
             markScheme:
-              'Marking points:\nAnswers will be credited according to candidate’s deployment of\nknowledge and understanding of the material in relation to the\nqualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are\nnot required to include all the material which is indicated as\nrelevant. Additional content included in the response must be\nscientific and relevant.\nAspect 1: MANUFACTURE\n• crude oil is a raw material\n• crude oil is finite\n• cracking requires a lot of energy\n• generation of energy for fractional distillation and cracking may\ncause release of carbon dioxide\n• carbon dioxide is a greenhouse gas and may lead to global\nwarming\nAspect 2: DISPOSAL\n• some polymers disposed of in landfill sites\n• non-biodegradable\n• persists in landfill\n• landfill space runs out\n• some plastic ends up as litter/ in oceans\n• this may be hazardous to wildlife\n• some polymers are recycled\n• polymers must be sorted into different types\n• public must make effort to sort/ recycle\n• some polymers are burnt\n• produces carbon dioxide\n• carbon dioxide is a greenhouse gas\n• greenhouse gases may cause global warming\n• toxic gases may be produced\nIgnore all irrelevant material\nIgnore general statements such as ‘disposal of polymers is harmful\nto the environment’\nIf carbon dioxide/ greenhouse effect etc. mentioned in both\naspects, only credit once\nDescriptor\nNo rewardable material.\nLevel 1 | • Demonstrates elements of biological understanding, some of which is\ninaccurate. Understanding of scientific ideas lacks detail.\n• Presents an explanation with some structure and coherence.\nLevel 2 | • Demonstrates biological understanding, which is mostly relevant but may\ninclude some inaccuracies. Understanding of scientific ideas is not fully\ndetailed and/or developed.\n• Presents an explanation that has a structure which is mostly clear, coherent\nand logical.\nLevel 3 | • Demonstrates accurate and relevant biological understanding throughout.\nUnderstanding of the scientific ideas is detailed and fully developed.\n• Presents an explanation that has a well-developed structure which is clear,\ncoherent and logical.\n\nTotal: 6 marks',
+              'Answers will be credited according to candidate’s deployment of knowledge and understanding of the material in relation to the qualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are\nnot required to include all the material which is indicated as relevant. Additional content included in the response must be scientific and relevant.\nAspect 1: MANUFACTURE\n• crude oil is a raw material\n• crude oil is finite\n• cracking requires a lot of energy\n• generation of energy for fractional distillation and cracking may cause release of carbon dioxide\n• carbon dioxide is a greenhouse gas and may lead to global warming\nAspect 2: DISPOSAL\n• some polymers disposed of in landfill sites\n• non-biodegradable\n• persists in landfill\n• landfill space runs out\n• some plastic ends up as litter/ in oceans\n• this may be hazardous to wildlife\n• some polymers are recycled\n• polymers must be sorted into different types\n• public must make effort to sort/ recycle\n• some polymers are burnt\n• produces carbon dioxide\n• carbon dioxide is a greenhouse gas\n• greenhouse gases may cause global warming\n• toxic gases may be produced\nIgnore all irrelevant material\nIgnore general statements such as ‘disposal of polymers is harmful to the environment’\nIf carbon dioxide/ greenhouse effect etc. mentioned in both aspects, only credit once\nDescriptor\nNo rewardable material.\nLevel 1 | • Demonstrates elements of biological understanding, some of which is inaccurate. Understanding of scientific ideas lacks detail.\n• Presents an explanation with some structure and coherence.\nLevel 2 | • Demonstrates biological understanding, which is mostly relevant but may include some inaccuracies. Understanding of scientific ideas is not fully detailed and/or developed.\n• Presents an explanation that has a structure which is mostly clear, coherent and logical.\nLevel 3 | • Demonstrates accurate and relevant biological understanding throughout.\nUnderstanding of the scientific ideas is detailed and fully developed.\n• Presents an explanation that has a well-developed structure which is clear, coherent and logical.',
             markSchemeDiagrams: [],
           },
         ],
@@ -12066,7 +12037,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D CnH2n+2 The only correct answer is D A is not correct because this is the general formula of an alkene B is not correct because this is not the general formula of an alkane C is not correct because this is not the general formula of an alkane',
             markScheme:
-              'Marking points:\nD CnH2n+2\nThe only correct answer is D\nA is not correct because this is the general formula of an alkene\nB is not correct because this is not the general formula of an alkane\nC is not correct because this is not the general formula of an alkane\n\nTotal: 1 mark',
+              'Correct answer: D (CnH2n+2)\n\nMarking notes:\nThe only correct answer is D\nA is not correct because this is the general formula of an alkene\nB is not correct because this is not the general formula of an alkane\nC is not correct because this is not the general formula of an alkane',
             markSchemeDiagrams: [],
           },
         ],
@@ -12096,7 +12067,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • (compounds) containing hydrogen and carbon (atoms) (1) • only (1) MP2 is dependent on MP1',
             markScheme:
-              'Marking points:\nAn explanation linking\n• (compounds) containing hydrogen and\ncarbon (atoms) (1)\n• only (1)\nMP2 is dependent on MP1\n\nAdditional guidance:\nreject carbon molecules and hydrogen molecules /mixtures\nof carbon and hydrogen\nignore symbols C and H\n\nTotal: 2 marks',
+              'An explanation linking\n• (compounds) containing hydrogen and carbon (atoms) [1]\n• only [1]\nMP2 is dependent on MP1\n\nMarking notes:\nreject carbon molecules and hydrogen molecules /mixtures of carbon and hydrogen\nignore symbols C and H',
             markSchemeDiagrams: [],
           },
         ],
@@ -12128,7 +12099,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C toxic and dangerous to the environment is the only correct answer A, B and D are not correct because they are represented by a different combination of hazard symbols',
             markScheme:
-              'Marking points:\nC toxic and dangerous to the environment is the only correct answer\nA, B and D are not correct because they are represented by a different combination of hazard symbols\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are not correct because they are represented by a different combination of hazard symbols',
             markSchemeDiagrams: [],
           },
         ],
@@ -12157,7 +12128,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'gloves / safety glasses / goggles / dispose of safely',
             markScheme:
-              'Marking points:\ngloves / safety glasses / goggles / dispose of safely\n\nAdditional guidance:\nignore tie long hair back, wear lab coat or other normal\nlab practice, PPE, (face) mask, fume cupboard, use tongs,\nwash hands after\n\nTotal: 1 mark',
+              'gloves / safety glasses / goggles / dispose of safely\n\nMarking notes:\nignore tie long hair back, wear lab coat or other normal lab practice, PPE, (face) mask, fume cupboard, use tongs, wash hands after',
             markSchemeDiagrams: [],
           },
         ],
@@ -12187,7 +12158,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Ionic allow containing ions accept (soluble) salt ignore names and formulae of ions even if correct ignore molten / aqueous',
             markScheme:
-              'Marking points:\nionic\nallow containing ions\naccept (soluble) salt\nignore names and formulae of ions even if correct\nignore molten / aqueous\n\nTotal: 1 mark',
+              'ionic\nallow containing ions\naccept (soluble) salt\nignore names and formulae of ions even if correct\nignore molten / aqueous',
             markSchemeDiagrams: [],
           },
         ],
@@ -12217,7 +12188,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C magnesium A is incorrect as no voltage would be produced B is incorrect as there is a bigger difference in reactivity between magnesium and copper than gold and copper D is incorrect as there is a bigger difference in reactivity between magnesium and copper than zinc and copper',
             markScheme:
-              'Marking points:\nC magnesium\nA is incorrect as no voltage would be produced\nB is incorrect as there is a bigger difference in reactivity between magnesium and copper than gold and copper\nD is incorrect as there is a bigger difference in reactivity between magnesium and copper than zinc and copper\n\nTotal: 1 mark',
+              'Correct answer: C (magnesium)\n\nMarking notes:\nA is incorrect as no voltage would be produced\nB is incorrect as there is a bigger difference in reactivity between magnesium and copper than gold and copper\nD is incorrect as there is a bigger difference in reactivity between magnesium and copper than zinc and copper',
             markSchemeDiagrams: [],
           },
         ],
@@ -12246,7 +12217,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '(2) all four bond pairs (1) rest of molecule correct',
             markScheme:
-              'Marking points:\n(2)\nall four bond pairs (1)\nrest of molecule correct (1)\n\nAdditional guidance:\nMP2 dependent on MP1\nelectrons may be shown as dots or crosses or any\ncombination\nelectrons can be shown in any overlapping part of\nintersecting shells\nallow atoms unlabelled\nignore inner shells, whether correct or otherwise\n\nTotal: 2 marks',
+              '[2]\nall four bond pairs [1]\nrest of molecule correct [1]\n\nMarking notes:\nMP2 dependent on MP1 electrons may be shown as dots or crosses or any combination electrons can be shown in any overlapping part of intersecting shells\nallow atoms unlabelled\nignore inner shells, whether correct or otherwise',
             markSchemeDiagrams: [],
           },
         ],
@@ -12276,7 +12247,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • weak forces between molecules/ intermolecular forces (1) • little {heat / energy} needed',
             markScheme:
-              'Marking points:\nAn explanation linking\n• weak forces between molecules/ intermolecular forces\n(1)\n• little {heat / energy} needed (1)\n\nAdditional guidance:\nMP2 can score even if MP1 not scored\nallow intermolecular bonds / bonds between\nmolecules\nreject forces between {atoms / bonds / ions} for MP1\nonly\nignore less energy needed / ‘easy’ to break\nignore low temperature\n\nTotal: 2 marks',
+              'An explanation linking\n• weak forces between molecules/ intermolecular forces\n[1]\n• little {heat / energy} needed [1]\n\nMarking notes:\nMP2 can score even if MP1 not scored\nallow intermolecular bonds / bonds between molecules\nreject forces between {atoms / bonds / ions} for MP1 only\nignore less energy needed / ‘easy’ to break\nignore low temperature',
             markSchemeDiagrams: [],
           },
         ],
@@ -12306,7 +12277,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: AO1 (6 marks) electrical conductivity • diamond – all 4 outer shell electrons of carbon form (covalent) bonds • each carbon joined to four other carbon atoms • no free electrons available for electrical conductivity • graphite – 3 outer shell electrons of carbon form (covalent) bonds • each carbon joined to three other carbon atoms • 1 free electron for each carbon atom • delocalised electrons • are between the layers • delocalised electrons move to carry current hardness • diamond - strong (covalent) bonds • between all carbon atoms • in 3D lattice / giant (covalent) lattice / tetrahedral structure • requires a very high amount of energy to overcome • graphite – giant (covalent) lattice • strong (covalent) bonds between all carbon atoms within each layer • weak forces between layers / allow weak intermolecular forces • layers can slide',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to\nthe qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as\nrelevant.\nAdditional content included in the response must be scientific and relevant.\nAO1 (6 marks)\nelectrical conductivity\n• diamond – all 4 outer shell electrons of carbon form (covalent) bonds\n• each carbon joined to four other carbon atoms\n• no free electrons available for electrical conductivity\n• graphite – 3 outer shell electrons of carbon form (covalent) bonds\n• each carbon joined to three other carbon atoms\n• 1 free electron for each carbon atom\n• delocalised electrons\n• are between the layers\n• delocalised electrons move to carry current\nhardness\n• diamond - strong (covalent) bonds\n• between all carbon atoms\n• in 3D lattice / giant (covalent) lattice / tetrahedral structure\n• requires a very high amount of energy to overcome\n• graphite – giant (covalent) lattice\n• strong (covalent) bonds between all carbon atoms within each layer\n• weak forces between layers / allow weak intermolecular forces\n• layers can slide\nLevel | Mark | Descriptor\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific ideas lacks\ndetail. (AO1)\n• Presents an explanation with some structure and coherence. (AO1)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies. Understanding of\nscientific ideas is not fully detailed and/or developed. (AO1)\n• Presents an explanation that has a structure which is mostly clear, coherent and logical. (AO1)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas is detailed\nand fully developed. (AO1)\n• Presents an explanation that has a well-developed structure which is clear, coherent and logical. (AO1)\nLevel | Mark | Descriptor | Possible candidate response\nRead whole answer.\nIgnore all incorrect / irrelevant material and reject any contradictory material.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional Guidance\nexplains fully one property\nOR\ndescribes structure of diamond or\ngraphite | Possible candidate response\n• Diamond has strong bonds (1)\n• Diamond is hard because the strong covalent bonds need a lot of energy to break\n• Graphite has layers of carbon atoms with delocalised electrons between layers\nLevel 2 | 3–4 | Additional Guidance\nexplains fully two properties\nOR\ndescribes fully structure of diamond\nand graphite | Possible candidate response\n• Graphite conducts electricity because the delocalised electrons can move but\ndiamond does not because it does not have free electrons (3)\n• Graphite conducts electricity because the free electrons can move between layers\nand graphite is soft because the layers of atoms can slide because of weak forces\nbetween the layers (4)\n• Graphite has layers of carbon atoms with delocalised electrons between layers\nand diamond has a giant lattice with each carbon atom bonded to four others (4)\nLevel 3 | 5–6 | Additional Guidance\nexplains fully three properties using\nthe structure and bonding of\ndiamond and graphite | Possible candidate response\n• Graphite has layers of carbon atoms so it is flaky because the layers slide; and\ndiamond has a giant lattice with each carbon atom bonded to four others with\nstrong bonds, so it is hard because the carbon atoms need energy to separate\nand does not conduct because there are no free electrons (5)\n• Graphite has layers of carbon atoms held with weak intermolecular forces with\ndelocalised electrons between layers so it is flaky because the layers easily slide\noff and conducts electricity because the free electrons move; and diamond has a\ngiant lattice with each carbon atoms bonded to four others, so it is hard because\nthe covalent bonds between the carbon atoms need a lot of energy to break (6)\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and relevant.\nAO1 (6 marks)\nelectrical conductivity\n• diamond – all 4 outer shell electrons of carbon form (covalent) bonds\n• each carbon joined to four other carbon atoms\n• no free electrons available for electrical conductivity\n• graphite – 3 outer shell electrons of carbon form (covalent) bonds\n• each carbon joined to three other carbon atoms\n• 1 free electron for each carbon atom\n• delocalised electrons\n• are between the layers\n• delocalised electrons move to carry current\nhardness\n• diamond - strong (covalent) bonds\n• between all carbon atoms\n• in 3D lattice / giant (covalent) lattice / tetrahedral structure\n• requires a very high amount of energy to overcome\n• graphite – giant (covalent) lattice\n• strong (covalent) bonds between all carbon atoms within each layer\n• weak forces between layers / allow weak intermolecular forces\n• layers can slide\nLevel | Mark | Descriptor\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific ideas lacks detail. (AO1)\n• Presents an explanation with some structure and coherence. (AO1)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies. Understanding of scientific ideas is not fully detailed and/or developed. (AO1)\n• Presents an explanation that has a structure which is mostly clear, coherent and logical. (AO1)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas is detailed and fully developed. (AO1)\n• Presents an explanation that has a well-developed structure which is clear, coherent and logical. (AO1)\nLevel | Mark | Descriptor | Possible candidate response\nRead whole answer.\nIgnore all incorrect / irrelevant material and reject any contradictory material.\n0 | No rewardable material.\nLevel 1 | 1–2 | Additional Guidance\nexplains fully one property\nOR\ndescribes structure of diamond or graphite | Possible candidate response\n• Diamond has strong bonds [1]\n• Diamond is hard because the strong covalent bonds need a lot of energy to break\n• Graphite has layers of carbon atoms with delocalised electrons between layers\nLevel 2 | 3–4 | Additional Guidance\nexplains fully two properties\nOR\ndescribes fully structure of diamond\nand graphite | Possible candidate response\n• Graphite conducts electricity because the delocalised electrons can move but diamond does not because it does not have free electrons [3]\n• Graphite conducts electricity because the free electrons can move between layers and graphite is soft because the layers of atoms can slide because of weak forces between the layers [4]\n• Graphite has layers of carbon atoms with delocalised electrons between layers and diamond has a giant lattice with each carbon atom bonded to four others [4]\nLevel 3 | 5–6 | Additional Guidance\nexplains fully three properties using\nthe structure and bonding of\ndiamond and graphite | Possible candidate response\n• Graphite has layers of carbon atoms so it is flaky because the layers slide; and diamond has a giant lattice with each carbon atom bonded to four others with strong bonds, so it is hard because the carbon atoms need energy to separate and does not conduct because there are no free electrons [5]\n• Graphite has layers of carbon atoms held with weak intermolecular forces with delocalised electrons between layers so it is flaky because the layers easily slide off and conducts electricity because the free electrons move; and diamond has a giant lattice with each carbon atoms bonded to four others, so it is hard because the covalent bonds between the carbon atoms need a lot of energy to break [6]",
             markSchemeDiagrams: [],
           },
         ],
@@ -12335,8 +12306,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer:
               'B the decomposition of ionic compounds is the only correct answer A, C and D are incorrect statements',
-            markScheme:
-              'Marking points:\nB the decomposition of ionic compounds is the only correct answer\nA, C and D are incorrect statements\n\nTotal: 1 mark',
+            markScheme: 'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect statements',
             markSchemeDiagrams: [],
           },
         ],
@@ -12366,7 +12336,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C at the cathode is the only correct answer A, B and D are incorrect because the copper ions are positive',
             markScheme:
-              'Marking points:\nC at the cathode is the only correct answer\nA, B and D are incorrect because the copper ions are positive so are reduced at the cathode.\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect because the copper ions are positive so are reduced at the cathode.',
             markSchemeDiagrams: [],
           },
         ],
@@ -12396,7 +12366,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • ions (in magnesium carbonate) {cannot move / in a fixed position / held in a lattice / held together by strong electrostatic forces} (1) • magnesium contains {delocalised/free} electrons (1) • electrons (in magnesium) can {flow / move} / are mobile',
             markScheme:
-              'Marking points:\nAn explanation linking\n• ions (in magnesium carbonate) {cannot move / in a fixed position\n/ held in a lattice / held together by strong electrostatic forces} (1)\n• magnesium contains {delocalised/free} electrons (1)\n• electrons (in magnesium) can {flow / move} / are mobile (1)\n\nAdditional guidance:\nignore charged particles throughout\nallow magnesium carbonate does not have\n{delocalised / free} electrons\nreject references to covalent bonding in\nmagnesium carbonate for MP1\nallow sea of electrons\nignore ions in magnesium\nignore carry a {charge / current}\n\nTotal: 3 marks',
+              'An explanation linking\n• ions (in magnesium carbonate) {cannot move / in a fixed position / held in a lattice / held together by strong electrostatic forces} [1]\n• magnesium contains {delocalised/free} electrons [1]\n• electrons (in magnesium) can {flow / move} / are mobile [1]\n\nMarking notes:\nignore charged particles throughout\nallow magnesium carbonate does not have {delocalised / free} electrons\nreject references to covalent bonding in magnesium carbonate for MP1\nallow sea of electrons\nignore ions in magnesium\nignore carry a {charge / current}',
             markSchemeDiagrams: [],
           },
         ],
@@ -12426,7 +12396,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • (electrodes) cleaned (using emery paper) (or similar) (1) • to remove {surface oxide / grease / impurities}',
             markScheme:
-              'Marking points:\nAn explanation linking\n• (electrodes) cleaned (using emery paper) (or similar) (1)\n• to remove {surface oxide / grease / impurities} (1)\n\nAdditional guidance:\nallow scrubbed\nallow dip / wash into named organic solvent\nallow dirt / other substances\nreject rust\n\nTotal: 2 marks',
+              'An explanation linking\n• (electrodes) cleaned (using emery paper) (or similar) [1]\n• to remove {surface oxide / grease / impurities} [1]\n\nMarking notes:\nallow scrubbed\nallow dip / wash into named organic solvent\nallow dirt / other substances\nreject rust',
             markSchemeDiagrams: [],
           },
         ],
@@ -12455,7 +12425,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '• improve the appearance (1) • increase resistance to corrosion',
             markScheme:
-              'Marking points:\n• improve the appearance (1)\n• increase resistance to corrosion\n(1)\n\nAdditional guidance:\nallow\n• to improve electrical conductivity\n(1)\n• cheaper than using solid gold (1)\n\nTotal: 2 marks',
+              '• improve the appearance [1]\n• increase resistance to corrosion\n[1]\n\nMarking notes:\nallow\n• to improve electrical conductivity (1)\n• cheaper than using solid gold (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -12485,7 +12455,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Electrolysis is expensive/ more expensive method than heating with carbon/ heating with carbon is cheaper/ electrolysis needs a large amount of electricity',
             markScheme:
-              'Marking points:\nelectrolysis is expensive/ more expensive method than heating with\ncarbon/ heating with carbon is cheaper/ electrolysis needs a large amount\nof electricity\n\nTotal: 1 mark',
+              'electrolysis is expensive/ more expensive method than heating with carbon/ heating with carbon is cheaper/ electrolysis needs a large amount of electricity',
             markSchemeDiagrams: [],
           },
         ],
@@ -12515,7 +12485,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D potassium and bromine D is the only correct answer. A is incorrect since neither hydrogen nor oxygen are products of this electrolysis. B is incorrect because only bromine is a product and hydrogen is not a product of this electrolysis. C is incorrect since only potassium is a product and oxygen is not a product of this electrolysis.',
             markScheme:
-              'Marking points:\nD potassium and bromine D is the only correct answer.\nA is incorrect since neither hydrogen nor oxygen are products of this electrolysis.\nB is incorrect because only bromine is a product and hydrogen is not a product of this electrolysis.\nC is incorrect since only potassium is a product and oxygen is not a product of this electrolysis.\n\nTotal: 1 mark',
+              'Correct answer: D\n\nMarking notes:\nA is incorrect since neither hydrogen nor oxygen are products of this electrolysis.\nB is incorrect because only bromine is a product and hydrogen is not a product of this electrolysis.\nC is incorrect since only potassium is a product and oxygen is not a product of this electrolysis.',
             markSchemeDiagrams: [],
           },
         ],
@@ -12545,7 +12515,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • zinc chloride soluble and zinc carbonate insoluble (1) • so ions free to move only in zinc chloride solution / comparison with zinc carbonate',
             markScheme:
-              'Marking points:\nAn explanation linking\n• zinc chloride soluble and zinc carbonate insoluble (1)\n• so ions free to move only in zinc chloride solution /\ncomparison with zinc carbonate (1)\n\nTotal: 2 marks',
+              'An explanation linking\n• zinc chloride soluble and zinc carbonate insoluble [1]\n• so ions free to move only in zinc chloride solution / comparison with zinc carbonate [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -12573,7 +12543,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'hydrogen / H2',
-            markScheme: 'Marking points:\nhydrogen / H2\n\nTotal: 1 mark',
+            markScheme: 'hydrogen / H2',
             markSchemeDiagrams: [],
           },
         ],
@@ -12603,7 +12573,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • hydrogen ions attracted to cathode/negatively charged electrode (1) • (two) hydrogen ions {gain (two) electrons /are reduced / form hydrogen molecules} / correct half equation (2H+ + 2e(-) → H 2 )',
             markScheme:
-              'Marking points:\nAn explanation linking\n• hydrogen ions attracted to cathode/negatively\ncharged electrode (1)\n• (two) hydrogen ions {gain (two) electrons /are\nreduced / form hydrogen molecules} / correct half\nequation (2H+ + 2e(-) → H2) (1)\n\nAdditional guidance:\nallow positively charged ions attracted to cathode\nignore references to sodium ions\n\nTotal: 2 marks',
+              'An explanation linking\n• hydrogen ions attracted to cathode/negatively\ncharged electrode [1]\n• (two) hydrogen ions {gain (two) electrons /are reduced / form hydrogen molecules} / correct half equation (2H+ + 2e(-) → H2) [1]\n\nMarking notes:\nallow positively charged ions attracted to cathode\nignore references to sodium ions',
             markSchemeDiagrams: [],
           },
         ],
@@ -12633,7 +12603,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '• anode: smaller because copper atoms form ions (and go into solution) / oxidation of Cu atoms (1) • cathode: larger because copper atoms are formed (from ions in the solution) / reduction of Cu2+ (1) • solution: the same number of ions enter and leave solution',
             markScheme:
-              'Marking points:\n• anode: smaller because copper atoms form ions (and\ngo into solution) / oxidation of Cu atoms (1)\n• cathode: larger because copper atoms are formed\n(from ions in the solution) / reduction of Cu2+ (1)\n• solution: the same number of ions enter and leave\nsolution (1)\n\nTotal: 3 marks',
+              '• anode: smaller because copper atoms form ions (and go into solution) / oxidation of Cu atoms [1]\n• cathode: larger because copper atoms are formed (from ions in the solution) / reduction of Cu2+ [1]\n• solution: the same number of ions enter and leave solution [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -12662,7 +12632,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'An explanation linking • electrons (1) • can move / are delocalised (1) Total',
             markScheme:
-              'Marking points:\nAn explanation linking\n• electrons (1)\n• can move / are delocalised (1)\n\nAdditional guidance:\nMP2 depends on MP1\nallow charged particles can\nmove / are delocalised (1)\n\nTotal: 2 marks',
+              'An explanation linking\n• electrons [1]\n• can move / are delocalised [1]\n\nMarking notes:\nMP2 depends on MP1\nallow charged particles can move / are delocalised (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -12690,7 +12660,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'improve appearance / more corrosion resistant',
             markScheme:
-              'Marking points:\nimprove appearance / more\ncorrosion resistant\n\nAdditional guidance:\nallow suitable alternative answers\nignore cost\n\nTotal: 1 mark',
+              'improve appearance / more\ncorrosion resistant\n\nMarking notes:\nallow suitable alternative answers\nignore cost',
             markSchemeDiagrams: [],
           },
         ],
@@ -12720,7 +12690,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two from: • improves the appearance/ shiny (1) • improves resistance to corrosion/ does not corrode/ prevents reaction with {air/oxygen/water}/ prevents oxidation (1) • can make e.g. ‘gold’ object more cheaply using a gold layer on a cheaper base / looks more expensive than it is',
             markScheme:
-              'Marking points:\nAny two from:\n• improves the appearance/ shiny (1)\n• improves resistance to corrosion/ does not\ncorrode/ prevents reaction with\n{air/oxygen/water}/ prevents oxidation (1)\n• can make e.g. ‘gold’ object more cheaply\nusing a gold layer on a cheaper base / looks\nmore expensive than it is (1)\n\nAdditional guidance:\nallow does not rust\nignore durable/ protects unqualified etc.\nignore ‘makes more valuable’\n\nTotal: 2 marks',
+              'Any two from:\n• improves the appearance/ shiny [1]\n• improves resistance to corrosion/ does not\ncorrode/ prevents reaction with {air/oxygen/water}/ prevents oxidation [1]\n• can make e.g. ‘gold’ object more cheaply\nusing a gold layer on a cheaper base / looks\nmore expensive than it is [1]\n\nMarking notes:\nallow does not rust\nignore durable/ protects unqualified etc.\nignore ‘makes more valuable’',
             markSchemeDiagrams: [],
           },
         ],
@@ -12749,7 +12719,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '(squeaky) pop / gas burns / water forms',
             markScheme:
-              'Marking points:\n(squeaky) pop / gas burns /\nwater forms\n\nAdditional guidance:\nallow explosion / bang / flame / fire / energy released\nignore reaction occurs / ignites / set alight\nignore references to splints (glowing or lit)\n\nTotal: 1 mark',
+              '(squeaky) pop / gas burns / water forms\n\nMarking notes:\nallow explosion / bang / flame / fire / energy released\nignore reaction occurs / ignites / set alight\nignore references to splints (glowing or lit)',
             markSchemeDiagrams: [],
           },
         ],
@@ -12779,7 +12749,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C lead and bromine is the only correct answer A is incorrect because lead is produced at the cathode B is incorrect because lead and bromine are produced D is incorrect because bromine is produced at the anode',
             markScheme:
-              'Marking points:\nC lead and bromine is the only correct answer\nA is incorrect because lead is produced at the cathode\nB is incorrect because lead and bromine are produced\nD is incorrect because bromine is produced at the anode\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA is incorrect because lead is produced at the cathode\nB is incorrect because lead and bromine are produced\nD is incorrect because bromine is produced at the anode',
             markSchemeDiagrams: [],
           },
         ],
@@ -12809,7 +12779,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking: • (calcium) nitrate {is soluble/ dissolves}/ (calcium) carbonate {is insoluble/ does not dissolve} (1) • so ions {free to move in solution / not free in solid}',
             markScheme:
-              'Marking points:\nAn explanation linking:\n• (calcium) nitrate {is\nsoluble/ dissolves}/\n(calcium) carbonate {is\ninsoluble/ does not\ndissolve} (1)\n• so ions {free to move in\nsolution / not free in\nsolid} (1)\n\nAdditional guidance:\ncalcium nitrate dissolves so ions can move (2)\nor reverse argument for calcium carbonate\n\nTotal: 2 marks',
+              'An explanation linking:\n• (calcium) nitrate {is\nsoluble/ dissolves}/ (calcium) carbonate {is\ninsoluble/ does not\ndissolve} [1]\n• so ions {free to move in\nsolution / not free in\nsolid} [1]\n\nMarking notes:\ncalcium nitrate dissolves so ions can move (2) or reverse argument for calcium carbonate',
             markSchemeDiagrams: [],
           },
         ],
@@ -12838,7 +12808,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Zn2+ + 2e(-) → Zn',
             markScheme:
-              'Marking points:\nZn2+ + 2e(-) → Zn (2)\n\nAdditional guidance:\nif not fully correct, allow 1 for\nZn2+ + (any number) e(-) → (anything)\nallow ZN, zn\nallow multiples\nreverse reaction scores (0)\nignore state symbols\nZn2+ → Zn - 2e(-) (0)\n\nTotal: 2 marks',
+              'Zn2+ + 2e(-) → Zn [2]\n\nMarking notes:\nif not fully correct, allow 1 for\nZn2+ + (any number) e(-) → (anything)\nallow ZN, zn\nallow multiples reverse reaction scores (0)\nignore state symbols\nZn2+ → Zn - 2e(-) (0)',
             markSchemeDiagrams: [],
           },
         ],
@@ -12868,7 +12838,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B the metal produced by electrolysis is very pure is the only correct answer A is incorrect because this is a disadvantage C is incorrect because electrolysis is expensive D is incorrect because heating with carbon can be used',
             markScheme:
-              'Marking points:\nB the metal produced by electrolysis is very pure is the only correct answer\nA is incorrect because this is a disadvantage\nC is incorrect because electrolysis is expensive\nD is incorrect because heating with carbon can be used\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA is incorrect because this is a disadvantage\nC is incorrect because electrolysis is expensive\nD is incorrect because heating with carbon can be used',
             markSchemeDiagrams: [],
           },
         ],
@@ -12898,7 +12868,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'high melting point / high boiling point / hard / insoluble (in water) / does not conduct (electricity) (Total',
             markScheme:
-              'Marking points:\nhigh melting point / high boiling\npoint / hard /\ninsoluble (in water) / does not\nconduct (electricity)\n\nAdditional guidance:\nignore strong bonds\nignore strong\nignore values given\nignore any other\nproperties but reject\ncontradictions to\nallowed answers\n\nTotal: 1 mark',
+              'high melting point / high boiling\npoint / hard / insoluble (in water) / does not\nconduct (electricity)\n\nMarking notes:\nignore strong bonds\nignore strong\nignore values given\nignore any other properties but reject contradictions to\nallowed answers',
             markSchemeDiagrams: [],
           },
         ],
@@ -12928,7 +12898,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D it contains ions that can move The only correct answer is D A is not correct because molten zinc chloride does not contain molecules B is not correct because molten zinc chloride does not have a giant structure C is not correct because delocalised electrons are not present',
             markScheme:
-              'Marking points:\nD it contains ions that can move\nThe only correct answer is D\nA is not correct because molten zinc chloride does not contain\nmolecules\nB is not correct because molten zinc chloride does not have a giant\nstructure\nC is not correct because delocalised electrons are not present\n\nTotal: 1 mark',
+              'Correct answer: D (it contains ions that can move)\n\nMarking notes:\nThe only correct answer is D\nA is not correct because molten zinc chloride does not contain molecules\nB is not correct because molten zinc chloride does not have a giant structure\nC is not correct because delocalised electrons are not present',
             markSchemeDiagrams: [],
           },
         ],
@@ -12958,7 +12928,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2H+ + 2e(-) → H2 / 2H+ → H2 - 2e(-) (2) species in correct place as shown above (1) balancing of correct species in correct place (1)',
             markScheme:
-              'Marking points:\n2H+ + 2e(-) → H2 /\n2H+ → H2 - 2e(-) (2)\nspecies in correct place as shown\nabove (1)\nbalancing of correct species in\ncorrect place (1)\n\nAdditional guidance:\nallow use of = or in place of →\nallow multiples\n⇌\nreject h2 / h2 / H2 / H2\n\nTotal: 2 marks',
+              '2H+ + 2e(-) → H2 / 2H+ → H2 - 2e(-) [2]\nspecies in correct place as shown\nabove [1]\nbalancing of correct species in\ncorrect place [1]\n\nMarking notes:\nallow use of = or in place of →\nallow multiples\n⇌\nreject h2 / h2 / H2 / H2',
             markSchemeDiagrams: [],
           },
         ],
@@ -12987,8 +12957,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer:
               'D malleable is the only correct answer A, B and C are incorrect because they are not properties of alkali metals',
-            markScheme:
-              'Marking points:\nD malleable is the only correct answer A, B and C are incorrect because they are not properties of alkali metals\n\nTotal: 1 mark',
+            markScheme: 'Correct answer: D',
             markSchemeDiagrams: [],
           },
         ],
@@ -13018,7 +12987,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A shared pair of electrons (1) rest of molecule correct including correct atomic symbols, if given',
             markScheme:
-              'Marking points:\na shared pair of electrons (1)\nrest of molecule correct including correct atomic\nsymbols, if given (1)\n\nAdditional guidance:\nallow all dots / all crosses\nallow unlabelled atoms\nignore inner electrons even if incorrect\nif no circles present, atomic symbols must be\npresent\nignore double / triple bonds\nMP2 depends on MP1\n\nTotal: 2 marks',
+              'a shared pair of electrons [1]\nrest of molecule correct including correct atomic symbols, if given [1]\n\nMarking notes:\nallow all dots / all crosses\nallow unlabelled atoms\nignore inner electrons even if incorrect\nif no circles present, atomic symbols must be present\nignore double / triple bonds\nMP2 depends on MP1',
             markSchemeDiagrams: [],
           },
         ],
@@ -13047,7 +13016,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '(2) or >C=C< (1) then rest of molecule correct',
             markScheme:
-              'Marking points:\n(2)\nor\n>C=C< (1)\nthen rest of molecule correct (1)\n\nAdditional guidance:\nallow ‘h’\nallow dot and cross diagram:\n(2)\n4 electrons between 2 carbon atoms (1)\nrest of molecule correct (1)\nin both cases, MP2 depends on MP1\nignore bond angles\n\nTotal: 2 marks',
+              '[2]\nor\n>C=C< [1]\nthen rest of molecule correct [1]\n\nMarking notes:\nallow ‘h’\nallow dot and cross diagram:\n(2)\n4 electrons between 2 carbon atoms (1) rest of molecule correct (1) in both cases, MP2 depends on MP1\nignore bond angles',
             markSchemeDiagrams: [],
           },
         ],
@@ -13077,7 +13046,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking: • graphite has layers (1) • (because) (layers) slide over each other',
             markScheme:
-              'Marking points:\nAn explanation linking:\n• graphite has layers (1)\n• (because) (layers) slide over each other (1)\n\nAdditional guidance:\nallow sheets of atoms / carbon / graphene\nignore weak (intermolecular) forces (between layers)\n\nTotal: 2 marks',
+              'An explanation linking:\n• graphite has layers [1]\n• (because) (layers) slide over each other [1]\n\nMarking notes:\nallow sheets of atoms / carbon / graphene\nignore weak (intermolecular) forces (between layers)',
             markSchemeDiagrams: [],
           },
         ],
@@ -13106,7 +13075,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '12 x 60 x 5 = 3600 (1) 3600/1000 = 3.6 (kg)',
             markScheme:
-              'Marking points:\n12 x 60 x 5 = 3600 (1)\n3600/1000 = 3.6 (kg) (1)\n\nAdditional guidance:\n3.6 (kg) with or without working scores 2\nallow ecf throughout\nallow with working:\n12 x 60 /1000 = 0.72 (1)\n60 x 5 /1000 = 0.30 (1)\n5 x 12 / 1000 = 0.06 (1)\neach error loses a mark in the calculation\n\nTotal: 2 marks',
+              '12 x 60 x 5 = 3600 [1]\n3600/1000 = 3.6 (kg) [1]\n\nMarking notes:\n3.6 (kg) with or without working scores 2\nallow ecf throughout\nallow with working:\n12 x 60 /1000 = 0.72 (1)\n60 x 5 /1000 = 0.30 (1)\n5 x 12 / 1000 = 0.06 (1) each error loses a mark in the calculation',
             markSchemeDiagrams: [],
           },
         ],
@@ -13135,7 +13104,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'An explanation linking • the solution forms ions (1) • (so) (ions) can move',
             markScheme:
-              'Marking points:\nAn explanation linking\n• the solution forms ions (1)\n• (so) (ions) can move (1)\n\nAdditional guidance:\nmention of covalent = 0\nscore 0 if answer suggests non-conductor\nreject delocalised electrons\n(because) (solutions containing ions) conduct electricity\n(1)\nmp2 depends on mp1\n\nTotal: 2 marks',
+              'An explanation linking\n• the solution forms ions [1]\n• (so) (ions) can move [1]\n\nMarking notes:\nmention of covalent = 0 score 0 if answer suggests non-conductor\nreject delocalised electrons (because) (solutions containing ions) conduct electricity (1) mp2 depends on mp1',
             markSchemeDiagrams: [],
           },
         ],
@@ -13165,7 +13134,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C glass is transparent is the only correct answer B is not correct because it is not relevant A, D are not useful properties',
             markScheme:
-              'Marking points:\nC glass is transparent is the only correct answer\nB is not correct because it is not relevant\nA, D are not useful properties\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nB is not correct because it is not relevant\nA, D are not useful properties',
             markSchemeDiagrams: [],
           },
         ],
@@ -13193,8 +13162,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'In either order: • silver nitrate / AgNO3 (1) • nitric acid / HNO3',
-            markScheme:
-              'Marking points:\nin either order:\n• silver nitrate / AgNO3 (1)\n• nitric acid / HNO3 (1)\n\nTotal: 2 marks',
+            markScheme: 'in either order:\n• silver nitrate / AgNO3 [1]\n• nitric acid / HNO3 [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -13223,7 +13191,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'High melting point / high boiling point / conducts (electricity) when molten',
             markScheme:
-              'Marking points:\nhigh melting point / high boiling point /\nconducts (electricity) when molten (1)\n\nAdditional guidance:\nignore conducts (electricity) when in solution\nallow does not conduct (electricity) (when solid)\nignore strong / shiny\nallow brittle / hard\n\nTotal: 1 mark',
+              'high melting point / high boiling point / conducts (electricity) when molten [1]\n\nMarking notes:\nignore conducts (electricity) when in solution\nallow does not conduct (electricity) (when solid)\nignore strong / shiny\nallow brittle / hard',
             markSchemeDiagrams: [],
           },
         ],
@@ -13251,8 +13219,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: '+4 / 4+ / Ti+4 / Ti4+',
-            markScheme:
-              'Marking points:\n+4 / 4+ / Ti+4 / Ti4+\n\nAdditional guidance:\nreject 4-\nallow 4 plus\n\nTotal: 1 mark',
+            markScheme: '+4 / 4+ / Ti+4 / Ti4+\n\nMarking notes:\nreject 4-\nallow 4 plus',
             markSchemeDiagrams: [],
           },
         ],
@@ -13282,7 +13249,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking weak {forces between molecules / intermolecular forces} (1) (intermolecular forces need) little {heat/energy} required',
             markScheme:
-              'Marking points:\nAn explanation linking\nweak {forces between molecules / intermolecular\nforces} (1)\n(intermolecular forces need) little {heat/energy}\nrequired (1)\n\nAdditional guidance:\nreject weak covalent bond for both mark points\nallow weak intermolecular bonds / weak bonds between\nmolecules\nignore easy to break\nignore ‘easier to separate molecules’\nignore needs a low temperature to break\n\nTotal: 2 marks',
+              'An explanation linking\nweak {forces between molecules / intermolecular\nforces} [1]\n(intermolecular forces need) little {heat/energy} required [1]\n\nMarking notes:\nreject weak covalent bond for both mark points\nallow weak intermolecular bonds / weak bonds between molecules\nignore easy to break\nignore ‘easier to separate molecules’\nignore needs a low temperature to break',
             markSchemeDiagrams: [],
           },
         ],
@@ -13312,7 +13279,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • shared electron(s) (1) • {a pair of / two} (electrons)',
             markScheme:
-              'Marking points:\nA description to include\n• shared electron(s) (1)\n• {a pair of / two}\n(electrons) (1)\n\nAdditional guidance:\nallow a diagram for both mark\npoints\nreference to ionic bonding/ions\nscores 0\ne.g. gains two electrons = 0\n\nTotal: 2 marks',
+              'A description to include\n• shared electron(s) [1]\n• {a pair of / two}\n(electrons) [1]\n\nMarking notes:\nallow a diagram for both mark points reference to ionic bonding/ions scores 0\ne.g. gains two electrons = 0',
             markSchemeDiagrams: [],
           },
         ],
@@ -13342,7 +13309,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking any two from • intermolecular forces / forces between molecules (1) • (intermolecular) forces {weak / take little energy to break}/ little energy to separate molecules (1) • boiling point is below room temperature / has a low boiling point',
             markScheme:
-              'Marking points:\nAn explanation linking any two\nfrom\n• intermolecular forces / forces\nbetween molecules (1)\n• (intermolecular) forces {weak /\ntake little energy to break}/\nlittle energy to separate\nmolecules (1)\n• boiling point is below room\ntemperature / has a low boiling\npoint (1)\n\nAdditional guidance:\nif answer relates to the breaking of\nany type of bond first two marking\npoints cannot be scored (but 3rd\ncould)\nallow “attractions” instead of\n“forces”\n\nTotal: 2 marks',
+              'An explanation linking any two\nfrom\n• intermolecular forces / forces\nbetween molecules [1]\n• (intermolecular) forces {weak / take little energy to break}/ little energy to separate\nmolecules [1]\n• boiling point is below room\ntemperature / has a low boiling\npoint [1]\n\nMarking notes:\nif answer relates to the breaking of\nany type of bond first two marking points cannot be scored (but 3rd could)\nallow “attractions” instead of\n“forces”',
             markSchemeDiagrams: [],
           },
         ],
@@ -13372,7 +13339,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2Br– → Br2 + 2e (2) correct species (in correct place) (1) balancing of correct species',
             markScheme:
-              'Marking points:\n2Br– → Br2 + 2e (2)\ncorrect species (in correct place) (1)\nbalancing of correct species (1)\n\nAdditional guidance:\nallow\n2Br-- 2e → Br2 (2)\nunbalanced 1 max\nallow multiples\n\nTotal: 2 marks',
+              '2Br– → Br2 + 2e [2]\ncorrect species (in correct place) [1]\nbalancing of correct species [1]\n\nMarking notes:\nallow\n2Br-- 2e → Br2 (2) unbalanced 1 max\nallow multiples',
             markSchemeDiagrams: [],
           },
         ],
@@ -13402,7 +13369,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include the following points • insert electrodes (into aqueous solution)(1) • connect to electrical supply /powerpack /battery/cell (1) • bulb lights / ammeter shows current / electrolyte decomposes',
             markScheme:
-              'Marking points:\nA description to include the following points\n• insert electrodes (into aqueous solution)(1)\n• connect to electrical supply /powerpack\n/battery/cell (1)\n• bulb lights / ammeter shows current / electrolyte\ndecomposes (1)\n\nAdditional guidance:\nfirst two marks can be given for a suitable diagram\nallow anode and cathode\nallow carry out an electrolysis experiment alone / see if\nsolution conducts electricity (1)\nallow pass an electric current through (the solution) (1)\nignore electricity alone\nallow correct observation at one electrode (1)\n\nTotal: 3 marks',
+              'A description to include the following points\n• insert electrodes (into aqueous solution) [1]\n• connect to electrical supply /powerpack\n/battery/cell [1]\n• bulb lights / ammeter shows current / electrolyte decomposes [1]\n\nMarking notes:\nfirst two marks can be given for a suitable diagram\nallow anode and cathode\nallow carry out an electrolysis experiment alone / see if solution conducts electricity (1)\nallow pass an electric current through (the solution) (1)\nignore electricity alone\nallow correct observation at one electrode (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -13431,7 +13398,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Improve sensitivity / accuracy / speed (of tests)',
             markScheme:
-              'Marking points:\nimprove sensitivity / accuracy / speed (of tests)\n\nAdditional guidance:\nignore clearer/better/precise/efficient/reliable/valid results\n\nTotal: 1 mark',
+              'improve sensitivity / accuracy / speed (of tests)\n\nMarking notes:\nignore clearer/better/precise/efficient/reliable/valid results',
             markSchemeDiagrams: [],
           },
         ],
@@ -13463,7 +13430,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C delivery tube is the only correct answer A, B, D are not correct because they are not the name for the labelled piece of apparatus in Figure 1',
             markScheme:
-              'Marking points:\nC delivery tube is the only correct answer\nA, B, D are not correct because they are not the name for the labelled piece of apparatus in Figure 1\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B, D are not correct because they are not the name for the labelled piece of apparatus in Figure 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -13492,7 +13459,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Bunsen (burner)',
             markScheme:
-              'Marking points:\nBunsen (burner)\n\nAdditional guidance:\nallow spirit burner/ gas burner\nignore water bath or any non-laboratory heating methods\n\nTotal: 1 mark',
+              'Bunsen (burner)\n\nMarking notes:\nallow spirit burner/ gas burner\nignore water bath or any non-laboratory heating methods',
             markSchemeDiagrams: [],
           },
         ],
@@ -13521,7 +13488,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Phosphorus, P rubidium, Rb rhodium, Rh Strontium, Sr Tellurium, Te',
             markScheme:
-              'Marking points:\nphosphorus, P\nrubidium, Rb ✓\nrhodium, Rh ✓\nStrontium, Sr ✓\nTellurium, Te\nphosphorus, P\nrubidium, Rb | ✓\nrhodium, Rh | ✓\nStrontium, Sr | ✓\nTellurium, Te\n\nAdditional guidance:\n0 or 1 tick - scores 0\n2 ticks – must be both correct to score 1\n3 ticks – all correct scores 2\n3 ticks – two correct scores 1\n3 ticks – one correct scores 0\n4 ticks – must have three correct ticks to score 1\n5 ticks - scores 0\n\nTotal: 2 marks',
+              'phosphorus, P\nrubidium, Rb ✓\nrhodium, Rh ✓\nStrontium, Sr ✓\nTellurium, Te\nphosphorus, P\nrubidium, Rb | ✓\nrhodium, Rh | ✓\nStrontium, Sr | ✓\nTellurium, Te\n\nMarking notes:\n0 or 1 tick - scores 0\n2 ticks – must be both correct to score 1\n3 ticks – all correct scores 2\n3 ticks – two correct scores 1\n3 ticks – one correct scores 0\n4 ticks – must have three correct ticks to score 1\n5 ticks - scores 0',
             markSchemeDiagrams: [],
           },
         ],
@@ -13549,8 +13516,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Reduction / redox',
-            markScheme:
-              'Marking points:\nreduction / redox\n\nAdditional guidance:\nReject deoxidation\n\nTotal: 1 mark',
+            markScheme: 'reduction / redox\n\nMarking notes:\nReject deoxidation',
             markSchemeDiagrams: [],
           },
         ],
@@ -13579,7 +13545,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'So the copper oxide completely reacts / to get maximum yield (of copper)',
             markScheme:
-              'Marking points:\nso the copper oxide completely reacts / to get maximum\nyield (of copper)\n\nAdditional guidance:\nallow so it completely reacts\nallow ‘so all the {metal/ copper} is extracted’\nallow so that all of the oxygen is removed (from the\ncopper) / so that copper oxide is fully reduced\nallow ‘so the reaction is complete’,\nignore ‘so there is enough carbon’\nreject so the carbon completely reacts\n\nTotal: 1 mark',
+              'so the copper oxide completely reacts / to get maximum yield (of copper)\n\nMarking notes:\nallow so it completely reacts\nallow ‘so all the {metal/ copper} is extracted’\nallow so that all of the oxygen is removed (from the copper) / so that copper oxide is fully reduced\nallow ‘so the reaction is complete’,\nignore ‘so there is enough carbon’\nreject so the carbon completely reacts',
             markSchemeDiagrams: [],
           },
         ],
@@ -13609,7 +13575,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including • {silver nitrate / solution} has ions (1) • {silver / solid / metal} has delocalised electrons (1) • {ions / electrons} move',
             markScheme:
-              'Marking points:\nA description including\n• {silver nitrate / solution} has ions (1)\n• {silver / solid / metal} has delocalised electrons\n(1)\n• {ions / electrons} move (1)\n\nAdditional guidance:\nreject silver nitrate has electrons {that move /\ndelocalised} for MP1\nallow {free / sea of} electrons\nreject silver has ions {that move / delocalised} for MP2\nallow charged particles move\nMP3 for idea of movement of charge (even if, for\nexample, MP1 and/or MP2 reversed or wrong)\n\nTotal: 3 marks',
+              'A description including\n• {silver nitrate / solution} has ions [1]\n• {silver / solid / metal} has delocalised electrons\n[1]\n• {ions / electrons} move [1]\n\nMarking notes:\nreject silver nitrate has electrons {that move / delocalised} for MP1\nallow {free / sea of} electrons\nreject silver has ions {that move / delocalised} for MP2\nallow charged particles move\nMP3 for idea of movement of charge (even if, for example, MP1 and/or MP2 reversed or wrong)',
             markSchemeDiagrams: [],
           },
         ],
@@ -13639,7 +13605,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • simple covalent / simple molecular (1) • (because) weak intermolecular forces (of attraction) (1) • (so) only a small / low amount of {energy/heat} is needed (to break these forces)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• simple covalent / simple molecular (1)\n• (because) weak intermolecular forces (of attraction)\n(1)\n• (so) only a small / low amount of {energy/heat} is\nneeded (to break these forces) (1)\n\nAdditional guidance:\nreject ionic / ions for MP1 & MP2 only\nignore covalent alone\nallow weak intermolecular bonds\nreject weak covalent bonds\nreject hydrogen bonds\nreject weak (intermolecular) forces between bonds\nignore less {energy / heat}\nreject breaking {covalent / ionic} bonds\n\nTotal: 3 marks',
+              'An explanation linking\n• simple covalent / simple molecular [1]\n• (because) weak intermolecular forces (of attraction)\n[1]\n• (so) only a small / low amount of {energy/heat} is needed (to break these forces) [1]\n\nMarking notes:\nreject ionic / ions for MP1 & MP2 only\nignore covalent alone\nallow weak intermolecular bonds\nreject weak covalent bonds\nreject hydrogen bonds\nreject weak (intermolecular) forces between bonds\nignore less {energy / heat}\nreject breaking {covalent / ionic} bonds',
             markSchemeDiagrams: [],
           },
         ],
@@ -13669,7 +13635,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C less less is the only correct answer A is incorrect as the particles will have less energy B is incorrect as the particles will move less D is incorrect as the particles will have less energy and move less',
             markScheme:
-              'Marking points:\nC less less is the only correct answer\nA is incorrect as the particles will have less energy\nB is incorrect as the particles will move less\nD is incorrect as the particles will have less energy and move less\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA is incorrect as the particles will have less energy\nB is incorrect as the particles will move less\nD is incorrect as the particles will have less energy and move less',
             markSchemeDiagrams: [],
           },
         ],
@@ -13699,7 +13665,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C B and D are not correct as the carbon dioxide would escape A is not correct as the bung would pop out and the carbon dioxide would escape',
             markScheme:
-              'Marking points:\nC\nB and D are not correct as the carbon dioxide would escape\nA is not correct as the bung would pop out and the carbon dioxide would escape\n\nTotal: 1 mark',
+              'Correct answer: C (B and D are not correct as the carbon dioxide would escape)\n\nMarking notes:\nA is not correct as the bung would pop out and the carbon dioxide would escape',
             markSchemeDiagrams: [],
           },
         ],
@@ -13727,8 +13693,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'Calcium carbonate',
-            markScheme:
-              'Marking points:\ncalcium carbonate\n\nAdditional guidance:\nallow CaCO3\n\nTotal: 1 mark',
+            markScheme: 'calcium carbonate\n\nMarking notes:\nallow CaCO3',
             markSchemeDiagrams: [],
           },
         ],
@@ -13758,7 +13723,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An answer linking any two from • so that the ammonia can {react with / dissolve in} the water (1) • (so) colour change seen (1) • hydroxide ions form',
             markScheme:
-              'Marking points:\nAn answer linking any two from\n• so that the ammonia can {react with / dissolve\nin} the water (1)\n• (so) colour change seen (1)\n• hydroxide ions form (1)\n\nAdditional guidance:\nallow ‘dampness’ for water\nallow ammonia is absorbed by water\nignore ammonia condenses on / sticks to paper\nignore any colour even if incorrect but reject bleach for MP2\nallow alkaline / basic solution formed\n\nTotal: 2 marks',
+              'An answer linking any two from\n• so that the ammonia can {react with / dissolve in} the water [1]\n• (so) colour change seen [1]\n• hydroxide ions form [1]\n\nMarking notes:\nallow ‘dampness’ for water\nallow ammonia is absorbed by water\nignore ammonia condenses on / sticks to paper\nignore any colour even if incorrect but reject bleach for MP2\nallow alkaline / basic solution formed',
             markSchemeDiagrams: [],
           },
         ],
@@ -13788,7 +13753,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C (NH4)2SO4 is the only correct answer A, B and D are incorrect as they are not the formula for ammonium sulfate',
             markScheme:
-              'Marking points:\nC (NH4)2SO4 is the only correct answer\nA, B and D are incorrect as they are not the formula for ammonium sulfate\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect as they are not the formula for ammonium sulfate',
             markSchemeDiagrams: [],
           },
         ],
@@ -13818,7 +13783,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • carbon dioxide becomes {useful/a desired product /no longer a waste product} (1) • so atom economy increases (to 100%)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• carbon dioxide becomes {useful/a desired product /no\nlonger a waste product} (1)\n• so atom economy increases (to 100%) (1)\n\nAdditional guidance:\nignore any increased atom economy less than 51%\n\nTotal: 2 marks',
+              'An explanation linking\n• carbon dioxide becomes {useful/a desired product /no longer a waste product} [1]\n• so atom economy increases (to 100%) [1]\n\nMarking notes:\nignore any increased atom economy less than 51%',
             markSchemeDiagrams: [],
           },
         ],
@@ -13848,7 +13813,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Gas substance • air hydrogen • natural gas nitrogen • sea water if two lines leave from a gas, no mark scored for that gas',
             markScheme:
-              'Marking points:\ngas substance\n• ai r\nhydrogen\n• na tural gas\nnitrogen\n• se a water\nif two lines leave from a gas, no mark scored for that gas\n\nTotal: 2 marks',
+              'gas substance\n• ai r\nhydrogen\n• na tural gas\nnitrogen\n• se a water\nif two lines leave from a gas, no mark scored for that gas',
             markSchemeDiagrams: [],
           },
         ],
@@ -13878,7 +13843,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '20265000 with or without working scores 2 101325 x 200 (1) = 20265000 (Pascals)',
             markScheme:
-              'Marking points:\n20265000 with or without\nworking scores 2\n101325 x 200 (1)\n= 20265000 (Pascals) (1)\n\nAdditional guidance:\nallow 20270000 / 20300000 for 2\n506.625/ 506.63/ 506.6/ 507 scores 1\n\nTotal: 2 marks',
+              '20265000 with or without\nworking scores 2\n101325 x 200 [1]\n= 20265000 (Pascals) [1]\n\nMarking notes:\nallow 20270000 / 20300000 for 2\n506.625/ 506.63/ 506.6/ 507 scores 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -13908,7 +13873,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Blue flame: hot(test) / very hot (1) lid: to stop {zinc oxide/ product} escaping',
             markScheme:
-              'Marking points:\nblue flame: hot(test) / very hot (1)\nlid: to stop {zinc oxide/ product} escaping (1)\n\nTotal: 2 marks',
+              'blue flame: hot(test) / very hot [1]\nlid: to stop {zinc oxide/ product} escaping [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -13938,7 +13903,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A bubble the gas through limewater, limewater turns cloudy The only correct answer is A B is not correct because test shows only an acidic gas C is not correct because test shows only that the gas does not support combustion D is not correct because test shows only an acidic gas',
             markScheme:
-              'Marking points:\nA bubble the gas through limewater, limewater turns cloudy\nThe only correct answer is A\nB is not correct because test shows only an acidic gas\nC is not correct because test shows only that the gas does not support\ncombustion\nD is not correct because test shows only an acidic gas\n\nTotal: 1 mark',
+              'Correct answer: A (bubble the gas through limewater, limewater turns cloudy)\n\nMarking notes:\nThe only correct answer is A\nB is not correct because test shows only an acidic gas\nC is not correct because test shows only that the gas does not support combustion\nD is not correct because test shows only an acidic gas',
             markSchemeDiagrams: [],
           },
         ],
@@ -13968,7 +13933,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A bubble the gas through limewater, limewater turns cloudy The only correct answer is A B is not correct because test shows only an acidic gas C is not correct because test shows only that the gas does not support combustion D is not correct because test shows only an acidic gas',
             markScheme:
-              'Marking points:\nA bubble the gas through limewater, limewater turns cloudy\nThe only correct answer is A\nB is not correct because test shows only an acidic gas\nC is not correct because test shows only that the gas does not\nsupport combustion\nD is not correct because test shows only an acidic gas\n\nTotal: 1 mark',
+              'Correct answer: A (bubble the gas through limewater, limewater turns cloudy)\n\nMarking notes:\nThe only correct answer is A\nB is not correct because test shows only an acidic gas\nC is not correct because test shows only that the gas does not support combustion\nD is not correct because test shows only an acidic gas',
             markSchemeDiagrams: [],
           },
         ],
@@ -13996,8 +13961,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: '8.000- 6.213 = (1.787) (g)',
-            markScheme:
-              'Marking points:\n8.000- 6.213 = (1.787) (g) (1)\n\nAdditional guidance:\nallow 1.8, 1.79\n\nTotal: 1 mark',
+            markScheme: '8.000- 6.213 = (1.787) (g) [1]\n\nMarking notes:\nallow 1.8, 1.79',
             markSchemeDiagrams: [],
           },
         ],
@@ -14027,7 +13991,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A some solid was lost from the crucible is the only correct answer B is incorrect because this would increase mass C is incorrect because this would not alter mass D is incorrect because this would increase mass',
             markScheme:
-              'Marking points:\nA some solid was lost from the crucible is the only correct answer\nB is incorrect because this would increase mass\nC is incorrect because this would not alter mass\nD is incorrect because this would increase mass\n\nTotal: 1 mark',
+              'Correct answer: A\n\nMarking notes:\nB is incorrect because this would increase mass\nC is incorrect because this would not alter mass\nD is incorrect because this would increase mass',
             markSchemeDiagrams: [],
           },
         ],
@@ -14057,7 +14021,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description linking • (bubble gas through) limewater (1) • (limewater) turns {milky / cloudy / white precipitate}',
             markScheme:
-              'Marking points:\nA description linking\n• (bubble gas through)\nlimewater (1)\n• (limewater) turns {milky /\ncloudy / white precipitate}\n(1)\n\nAdditional guidance:\nsecond mark\ndependent on first\nignore lit splint goes\nout\n\nTotal: 2 marks',
+              'A description linking\n• (bubble gas through)\nlimewater [1]\n• (limewater) turns {milky / cloudy / white precipitate}\n[1]\n\nMarking notes:\nsecond mark dependent on first\nignore lit splint goes out',
             markSchemeDiagrams: [],
           },
         ],
@@ -14086,7 +14050,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Barium and sulfur',
             markScheme:
-              'Marking points:\nbarium and sulfur\nNumber | guidance\n\nAdditional guidance:\nboth elements must be\npresent for the mark\nallow Ba and S\nreject sulfide/sulfate\nreject if any other elements\nincluded\n\nTotal: 1 mark',
+              'barium and sulfur\nNumber | guidance\n\nMarking notes:\nboth elements must be present for the mark\nallow Ba and S\nreject sulfide/sulfate\nreject if any other elements included',
             markSchemeDiagrams: [],
           },
         ],
@@ -14116,7 +14080,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking one of the following pairs of points • wear gloves (1) • {so does not contact/to protect your} skin (1) OR • wear goggles (1) • {so does not contact/to protect} the eyes (1) OR • use in fume cupboard / mask (1) • so you do not inhale it',
             markScheme:
-              'Marking points:\nAn explanation linking one of the\nfollowing pairs of points\n• wear gloves (1)\n• {so does not contact/to protect\nyour} skin (1)\nOR\n• wear goggles (1)\n• {so does not contact/to\nprotect} the eyes (1)\nOR\n• use in fume cupboard / mask\n(1)\n• so you do not inhale it (1)\nsecond mark\ndependent on first\nignore\nprotective/safety\nclothing\n\nTotal: 2 marks',
+              'An explanation linking one of the\nfollowing pairs of points\n• wear gloves [1]\n• {so does not contact/to protect\nyour} skin [1]\nOR\n• wear goggles [1]\n• {so does not contact/to\nprotect} the eyes [1]\nOR\n• use in fume cupboard / mask\n[1]\n• so you do not inhale it [1]\nsecond mark\ndependent on first\nignore\nprotective/safety\nclothing',
             markSchemeDiagrams: [],
           },
         ],
@@ -14144,8 +14108,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Barium sulfate',
-            markScheme:
-              'Marking points:\nbarium sulfate\n\nAdditional guidance:\ndo not allow barium sulfide\n\nTotal: 1 mark',
+            markScheme: 'barium sulfate\n\nMarking notes:\ndo not allow barium sulfide',
             markSchemeDiagrams: [],
           },
         ],
@@ -14175,7 +14138,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'lilac → potassium, K+ (1); orange-red → calcium, Ca2+ (1); red → lithium, Li+ (1)',
             markScheme:
-              'Marking points:\nlilac → potassium, K+ (1); orange-red → calcium, Ca2+ (1); red → lithium, Li+ (1)\n\nAdditional guidance:\nif more than one line comes from any box, ignore\nthese lines\n\nTotal: 3 marks',
+              'lilac → potassium, K+ [1]; orange-red → calcium, Ca2+ [1]; red → lithium, Li+ [1]\n\nMarking notes:\nif more than one line comes from any box, ignore these lines',
             markSchemeDiagrams: [],
           },
         ],
@@ -14205,7 +14168,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C hydrogen is the only correct answer A, B and D are incorrect because hydrogen is formed when sodium reacts with water',
             markScheme:
-              'Marking points:\nC hydrogen is the only correct answer\nA, B and D are incorrect because hydrogen is formed when sodium reacts with water\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect because hydrogen is formed when sodium reacts with water',
             markSchemeDiagrams: [],
           },
         ],
@@ -14234,7 +14197,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'A description to include: • loses electron(s) (1) • {one / an} (electron)',
             markScheme:
-              'Marking points:\nA description to include:\n• loses electron(s) (1)\n• {one / an} (electron) (1)\n\nAdditional guidance:\nreject shares electron(s) for MP1 and MP2\nignore mention of any bonding type\nallow {transfers / donates / gives away}\nelectron(s)\n\nTotal: 2 marks',
+              'A description to include:\n• loses electron(s) [1]\n• {one / an} (electron) [1]\n\nMarking notes:\nreject shares electron(s) for MP1 and MP2\nignore mention of any bonding type\nallow {transfers / donates / gives away} electron(s)',
             markSchemeDiagrams: [],
           },
         ],
@@ -14264,7 +14227,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C soft, low is the only correct answer A, B and D are incorrect because alkali metals are soft with low melting points',
             markScheme:
-              'Marking points:\nC soft, low is the only correct answer\nA, B and D are incorrect because alkali metals are soft with low melting points\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect because alkali metals are soft with low melting points',
             markSchemeDiagrams: [],
           },
         ],
@@ -14294,7 +14257,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An answer including any two from • metal melts / forms a ball (1) • effervescence / fizzing / bubbles (1) • metal floats (1) • metal moves (1) • metal ignites (1) • metal disappears (1) • metal explodes (1) • (lilac / purple) flame (1) • white smoke',
             markScheme:
-              'Marking points:\nAn answer including any two from\n• metal melts / forms a ball (1)\n• effervescence / fizzing / bubbles (1)\n• metal floats (1)\n• metal moves (1)\n• metal ignites (1)\n• metal disappears (1)\n• metal explodes (1)\n• (lilac / purple) flame (1)\n• white smoke (1)\n\nAdditional guidance:\nignore (named) gas(es)\nallow metal dissolves\nallow spits\nallow ‘coloured’ flame\nreject incorrect colours\nignore sparks\nignore any temperature changes\n\nTotal: 2 marks',
+              'An answer including any two from\n• metal melts / forms a ball [1]\n• effervescence / fizzing / bubbles [1]\n• metal floats [1]\n• metal moves [1]\n• metal ignites [1]\n• metal disappears [1]\n• metal explodes [1]\n• (lilac / purple) flame [1]\n• white smoke [1]\n\nMarking notes:\nignore (named) gas(es)\nallow metal dissolves\nallow spits\nallow ‘coloured’ flame\nreject incorrect colours\nignore sparks\nignore any temperature changes',
             markSchemeDiagrams: [],
           },
         ],
@@ -14323,7 +14286,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '132.905 (1) 6.02 x 1023 = 2.208 x 10-22 (g) (1)',
             markScheme:
-              'Marking points:\n132.905 (1)\n6.02 x 1023\n= 2.208 x 10-22 (g) (1)\n\nAdditional guidance:\nan answer of 2.20772425249 x 10-22 to 2 or more sig\nfigs with or without working (2)\nallow 2 or more sig fig\nallow 6.02 x 1023 = 4.5296 x 1021 (1)\n132.905\nallow 132.905 x 6.02 x 1023 = 8.000881 x 1025 (1)\n\nTotal: 2 marks',
+              '132.905 [1]\n6.02 x 1023\n= 2.208 x 10-22 (g) [1]\n\nMarking notes:\nan answer of 2.20772425249 x 10-22 to 2 or more sig figs with or without working (2)\nallow 2 or more sig fig\nallow 6.02 x 1023 = 4.5296 x 1021 (1)\n132.905\nallow 132.905 x 6.02 x 1023 = 8.000881 x 1025 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -14351,7 +14314,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'Bromine',
-            markScheme: 'Marking points:\nbromine\n\nTotal: 1 mark',
+            markScheme: 'bromine',
             markSchemeDiagrams: [],
           },
         ],
@@ -14381,7 +14344,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'mass of potassium = 164 (g) AND mass of bromine = 336 (g) with or without working scores 3 potassium : 32.8 x 500 (1) 100 = 164 (g) (1) bromine : 500 – 164 = 336 g (1)',
             markScheme:
-              'Marking points:\nmass of potassium = 164 (g) AND\nmass of bromine = 336 (g)\nwith or without working scores 3\npotassium :\n32.8 x 500 (1)\n100\n= 164 (g) (1)\nbromine :\n500 – 164 = 336 g (1)\n\nAdditional guidance:\nmass of potassium = 164 (g) OR\nmass of bromine = 336 (g)\nwith or without working scores 2\nIf answers on answer line are the wrong way round\nwith or without working, score 2 marks\nIf 164 or 336 appear on the incorrect final answer\nline, score 1\necf for correct evaluation of a percentage\nfor bromine allow 100 – 32.8 = 67.2\n67.2 x 500 = 336\n100\n\nTotal: 3 marks',
+              'mass of potassium = 164 (g) AND\nmass of bromine = 336 (g)\nwith or without working scores 3\npotassium :\n32.8 x 500 [1]\n100\n= 164 (g) [1]\nbromine :\n500 – 164 = 336 g [1]\n\nMarking notes:\nmass of potassium = 164 (g) OR mass of bromine = 336 (g) with or without working scores 2\nIf answers on answer line are the wrong way round with or without working, score 2 marks\nIf 164 or 336 appear on the incorrect final answer line, score 1\necf for correct evaluation of a percentage for bromine allow 100 – 32.8 = 67.2\n67.2 x 500 = 336\n100',
             markSchemeDiagrams: [],
           },
         ],
@@ -14411,7 +14374,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '{dip/put} flame test wire into dilute hydrochloric acid, (1) then into {substance / ion}',
             markScheme:
-              'Marking points:\n{dip/put} flame test wire into dilute hydrochloric\nacid, (1)\nthen into {substance / ion} (1)\n\nAdditional guidance:\nallow dip wire into water\nmark independently\nignore metal in place of substance\nignore use of spatula\nOR\nmake solution of substance (1)\ndip {wire / splint} into solution (1)\n\nTotal: 2 marks',
+              '{dip/put} flame test wire into dilute hydrochloric acid, [1]\nthen into {substance / ion} [1]\n\nMarking notes:\nallow dip wire into water\nmark independently\nignore metal in place of substance\nignore use of spatula\nOR make solution of substance (1) dip {wire / splint} into solution (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -14440,7 +14403,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'One mark for each line',
             markScheme:
-              'Marking points:\none mark for each line\n\nAdditional guidance:\ndo not award mark if more than one line join a left\nhand box with those on the right\n\nTotal: 3 marks',
+              'one mark for each line\n\nMarking notes:\ndo not award mark if more than one line join a left hand box with those on the right',
             markSchemeDiagrams: [],
           },
         ],
@@ -14468,8 +14431,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'ammonia',
-            markScheme:
-              'Marking points:\nammonia\n\nAdditional guidance:\nallow NH3 / NH3\nreject ammonium / NH3\n\nTotal: 1 mark',
+            markScheme: 'ammonia\n\nMarking notes:\nallow NH3 / NH3\nreject ammonium / NH3',
             markSchemeDiagrams: [],
           },
         ],
@@ -14499,7 +14461,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking one pair from: • use a (nichrome) wire instead of a wooden splint (1) • so the wood does not burn / as the wire will not interfere with the flame colour (1) OR • leave the wooden splint to soak in water longer (1) • so that the wooden splint does not burn when testing the sample',
             markScheme:
-              'Marking points:\nAn explanation linking one pair from:\n• use a (nichrome) wire instead of a wooden splint (1)\n• so the wood does not burn / as the wire will not\ninterfere with the flame colour (1)\nOR\n• leave the wooden splint to soak in water longer (1)\n• so that the wooden splint does not burn when\ntesting the sample (1)\n\nAdditional guidance:\nallow metal loop / metal rod / platinum loop /\n(metal) inoculating loop\nallow use hydrochloric acid (instead of water) (1)\nso that the sample vaporises more easily (1)\nignore (use hydrochloric acid) to remove\nimpurities / sterilise\nignore use a photometer\n\nTotal: 2 marks',
+              'An explanation linking one pair from:\n• use a (nichrome) wire instead of a wooden splint [1]\n• so the wood does not burn / as the wire will not interfere with the flame colour [1]\nOR\n• leave the wooden splint to soak in water longer [1]\n• so that the wooden splint does not burn when\ntesting the sample [1]\n\nMarking notes:\nallow metal loop / metal rod / platinum loop / (metal) inoculating loop\nallow use hydrochloric acid (instead of water) (1) so that the sample vaporises more easily (1)\nignore (use hydrochloric acid) to remove impurities / sterilise\nignore use a photometer',
             markSchemeDiagrams: [],
           },
         ],
@@ -14529,7 +14491,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B lilac is the only correct answer A is incorrect as this is the colour for copper C is incorrect as this is the colour for calcium D is incorrect as this is the colour for lithium',
             markScheme:
-              'Marking points:\nB lilac is the only correct answer\nA is incorrect as this is the colour for copper\nC is incorrect as this is the colour for calcium\nD is incorrect as this is the colour for lithium\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA is incorrect as this is the colour for copper\nC is incorrect as this is the colour for calcium\nD is incorrect as this is the colour for lithium',
             markSchemeDiagrams: [],
           },
         ],
@@ -14559,7 +14521,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including : • add (dilute) nitric acid (1) • add silver nitrate (solution) (1) • a white precipitate',
             markScheme:
-              'Marking points:\nA description including :\n• add (dilute) nitric acid (1)\n• add silver nitrate (solution) (1)\n• a white precipitate (1)\n\nAdditional guidance:\nignore warming\nreject hydrochloric acid /sulfuric acid for MP1\nMP3 is dependent on addition of silver nitrate\n\nTotal: 3 marks',
+              'A description including :\n• add (dilute) nitric acid [1]\n• add silver nitrate (solution) [1]\n• a white precipitate [1]\n\nMarking notes:\nignore warming\nreject hydrochloric acid /sulfuric acid for MP1\nMP3 is dependent on addition of silver nitrate',
             markSchemeDiagrams: [],
           },
         ],
@@ -14589,7 +14551,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • Hold the wire in the flame / at the tip of the (blue) cone (1) • (as) it is hotter',
             markScheme:
-              'Marking points:\nAn explanation linking\n• Hold the wire in the flame / at the tip of the\n(blue) cone (1)\n• (as) it is hotter (1)\n\nAdditional guidance:\nif the wire has been placed in the flame then any colour of\nflame is allowed.\nif the wire has not been placed in the flame then allow use of\na blue/roaring flame/open air hole, but NOT any other\nspecified colours of roaring flame.\n\nTotal: 2 marks',
+              'An explanation linking\n• Hold the wire in the flame / at the tip of the (blue) cone [1]\n• (as) it is hotter [1]\n\nMarking notes:\nif the wire has been placed in the flame then any colour of flame is allowed. if the wire has not been placed in the flame then allow use of a blue/roaring flame/open air hole, but NOT any other specified colours of roaring flame.',
             markSchemeDiagrams: [],
           },
         ],
@@ -14619,7 +14581,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B chlorine is the only correct answer A, C and D are incorrect because only chlorine is green',
             markScheme:
-              'Marking points:\nB chlorine is the only correct answer\nA, C and D are incorrect because only chlorine is green\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect because only chlorine is green',
             markSchemeDiagrams: [],
           },
         ],
@@ -14647,7 +14609,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: '• catalyst (1) • unchanged',
-            markScheme: 'Marking points:\n• catalyst (1)\n• unchanged (1)\n\nTotal: 2 marks',
+            markScheme: '• catalyst [1]\n• unchanged [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -14677,7 +14639,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B chlorine is the only correct answer. A, C and D are incorrect because only chlorine bleaches litmus',
             markScheme:
-              'Marking points:\nB chlorine is the only correct answer.\nA, C and D are incorrect because only chlorine bleaches litmus\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect because only chlorine bleaches litmus',
             markSchemeDiagrams: [],
           },
         ],
@@ -14707,7 +14669,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '2.20 with or without working scores (2) • 5(.000) – 2.8(00) = 2.2(00) (1) • = 2.20',
             markScheme:
-              'Marking points:\n2.20 with or without working scores (2)\n• 5(.000) – 2.8(00) = 2.2(00) (1)\n• = 2.20 (1)\n\nAdditional guidance:\nreject additional processing for MP1 (e.g 5 – 2.8 = 2.2 then 2.2 = 0.0220)\n100\ndoes not score MP1 – additional process of dividing by 100\ndoes not score MP2 - using a number not in the question\nfor MP2 final answer must be to 3sf, correct evaluation of expression using\nonly numbers from the question\n2.2 / 2.200 scores 1 mark\n5.000 = 1.79 scores 1 mark\n2.800\n2.800 = 0.560 scores 1 mark [0.56 = 0]\n5.000\n5.000 x 2.800 = 14.0 scores 1 mark [14 = 0]\n5.000 + 2.800 = 7.80 scores 1 mark [7.8 = 0]\n\nTotal: 2 marks',
+              '2.20 with or without working scores [2]\n• 5(.000) – 2.8(00) = 2.2(00) [1]\n• = 2.20 [1]\n\nMarking notes:\nreject additional processing for MP1 (e.g 5 – 2.8 = 2.2 then 2.2 = 0.0220)\n100 does not score MP1 – additional process of dividing by 100 does not score MP2 - using a number not in the question for MP2 final answer must be to 3sf, correct evaluation of expression using only numbers from the question\n2.2 / 2.200 scores 1 mark\n5.000 = 1.79 scores 1 mark\n2.800\n2.800 = 0.560 scores 1 mark [0.56 = 0]\n5.000\n5.000 x 2.800 = 14.0 scores 1 mark [14 = 0]\n5.000 + 2.800 = 7.80 scores 1 mark [7.8 = 0]',
             markSchemeDiagrams: [],
           },
         ],
@@ -14736,7 +14698,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'An explanation linking • plants (1) • (produces oxygen by) photosynthesis',
             markScheme:
-              'Marking points:\nan explanation linking\n• plants (1)\n• (produces oxygen by) photosynthesis (1)\n\nAdditional guidance:\nallow cyanobacteria / stromatolites\nallow ‘photosynthetic organisms’ = 2 marks\n\nTotal: 2 marks',
+              'an explanation linking\n• plants [1]\n• (produces oxygen by) photosynthesis [1]\n\nMarking notes:\nallow cyanobacteria / stromatolites\nallow ‘photosynthetic organisms’ = 2 marks',
             markSchemeDiagrams: [],
           },
         ],
@@ -14766,7 +14728,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A blue-green B is incorrect as potassium gives a lilac flame C is incorrect as calcium gives an orange-red flame D is incorrect as sodium gives a yellow flame',
             markScheme:
-              'Marking points:\nA blue-green\nB is incorrect as potassium gives a lilac flame\nC is incorrect as calcium gives an orange-red flame\nD is incorrect as sodium gives a yellow flame\n\nTotal: 1 mark',
+              'Correct answer: A (blue-green)\n\nMarking notes:\nB is incorrect as potassium gives a lilac flame\nC is incorrect as calcium gives an orange-red flame\nD is incorrect as sodium gives a yellow flame',
             markSchemeDiagrams: [],
           },
         ],
@@ -14795,7 +14757,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'More {accurate / sensitive / reliable}',
             markScheme:
-              'Marking points:\nmore {accurate / sensitive /\nreliable}\n\nAdditional guidance:\nrequires no\njudgement / can be\nquantitative\n\nTotal: 1 mark',
+              'more {accurate / sensitive / reliable}\n\nMarking notes:\nrequires no judgement / can be quantitative',
             markSchemeDiagrams: [],
           },
         ],
@@ -14824,7 +14786,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Use a fume cupboard',
             markScheme:
-              'Marking points:\nuse a fume cupboard\n\nAdditional guidance:\nignore wear PPE / masks\nignore wear goggles / gloves\n\nTotal: 1 mark',
+              'use a fume cupboard\n\nMarking notes:\nignore wear PPE / masks\nignore wear goggles / gloves',
             markSchemeDiagrams: [],
           },
         ],
@@ -14854,7 +14816,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • {carbon dioxide / water} produced (1) • (the gases) absorb heat radiated from earth (1) re-radiate heat back into the atmosphere (1) num',
             markScheme:
-              'Marking points:\nAn explanation linking\n• {carbon dioxide / water} produced (1)\n• (the gases) absorb heat radiated from\nearth (1)\nre-radiate heat back into the atmosphere\n(1)\nallow formula\nallow traps the heat\nnum\n\nTotal: 3 marks',
+              'An explanation linking\n• {carbon dioxide / water} produced [1]\n• (the gases) absorb heat radiated from\nearth [1]\nre-radiate heat back into the atmosphere\n[1]\nallow formula\nallow traps the heat\nnum',
             markSchemeDiagrams: [],
           },
         ],
@@ -14884,7 +14846,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • use of glowing splint (1) • (glowing splint) relights',
             markScheme:
-              'Marking points:\nA description to include\n• use of glowing splint (1)\n• (glowing splint) relights (1)\n\nAdditional guidance:\n2nd mark dependent on correct test\n\nTotal: 2 marks',
+              'A description to include\n• use of glowing splint [1]\n• (glowing splint) relights [1]\n\nMarking notes:\n2nd mark dependent on correct test',
             markSchemeDiagrams: [],
           },
         ],
@@ -14913,7 +14875,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Ag+ + Cl- → AgCl (2)',
             markScheme:
-              'Marking points:\nAg+ + Cl- → AgCl (2)\n\nAdditional guidance:\nAg+ + Cl- → (1)\n→ AgCl (1)\nallow (1) max for equation with no ionic charges\n\nTotal: 2 marks',
+              'Ag+ + Cl- → AgCl [2]\n\nMarking notes:\nAg+ + Cl- → (1)\n→ AgCl (1)\nallow (1) max for equation with no ionic charges',
             markSchemeDiagrams: [],
           },
         ],
@@ -14943,7 +14905,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A argon This is the only correct answer. B is incorrect because butane is not found in the air C is incorrect because chlorine is not found in the air D is incorrect because hydrogen is only found in the air in extremely small amounts',
             markScheme:
-              'Marking points:\nA argon This is the only correct answer.\nB is incorrect because butane is not found in the air\nC is incorrect because chlorine is not found in the air\nD is incorrect because hydrogen is only found in the air in\nextremely small amounts\n\nTotal: 1 mark',
+              'Correct answer: A\n\nMarking notes:\nB is incorrect because butane is not found in the air\nC is incorrect because chlorine is not found in the air\nD is incorrect because hydrogen is only found in the air in extremely small amounts',
             markSchemeDiagrams: [],
           },
         ],
@@ -14971,8 +14933,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'C 21 This is the only correct answer. A, B and D are incorrect',
-            markScheme:
-              'Marking points:\nC 21 This is the only correct answer.\nA, B and D are incorrect\n\nTotal: 1 mark',
+            markScheme: 'Correct answer: C\n\nMarking notes:\nA, B and D are incorrect',
             markSchemeDiagrams: [],
           },
         ],
@@ -14999,8 +14960,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Carbon dioxide',
-            markScheme:
-              'Marking points:\ncarbon dioxide\n\nAdditional guidance:\nallow CO2\n\nTotal: 1 mark',
+            markScheme: 'carbon dioxide\n\nMarking notes:\nallow CO2',
             markSchemeDiagrams: [],
           },
         ],
@@ -15030,7 +14990,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking any two • Earth cooled (1) • water (vapour) condensed (1) • oceans formed /seas formed/ rainfall',
             markScheme:
-              'Marking points:\nAn explanation linking any two\n• Earth cooled (1)\n• water (vapour) condensed\n(1)\n• oceans formed /seas\nformed/ rainfall (1)\n\nAdditional guidance:\nallow temperature decreased\n\nTotal: 2 marks',
+              'An explanation linking any two\n• Earth cooled [1]\n• water (vapour) condensed\n[1]\n• oceans formed /seas\nformed/ rainfall [1]\n\nMarking notes:\nallow temperature decreased',
             markSchemeDiagrams: [],
           },
         ],
@@ -15060,7 +15020,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including • put (clean) wire into solid (1) • hold (wire) in (Bunsen) flame',
             markScheme:
-              'Marking points:\nA description including\n• put (clean) wire into solid (1)\n• hold (wire) in (Bunsen) flame\n(1)\n\nAdditional guidance:\nput (damp) splint into solid (1)\nhold splint in (Bunsen) flame\n(1)\nignore: hold over flame\nreject use of yellow flame\n\nTotal: 2 marks',
+              'A description including\n• put (clean) wire into solid [1]\n• hold (wire) in (Bunsen) flame\n[1]\n\nMarking notes:\nput (damp) splint into solid (1) hold splint in (Bunsen) flame (1)\nignore: hold over flame\nreject use of yellow flame',
             markSchemeDiagrams: [],
           },
         ],
@@ -15090,7 +15050,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Metal ion flame colour green calcium • yellow lilac potassium • orange-red blue-green Each line 1 mark Do not award mark if more than one line join the left hand boxes with those on the right',
             markScheme:
-              'Marking points:\nmetal ion flame colour\ngree n\n• calcium y ell ow\nli lac\n• potassium o ran ge-red\nb lue -green\nEach line 1 mark\nDo not award mark if more than one line join the left hand\nboxes with those on the right\n\nTotal: 2 marks',
+              'metal ion flame colour\ngree n\n• calcium y ell ow\nli lac\n• potassium o ran ge-red\nb lue -green\nEach line 1 mark\nDo not award mark if more than one line join the left hand boxes with those on the right',
             markSchemeDiagrams: [],
           },
         ],
@@ -15120,7 +15080,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Final answer of 0.3 with or without working scores 3 MP1 : conversion of time from minutes into seconds 5 x 60 = 300 (seconds) (1) MP2 : rate = volume / time rate = 90 (1) 300 MP3 : evaluation of the fraction = 0.3 (cm3 s-1)',
             markScheme:
-              'Marking points:\nfinal answer of 0.3 with or\nwithout working scores 3\nMP1 : conversion of time from\nminutes into seconds\n5 x 60 = 300 (seconds) (1)\nMP2 : rate = volume / time\nrate = 90 (1)\n300\nMP3 : evaluation of the fraction\n= 0.3 (cm3 s-1) (1)\n\nAdditional guidance:\nallow\n90/5 (1)\n90/5 = 18 (2)\n300/90 = 3.33 (2)\n5/90 = 0.0556 (1)\n\nTotal: 3 marks',
+              'final answer of 0.3 with or without working scores 3\nMP1 : conversion of time from\nminutes into seconds\n5 x 60 = 300 (seconds) [1]\nMP2 : rate = volume / time\nrate = 90 [1]\n300\nMP3 : evaluation of the fraction\n= 0.3 (cm3 s-1) [1]\n\nMarking notes:\nallow\n90/5 (1)\n90/5 = 18 (2)\n300/90 = 3.33 (2)\n5/90 = 0.0556 (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -15149,7 +15109,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'flame photometer (1)',
             markScheme:
-              'Marking points:\nflame photometer (1)\n\nAdditional guidance:\nallow any suitable method except flame test\n\nTotal: 1 mark',
+              'flame photometer [1]\n\nMarking notes:\nallow any suitable method except flame test',
             markSchemeDiagrams: [],
           },
         ],
@@ -15177,8 +15137,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: '2 CaCO3 + Mg2+ → CaMg(CO3)2 + Ca2+ 2 (1) Mg2+ (1)',
-            markScheme:
-              'Marking points:\n2 CaCO3 + Mg2+ → CaMg(CO3)2 + Ca2+\n2 (1)\nMg2+ (1)\n\nTotal: 2 marks',
+            markScheme: '2 CaCO3 + Mg2+ → CaMg(CO3)2 + Ca2+\n2 [1]\nMg2+ [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -15208,7 +15167,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include any three from ignore floats/ sinks/ on surface of water • metal disappears (1) allow dissolves/gets smaller • metal moves around (1) • fizzing/ effervescence/ bubbling (1) ignore gas / smoke / steam / water vapour / hydrogen • (any colour) flame (1) • explodes/reacts violently (1) allow forms a ball / melts',
             markScheme:
-              'Marking points:\nA description to include any three from\n• metal disappears (1)\n• metal moves around (1)\n• fizzing/ effervescence/ bubbling (1)\n• (any colour) flame (1)\n• explodes/reacts violently (1)\nignore floats/ sinks/ on surface of water\nallow dissolves/gets smaller\nignore gas / smoke / steam / water vapour / hydrogen\nallow forms a ball / melts\n\nTotal: 3 marks',
+              'A description to include any three from\n• metal disappears [1]\n• metal moves around [1]\n• fizzing/ effervescence/ bubbling [1]\n• (any colour) flame [1]\n• explodes/reacts violently [1]\nignore floats/ sinks/ on surface of water\nallow dissolves/gets smaller\nignore gas / smoke / steam / water vapour / hydrogen\nallow forms a ball / melts',
             markSchemeDiagrams: [],
           },
         ],
@@ -15238,7 +15197,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C rubidium atoms outer electrons are further from the nucleus than potassium atoms is the only correct answer. A, B and D are true but does not affect the reactivity',
             markScheme:
-              'Marking points:\nC rubidium atoms outer electrons are further from the nucleus than potassium atoms is the only correct\nanswer.\nA, B and D are true but does not affect the reactivity\n\nTotal: 1 mark',
+              'Correct answer: C (rubidium atoms outer electrons are further from the nucleus than potassium atoms is the only correct)\n\nMarking notes:\nanswer.\nA, B and D are true but does not affect the reactivity',
             markSchemeDiagrams: [],
           },
         ],
@@ -15268,7 +15227,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '4.08 as final answer with or without working scores 4 • moles Rb = 8.5/85 (= 0.1 mol) (1) • moles RbOH = 0.1 mol (1) • mass RbOH = 0.1 x 102 (=10.2 g) (1) • conc = 10.2/2.5 (= 4.08 gdm-3) (1) OR • 2Rb → 2 RbOH/ 1:1 ratio (1) • 85 (x2) (g) → 102 (x2) (g) (1) • 8.5 (g) → 10.2 (g) (1) • conc = 10.2/2.5 (= 4.08 gdm-3)',
             markScheme:
-              'Marking points:\n4.08 as final answer with or without working scores 4\n• moles Rb = 8.5/85 (= 0.1 mol) (1)\n• moles RbOH = 0.1 mol (1)\n• mass RbOH = 0.1 x 102 (=10.2 g) (1)\n• conc = 10.2/2.5 (= 4.08 gdm-3) (1)\nOR\n• 2Rb → 2 RbOH/ 1:1 ratio (1)\n• 85 (x2) (g) → 102 (x2) (g) (1)\n• 8.5 (g) → 10.2 (g) (1)\n• conc = 10.2/2.5 (= 4.08 gdm-3) (1)\n\nAdditional guidance:\nallow 8.5/ 2.5 (=3.4) to score MP4\nworking leading to 10.2 will score 3\n\nTotal: 4 marks',
+              '4.08 as final answer with or without working scores 4\n• moles Rb = 8.5/85 (= 0.1 mol) [1]\n• moles RbOH = 0.1 mol [1]\n• mass RbOH = 0.1 x 102 (=10.2 g) [1]\n• conc = 10.2/2.5 (= 4.08 gdm-3) [1]\nOR\n• 2Rb → 2 RbOH/ 1:1 ratio [1]\n• 85 (x2) (g) → 102 (x2) (g) [1]\n• 8.5 (g) → 10.2 (g) [1]\n• conc = 10.2/2.5 (= 4.08 gdm-3) [1]\n\nMarking notes:\nallow 8.5/ 2.5 (=3.4) to score MP4 working leading to 10.2 will score 3',
             markSchemeDiagrams: [],
           },
         ],
@@ -15298,7 +15257,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               '(NH4)2CO3 + 2RbOH → Rb2CO3 + 2NH3 + 2H2O (3) Four formulae on correct side of equation (regardless of any other formulae, correct or otherwise) (1) Equation with all five formulae and no others (2) Fully correct balanced equation (3) do not penalise incorrect subscripts/ superscripts/ small letters/ capital letters. Ignore state symbols.',
             markScheme:
-              'Marking points:\n(NH4)2CO3 + 2RbOH → Rb2CO3 + 2NH3 + 2H2O (3)\nFour formulae on correct side of equation (regardless of any other formulae, correct or otherwise) (1)\nEquation with all five formulae and no others (2)\nFully correct balanced equation (3)\ndo not penalise incorrect subscripts/ superscripts/ small letters/ capital letters. Ignore state symbols.\n\nTotal: 3 marks',
+              '(NH4)2CO3 + 2RbOH → Rb2CO3 + 2NH3 + 2H2O [3]\nFour formulae on correct side of equation (regardless of any other formulae, correct or otherwise) [1]\nEquation with all five formulae and no others [2]\nFully correct balanced equation [3]\ndo not penalise incorrect subscripts/ superscripts/ small letters/ capital letters. Ignore state symbols.',
             markSchemeDiagrams: [],
           },
         ],
@@ -15327,7 +15286,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'MP1 : 21 (1) (=0.21) 100 MP2 : 0.21 x 300 (1) (= 63) (cm3)',
             markScheme:
-              'Marking points:\nMP1 : 21 (1) (=0.21)\n100\nMP2 : 0.21 x 300 (1)\n(= 63) (cm3)\n\nAdditional guidance:\n63 (cm3) with no working scores 2 marks\n300/4.76 = 63 (2)\n300/4.8 = 62.5 (2)\nallow 21 x 300 (1) (= 6300)\nallow 300 (1) (= 3)\n100\n\nTotal: 2 marks',
+              'MP1 : 21 [1] (=0.21)\n100\nMP2 : 0.21 x 300 [1]\n(= 63) (cm3)\n\nMarking notes:\n63 (cm3) with no working scores 2 marks\n300/4.76 = 63 (2)\n300/4.8 = 62.5 (2)\nallow 21 x 300 (1) (= 6300)\nallow 300 (1) (= 3)\n100',
             markSchemeDiagrams: [],
           },
         ],
@@ -15357,7 +15316,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B a glowing splint will relight when placed in the gas is the only correct answer A describes the test for carbon dioxide C describes the test for hydrogen D describes the test for an alkaline gas such as ammonia',
             markScheme:
-              'Marking points:\nB a glowing splint will relight when placed in the gas is the only correct answer\nA describes the test for carbon dioxide\nC describes the test for hydrogen\nD describes the test for an alkaline gas such as ammonia\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA describes the test for carbon dioxide\nC describes the test for hydrogen\nD describes the test for an alkaline gas such as ammonia',
             markSchemeDiagrams: [],
           },
         ],
@@ -15387,7 +15346,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C yellow-green red-brown is the only correct answer A gives the colours for iodine vapour and chlorine gas B gives the colours for solid iodine and iodine vapour D gives the colours for bromine liquid and iodine vapour',
             markScheme:
-              'Marking points:\nC yellow-green red-brown is the only correct answer\nA gives the colours for iodine vapour and chlorine gas\nB gives the colours for solid iodine and iodine vapour\nD gives the colours for bromine liquid and iodine vapour\n\nTotal: 1 mark',
+              'Correct answer: C\n\nMarking notes:\nA gives the colours for iodine vapour and chlorine gas\nB gives the colours for solid iodine and iodine vapour\nD gives the colours for bromine liquid and iodine vapour',
             markSchemeDiagrams: [],
           },
         ],
@@ -15417,7 +15376,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation to include any two linked pairs combustion/ burning of fossil fuels (1) {increases/ gives out} carbon dioxide (1) respiration (1) increases carbon dioxide (1) increases in sea temperature (1) release of (dissolved) carbon dioxide (1) photosynthesis (1) {absorbs/ takes in/ reduces} carbon dioxide (1) carbon dioxide (dissolves) into the sea (1) carbon dioxide decreases (1) volcanic emissions (1) releases carbon dioxide (1) deforestation means less photosynthesis (1) carbon dioxide increases (1) use of alternative energy/ electric cars (1) less carbon dioxide release',
             markScheme:
-              'Marking points:\nAn explanation to include any two linked pairs\ncombustion/ burning of fossil fuels (1)\n{increases/ gives out} carbon dioxide (1)\nrespiration (1)\nincreases carbon dioxide (1)\nincreases in sea temperature (1)\nrelease of (dissolved) carbon dioxide (1)\nphotosynthesis (1)\n{absorbs/ takes in/ reduces} carbon dioxide (1)\ncarbon dioxide (dissolves) into the sea (1)\ncarbon dioxide decreases (1)\nvolcanic emissions (1)\nreleases carbon dioxide (1)\ndeforestation means less photosynthesis (1)\ncarbon dioxide increases (1)\nuse of alternative energy/ electric cars (1)\nless carbon dioxide release (1)\n\nAdditional guidance:\neach pair to be separately marked; MP2 dependent on MP1\nallow named fossil fuel / carbon compound that is burnt e.g\nwood\nignore ‘use of fossil fuels’ / ‘use of cars’ but allow MP2\nignore ‘breathing’/ ‘population increase’ but allow MP2\nignore ‘plants/ trees’ etc but allow MP2\nignore ‘deforestation’ alone but allow MP2\n\nTotal: 4 marks',
+              'An explanation to include any two linked pairs\ncombustion/ burning of fossil fuels [1]\n{increases/ gives out} carbon dioxide [1]\nrespiration [1]\nincreases carbon dioxide [1]\nincreases in sea temperature [1]\nrelease of (dissolved) carbon dioxide [1]\nphotosynthesis [1]\n{absorbs/ takes in/ reduces} carbon dioxide [1]\ncarbon dioxide (dissolves) into the sea [1]\ncarbon dioxide decreases [1]\nvolcanic emissions [1]\nreleases carbon dioxide [1]\ndeforestation means less photosynthesis [1]\ncarbon dioxide increases [1]\nuse of alternative energy/ electric cars [1]\nless carbon dioxide release [1]\n\nMarking notes:\neach pair to be separately marked; MP2 dependent on MP1\nallow named fossil fuel / carbon compound that is burnt e.g wood\nignore ‘use of fossil fuels’ / ‘use of cars’ but allow MP2\nignore ‘breathing’/ ‘population increase’ but allow MP2\nignore ‘plants/ trees’ etc but allow MP2\nignore ‘deforestation’ alone but allow MP2',
             markSchemeDiagrams: [],
           },
         ],
@@ -15447,7 +15406,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include (damp) litmus / indicator paper bleaches / goes white',
             markScheme:
-              'Marking points:\nA description to include\n(damp) litmus / indicator paper\nbleaches / goes white (1)\n\nAdditional guidance:\nallow dip litmus into solution\nreject bleaches then goes red\nMP2 dependent on MP1\n\nTotal: 2 marks',
+              'A description to include\n(damp) litmus / indicator paper\nbleaches / goes white [1]\n\nMarking notes:\nallow dip litmus into solution\nreject bleaches then goes red\nMP2 dependent on MP1',
             markSchemeDiagrams: [],
           },
         ],
@@ -15476,7 +15435,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'hydrobromic acid (1)',
             markScheme:
-              'Marking points:\nhydrobromic acid (1)\n\nAdditional guidance:\nIgnore hydrogen bromide solution\nignore HBr(aq)\n\nTotal: 1 mark',
+              'hydrobromic acid [1]\n\nMarking notes:\nIgnore hydrogen bromide solution\nignore HBr(aq)',
             markSchemeDiagrams: [],
           },
         ],
@@ -15505,7 +15464,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Colour: grey/ black (1) state: solid (1) black/grey',
             markScheme:
-              'Marking points:\ncolour: grey/ black (1)\nstate: solid (1)\nblack/grey (1)\n\nAdditional guidance:\nAllow any shade of grey/ gray\n\nTotal: 2 marks',
+              'colour: grey/ black [1]\nstate: solid [1]\nblack/grey [1]\n\nMarking notes:\nAllow any shade of grey/ gray',
             markSchemeDiagrams: [],
           },
         ],
@@ -15534,7 +15493,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '2Fe + 3F2 → 2FeF3 (2) correct formulae only (1) balancing of correct formulae',
             markScheme:
-              'Marking points:\n2Fe + 3F2 → 2FeF3 (2)\ncorrect formulae only (1)\nbalancing of correct formulae (1)\n\nAdditional guidance:\nallow multiples\nreject Fe(III) on LHS\nreject incorrect capitals and subscripts\nreject charges on LHS but ignore charges on RHS.\nallow = for →\n\nTotal: 2 marks',
+              '2Fe + 3F2 → 2FeF3 [2]\ncorrect formulae only [1]\nbalancing of correct formulae [1]\n\nMarking notes:\nallow multiples\nreject Fe(III) on LHS\nreject incorrect capitals and subscripts\nreject charges on LHS but ignore charges on RHS.\nallow = for →',
             markSchemeDiagrams: [],
           },
         ],
@@ -15562,8 +15521,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'fluorine/ chlorine (Total',
-            markScheme:
-              'Marking points:\nfluorine/ chlorine | reject iodine / astatine\nallow F/F2/Cl/Cl2\n\nTotal: 1 mark',
+            markScheme: 'fluorine/ chlorine | reject iodine / astatine\nallow F/F2/Cl/Cl2',
             markSchemeDiagrams: [],
           },
         ],
@@ -15593,7 +15551,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • oxygen increased (in atmosphere) (1) • (oxygen) {reacts / combines} with iron (sulphide) / iron is oxidised',
             markScheme:
-              'Marking points:\nAn explanation linking\n• oxygen increased (in\natmosphere) (1)\n• (oxygen) {reacts / combines}\nwith iron (sulphide) / iron is\noxidised (1)\n\nAdditional guidance:\nallow oxygen appears (1)\nphotosynthesis produces oxygen (1)\nignore oxygen reacts with rocks / sulfur in rocks replaced by oxygen /\noxygen enters rocks / iron ore\n\nTotal: 2 marks',
+              'An explanation linking\n• oxygen increased (in\natmosphere) [1]\n• (oxygen) {reacts / combines}\nwith iron (sulphide) / iron is\noxidised [1]\n\nMarking notes:\nallow oxygen appears (1) photosynthesis produces oxygen (1)\nignore oxygen reacts with rocks / sulfur in rocks replaced by oxygen / oxygen enters rocks / iron ore',
             markSchemeDiagrams: [],
           },
         ],
@@ -15625,7 +15583,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • both reactions happen at the same rate (1) • (because) there is no overall change in the system',
             markScheme:
-              'Marking points:\nAn explanation linking\n• both reactions happen at the same rate (1)\n• (because) there is no overall change in the\nsystem (1)\n\nAdditional guidance:\nignore both reactions happen at the same time\nallow total amount/concentration of products and reactants\nare constant\nignore reference to amounts/concentration of products and\nreactants being equal\nignore closed system\n\nTotal: 2 marks',
+              'An explanation linking\n• both reactions happen at the same rate [1]\n• (because) there is no overall change in the\nsystem [1]\n\nMarking notes:\nignore both reactions happen at the same time\nallow total amount/concentration of products and reactants are constant\nignore reference to amounts/concentration of products and reactants being equal\nignore closed system',
             markSchemeDiagrams: [],
           },
         ],
@@ -15655,7 +15613,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A 200 1000 B , C and D are incorrect as a temperature of 200ºC and a pressure of 1000 would give the highest percentage yield of ammonia.',
             markScheme:
-              'Marking points:\nA 200 1000\nB , C and D are incorrect as a temperature of 200ºC and a pressure of 1000 would give the highest percentage yield\nof ammonia.\n\nTotal: 1 mark',
+              'Correct answer: A (200 1000)\n\nMarking notes:\nB , C and D are incorrect as a temperature of 200ºC and a pressure of 1000 would give the highest percentage yield of ammonia.',
             markSchemeDiagrams: [],
           },
         ],
@@ -15685,7 +15643,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking: • equilibrium would move {backwards / to left} (1) • (because) there are more moles on {left hand side / reactants}',
             markScheme:
-              'Marking points:\nAn explanation linking:\n• equilibrium would move {backwards / to left} (1)\n• (because) there are more moles on {left hand side\n/ reactants} (1)\n\nAdditional guidance:\nallow references to lower yield / less product formed / more\nreactant formed.\nallow particles / molecules for moles\nallow RA throughout\nif no other mark scored, ‘equilibrium shifts to the side with\nmore moles / molecules’ scores 1 mark.\nignore all references to temperature / heat / exothermic /\nendothermic.\nignore all references to rate.\n\nTotal: 2 marks',
+              'An explanation linking:\n• equilibrium would move {backwards / to left} [1]\n• (because) there are more moles on {left hand side / reactants} [1]\n\nMarking notes:\nallow references to lower yield / less product formed / more reactant formed.\nallow particles / molecules for moles\nallow RA throughout\nif no other mark scored, ‘equilibrium shifts to the side with more moles / molecules’ scores 1 mark.\nignore all references to temperature / heat / exothermic / endothermic.\nignore all references to rate.',
             markSchemeDiagrams: [],
           },
         ],
@@ -15714,7 +15672,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'An explanation linking: • it is reversible (1) • no new substance is made',
             markScheme:
-              'Marking points:\nAn explanation linking:\n• it is reversible (1)\n• no new substance is made (1)\nle / not a permanent change\nund} does not change /it is only\nmical reaction / it is the same\nlar forces} are broken\n\nAdditional guidance:\nallow a description of reversib\nallow the {substance / compo\na change of state / not a che\nproduct\nignore no {bonds/intermolecu\n\nTotal: 2 marks',
+              'An explanation linking:\n• it is reversible [1]\n• no new substance is made [1]\nle / not a permanent change\nund} does not change /it is only\nmical reaction / it is the same\nlar forces} are broken\n\nMarking notes:\nallow a description of reversib\nallow the {substance / compo a change of state / not a che product\nignore no {bonds/intermolecu',
             markSchemeDiagrams: [],
           },
         ],
@@ -15743,7 +15701,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '⇌ / ⇋ / two single headed arrows in opposite directions',
             markScheme:
-              'Marking points:\n⇌ / ⇋ / two single headed arrows in opposite directions\n\nAdditional guidance:\nallow double headed arrows: ⇄ / ⇆ /\nignore \n\nTotal: 1 mark',
+              '⇌ / ⇋ / two single headed arrows in opposite directions\n\nMarking notes:\nallow double headed arrows: ⇄ / ⇆ /',
             markSchemeDiagrams: [],
           },
         ],
@@ -15773,7 +15731,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including • rate (of attainment of equilibrium) increased (1) • no effect equilibrium yield (1)',
             markScheme:
-              'Marking points:\nA description including\n• rate (of attainment of equilibrium) increased (1)\n• no effect equilibrium yield (1)\n\nAdditional guidance:\nallow rate of (forward and backward) reaction(s) increased\nallow equilibrium reached faster\nignore any reference to activation energy\n\nTotal: 2 marks',
+              'A description including\n• rate (of attainment of equilibrium) increased [1]\n• no effect equilibrium yield [1]\n\nMarking notes:\nallow rate of (forward and backward) reaction(s) increased\nallow equilibrium reached faster\nignore any reference to activation energy',
             markSchemeDiagrams: [],
           },
         ],
@@ -15803,7 +15761,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: Increase temperature to 1000 oC • increase temperature increases rate (of attainment of equilibrium) • higher temperature means more frequent collisions because molecules have more energy • equilibrium between reactants and products reached faster • higher temperature favours forward reaction which is endothermic • increasing temperature moves equilibrium to the right/products side • higher temperature increases equilibrium yield as forward reaction is endothermic Decrease pressure to 10 atm • equilibrium reached slower because of lower pressure • lower pressure causes molecules to be further apart so less frequent collisions • lower pressure moves equilibrium to the right/products side • higher yield because products occupy larger volume than reactants',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's deployment of knowledge and understanding of the material in relation\nto the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated\nas relevant.\nAdditional content included in the response must be scientific and relevant.\nIncrease temperature to 1000 oC\n• increase temperature increases rate (of attainment of equilibrium)\n• higher temperature means more frequent collisions because molecules have more energy\n• equilibrium between reactants and products reached faster\n• higher temperature favours forward reaction which is endothermic\n• increasing temperature moves equilibrium to the right/products side\n• higher temperature increases equilibrium yield as forward reaction is endothermic\nDecrease pressure to 10 atm\n• equilibrium reached slower because of lower pressure\n• lower pressure causes molecules to be further apart so less frequent collisions\n• lower pressure moves equilibrium to the right/products side\n• higher yield because products occupy larger volume than reactants\nLevel | Mark | Descriptor\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific ideas lacks\ndetail. (AO1)\n• The explanation attempts to link and apply knowledge and understanding of scientific ideas, flawed or simplistic\nconnections made between elements in the context of the question. (AO2)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies. Understanding of\nscientific ideas is not fully detailed and/or developed. (AO1)\n• The explanation is mostly supported through linkage and application of knowledge and understanding of scientific ideas,\nsome logical connections made between elements in the context of the question. (AO2)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas is\ndetailed and fully developed. (AO1)\n• The explanation is supported throughout by linkage and application of knowledge and understanding of scientific ideas,\nlogical connections made between elements in the context of the question. (AO2)\nThe explanation is supported throughout by linkage and application of knowledge and understanding\nlogical connections made between elements in the context of the question.\nLevel | Mark | Descriptor | Possible candidate response\nRead whole answer.\nIgnore all incorrect material and reject any contradictory material.\nIgnore references to catalysts\n0 | No rewardable material.\nLevel 1 | 1–2 | describe effect of one condition\non rate and yield\nOR\ndescribes the effect of both conditions\non rate or yield | increase in temperature increases rate (1)\ndecrease in pressure decreases rate (1)\nincrease in temperature increases rate and decrease in pressure decreases rate of\nattainment of equilibrium (2)\ndecrease in pressure decreases rate but increases yield (2)\nincrease in temperature increases rate and yield (2)\nLevel 2 | 3–4 | describes the effect of both conditions\non rate and yield\nOR\nexplains fully the effects of both conditions on\nthe rate or yield\nOR\nexplains fully the effects of one condition on\nthe rate and yield | Increasing the temperature and decreasing the pressure will decrease the yield and the\ndecreased pressure will decrease the rate (3)\nincreased temperature increases the rate and increases the yield, whereas decreasing\nthe pressure will decrease the rate but still increase the yield (4)\nincreased temperature will increase the rate but decreased pressure will decrease the\nrate as the particles are further apart so there are less frequent collisions, but the lower\npressure will move equilibrium to the right (3)\nincreased temperature means an increased rate of reaction, as there are more frequent\ncollisions and particles have more energy. The reaction is endothermic so a higher\ntemperature favours the forward reaction so equilibrium moves to the right, resulting in\na higher yield (4)\nLevel 3 | 5–6 | explains fully the effect of both conditions on\nrate and yield | increased temperature will increase the rate and will increase the yield but decreased\npressure will decrease the rate because the molecules are further apart so there are\nless frequent collisions, but the lower pressure will move equilibrium to the right\nbecause the products occupy a larger volume than the reactants (5)\nincreased temperature means an increased rate, as there are more frequent collisions\nand particles have more energy. The higher temperature favours the forward reaction so\nequilibrium moves to the right, resulting in a higher yield, whereas the decrease in\npressure will increase the yield as the equilibrium will move to the right, the decrease in\npressure will decrease the rate (6)\nincrease in temperature increases rate (1)\ndecrease in pressure decreases rate (1)\nincrease in temperature increases rate and decrease in pressure decreases rate of\nattainment of equilibrium (2)\ndecrease in pressure decreases rate but increases yield (2)\nincrease in temperature increases rate and yield (2)\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and relevant.\nIncrease temperature to 1000 oC\n• increase temperature increases rate (of attainment of equilibrium)\n• higher temperature means more frequent collisions because molecules have more energy\n• equilibrium between reactants and products reached faster\n• higher temperature favours forward reaction which is endothermic\n• increasing temperature moves equilibrium to the right/products side\n• higher temperature increases equilibrium yield as forward reaction is endothermic\nDecrease pressure to 10 atm\n• equilibrium reached slower because of lower pressure\n• lower pressure causes molecules to be further apart so less frequent collisions\n• lower pressure moves equilibrium to the right/products side\n• higher yield because products occupy larger volume than reactants\nLevel | Mark | Descriptor\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific ideas lacks detail. (AO1)\n• The explanation attempts to link and apply knowledge and understanding of scientific ideas, flawed or simplistic connections made between elements in the context of the question. (AO2)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies. Understanding of scientific ideas is not fully detailed and/or developed. (AO1)\n• The explanation is mostly supported through linkage and application of knowledge and understanding of scientific ideas, some logical connections made between elements in the context of the question. (AO2)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas is detailed and fully developed. (AO1)\n• The explanation is supported throughout by linkage and application of knowledge and understanding of scientific ideas, logical connections made between elements in the context of the question. (AO2)\nThe explanation is supported throughout by linkage and application of knowledge and understanding logical connections made between elements in the context of the question.\nLevel | Mark | Descriptor | Possible candidate response\nRead whole answer.\nIgnore all incorrect material and reject any contradictory material.\nIgnore references to catalysts\n0 | No rewardable material.\nLevel 1 | 1–2 | describe effect of one condition on rate and yield\nOR\ndescribes the effect of both conditions\non rate or yield | increase in temperature increases rate [1]\ndecrease in pressure decreases rate [1]\nincrease in temperature increases rate and decrease in pressure decreases rate of attainment of equilibrium [2]\ndecrease in pressure decreases rate but increases yield [2]\nincrease in temperature increases rate and yield [2]\nLevel 2 | 3–4 | describes the effect of both conditions on rate and yield\nOR\nexplains fully the effects of both conditions on the rate or yield\nOR\nexplains fully the effects of one condition on\nthe rate and yield | Increasing the temperature and decreasing the pressure will decrease the yield and the decreased pressure will decrease the rate [3]\nincreased temperature increases the rate and increases the yield, whereas decreasing the pressure will decrease the rate but still increase the yield [4]\nincreased temperature will increase the rate but decreased pressure will decrease the rate as the particles are further apart so there are less frequent collisions, but the lower pressure will move equilibrium to the right [3]\nincreased temperature means an increased rate of reaction, as there are more frequent collisions and particles have more energy. The reaction is endothermic so a higher temperature favours the forward reaction so equilibrium moves to the right, resulting in a higher yield [4]\nLevel 3 | 5–6 | explains fully the effect of both conditions on rate and yield | increased temperature will increase the rate and will increase the yield but decreased pressure will decrease the rate because the molecules are further apart so there are less frequent collisions, but the lower pressure will move equilibrium to the right because the products occupy a larger volume than the reactants [5]\nincreased temperature means an increased rate, as there are more frequent collisions and particles have more energy. The higher temperature favours the forward reaction so equilibrium moves to the right, resulting in a higher yield, whereas the decrease in pressure will increase the yield as the equilibrium will move to the right, the decrease in pressure will decrease the rate [6]\nincrease in temperature increases rate [1]\ndecrease in pressure decreases rate [1]\nincrease in temperature increases rate and decrease in pressure decreases rate of attainment of equilibrium [2]\ndecrease in pressure decreases rate but increases yield [2]\nincrease in temperature increases rate and yield [2]",
             markSchemeDiagrams: [],
           },
         ],
@@ -15832,7 +15790,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'N2 + 3H2 ⇌ 2NH3',
             markScheme:
-              'Marking points:\nN2 + 3H2 ⇌ 2NH3 (3)\n\nAdditional guidance:\nMP1: three formulae and no others on correct sides of an equation.\nallow incorrect cases and subscripts e.g. n2 (1)\nMP2 depends on MP1: balancing these correct formulae, allow multiples (1)\nMP3: stand alone mark: equilibrium symbol, allow ⇄, ⇋ (1)\nallow equation written in reverse\n\nTotal: 3 marks',
+              'N2 + 3H2 ⇌ 2NH3 [3]\n\nMarking notes:\nMP1: three formulae and no others on correct sides of an equation.\nallow incorrect cases and subscripts e.g. n2 (1)\nMP2 depends on MP1: balancing these correct formulae, allow multiples (1)\nMP3: stand alone mark: equilibrium symbol, allow ⇄, ⇋ (1)\nallow equation written in reverse',
             markSchemeDiagrams: [],
           },
         ],
@@ -15862,7 +15820,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'D 450 200 is the only correct answer A, B and C are incorrect because the temperature is 450℃ and the pressure is 200 atm.',
             markScheme:
-              'Marking points:\nD 450 200 is the only correct answer\nA, B and C are incorrect because the temperature is 450℃ and the pressure is 200 atm.\n\nTotal: 1 mark',
+              'Correct answer: D\n\nMarking notes:\nA, B and C are incorrect because the temperature is 450℃ and the pressure is 200 atm.',
             markSchemeDiagrams: [],
           },
         ],
@@ -15892,7 +15850,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Catalyst/ increase rate of reaction(s)/ lower activation energy/ increase rate of attainment of equilibrium',
             markScheme:
-              'Marking points:\ncatalyst/ increase rate of reaction(s)/ lower\nactivation energy/ increase rate of attainment of\nequilibrium\n\nAdditional guidance:\nignore provide an alternative route for the reaction\n\nTotal: 1 mark',
+              'catalyst/ increase rate of reaction(s)/ lower\nactivation energy/ increase rate of attainment of equilibrium\n\nMarking notes:\nignore provide an alternative route for the reaction',
             markSchemeDiagrams: [],
           },
         ],
@@ -15922,7 +15880,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation including any two from: • moves in exothermic direction (1) • moves {right/ forwards / towards ammonia/ to products} (1) • to oppose the temperature reduction / to release heat / to increase the temperature',
             markScheme:
-              'Marking points:\nAn explanation including any two from:\n• moves in exothermic direction (1)\n• moves {right/ forwards / towards ammonia/ to\nproducts} (1)\n• to oppose the temperature reduction / to\nrelease heat / to increase the temperature (1)\n\nAdditional guidance:\nMP1/ MP2/ MP3 are marked independently\nreject contradictions within MP2 or within MP3\nallow to increase yield\nignore just ‘to oppose the (temperature) change’\nallow to increase heat\n\nTotal: 2 marks',
+              'An explanation including any two from:\n• moves in exothermic direction [1]\n• moves {right/ forwards / towards ammonia/ to\nproducts} [1]\n• to oppose the temperature reduction / to\nrelease heat / to increase the temperature [1]\n\nMarking notes:\nMP1/ MP2/ MP3 are marked independently\nreject contradictions within MP2 or within MP3\nallow to increase yield\nignore just ‘to oppose the (temperature) change’\nallow to increase heat',
             markSchemeDiagrams: [],
           },
         ],
@@ -15952,7 +15910,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including METHOD OF HEATING AND COOLING • put tube into hot water (1) • then into cold water/ add cold water/ add ice (1) OBSERVATIONS • colour goes darker AND colour goes lighter/ colourless',
             markScheme:
-              'Marking points:\nA description including\nMETHOD OF HEATING AND COOLING\n• put tube into hot water (1)\n• then into cold water/ add cold water/ add ice (1)\nOBSERVATIONS\n• colour goes darker\nAND\ncolour goes lighter/ colourless\n\nAdditional guidance:\nsteps 1 and 2 can be reversed, but must\nbe practical e.g. ignore ‘heat tube up’\nallow water from kettle\nreject placing tube in kettle/ heating with\nsteam\nMP3 is for observation but depends on\ntube being heated and cooled (even if MP1\nand/or MP2 not scored)\nallow colour changes in both hot and cold\nignore clear\nallow suitable diagram(s)\nignore opening of tube\nignore attempts at explanation\n\nTotal: 3 marks',
+              'A description including\nMETHOD OF HEATING AND COOLING\n• put tube into hot water [1]\n• then into cold water/ add cold water/ add ice [1]\nOBSERVATIONS\n• colour goes darker\nAND\ncolour goes lighter/ colourless\n\nMarking notes:\nsteps 1 and 2 can be reversed, but must be practical e.g. ignore ‘heat tube up’\nallow water from kettle\nreject placing tube in kettle/ heating with steam\nMP3 is for observation but depends on tube being heated and cooled (even if MP1 and/or MP2 not scored)\nallow colour changes in both hot and cold\nignore clear\nallow suitable diagram(s)\nignore opening of tube\nignore attempts at explanation',
             markSchemeDiagrams: [],
           },
         ],
@@ -15981,7 +15939,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: '(reaction is) {reversible / can go both ways / can go backwards and forwards}',
             markScheme:
-              'Marking points:\n(reaction is) {reversible / can go both ways / can go\nbackwards and forwards}\n\nAdditional guidance:\nallow (dynamic) equilibrium\nignore ‘reversed’ alone\n\nTotal: 1 mark',
+              '(reaction is) {reversible / can go both ways / can go backwards and forwards}\n\nMarking notes:\nallow (dynamic) equilibrium\nignore ‘reversed’ alone',
             markSchemeDiagrams: [],
           },
         ],
@@ -16010,7 +15968,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'both forward and back(ward) reactions take place at same time',
             markScheme:
-              'Marking points:\nboth forward and back(ward) reactions take place at\nsame time\n\nAdditional guidance:\nallow forward and back(ward) reactions occur at same\nrate\n\nTotal: 1 mark',
+              'both forward and back(ward) reactions take place at same time\n\nMarking notes:\nallow forward and back(ward) reactions occur at same rate',
             markSchemeDiagrams: [],
           },
         ],
@@ -16040,7 +15998,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: AO1 (3 marks) AO2 (3 marks) • use of suitable catalyst (any suitable metal eg Pt) • helps increase rate of forward reaction • and helps increase rate of back reaction • so increases rate of attainment of equilibrium • but has no effect on equilibrium yield • increase temperature would increase rate of reaction • shifts equilibrium to right hand side • so increases equilibrium yield • so use a high temperature (range 200–600 oC – anything would be reasonable) • use of very high temperatures increases energy use • so makes product more expensive • as fewer molecules on left hand side than right • so use low pressures • moves equilibrium to right hand side • so increases equilibrium yield • high pressure increases rate but decreases yield OR low pressure increases yield but decreases rate • pressure used is a compromise between rate and yield',
             markScheme:
-              "Marking points:\nAnswers will be credited according to candidate's deployment of knowledge and understanding of the material in\nrelation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is\nindicated as relevant.\nAdditional content included in the response must be scientific and relevant.\nAO1 (3 marks) AO2 (3 marks)\n• use of suitable catalyst (any suitable metal eg Pt)\n• helps increase rate of forward reaction\n• and helps increase rate of back reaction\n• so increases rate of attainment of equilibrium\n• but has no effect on equilibrium yield\n• increase temperature would increase rate of reaction\n• shifts equilibrium to right hand side\n• so increases equilibrium yield\n• so use a high temperature (range 200–600 oC – anything would be reasonable)\n• use of very high temperatures increases energy use\n• so makes product more expensive\n• as fewer molecules on left hand side than right\n• so use low pressures\n• moves equilibrium to right hand side\n• so increases equilibrium yield\n• high pressure increases rate but decreases yield OR low pressure increases yield but decreases rate\n• pressure used is a compromise between rate and yield\nLevel | Mark | Descriptor\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific\nideas lacks detail. (AO1)\n• The explanation attempts to link and apply knowledge and understanding of scientific ideas, flawed or simplistic\nconnections made between elements in the context of the question. (AO2)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas is not fully detailed and/or developed. (AO1)\n• The explanation is mostly supported through linkage and application of knowledge and understanding of\nscientific ideas, some logical connections made between elements in the context of the question. (AO2)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas\nis detailed and fully developed. (AO1)\n• The explanation is supported throughout by linkage and application of knowledge and understanding of\nscientific ideas, logical connections made between elements in the context of the question. (AO2)\nLevel | Mark | Additional Guidance | General additional guidance – the decision between levels\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any\ncontradictory material then:\nLevel 1 | 1-2 | Additional Guidance\n• One factor is discussed with a statement of effect on\nyield and/or rate (1)\n• One factor is discussed with explanation of yield\nand/or rate (2)\n• Two or three factors are discussed with statement of\neffect on yield and/or rate (2) | Possible Candidate Responses\nHigh temperature gives high yield of propene as equilibrium\nmoves to products side.\nA low pressure gives a higher yield because there are more gas\nmolecules on the right-hand side (ORA)\nAddition of catalyst increases rate of attainment of equilibrium\nFactor and reason – 2 marks\nLevel 2 | 3-4 | Additional Guidance\n• One factor is fully discussed with explanation of yield\nand rate (3)\n• Two factors are discussed with explanation of yield\nand/or rate in one case and just statement of yield\nand/or rate in one case (3)\n• Two factors are discussed with explanation of yield\nand/or rate in each case (4)\n• Three factors are discussed with statement of effect\non yield and/or rate with explanation for at least one\n(4) | Possible Candidate Responses\nA higher pressure gives a lower yield because there are more\ngas molecules on the right-hand side. A higher temperature\ngives a higher yield because the forward reaction is\nendothermic.\n2 factors both with reasons – 4 marks\nLevel 3 | 5-6 | Additional Guidance\nTo get into level 3 yield and rate must be both discussed\nat least once.\n• All three factors are discussed, with explanation of\nyield and/or rate in each case (6)\n• All three factors are discussed, with explanation of\nyield and/or rate in two cases (5) | Possible Candidate Responses\nuse of catalyst increases rate of forward reaction and increases\nrate of back reaction so increases rate of attainment of\nequilibrium but has no effect on equilibrium yield; increase\ntemperature increases rate of reaction and shifts equilibrium to\nproduct side so use a high temperature; use low pressures as\nfewer molecules on reactant side than products so moves\nequilibrium to right hand side & yield increases but high pressure\nincreases rate but decreases yield\n3 factors detailed with at least 2 reasons – 6 marks\n\nTotal: 6 marks",
+              "Answers will be credited according to candidate's deployment of knowledge and understanding of the material in relation to the qualities and skills outlined in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material that is indicated as relevant.\nAdditional content included in the response must be scientific and relevant.\nAO1 (3 marks) AO2 (3 marks)\n• use of suitable catalyst (any suitable metal eg Pt)\n• helps increase rate of forward reaction\n• and helps increase rate of back reaction\n• so increases rate of attainment of equilibrium\n• but has no effect on equilibrium yield\n• increase temperature would increase rate of reaction\n• shifts equilibrium to right hand side\n• so increases equilibrium yield\n• so use a high temperature (range 200–600 oC – anything would be reasonable)\n• use of very high temperatures increases energy use\n• so makes product more expensive\n• as fewer molecules on left hand side than right\n• so use low pressures\n• moves equilibrium to right hand side\n• so increases equilibrium yield\n• high pressure increases rate but decreases yield OR low pressure increases yield but decreases rate\n• pressure used is a compromise between rate and yield\nLevel | Mark | Descriptor\nLevel 1 | 1-2 | • Demonstrates elements of chemical understanding, some of which is inaccurate. Understanding of scientific ideas lacks detail. (AO1)\n• The explanation attempts to link and apply knowledge and understanding of scientific ideas, flawed or simplistic connections made between elements in the context of the question. (AO2)\nLevel 2 | 3-4 | • Demonstrates chemical understanding, which is mostly relevant but may include some inaccuracies.\nUnderstanding of scientific ideas is not fully detailed and/or developed. (AO1)\n• The explanation is mostly supported through linkage and application of knowledge and understanding of scientific ideas, some logical connections made between elements in the context of the question. (AO2)\nLevel 3 | 5-6 | • Demonstrates accurate and relevant chemical understanding throughout. Understanding of the scientific ideas is detailed and fully developed. (AO1)\n• The explanation is supported throughout by linkage and application of knowledge and understanding of scientific ideas, logical connections made between elements in the context of the question. (AO2)\nLevel | Mark | Additional Guidance | General additional guidance – the decision between levels\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any contradictory material then:\nLevel 1 | 1-2 | Additional Guidance\n• One factor is discussed with a statement of effect on yield and/or rate [1]\n• One factor is discussed with explanation of yield and/or rate [2]\n• Two or three factors are discussed with statement of effect on yield and/or rate [2] | Possible Candidate Responses\nHigh temperature gives high yield of propene as equilibrium moves to products side.\nA low pressure gives a higher yield because there are more gas molecules on the right-hand side (ORA)\nAddition of catalyst increases rate of attainment of equilibrium\nFactor and reason – 2 marks\nLevel 2 | 3-4 | Additional Guidance\n• One factor is fully discussed with explanation of yield and rate [3]\n• Two factors are discussed with explanation of yield and/or rate in one case and just statement of yield and/or rate in one case [3]\n• Two factors are discussed with explanation of yield and/or rate in each case [4]\n• Three factors are discussed with statement of effect on yield and/or rate with explanation for at least one\n[4] | Possible Candidate Responses\nA higher pressure gives a lower yield because there are more gas molecules on the right-hand side. A higher temperature gives a higher yield because the forward reaction is endothermic.\n2 factors both with reasons – 4 marks\nLevel 3 | 5-6 | Additional Guidance\nTo get into level 3 yield and rate must be both discussed at least once.\n• All three factors are discussed, with explanation of yield and/or rate in each case [6]\n• All three factors are discussed, with explanation of yield and/or rate in two cases [5] | Possible Candidate Responses use of catalyst increases rate of forward reaction and increases rate of back reaction so increases rate of attainment of equilibrium but has no effect on equilibrium yield; increase temperature increases rate of reaction and shifts equilibrium to product side so use a high temperature; use low pressures as fewer molecules on reactant side than products so moves equilibrium to right hand side & yield increases but high pressure increases rate but decreases yield\n3 factors detailed with at least 2 reasons – 6 marks",
             markSchemeDiagrams: [],
           },
         ],
@@ -16068,7 +16026,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Backward (1) equal',
-            markScheme: 'Marking points:\nbackward (1)\nequal (1)\n\nTotal: 2 marks',
+            markScheme: 'backward [1]\nequal [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -16098,7 +16056,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'B turns blue is the only correct answer. A, C and D are incorrect because the position of equilibrium will shift to the left-hand side',
             markScheme:
-              'Marking points:\nB turns blue is the only correct answer.\nA, C and D are incorrect because the position of equilibrium will shift to the left-hand side\n\nTotal: 1 mark',
+              'Correct answer: B\n\nMarking notes:\nA, C and D are incorrect because the position of equilibrium will shift to the left-hand side',
             markSchemeDiagrams: [],
           },
         ],
@@ -16126,8 +16084,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Haber',
-            markScheme:
-              'Marking points:\nHaber\n\nAdditional guidance:\nignore spelling\n\nTotal: 1 mark',
+            markScheme: 'Haber\n\nMarking notes:\nignore spelling',
             markSchemeDiagrams: [],
           },
         ],
@@ -16157,7 +16114,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'nitrogen + hydrogen ⇌ ammonia (3) reactants {⇌ / →}(1) {⇌ / →} product (1) ⇌ (1)',
             markScheme:
-              'Marking points:\nnitrogen + hydrogen ⇌ ammonia (3)\nreactants {⇌ / →}(1)\n{⇌ / →} product (1)\n⇌ (1)\n\nAdditional guidance:\nallow reactant either way round\nnitrogen + hydrogen → ammonia\n(2)\nN2 + 3H2 ⇌ 2NH3 (3)\nincorrectly balanced equation\nscores 2 max\nallow:\ncorrect formulae (1)\nreversible sign (1)\nbalancing (1)\n\nTotal: 3 marks',
+              'nitrogen + hydrogen ⇌ ammonia [3]\nreactants {⇌ / →} [1]\n{⇌ / →} product [1]\n⇌ [1]\n\nMarking notes:\nallow reactant either way round nitrogen + hydrogen → ammonia (2)\nN2 + 3H2 ⇌ 2NH3 (3)\nincorrectly balanced equation scores 2 max\nallow:\ncorrect formulae (1) reversible sign (1) balancing (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -16187,7 +16144,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'C the amounts of nitrogen, hydrogen and ammonia become constant A, B, D are incorrect because when the reaction reaches equilibrium the amount of nitrogen, hydrogen and ammonia remain constant',
             markScheme:
-              'Marking points:\nC the amounts of nitrogen, hydrogen and ammonia become\nconstant\nA, B, D are incorrect because when the reaction reaches\nequilibrium the amount of nitrogen, hydrogen and ammonia\nremain constant\n\nTotal: 1 mark',
+              'Correct answer: C (the amounts of nitrogen, hydrogen and ammonia become)\n\nMarking notes:\nconstant\nA, B, D are incorrect because when the reaction reaches equilibrium the amount of nitrogen, hydrogen and ammonia remain constant',
             markSchemeDiagrams: [],
           },
         ],
@@ -16217,7 +16174,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • equilibrium attained in a shorter period of time / rate of attainment of equilibrium {faster/ increases} (1) • equilibrium yield increases (1) • equilibrium shifts to the {right / forward / to products side} (1) • decrease in number of molecules',
             markScheme:
-              'Marking points:\nan explanation linking\n• equilibrium attained in a\nshorter period of time / rate\nof attainment of equilibrium\n{faster/ increases} (1)\n• equilibrium yield increases\n(1)\n• equilibrium shifts to the\n{right / forward / to\nproducts side} (1)\n• decrease in number of\nmolecules (1)\n\nAdditional guidance:\nallow moves to fewer molecules\n\nTotal: 4 marks',
+              'an explanation linking\n• equilibrium attained in a\nshorter period of time / rate\nof attainment of equilibrium {faster/ increases} [1]\n• equilibrium yield increases\n[1]\n• equilibrium shifts to the {right / forward / to\nproducts side} [1]\n• decrease in number of\nmolecules [1]\n\nMarking notes:\nallow moves to fewer molecules',
             markSchemeDiagrams: [],
           },
         ],
@@ -16247,7 +16204,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including DECOMPOSITION • heat the (hydrated) {crystals / solid} (1) • (solid) goes white/ steam is observed / water produced (1) REVERSE REACTION • add water / water rejoins / water reacts with anhydrous solid (1) • (solid) goes blue (again) / heat is released',
             markScheme:
-              'Marking points:\nA description including\nDECOMPOSITION\n• heat the (hydrated) {crystals / solid} (1)\n• (solid) goes white/ steam is observed / water produced\n(1)\nREVERSE REACTION\n• add water / water rejoins / water reacts with anhydrous\nsolid (1)\n• (solid) goes blue (again) / heat is released (1)\n\nAdditional guidance:\nignore anything to do with Le Chatelier etc..\nignore ‘closed system’\nMP4 independent of MP3\n\nTotal: 4 marks',
+              'A description including\nDECOMPOSITION\n• heat the (hydrated) {crystals / solid} [1]\n• (solid) goes white/ steam is observed / water produced\n[1]\nREVERSE REACTION\n• add water / water rejoins / water reacts with anhydrous solid [1]\n• (solid) goes blue (again) / heat is released [1]\n\nMarking notes:\nignore anything to do with Le Chatelier etc..\nignore ‘closed system’\nMP4 independent of MP3',
             markSchemeDiagrams: [],
           },
         ],
@@ -16277,7 +16234,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • less purple / lighter/ paler / fades (1) • because less iodine',
             markScheme:
-              'Marking points:\nAn explanation linking\n• less purple / lighter/ paler / fades (1)\n• because less iodine (1)\n\nAdditional guidance:\nIgnore equilibrium shifts right, forward reaction\nfavoured\nreject ‘goes colourless’ for MP1\nreject ALL iodine reacts to give HI\nfor MP2 (credit some iodine reacts / some\niodine is used up)\nignore ‘more HI’\nignore forwards reaction is favoured\n\nTotal: 2 marks',
+              'An explanation linking\n• less purple / lighter/ paler / fades [1]\n• because less iodine [1]\n\nMarking notes:\nIgnore equilibrium shifts right, forward reaction favoured\nreject ‘goes colourless’ for MP1\nreject ALL iodine reacts to give HI for MP2 (credit some iodine reacts / some iodine is used up)\nignore ‘more HI’\nignore forwards reaction is favoured',
             markSchemeDiagrams: [],
           },
         ],
@@ -16306,7 +16263,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Haber process',
             markScheme:
-              'Marking points:\nHaber process (1)\n\nAdditional guidance:\naccept phonetically correct spellings e.g Harber\n\nTotal: 1 mark',
+              'Haber process [1]\n\nMarking notes:\naccept phonetically correct spellings e.g Harber',
             markSchemeDiagrams: [],
           },
         ],
@@ -16334,8 +16291,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'rate increased / speeded up / quicker / faster (1)',
-            markScheme:
-              'Marking points:\nrate increased / speeded up / quicker / faster (1)\n\nTotal: 1 mark',
+            markScheme: 'rate increased / speeded up / quicker / faster [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -16363,7 +16319,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: 'yield unchanged/ stays same / none (1)',
-            markScheme: 'Marking points:\nyield unchanged/ stays same / none (1)\n\nTotal: 1 mark',
+            markScheme: 'yield unchanged/ stays same / none [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -16393,7 +16349,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • increases (rate) (1) • (because) lowers activation energy',
             markScheme:
-              'Marking points:\nan explanation linking\n• increases (rate) (1)\n• (because) lowers activation energy (1)\n\nAdditional guidance:\nallow speeds up (rate) / faster reaction / takes less\ntime (1)\nallow alternative {pathway / route} (1)\nallow more {frequent/successful} collisions (1)\nignore catalyst doesn’t get used up\nreject particles speed up / have more energy for MP2\n\nTotal: 2 marks',
+              'an explanation linking\n• increases (rate) [1]\n• (because) lowers activation energy [1]\n\nMarking notes:\nallow speeds up (rate) / faster reaction / takes less time (1)\nallow alternative {pathway / route} (1)\nallow more {frequent/successful} collisions (1)\nignore catalyst doesn’t get used up\nreject particles speed up / have more energy for MP2',
             markSchemeDiagrams: [],
           },
         ],
@@ -16422,7 +16378,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Stays the same',
             markScheme:
-              'Marking points:\nstays the same\n\nAdditional guidance:\nif no answer on answer line, allow stays the same\ncircled or underlined in box\n\nTotal: 1 mark',
+              'stays the same\n\nMarking notes:\nif no answer on answer line, allow stays the same circled or underlined in box',
             markSchemeDiagrams: [],
           },
         ],
@@ -16450,8 +16406,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Medium',
             diagrams: [],
             answer: '1403 nm3',
-            markScheme:
-              'Marking points:\n1403 nm3\n\nAdditional guidance:\nallow 1400\n\nTotal: 1 mark',
+            markScheme: '1403 nm3\n\nMarking notes:\nallow 1400',
             markSchemeDiagrams: [],
           },
         ],
@@ -16481,7 +16436,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • rate is increased (1) • because higher surface area/ higher frequency of collisions/ more collisions per second',
             markScheme:
-              'Marking points:\nAn explanation linking\n• rate is increased (1)\n• because higher surface area/ higher frequency\nof collisions/ more collisions per second (1)\n\nAdditional guidance:\nIf rate decreased scores 0 for whole answer\nallow (rate/ reaction) faster, quicker, speed of\nreaction increases\nallow reaction takes less time/ dissolves faster\nreject particles have more energy for MP2\nallow more area (of marble) for reactions to\noccur/ more contact\nallow more chance of collisions/ collisions happen\nmore often\nignore more (successful) collisions alone\n\nTotal: 2 marks',
+              'An explanation linking\n• rate is increased [1]\n• because higher surface area/ higher frequency\nof collisions/ more collisions per second [1]\n\nMarking notes:\nIf rate decreased scores 0 for whole answer\nallow (rate/ reaction) faster, quicker, speed of reaction increases\nallow reaction takes less time/ dissolves faster\nreject particles have more energy for MP2\nallow more area (of marble) for reactions to occur/ more contact\nallow more chance of collisions/ collisions happen more often\nignore more (successful) collisions alone',
             markSchemeDiagrams: [],
           },
         ],
@@ -16511,7 +16466,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • rate of reaction decreases / reaction is slower (1) • as {reactants /acid/ marble chips} are used up (1) • so less frequent collisions',
             markScheme:
-              'Marking points:\nAn explanation linking\n• rate of reaction decreases / reaction is slower (1)\n• as {reactants /acid/ marble chips} are used up (1)\n• so less frequent collisions (1)\n\nAdditional guidance:\nNote: a comparison of the rate of marble chips\nwith that of marble powder is ignored\nignore anything about rate increasing at the\nbeginning / starts fast\nallow (rate of) reaction slows down\nignore references to volumes of gas produced\nignore reaction stops\nallow {concentration/amount} of acid decreases\n/ marble chips getting smaller\nallow {marble chips have / acid has} reacted\nallow less {reactants/ marble chips/ acid}\navailable\nignore limiting factor/ reaction is ending\nallow fewer (successful) collisions\nignore less particles have less energy\n\nTotal: 3 marks',
+              'An explanation linking\n• rate of reaction decreases / reaction is slower [1]\n• as {reactants /acid/ marble chips} are used up [1]\n• so less frequent collisions [1]\n\nMarking notes:\nNote: a comparison of the rate of marble chips with that of marble powder is ignored\nignore anything about rate increasing at the beginning / starts fast\nallow (rate of) reaction slows down\nignore references to volumes of gas produced\nignore reaction stops\nallow {concentration/amount} of acid decreases / marble chips getting smaller\nallow {marble chips have / acid has} reacted\nallow less {reactants/ marble chips/ acid} available\nignore limiting factor/ reaction is ending\nallow fewer (successful) collisions\nignore less particles have less energy',
             markSchemeDiagrams: [],
           },
         ],
@@ -16541,7 +16496,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking two from • catalyst particles have much larger surface area (when made from nanoparticles) (1) • leads to increased reaction rate (1)',
             markScheme:
-              'Marking points:\nAn explanation linking two from\n• catalyst particles have much larger surface area\n(when made from nanoparticles) (1)\n• leads to increased reaction rate (1)\n\nTotal: 2 marks',
+              'An explanation linking two from\n• catalyst particles have much larger surface area (when made from nanoparticles) [1]\n• leads to increased reaction rate [1]',
             markSchemeDiagrams: [],
           },
         ],
@@ -16571,7 +16526,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking three of the following • particles have more energy (1) • so (particles) move faster (1) • (so) there are more frequent collisions between particles (1) • higher proportion of collisions have at least the activation energy to react when particles collide (1)',
             markScheme:
-              'Marking points:\nAn explanation linking three of the\nfollowing\n• particles have more energy (1)\n• so (particles) move faster (1)\n• (so) there are more frequent\ncollisions between particles (1)\n• higher proportion of collisions\nhave at least the activation\nenergy to react when particles\ncollide (1)\n\nAdditional guidance:\nAllow more kinetic\nenergy for MP1 and MP2\nneeds to be comparative\nallow greater chance of\ncollision\nallow higher {proportion\n/ chance} of collisions\nare successful /\nproductive\nallow more particles\nhave activation energy\n\nTotal: 3 marks',
+              'An explanation linking three of the\nfollowing\n• particles have more energy [1]\n• so (particles) move faster [1]\n• (so) there are more frequent\ncollisions between particles [1]\n• higher proportion of collisions\nhave at least the activation\nenergy to react when particles\ncollide [1]\n\nMarking notes:\nAllow more kinetic energy for MP1 and MP2\nneeds to be comparative\nallow greater chance of collision\nallow higher {proportion / chance} of collisions are successful / productive\nallow more particles have activation energy',
             markSchemeDiagrams: [],
           },
         ],
@@ -16602,7 +16557,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'Only one product / ethanol is the only product',
             markScheme:
-              'Marking points:\nonly one product / ethanol is the only product\n\nAdditional guidance:\nallow this is an addition reaction\nallow there are no unwanted products / no waste\nproduced / no by-products\nallow all atoms from reactants in product\nallow mass of reactants = mass of desired product\nignore it is a balanced equation\nignore same number of atoms on each side of the\nequation\nreject no gas given off\n\nTotal: 1 mark',
+              'only one product / ethanol is the only product\n\nMarking notes:\nallow this is an addition reaction\nallow there are no unwanted products / no waste produced / no by-products\nallow all atoms from reactants in product\nallow mass of reactants = mass of desired product\nignore it is a balanced equation\nignore same number of atoms on each side of the equation\nreject no gas given off',
             markSchemeDiagrams: [],
           },
         ],
@@ -16632,7 +16587,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'An explanation linking • find use for {carbon dioxide / waste product} (1) • so carbon dioxide becomes a useful product / increase mass of useful product (1)',
             markScheme:
-              'Marking points:\nAn explanation linking\n• find use for {carbon dioxide / waste product} (1)\n• so carbon dioxide becomes a useful product /\nincrease mass of useful product (1)\n\nAdditional guidance:\nallow a named use of carbon dioxide e.g in fizzy\ndrinks\nallow sell the {carbon dioxide / waste product}\n\nTotal: 2 marks',
+              'An explanation linking\n• find use for {carbon dioxide / waste product} [1]\n• so carbon dioxide becomes a useful product / increase mass of useful product [1]\n\nMarking notes:\nallow a named use of carbon dioxide e.g in fizzy drinks\nallow sell the {carbon dioxide / waste product}',
             markSchemeDiagrams: [],
           },
         ],
@@ -16662,7 +16617,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description including: • the double bond breaks (1) • (monomers) {link / bond / join / attach} (to form long chain)',
             markScheme:
-              'Marking points:\na description including:\n• the double bond breaks (1)\n• (monomers) {link / bond / join / attach} (to form\nlong chain) (1)\n\nAdditional guidance:\nallow double bond ‘opens up’\nignore monomers combine / react\nignore addition / condensation polymerisation\nreject joins by ionic bonds for MP2\n\nTotal: 2 marks',
+              'a description including:\n• the double bond breaks [1]\n• (monomers) {link / bond / join / attach} (to form long chain) [1]\n\nMarking notes:\nallow double bond ‘opens up’\nignore monomers combine / react\nignore addition / condensation polymerisation\nreject joins by ionic bonds for MP2',
             markSchemeDiagrams: [],
           },
         ],
@@ -16691,7 +16646,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'An explanation linking • less material used (1) • (so) resources conserved',
             markScheme:
-              'Marking points:\nan explanation linking\n• less material used (1)\n• (so) resources conserved (1)\n\nAdditional guidance:\nallow lower mass / lightweight\nignore thinner\nallow costs less\nignore recycling\n\nTotal: 2 marks',
+              'an explanation linking\n• less material used [1]\n• (so) resources conserved [1]\n\nMarking notes:\nallow lower mass / lightweight\nignore thinner\nallow costs less\nignore recycling',
             markSchemeDiagrams: [],
           },
         ],
@@ -16719,7 +16674,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'Carboxyl / carboxylic acid',
-            markScheme: 'Marking points:\ncarboxyl / carboxylic acid\n\nTotal: 1 mark',
+            markScheme: 'carboxyl / carboxylic acid',
             markSchemeDiagrams: [],
           },
         ],
@@ -16747,7 +16702,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             difficulty: 'Easy',
             diagrams: [],
             answer: 'hydroxyl / alcohol',
-            markScheme: 'Marking points:\nhydroxyl / alcohol\n\nTotal: 1 mark',
+            markScheme: 'hydroxyl / alcohol',
             markSchemeDiagrams: [],
           },
         ],
@@ -16776,7 +16731,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'R Q S U T P',
             markScheme:
-              'Marking points:\nR Q S U T P\nU\n\nAdditional guidance:\nallow 1 mark for P in correct position\nT\n\nTotal: 2 marks',
+              'R Q S U T P\nU\n\nMarking notes:\nallow 1 mark for P in correct position\nT',
             markSchemeDiagrams: [],
           },
         ],
@@ -16806,7 +16761,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Indicative content: AO2 (3 marks) AO3 (3 marks) ADVANTAGES OF BAMBOO NAPPIES • plants absorb carbon dioxide when growing • plants are renewable • not made from non-renewable crude oil • decompose more quickly than disposable nappies DISADVANTAGES OF BAMBOO NAPPIES • uses water to wash • uses energy to heat washing water • not as absorbent as disposable nappies ADVANTAGES OF DISPOSABLE NAPPIES • very absorbent • can be disposed of after one use • do not need to be washed • easier to fit child as range of sizes DISADVANTAGES OF DISPOSABLE NAPPIES • cannot be reused • made from non-renewable crude oil resource • very slow to / do not decompose in land fill EXPERIMENT • measure mass of nappy on balance • add water in measured amounts • keep adding water until no more absorbed',
             markScheme:
-              'Marking points:\nAnswers will be credited according to candidate’s deployment of knowledge and understanding of the material in\nrelation to the qualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material\nwhich is indicated as relevant. Additional content included in the response must be scientific and relevant.\nAO2 (3 marks) AO3 (3 marks)\nADVANTAGES OF BAMBOO NAPPIES\n• plants absorb carbon dioxide when growing\n• plants are renewable\n• not made from non-renewable crude oil\n• decompose more quickly than disposable nappies\nDISADVANTAGES OF BAMBOO NAPPIES\n• uses water to wash\n• uses energy to heat washing water\n• not as absorbent as disposable nappies\nADVANTAGES OF DISPOSABLE NAPPIES\n• very absorbent\n• can be disposed of after one use\n• do not need to be washed\n• easier to fit child as range of sizes\nDISADVANTAGES OF DISPOSABLE NAPPIES\n• cannot be reused\n• made from non-renewable crude oil resource\n• very slow to / do not decompose in land fill\nEXPERIMENT\n• measure mass of nappy on balance\n• add water in measured amounts\n• keep adding water until no more absorbed\nLevel | Mark | Descriptor | Additional Guidance\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any contradictory material then:\n• eg Bamboo nappies are made from fast growing plants (0)\nLevel 1 | 1–2 | Additional Guidance\nONLY give ONE way that\nbamboo is better OR worse\nthan disposable nappies\nOR\nONLY describes how to test\nfor absorbency | Possible candidate response\n• (information from question) – identified as advantage/disadvantage (1) – impact (1)\n• Outline method which may not yield results\nLevel 2 | 3–4 | Additional Guidance\nExplains ways in which\nbamboo is better OR worse\nthan disposable nappies\nOR gives a simple method on\nh ow to test for absorbency. | Possible candidate response\n• (information from question) – identified as advantage/disadvantage – impact – explained/reasoned\n• compared with other type of nappy for upper end of this level\n• o utline method which yields some results\nLevel 3 | 5–6 | Additional Guidance\nGives ways in which bamboo\nis better AND worse than\ndisposable nappies AND gives\na quantitative method on how\nto test for absorbency. | Possible candidate response\n• (Several pieces of information from question) – identified as advantage/disadvantage – impact –\nexplained/reasoned\n• compared with other type of nappy for upper end of this level\n• described method which yield quantitative results / identified independent & dependent variables\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • The explanation attempts to link and apply knowledge and understanding of scientific ideas, flawed or\nsimplistic connections made between elements in the context of the question. (AO2)\n• Analyses the scientific information but understanding and connections are flawed. An incomplete plan that\nprovides limited synthesis of understanding. (AO3)\nLevel 2 | 3–4 | • The explanation is mostly supported through linkage and application of knowledge and understanding of\nscientific ideas, some logical connections made between elements in the context of the question. (AO2)\n• Analyses the scientific information and provides some logical connections between scientific enquiry,\ntechniques and procedures. A partially completed plan that synthesises mostly relevant understanding, but\nnot entirely coherently. (AO3)\nLevel 3 | 5–6 | • The explanation is supported throughout by linkage and application of knowledge and understanding of\nscientific ideas, logical connections made between elements in the context of the question. (AO2)\n• Analyses the scientific information and provide logical connections between scientific concepts throughout. A\nwell-developed plan that synthesises relevant understanding coherently. (AO3)\n\nTotal: 6 marks',
+              'Answers will be credited according to candidate’s deployment of knowledge and understanding of the material in relation to the qualities and skills outlines in the generic mark scheme.\nThe indicative content below is not prescriptive and candidates are not required to include all the material which is indicated as relevant. Additional content included in the response must be scientific and relevant.\nAO2 (3 marks) AO3 (3 marks)\nADVANTAGES OF BAMBOO NAPPIES\n• plants absorb carbon dioxide when growing\n• plants are renewable\n• not made from non-renewable crude oil\n• decompose more quickly than disposable nappies\nDISADVANTAGES OF BAMBOO NAPPIES\n• uses water to wash\n• uses energy to heat washing water\n• not as absorbent as disposable nappies\nADVANTAGES OF DISPOSABLE NAPPIES\n• very absorbent\n• can be disposed of after one use\n• do not need to be washed\n• easier to fit child as range of sizes\nDISADVANTAGES OF DISPOSABLE NAPPIES\n• cannot be reused\n• made from non-renewable crude oil resource\n• very slow to / do not decompose in land fill\nEXPERIMENT\n• measure mass of nappy on balance\n• add water in measured amounts\n• keep adding water until no more absorbed\nLevel | Mark | Descriptor | Additional Guidance\n0 | No rewardable material. | Read whole answer and ignore all incorrect material/ discard any contradictory material then:\n• eg Bamboo nappies are made from fast growing plants [0]\nLevel 1 | 1–2 | Additional Guidance\nONLY give ONE way that\nbamboo is better OR worse\nthan disposable nappies\nOR\nONLY describes how to test\nfor absorbency | Possible candidate response\n• (information from question) – identified as advantage/disadvantage [1] – impact [1]\n• Outline method which may not yield results\nLevel 2 | 3–4 | Additional Guidance\nExplains ways in which\nbamboo is better OR worse\nthan disposable nappies\nOR gives a simple method on\nh ow to test for absorbency. | Possible candidate response\n• (information from question) – identified as advantage/disadvantage – impact – explained/reasoned\n• compared with other type of nappy for upper end of this level\n• o utline method which yields some results\nLevel 3 | 5–6 | Additional Guidance\nGives ways in which bamboo\nis better AND worse than\ndisposable nappies AND gives\na quantitative method on how\nto test for absorbency. | Possible candidate response\n• (Several pieces of information from question) – identified as advantage/disadvantage – impact – explained/reasoned\n• compared with other type of nappy for upper end of this level\n• described method which yield quantitative results / identified independent & dependent variables\nLevel | Mark | Descriptor\n0 | No rewardable material.\nLevel 1 | 1–2 | • The explanation attempts to link and apply knowledge and understanding of scientific ideas, flawed or simplistic connections made between elements in the context of the question. (AO2)\n• Analyses the scientific information but understanding and connections are flawed. An incomplete plan that provides limited synthesis of understanding. (AO3)\nLevel 2 | 3–4 | • The explanation is mostly supported through linkage and application of knowledge and understanding of scientific ideas, some logical connections made between elements in the context of the question. (AO2)\n• Analyses the scientific information and provides some logical connections between scientific enquiry, techniques and procedures. A partially completed plan that synthesises mostly relevant understanding, but\nnot entirely coherently. (AO3)\nLevel 3 | 5–6 | • The explanation is supported throughout by linkage and application of knowledge and understanding of scientific ideas, logical connections made between elements in the context of the question. (AO2)\n• Analyses the scientific information and provide logical connections between scientific concepts throughout. A well-developed plan that synthesises relevant understanding coherently. (AO3)',
             markSchemeDiagrams: [],
           },
         ],
@@ -16836,7 +16791,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'DNA → nucleotides; proteins → amino acids; starch → sugars (PVC is not a natural polymer, so it has no line)',
             markScheme:
-              'Marking points:\nDNA → nucleotides; proteins → amino acids; starch → sugars (PVC is not a natural polymer, so it has no line)\n\nAdditional guidance:\n3 correct scores 2\n1 or 2 correct scores 1\n\nTotal: 2 marks',
+              'DNA → nucleotides; proteins → amino acids; starch → sugars (PVC is not a natural polymer, so it has no line)\n\nMarking notes:\n3 correct scores 2\n1 or 2 correct scores 1',
             markSchemeDiagrams: [],
           },
         ],
@@ -16866,7 +16821,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Fully correct diagram scores (2) if not scores (1) for 3 single bonded carbon atoms / 2 OH groups',
             markScheme:
-              'Marking points:\nfully correct diagram scores (2)\nif not scores (1) for 3 single bonded carbon atoms / 2 OH groups\n\nAdditional guidance:\nallow OH or O-H\nreject any double bonds\n\nTotal: 2 marks',
+              'fully correct diagram scores [2]\nif not scores [1] for 3 single bonded carbon atoms / 2 OH groups\n\nMarking notes:\nallow OH or O-H\nreject any double bonds',
             markSchemeDiagrams: [],
           },
         ],
@@ -16895,7 +16850,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any one from • need to sort polymers into different types • polymers often need to be separated from other polymers • takes time to sort by hand • containers may need to be washed before recycling • difficult to break down into their monomers • some not recyclable • requires a lot of energy',
             markScheme:
-              'Marking points:\nAny one from\n• need to sort polymers into different types\n• polymers often need to be separated from other polymers\n• takes time to sort by hand\n• containers may need to be washed before recycling\n• difficult to break down into their monomers\n• some not recyclable\n• requires a lot of energy\n\nTotal: 1 mark',
+              'Any one from\n• need to sort polymers into different types\n• polymers often need to be separated from other polymers\n• takes time to sort by hand\n• containers may need to be washed before recycling\n• difficult to break down into their monomers\n• some not recyclable\n• requires a lot of energy',
             markSchemeDiagrams: [],
           },
         ],
@@ -16925,7 +16880,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'A description to include • polymers persist in landfill / landfill site fills up too quickly • polymers degrade very slowly or • combustion produces gases • which may be toxic',
             markScheme:
-              'Marking points:\nA description to include\n• polymers persist in landfill /\nlandfill site fills up too quickly\n• polymers degrade very slowly\nor\n• combustion produces gases\n• which may be toxic\n\nAdditional guidance:\naccept polymers persist in the\nenvironment / harmful to\nwildlife\nnot biodegradable / hard to\ndecompose\n\nTotal: 2 marks',
+              'A description to include\n• polymers persist in landfill / landfill site fills up too quickly\n• polymers degrade very slowly\nor\n• combustion produces gases\n• which may be toxic\n\nMarking notes:\naccept polymers persist in the environment / harmful to wildlife\nnot biodegradable / hard to decompose',
             markSchemeDiagrams: [],
           },
         ],
@@ -16954,7 +16909,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'C is the only answer. A, B and D are not correct',
             markScheme:
-              'Marking points:\nC is the only answer.\nA, B and D are not correct\n\nTotal: 1 mark',
+              'Correct answer: C (is the only answer.)\n\nMarking notes:\nA, B and D are not correct',
             markSchemeDiagrams: [],
           },
         ],
@@ -16983,7 +16938,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any one from • need to sort polymers into different types • polymers often need to be separated from other polymers • takes time to sort by hand • containers may need to be washed before recycling • difficult to break down into their monomers • some not recyclable • requires a lot of energy',
             markScheme:
-              'Marking points:\nAny one from\n• need to sort polymers into different types\n• polymers often need to be separated from other polymers\n• takes time to sort by hand\n• containers may need to be washed before recycling\n• difficult to break down into their monomers\n• some not recyclable\n• requires a lot of energy\n\nTotal: 1 mark',
+              'Any one from\n• need to sort polymers into different types\n• polymers often need to be separated from other polymers\n• takes time to sort by hand\n• containers may need to be washed before recycling\n• difficult to break down into their monomers\n• some not recyclable\n• requires a lot of energy',
             markSchemeDiagrams: [],
           },
         ],
@@ -17012,7 +16967,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             diagrams: [],
             answer: 'C2H5OH + O2 → CH3COOH + H2O (2) left hand side (1) right hand side',
             markScheme:
-              'Marking points:\nC2H5OH + O2 → CH3COOH + H2O (2)\nleft hand side (1)\nright hand side (1)\n\nAdditional guidance:\ncorrect formulae\nwith incorrect\nbalancing (1)\n\nTotal: 2 marks',
+              'C2H5OH + O2 → CH3COOH + H2O [2]\nleft hand side [1]\nright hand side [1]\n\nMarking notes:\ncorrect formulae with incorrect balancing (1)',
             markSchemeDiagrams: [],
           },
         ],
@@ -17042,7 +16997,7 @@ export const EDEXCEL_CHEMISTRY_PYQ = {
             answer:
               'Any two from polymers degrade very slowly / last very long time in landfill (1) not biodegradable (1) landfill sites fill up quickly (1) (toxic) gases produced during disposal by combustion (1) harmful to wildlife / habitats / ecosystems',
             markScheme:
-              'Marking points:\nany two from\n polymers degrade very slowly / last very long time in landfill\n(1)\n not biodegradable (1)\n landfill sites fill up quickly (1)\n (toxic) gases produced during disposal by combustion (1)\n harmful to wildlife / habitats / ecosystems(1)\n\nAdditional guidance:\nallow decompose/ breakdown / disintegrates\nallow named gases\nallow carbon dioxide\n\nTotal: 2 marks',
+              'any two from\n• polymers degrade very slowly / last very long time in landfill\n[1]\n• not biodegradable [1]\n• landfill sites fill up quickly [1]\n• (toxic) gases produced during disposal by combustion [1]\n• harmful to wildlife / habitats / ecosystems [1]\n\nMarking notes:\nallow decompose/ breakdown / disintegrates\nallow named gases\nallow carbon dioxide',
             markSchemeDiagrams: [],
           },
         ],
