@@ -1,10 +1,8 @@
 import React from 'react'
 import NavBar from '../components/NavBar/NavBar'
-import FreeTrialHeroImage from '../../../public/assets/Images/tutor-student-comb.webp'
-// import FreeTrialForm from '../components/FreeTrialForm/FreeTrialForm'
 import FreeTrialFormUae from '../components/FreeTrialFormUae/FreeTrialFormUae'
 import Image from '@/app/components/img'
-import RatingsBadge from '../../../public/assets/Images/ratings-badges.webp'
+import RatingsBadge from '../../../public/assets/Images/group-banner-img.png'
 import HeroImage from '../../../public/assets/Images/Home-Hero.webp'
 
 import { Metadata } from 'next'
