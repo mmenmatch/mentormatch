@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "tsx scripts/export-data-json.ts",
+"prebuild": "tsx scripts/export-data-json.ts && tsx scripts/build-pyq-public.ts",
     "build": "next build && node scripts/generate-sitemap.mjs",
     "start": "next start",
     "lint": "next lint",
