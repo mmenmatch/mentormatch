@@ -1,7 +1,7 @@
 import path from "node:path";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.mentormatch.com'
-
+const BASE = '/app'
 // Reads public/<rel>: from disk at build time, from static assets / public URL on the live site.
 export async function readPublicJson<T = any>(rel: string): Promise<T> {
   // 1) Build time: read straight from disk
@@ -14,7 +14,7 @@ export async function readPublicJson<T = any>(rel: string): Promise<T> {
   try {
     const { getCloudflareContext } = await import("@opennextjs/cloudflare");
     const { env } = await getCloudflareContext({ async: true });
-    const res = await (env as any).ASSETS.fetch(new URL(`/app/${rel}`, "https://assets.local"));
+    const res = await fetch(`${SITE}${BASE}/${rel.replace(/^\/+/, '')}`)
     if (res.ok) return res.json();
     console.error(`[pyq] ASSETS returned ${res.status} for ${rel}`);
   } catch (e) {
