@@ -45,3 +45,4 @@ next-env.d.ts
 
 # webflow cli build artifacts
 .tmp/
+content/data/

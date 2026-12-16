@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "tsx scripts/export-data-json.ts",
     "build": "next build && node scripts/generate-sitemap.mjs",
     "start": "next start",
     "lint": "next lint",
@@ -44,6 +45,7 @@
     "eslint-config-next": "16.0.11",
     "postcss-import": "^16.1.0",
     "tailwindcss": "^4",
+    "tsx": "^4.23.16",
     "typescript": "^5",
     "wrangler": "^4.11.1"
   },
