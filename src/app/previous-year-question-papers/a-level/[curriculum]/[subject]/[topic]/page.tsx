@@ -6,13 +6,16 @@ import { MMFooter } from '@/app/components/MMFooter/MMFooter'
 import CommonPypComponent from '../../../../../components/CommonPypComponent/CommonPypComponent'
 import { readPublicJson } from '@/lib/pyq-store'
 
-export const dynamicParams = false
-export const dynamic = 'force-static'
-
 type PageProps = {
   params: Promise<{ curriculum: string; subject: string; topic: string }>
 }
-type Topic = { name: string; slug: string; count: number; metaTitle: string; metaDescription: string }
+type Topic = {
+  name: string
+  slug: string
+  count: number
+  metaTitle: string
+  metaDescription: string
+}
 type SubjectIndex = { total: number; topics: Topic[] }
 
 const SUBJECTS: Record<string, string[]> = {
@@ -23,27 +26,18 @@ const dir = (c: string, s: string) => `pyq-data/a-level/${c}/${s}`
 
 async function getIndex(curriculum: string, subject: string): Promise<SubjectIndex | null> {
   if (!SUBJECTS[curriculum]?.includes(subject)) return null
-  try { return await readPublicJson<SubjectIndex>(`${dir(curriculum, subject)}/index.json`) }
-  catch { return null }
+  try {
+    return await readPublicJson<SubjectIndex>(`${dir(curriculum, subject)}/index.json`)
+  } catch (err) {
+    console.error('A-level getIndex failed:', curriculum, subject, err)
+    return null
+  }
 }
 
 async function getPage(curriculum: string, subject: string, topic: string) {
   const index = await getIndex(curriculum, subject)
   const current = index?.topics.find((t) => t.slug === topic)
   return index && current ? { index, current } : null
-}
-
-export async function generateStaticParams() {
-  const params: { curriculum: string; subject: string; topic: string }[] = []
-  for (const [curriculum, subjects] of Object.entries(SUBJECTS)) {
-    for (const subject of subjects) {
-      const index = await getIndex(curriculum, subject)
-      index?.topics.forEach((t) => params.push({ curriculum, subject, topic: t.slug }))
-    }
-  }
-  if (params.length === 0)
-    throw new Error('A-level topics: 0 static params, index.json not readable')
-  return params
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
@@ -64,7 +58,12 @@ export default async function Page({ params }: PageProps) {
   const page = await getPage(curriculum, subject, topic)
   if (!page) notFound()
 
-  const questions = await readPublicJson<unknown[]>(`${dir(curriculum, subject)}/${topic}.json`).catch(() => [])
+  const questions = await readPublicJson<unknown[]>(
+    `${dir(curriculum, subject)}/${topic}.json`,
+  ).catch((err) => {
+    console.error('A-level questions fetch failed:', curriculum, subject, topic, err)
+    return []
+  })
 
   return (
     <div>
