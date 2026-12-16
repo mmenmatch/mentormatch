@@ -1,28 +1,19 @@
-import path from "node:path";
+import path from 'node:path'
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.mentormatch.com'
-const BASE = '/app'
-// Reads public/<rel>: from disk at build time, from static assets / public URL on the live site.
+const BASE = '/app' // Webflow Cloud mount path
+
+// Disk at build time (and locally); public URL on the live Worker.
 export async function readPublicJson<T = any>(rel: string): Promise<T> {
-  // 1) Build time: read straight from disk
+  const clean = rel.replace(/^\/+/, '')
   try {
-    const { readFile } = await import("node:fs/promises");
-    return JSON.parse(await readFile(path.join(process.cwd(), "public", rel), "utf8"));
-  } catch {}
-
-  // 2) Live site: Cloudflare static assets binding
-  try {
-    const { getCloudflareContext } = await import("@opennextjs/cloudflare");
-    const { env } = await getCloudflareContext({ async: true });
-    const res = await fetch(`${SITE}${BASE}/${rel.replace(/^\/+/, '')}`)
-    if (res.ok) return res.json();
-    console.error(`[pyq] ASSETS returned ${res.status} for ${rel}`);
-  } catch (e) {
-    console.error("[pyq] ASSETS lookup failed:", e);
+    const { readFile } = await import('node:fs/promises')
+    const txt = await readFile(path.join(process.cwd(), 'public', clean), 'utf8')
+    return JSON.parse(txt) as T
+  } catch {
+    // no filesystem (Cloudflare Worker) → fall through to fetch
   }
-
-  // 3) Last resort: the public URL (confirmed working)
-  const res = await fetch(`${SITE}/app/${rel}`);
-  if (!res.ok) throw new Error(`[pyq] public URL returned ${res.status} for ${rel}`);
-  return res.json();
+  const res = await fetch(`${SITE}${BASE}/${clean}`)
+  if (!res.ok) throw new Error(`readPublicJson ${clean}: HTTP ${res.status}`)
+  return (await res.json()) as T
 }

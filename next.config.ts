@@ -15,6 +15,9 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+   outputFileTracingExcludes: {
+    '*': ['./public/pyq-data/**'],
+  },
 
   async headers() {
     return [

@@ -41,6 +41,8 @@ export async function generateStaticParams() {
       index?.topics.forEach((t) => params.push({ curriculum, subject, topic: t.slug }))
     }
   }
+  if (params.length === 0)
+    throw new Error('A-level topics: 0 static params, index.json not readable')
   return params
 }
 
