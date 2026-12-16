@@ -1,6 +1,6 @@
 import path from "node:path";
 
-const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.mentormatch.com"\;
+const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.mentormatch.com'
 
 // Reads public/<rel>: from disk at build time, from static assets / public URL on the live site.
 export async function readPublicJson<T = any>(rel: string): Promise<T> {
