@@ -19,8 +19,8 @@ async function walk(dir: string): Promise<string[]> {
 
 async function main() {
   for (const file of await walk(SRC)) {
-    if (!file.endsWith(".ts") || (await stat(file)).size < MIN_SIZE) continue;
-
+const isALevel = file.includes(`${path.sep}as-level${path.sep}`);
+if (!file.endsWith(".ts") || (!isALevel && (await stat(file)).size < MIN_SIZE)) continue;
     const mod = await import(pathToFileURL(file).href);
     const exports = Object.fromEntries(
       Object.entries(mod).filter(([k]) => k !== "__esModule")

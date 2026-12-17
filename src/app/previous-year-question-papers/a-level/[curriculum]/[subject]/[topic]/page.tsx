@@ -19,8 +19,8 @@ type Topic = {
 type SubjectIndex = { total: number; topics: Topic[] }
 
 const SUBJECTS: Record<string, string[]> = {
-  caie: ['physics', 'biology', 'chemistry'],
-  edexcel: ['physics', 'biology', 'chemistry'],
+  caie: ['physics', 'biology', 'chemistry', 'maths', 'further-maths'],
+  edexcel: ['physics', 'biology', 'chemistry', 'maths'],
 }
 const dir = (c: string, s: string) => `pyq-data/a-level/${c}/${s}`
 
