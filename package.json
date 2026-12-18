@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-"prebuild": "tsx scripts/export-data-json.ts && tsx scripts/build-pyq-public.ts",
+    "prebuild": "tsx scripts/export-data-json.ts && tsx scripts/build-pyq-public.ts",
     "build": "next build && node scripts/generate-sitemap.mjs",
     "start": "next start",
     "lint": "next lint",
@@ -44,6 +44,7 @@
     "eslint": "9.39.5",
     "eslint-config-next": "16.0.11",
     "postcss-import": "^16.1.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4",
     "tsx": "^4.23.16",
     "typescript": "^5",

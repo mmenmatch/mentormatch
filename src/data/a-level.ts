@@ -802,41 +802,288 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'chemistry',
         subjectName: 'Chemistry',
-        totalQuestions: 3748,
+        totalQuestions: 2729,
         papers: ['Paper 1', 'Paper 2', 'Paper 4'],
         totalTopics: 28,
         topics: [
           {
             name: 'Moles and Equations',
             slug: 'moles-and-equations',
-            totalQuestions: 218,
+            totalQuestions: 163,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 98,
+                questions: 76,
               },
               {
                 paper: 'Paper 2',
-                questions: 50,
+                questions: 38,
               },
               {
                 paper: 'Paper 4',
-                questions: 70,
+                questions: 49,
               },
             ],
           },
           {
             name: 'Atomic Structure',
             slug: 'atomic-structure',
-            totalQuestions: 71,
+            totalQuestions: 49,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 34,
+                questions: 23,
               },
               {
                 paper: 'Paper 2',
+                questions: 18,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 8,
+              },
+            ],
+          },
+          {
+            name: 'Electrons in Atoms',
+            slug: 'electrons-in-atoms',
+            totalQuestions: 97,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 59,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 26,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 12,
+              },
+            ],
+          },
+          {
+            name: 'Chemical Bonding',
+            slug: 'chemical-bonding',
+            totalQuestions: 158,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 94,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 38,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 26,
+              },
+            ],
+          },
+          {
+            name: 'States of Matter',
+            slug: 'states-of-matter',
+            totalQuestions: 52,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 32,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 12,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 8,
+              },
+            ],
+          },
+          {
+            name: 'Enthalpy Changes',
+            slug: 'enthalpy-changes',
+            totalQuestions: 101,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 49,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 22,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 30,
+              },
+            ],
+          },
+          {
+            name: 'Redox Reactions',
+            slug: 'redox-reactions',
+            totalQuestions: 144,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 86,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 27,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 31,
+              },
+            ],
+          },
+          {
+            name: 'Equilibrium',
+            slug: 'equilibrium',
+            totalQuestions: 82,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 54,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 21,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 7,
+              },
+            ],
+          },
+          {
+            name: 'Rates of Reaction',
+            slug: 'rates-of-reaction',
+            totalQuestions: 82,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 46,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 12,
+              },
+              {
+                paper: 'Paper 4',
                 questions: 24,
+              },
+            ],
+          },
+          {
+            name: 'Periodicity',
+            slug: 'periodicity',
+            totalQuestions: 173,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 112,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 47,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 14,
+              },
+            ],
+          },
+          {
+            name: 'Group 2',
+            slug: 'group-2',
+            totalQuestions: 159,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 85,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 20,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 54,
+              },
+            ],
+          },
+          {
+            name: 'Group 17',
+            slug: 'group-17',
+            totalQuestions: 132,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 91,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 22,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 19,
+              },
+            ],
+          },
+          {
+            name: 'Nitrogen and Sulfur',
+            slug: 'nitrogen-and-sulfur',
+            totalQuestions: 161,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 112,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 27,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 22,
+              },
+            ],
+          },
+          {
+            name: 'Introduction to Organic Chemistry',
+            slug: 'introduction-to-organic-chemistry',
+            totalQuestions: 204,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 72,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 55,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 77,
+              },
+            ],
+          },
+          {
+            name: 'Hydrocarbons',
+            slug: 'hydrocarbons',
+            totalQuestions: 112,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 66,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 33,
               },
               {
                 paper: 'Paper 4',
@@ -845,75 +1092,103 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Electrons in Atoms',
-            slug: 'electrons-in-atoms',
-            totalQuestions: 124,
+            name: 'Halogenoalkanes',
+            slug: 'halogenoalkanes',
+            totalQuestions: 77,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 77,
+                questions: 63,
               },
               {
                 paper: 'Paper 2',
-                questions: 31,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 16,
-              },
-            ],
-          },
-          {
-            name: 'Chemical Bonding',
-            slug: 'chemical-bonding',
-            totalQuestions: 216,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 130,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 46,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 40,
-              },
-            ],
-          },
-          {
-            name: 'States of Matter',
-            slug: 'states-of-matter',
-            totalQuestions: 71,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 46,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 16,
-              },
-              {
-                paper: 'Paper 4',
                 questions: 9,
               },
+              {
+                paper: 'Paper 4',
+                questions: 5,
+              },
             ],
           },
           {
-            name: 'Enthalpy Changes',
-            slug: 'enthalpy-changes',
-            totalQuestions: 137,
+            name: 'Alcohols, Esters and Carboxylic Acids',
+            slug: 'alcohols-esters-and-carboxylic-acids',
+            totalQuestions: 179,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 66,
+                questions: 144,
               },
               {
                 paper: 'Paper 2',
-                questions: 27,
+                questions: 22,
               },
+              {
+                paper: 'Paper 4',
+                questions: 13,
+              },
+            ],
+          },
+          {
+            name: 'Carbonyl Compounds',
+            slug: 'carbonyl-compounds',
+            totalQuestions: 17,
+            papers: [
+              {
+                paper: 'Paper 4',
+                questions: 17,
+              },
+            ],
+          },
+          {
+            name: 'Lattice Energy',
+            slug: 'lattice-energy',
+            totalQuestions: 33,
+            papers: [
+              {
+                paper: 'Paper 4',
+                questions: 33,
+              },
+            ],
+          },
+          {
+            name: 'Electrochemistry',
+            slug: 'electrochemistry',
+            totalQuestions: 59,
+            papers: [
+              {
+                paper: 'Paper 4',
+                questions: 59,
+              },
+            ],
+          },
+          {
+            name: 'Further Aspects of Equilibria',
+            slug: 'further-aspects-of-equilibria',
+            totalQuestions: 84,
+            papers: [
+              {
+                paper: 'Paper 4',
+                questions: 84,
+              },
+            ],
+          },
+          {
+            name: 'Reaction Kinetics',
+            slug: 'reaction-kinetics',
+            totalQuestions: 53,
+            papers: [
+              {
+                paper: 'Paper 4',
+                questions: 53,
+              },
+            ],
+          },
+          {
+            name: 'Entropy and Gibbs Free Energy',
+            slug: 'entropy-and-gibbs-free-energy',
+            totalQuestions: 44,
+            papers: [
               {
                 paper: 'Paper 4',
                 questions: 44,
@@ -921,94 +1196,21 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Redox Reactions',
-            slug: 'redox-reactions',
-            totalQuestions: 198,
+            name: 'Transition Elements',
+            slug: 'transition-elements',
+            totalQuestions: 92,
             papers: [
               {
-                paper: 'Paper 1',
-                questions: 115,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 40,
-              },
-              {
                 paper: 'Paper 4',
-                questions: 43,
+                questions: 92,
               },
             ],
           },
           {
-            name: 'Equilibrium',
-            slug: 'equilibrium',
-            totalQuestions: 103,
+            name: 'Benzene and its Compounds',
+            slug: 'benzene-and-its-compounds',
+            totalQuestions: 77,
             papers: [
-              {
-                paper: 'Paper 1',
-                questions: 68,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 25,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 10,
-              },
-            ],
-          },
-          {
-            name: 'Rates of Reaction',
-            slug: 'rates-of-reaction',
-            totalQuestions: 112,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 61,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 16,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 35,
-              },
-            ],
-          },
-          {
-            name: 'Periodicity',
-            slug: 'periodicity',
-            totalQuestions: 221,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 145,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 58,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 18,
-              },
-            ],
-          },
-          {
-            name: 'Group 2',
-            slug: 'group-2',
-            totalQuestions: 221,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 118,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 26,
-              },
               {
                 paper: 'Paper 4',
                 questions: 77,
@@ -1016,237 +1218,35 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Group 17',
-            slug: 'group-17',
-            totalQuestions: 172,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 119,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 26,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 27,
-              },
-            ],
-          },
-          {
-            name: 'Nitrogen and Sulfur',
-            slug: 'nitrogen-and-sulfur',
-            totalQuestions: 218,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 151,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 35,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 32,
-              },
-            ],
-          },
-          {
-            name: 'Introduction to Organic Chemistry',
-            slug: 'introduction-to-organic-chemistry',
-            totalQuestions: 320,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 142,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 73,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 105,
-              },
-            ],
-          },
-          {
-            name: 'Hydrocarbons',
-            slug: 'hydrocarbons',
-            totalQuestions: 161,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 91,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 47,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 23,
-              },
-            ],
-          },
-          {
-            name: 'Halogenoalkanes',
-            slug: 'halogenoalkanes',
-            totalQuestions: 104,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 84,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 11,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 9,
-              },
-            ],
-          },
-          {
-            name: 'Alcohols, Esters and Carboxylic Acids',
-            slug: 'alcohols-esters-and-carboxylic-acids',
-            totalQuestions: 249,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 203,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 28,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 18,
-              },
-            ],
-          },
-          {
-            name: 'Carbonyl Compounds',
-            slug: 'carbonyl-compounds',
-            totalQuestions: 21,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 21,
-              },
-            ],
-          },
-          {
-            name: 'Lattice Energy',
-            slug: 'lattice-energy',
-            totalQuestions: 45,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 45,
-              },
-            ],
-          },
-          {
-            name: 'Electrochemistry',
-            slug: 'electrochemistry',
-            totalQuestions: 81,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 81,
-              },
-            ],
-          },
-          {
-            name: 'Further Aspects of Equilibria',
-            slug: 'further-aspects-of-equilibria',
-            totalQuestions: 116,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 116,
-              },
-            ],
-          },
-          {
-            name: 'Reaction Kinetics',
-            slug: 'reaction-kinetics',
-            totalQuestions: 73,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 73,
-              },
-            ],
-          },
-          {
-            name: 'Entropy and Gibbs Free Energy',
-            slug: 'entropy-and-gibbs-free-energy',
-            totalQuestions: 60,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 60,
-              },
-            ],
-          },
-          {
-            name: 'Transition Elements',
-            slug: 'transition-elements',
-            totalQuestions: 131,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 131,
-              },
-            ],
-          },
-          {
-            name: 'Benzene and its Compounds',
-            slug: 'benzene-and-its-compounds',
-            totalQuestions: 102,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 102,
-              },
-            ],
-          },
-          {
             name: 'Carboxylic Acids and Nitrogen Compounds',
             slug: 'carboxylic-acids-and-nitrogen-compounds',
-            totalQuestions: 73,
+            totalQuestions: 51,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 73,
+                questions: 51,
               },
             ],
           },
           {
             name: 'Polymerisation',
             slug: 'polymerisation',
-            totalQuestions: 39,
+            totalQuestions: 28,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 39,
+                questions: 28,
               },
             ],
           },
           {
             name: 'Analytical Techniques and Organic Synthesis',
             slug: 'analytical-techniques-and-organic-synthesis',
-            totalQuestions: 91,
+            totalQuestions: 66,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 91,
+                questions: 66,
               },
             ],
           },
@@ -1741,26 +1741,26 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'chemistry',
         subjectName: 'Chemistry',
-        totalQuestions: 1891,
+        totalQuestions: 1914,
         papers: ['Unit 1', 'Unit 2', 'Unit 3', 'Unit 4', 'Unit 5', 'Unit 6'],
         totalTopics: 20,
         topics: [
           {
             name: 'Formulae, Equations and Amounts of Substance',
             slug: 'formulae-equations-and-amounts-of-substance',
-            totalQuestions: 408,
+            totalQuestions: 426,
             papers: [
               {
                 paper: 'Unit 1',
-                questions: 188,
+                questions: 196,
               },
               {
                 paper: 'Unit 2',
-                questions: 91,
+                questions: 99,
               },
               {
                 paper: 'Unit 3',
-                questions: 40,
+                questions: 39,
               },
               {
                 paper: 'Unit 4',
@@ -1768,7 +1768,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 5',
-                questions: 30,
+                questions: 33,
               },
               {
                 paper: 'Unit 6',
@@ -1779,11 +1779,11 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Atomic Structure and the Periodic Table',
             slug: 'atomic-structure-and-the-periodic-table',
-            totalQuestions: 92,
+            totalQuestions: 90,
             papers: [
               {
                 paper: 'Unit 1',
-                questions: 71,
+                questions: 69,
               },
               {
                 paper: 'Unit 2',
@@ -1806,11 +1806,11 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Bonding and Structure',
             slug: 'bonding-and-structure',
-            totalQuestions: 112,
+            totalQuestions: 111,
             papers: [
               {
                 paper: 'Unit 1',
-                questions: 75,
+                questions: 74,
               },
               {
                 paper: 'Unit 2',
@@ -1837,15 +1837,15 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Introductory Organic Chemistry and Alkanes',
             slug: 'introductory-organic-chemistry-and-alkanes',
-            totalQuestions: 153,
+            totalQuestions: 151,
             papers: [
               {
                 paper: 'Unit 1',
-                questions: 87,
+                questions: 86,
               },
               {
                 paper: 'Unit 2',
-                questions: 27,
+                questions: 26,
               },
               {
                 paper: 'Unit 3',
@@ -1868,11 +1868,11 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Alkenes',
             slug: 'alkenes',
-            totalQuestions: 53,
+            totalQuestions: 50,
             papers: [
               {
                 paper: 'Unit 1',
-                questions: 33,
+                questions: 30,
               },
               {
                 paper: 'Unit 2',
@@ -1895,11 +1895,11 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Energetics',
             slug: 'energetics',
-            totalQuestions: 42,
+            totalQuestions: 45,
             papers: [
               {
                 paper: 'Unit 2',
-                questions: 36,
+                questions: 39,
               },
               {
                 paper: 'Unit 3',
@@ -1937,7 +1937,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Redox Chemistry and Groups 1, 2 and 7',
             slug: 'redox-chemistry-and-groups-1-2-and-7',
-            totalQuestions: 260,
+            totalQuestions: 262,
             papers: [
               {
                 paper: 'Unit 1',
@@ -1945,7 +1945,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 2',
-                questions: 117,
+                questions: 118,
               },
               {
                 paper: 'Unit 3',
@@ -1957,7 +1957,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 5',
-                questions: 10,
+                questions: 11,
               },
               {
                 paper: 'Unit 6',
@@ -1968,7 +1968,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Introduction to Kinetics and Equilibria',
             slug: 'introduction-to-kinetics-and-equilibria',
-            totalQuestions: 56,
+            totalQuestions: 55,
             papers: [
               {
                 paper: 'Unit 1',
@@ -1984,7 +1984,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 4',
-                questions: 9,
+                questions: 8,
               },
               {
                 paper: 'Unit 5',
@@ -1995,15 +1995,15 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Halogenoalkanes, Alcohols and Spectra',
             slug: 'halogenoalkanes-alcohols-and-spectra',
-            totalQuestions: 96,
+            totalQuestions: 97,
             papers: [
               {
                 paper: 'Unit 1',
-                questions: 12,
+                questions: 9,
               },
               {
                 paper: 'Unit 2',
-                questions: 40,
+                questions: 41,
               },
               {
                 paper: 'Unit 3',
@@ -2011,7 +2011,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 4',
-                questions: 8,
+                questions: 9,
               },
               {
                 paper: 'Unit 5',
@@ -2019,7 +2019,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 6',
-                questions: 4,
+                questions: 6,
               },
             ],
           },
@@ -2041,7 +2041,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Entropy and Lattice Energy',
             slug: 'entropy-and-lattice-energy',
-            totalQuestions: 58,
+            totalQuestions: 59,
             papers: [
               {
                 paper: 'Unit 1',
@@ -2049,7 +2049,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 4',
-                questions: 56,
+                questions: 57,
               },
             ],
           },
@@ -2071,11 +2071,11 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Acid-Base Equilibria',
             slug: 'acid-base-equilibria',
-            totalQuestions: 61,
+            totalQuestions: 71,
             papers: [
               {
                 paper: 'Unit 4',
-                questions: 60,
+                questions: 70,
               },
               {
                 paper: 'Unit 6',
@@ -2105,7 +2105,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Redox Equilibria',
             slug: 'redox-equilibria',
-            totalQuestions: 56,
+            totalQuestions: 59,
             papers: [
               {
                 paper: 'Unit 1',
@@ -2117,7 +2117,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 5',
-                questions: 47,
+                questions: 50,
               },
               {
                 paper: 'Unit 6',
@@ -2128,11 +2128,11 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Transition Metals',
             slug: 'transition-metals',
-            totalQuestions: 117,
+            totalQuestions: 122,
             papers: [
               {
                 paper: 'Unit 1',
-                questions: 1,
+                questions: 3,
               },
               {
                 paper: 'Unit 4',
@@ -2140,7 +2140,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 5',
-                questions: 90,
+                questions: 93,
               },
               {
                 paper: 'Unit 6',
@@ -2151,22 +2151,22 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Arenes',
             slug: 'arenes',
-            totalQuestions: 44,
+            totalQuestions: 37,
             papers: [
               {
                 paper: 'Unit 5',
-                questions: 39,
+                questions: 36,
               },
               {
                 paper: 'Unit 6',
-                questions: 5,
+                questions: 1,
               },
             ],
           },
           {
             name: 'Organic Nitrogen Compounds',
             slug: 'organic-nitrogen-compounds',
-            totalQuestions: 22,
+            totalQuestions: 19,
             papers: [
               {
                 paper: 'Unit 4',
@@ -2176,16 +2176,12 @@ export const aLevelCurriculumCardData: Record<string, any> = {
                 paper: 'Unit 5',
                 questions: 16,
               },
-              {
-                paper: 'Unit 6',
-                questions: 3,
-              },
             ],
           },
           {
             name: 'Organic Synthesis',
             slug: 'organic-synthesis',
-            totalQuestions: 16,
+            totalQuestions: 15,
             papers: [
               {
                 paper: 'Unit 5',
@@ -2193,7 +2189,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Unit 6',
-                questions: 8,
+                questions: 7,
               },
             ],
           },
@@ -2311,7 +2307,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Cambridge (CAIE)',
       header: 'CAIE AS & A Level Chemistry Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '3,748',
+      questionCount: '2,729',
       topic: '28',
       paper: '1, 2, 4',
       heroImage: 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp',
@@ -2349,7 +2345,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Edexcel International',
       header: 'Edexcel International AS & A Level Chemistry Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '1,891',
+      questionCount: '1,914',
       topic: '20',
       paper: 'Units 1, 2, 3, 4, 5, 6',
       heroImage: 'https://dev.mentormatch.com/mentormatch-edexcel-hero-transparent.webp',
