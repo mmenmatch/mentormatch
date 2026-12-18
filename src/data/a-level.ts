@@ -1,7 +1,3 @@
-// Generated from MentorMatch AS & A Level question banks (Dec 2026)
-// Topic shape matches the IGCSE data: { name, slug, totalQuestions, papers: [{ paper, questions }] }
-// Counts for CAIE Biology, CAIE Maths, CAIE Further Maths and Edexcel Maths are taken from the question files
-
 export const aLevelCurriculumCardData: Record<string, any> = {
   caie: {
     subjectDetails: [
@@ -274,7 +270,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'further-maths',
         subjectName: 'Further Maths',
-        totalQuestions: 320,
+        totalQuestions: 231,
         papers: ['Paper 1', 'Paper 2'],
         totalTopics: 12,
         topics: [
@@ -347,7 +343,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Matrices',
             slug: 'matrices',
-            totalQuestions: 51,
+            totalQuestions: 34,
             papers: [
               {
                 paper: 'Paper 1',
@@ -355,62 +351,62 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Paper 2',
-                questions: 48,
+                questions: 31,
               },
             ],
           },
           {
             name: 'Hyperbolic Functions',
             slug: 'hyperbolic-functions',
-            totalQuestions: 14,
+            totalQuestions: 9,
             papers: [
               {
                 paper: 'Paper 2',
-                questions: 14,
+                questions: 9,
               },
             ],
           },
           {
             name: 'Differentiation',
             slug: 'differentiation',
-            totalQuestions: 47,
+            totalQuestions: 34,
             papers: [
               {
                 paper: 'Paper 2',
-                questions: 47,
+                questions: 34,
               },
             ],
           },
           {
             name: 'Integration',
             slug: 'integration',
-            totalQuestions: 65,
+            totalQuestions: 43,
             papers: [
               {
                 paper: 'Paper 2',
-                questions: 65,
+                questions: 43,
               },
             ],
           },
           {
             name: 'Complex Numbers',
             slug: 'complex-numbers',
-            totalQuestions: 37,
+            totalQuestions: 26,
             papers: [
               {
                 paper: 'Paper 2',
-                questions: 37,
+                questions: 26,
               },
             ],
           },
           {
             name: 'Differential Equations',
             slug: 'differential-equations',
-            totalQuestions: 66,
+            totalQuestions: 45,
             papers: [
               {
                 paper: 'Paper 2',
-                questions: 66,
+                questions: 45,
               },
             ],
           },
@@ -2115,7 +2111,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Cambridge (CAIE)',
       header: 'CAIE AS & A Level Further Maths Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '320',
+      questionCount: '231',
       topic: '12',
       paper: '1, 2',
       heroImage: 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp',
