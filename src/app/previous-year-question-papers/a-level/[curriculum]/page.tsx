@@ -20,8 +20,8 @@ export default async function page({ params }: PageProps) {
     paper: curriculum == 'caie' ? '1 - 6' : '1 - 2',
     heroImage:
       curriculum == 'caie'
-        ? 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp'
-        : 'https://dev.mentormatch.com/mentormatch-edexcel-hero-transparent.webp',
+        ? 'https://dev.mentormatch.com/a-level-caie.webp'
+        : 'https://dev.mentormatch.com/a-level-edexcel.webp',
   }
 
   const data = aLevelCurriculumCardData?.[curriculum]?.subjectDetails

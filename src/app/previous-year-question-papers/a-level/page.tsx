@@ -16,7 +16,7 @@ export default function page() {
     topic: '152',
     paper: '2',
     // TODO: replace with an A Level hero image once uploaded
-    heroImage: 'https://dev.mentormatch.com/IGCSE%20subjects%20hero.webp',
+    heroImage: 'https://dev.mentormatch.com/A%20Level%20subjects%20hero.webp',
     isCountsAvailable: true,
     countData: [
       { id: 1, count: '25,927', name: 'Total Questions' },
