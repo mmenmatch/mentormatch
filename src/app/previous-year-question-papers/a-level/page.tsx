@@ -12,14 +12,14 @@ export default function page() {
     chip: 'AS & A Level Past Papers',
     header: 'AS & A Level Past Paper Questions',
     subheader: 'Topic-wise exam questions with answers and markschemes for Cambridge and Edexcel',
-    questionCount: '33542',
-    topic: '150',
+    questionCount: '25927',
+    topic: '152',
     paper: '2',
     // TODO: replace with an A Level hero image once uploaded
     heroImage: 'https://dev.mentormatch.com/IGCSE%20subjects%20hero.webp',
     isCountsAvailable: true,
     countData: [
-      { id: 1, count: '33,542', name: 'Total Questions' },
+      { id: 1, count: '25,927', name: 'Total Questions' },
       { id: 2, count: '2', name: 'Exam boards' },
       { id: 3, count: '5', name: 'Subjects' },
     ],
@@ -42,9 +42,9 @@ export default function page() {
         chip: 'PEARSON EDEXCEL',
         title: 'Edexcel International AS & A Level',
         link: 'edexcel',
-        subjects: ['Maths', 'Biology', 'Chemistry'],
+        subjects: ['Maths', 'Biology', 'Chemistry', 'Physics'],
         description:
-          'AS and A Level units sorted by specification topic. Pure 1 for Maths, Units 1 to 6 for Biology and Topics 1 to 20 for Chemistry.',
+          'AS and A Level units sorted by specification topic. Pure 1 for Maths, Units 1 to 6 for Biology and Physics, and Topics 1 to 20 for Chemistry.',
         topics: 'Edexcel',
       },
     ],
@@ -86,7 +86,7 @@ export default function page() {
       id: 5,
       title: 'A Level Physics',
       caieLink: `${BASE}/caie/physics`,
-      edxel: null,
+      edxel: `${BASE}/edexcel/physics`,
       subjectIcon: 'Ph',
     },
   ]
@@ -102,7 +102,7 @@ export default function page() {
               <h2 className="text-black text-[2rem] font-bold">Choose your exam board</h2>
               <p className="text-gray-400 text-[1rem] font-medium ">
                 Cambridge covers Maths, Further Maths, Biology, Chemistry and Physics. Edexcel
-                covers Maths, Biology and Chemistry.
+                covers Maths, Biology, Chemistry and Physics.
               </p>
             </div>
             <div className="w-full flex  lg:flex-row flex-col gap-4  text-white">

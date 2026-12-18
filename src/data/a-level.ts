@@ -1255,48 +1255,48 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'physics',
         subjectName: 'Physics',
-        totalQuestions: 6796,
+        totalQuestions: 5334,
         papers: ['Paper 1', 'Paper 2', 'Paper 3', 'Paper 4', 'Paper 5'],
         totalTopics: 26,
         topics: [
           {
-            name: 'Physical quantities and units',
+            name: 'Physical Quantities and Units',
             slug: 'physical-quantities-and-units',
-            totalQuestions: 371,
+            totalQuestions: 291,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 313,
+                questions: 237,
               },
               {
                 paper: 'Paper 2',
-                questions: 58,
+                questions: 54,
               },
             ],
           },
           {
             name: 'Kinematics',
             slug: 'kinematics',
-            totalQuestions: 1052,
+            totalQuestions: 790,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 925,
+                questions: 666,
               },
               {
                 paper: 'Paper 2',
-                questions: 127,
+                questions: 124,
               },
             ],
           },
           {
             name: 'Dynamics',
             slug: 'dynamics',
-            totalQuestions: 295,
+            totalQuestions: 237,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 257,
+                questions: 199,
               },
               {
                 paper: 'Paper 2',
@@ -1305,28 +1305,28 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Forces, density and pressure',
+            name: 'Forces, Density and Pressure',
             slug: 'forces-density-and-pressure',
-            totalQuestions: 473,
+            totalQuestions: 394,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 405,
+                questions: 327,
               },
               {
                 paper: 'Paper 2',
-                questions: 68,
+                questions: 67,
               },
             ],
           },
           {
-            name: 'Work, energy and power',
+            name: 'Work, Energy and Power',
             slug: 'work-energy-and-power',
-            totalQuestions: 317,
+            totalQuestions: 239,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 274,
+                questions: 196,
               },
               {
                 paper: 'Paper 2',
@@ -1335,58 +1335,13 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Deformation of solids',
+            name: 'Deformation of Solids',
             slug: 'deformation-of-solids',
-            totalQuestions: 381,
+            totalQuestions: 309,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 304,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 77,
-              },
-            ],
-          },
-          {
-            name: 'Waves',
-            slug: 'waves',
-            totalQuestions: 519,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 451,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 68,
-              },
-            ],
-          },
-          {
-            name: 'Superposition',
-            slug: 'superposition',
-            totalQuestions: 332,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 280,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 52,
-              },
-            ],
-          },
-          {
-            name: 'Electricity',
-            slug: 'electricity',
-            totalQuestions: 538,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 462,
+                questions: 233,
               },
               {
                 paper: 'Paper 2',
@@ -1395,201 +1350,246 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'DC circuits',
+            name: 'Waves',
+            slug: 'waves',
+            totalQuestions: 434,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 368,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 66,
+              },
+            ],
+          },
+          {
+            name: 'Superposition',
+            slug: 'superposition',
+            totalQuestions: 269,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 218,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 51,
+              },
+            ],
+          },
+          {
+            name: 'Electricity',
+            slug: 'electricity',
+            totalQuestions: 424,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 349,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 75,
+              },
+            ],
+          },
+          {
+            name: 'DC Circuits',
             slug: 'dc-circuits',
-            totalQuestions: 451,
+            totalQuestions: 389,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 398,
+                questions: 337,
               },
               {
                 paper: 'Paper 2',
-                questions: 53,
+                questions: 52,
               },
             ],
           },
           {
-            name: 'Particle physics',
+            name: 'Particle Physics',
             slug: 'particle-physics',
-            totalQuestions: 309,
+            totalQuestions: 211,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 248,
+                questions: 151,
               },
               {
                 paper: 'Paper 2',
-                questions: 61,
+                questions: 60,
               },
             ],
           },
           {
-            name: 'Practical skills',
-            slug: 'practical-skills',
-            totalQuestions: 560,
-            papers: [
-              {
-                paper: 'Paper 3',
-                questions: 350,
-              },
-              {
-                paper: 'Paper 5',
-                questions: 210,
-              },
-            ],
-          },
-          {
-            name: 'Motion in a circle',
+            name: 'Motion in a Circle',
             slug: 'motion-in-a-circle',
-            totalQuestions: 17,
+            totalQuestions: 14,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 17,
+                questions: 14,
               },
             ],
           },
           {
-            name: 'Gravitational fields',
+            name: 'Gravitational Fields',
             slug: 'gravitational-fields',
-            totalQuestions: 108,
+            totalQuestions: 77,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 108,
+                questions: 77,
               },
             ],
           },
           {
             name: 'Temperature',
             slug: 'temperature',
-            totalQuestions: 108,
+            totalQuestions: 78,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 108,
+                questions: 78,
               },
             ],
           },
           {
-            name: 'Ideal gases',
+            name: 'Ideal Gases',
             slug: 'ideal-gases',
-            totalQuestions: 47,
+            totalQuestions: 38,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 47,
+                questions: 38,
               },
             ],
           },
           {
             name: 'Thermodynamics',
             slug: 'thermodynamics',
-            totalQuestions: 37,
+            totalQuestions: 26,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 37,
+                questions: 26,
               },
             ],
           },
           {
             name: 'Oscillations',
             slug: 'oscillations',
-            totalQuestions: 111,
+            totalQuestions: 80,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 111,
+                questions: 80,
               },
             ],
           },
           {
-            name: 'Electric fields',
+            name: 'Electric Fields',
             slug: 'electric-fields',
-            totalQuestions: 96,
+            totalQuestions: 64,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 96,
+                questions: 64,
               },
             ],
           },
           {
             name: 'Capacitance',
             slug: 'capacitance',
-            totalQuestions: 71,
+            totalQuestions: 53,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 71,
+                questions: 53,
               },
             ],
           },
           {
-            name: 'Magnetic fields',
+            name: 'Magnetic Fields',
             slug: 'magnetic-fields',
-            totalQuestions: 156,
+            totalQuestions: 116,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 156,
+                questions: 116,
               },
             ],
           },
           {
-            name: 'Alternating currents',
+            name: 'Alternating Currents',
             slug: 'alternating-currents',
-            totalQuestions: 83,
+            totalQuestions: 56,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 83,
+                questions: 56,
               },
             ],
           },
           {
-            name: 'Quantum physics',
+            name: 'Quantum Physics',
             slug: 'quantum-physics',
-            totalQuestions: 108,
+            totalQuestions: 76,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 108,
+                questions: 76,
               },
             ],
           },
           {
-            name: 'Nuclear physics',
+            name: 'Nuclear Physics',
             slug: 'nuclear-physics',
-            totalQuestions: 100,
+            totalQuestions: 72,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 100,
+                questions: 72,
               },
             ],
           },
           {
-            name: 'Medical physics',
+            name: 'Medical Physics',
             slug: 'medical-physics',
-            totalQuestions: 125,
+            totalQuestions: 90,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 125,
+                questions: 90,
               },
             ],
           },
           {
-            name: 'Astronomy and cosmology',
+            name: 'Astronomy and Cosmology',
             slug: 'astronomy-and-cosmology',
-            totalQuestions: 31,
+            totalQuestions: 21,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 31,
+                questions: 21,
+              },
+            ],
+          },
+          {
+            name: 'Practical Skills',
+            slug: 'practical-skills',
+            totalQuestions: 486,
+            papers: [
+              {
+                paper: 'Paper 3',
+                questions: 344,
+              },
+              {
+                paper: 'Paper 5',
+                questions: 142,
               },
             ],
           },
@@ -2199,6 +2199,81 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           },
         ],
       },
+      {
+        slug: 'physics',
+        subjectName: 'Physics',
+        totalQuestions: 2863,
+        papers: ['Unit 1', 'Unit 2', 'Unit 3', 'Unit 4', 'Unit 5', 'Unit 6'],
+        totalTopics: 6,
+        topics: [
+          {
+            name: 'Physics on the Go',
+            slug: 'physics-on-the-go',
+            totalQuestions: 648,
+            papers: [
+              {
+                paper: 'Unit 1',
+                questions: 648,
+              },
+            ],
+          },
+          {
+            name: 'Physics at Work',
+            slug: 'physics-at-work',
+            totalQuestions: 657,
+            papers: [
+              {
+                paper: 'Unit 2',
+                questions: 657,
+              },
+            ],
+          },
+          {
+            name: 'Practical Skills in Physics 1',
+            slug: 'practical-skills-in-physics-1',
+            totalQuestions: 213,
+            papers: [
+              {
+                paper: 'Unit 3',
+                questions: 213,
+              },
+            ],
+          },
+          {
+            name: 'Physics on the Move',
+            slug: 'physics-on-the-move',
+            totalQuestions: 614,
+            papers: [
+              {
+                paper: 'Unit 4',
+                questions: 614,
+              },
+            ],
+          },
+          {
+            name: 'Physics from Creation to Collapse',
+            slug: 'physics-from-creation-to-collapse',
+            totalQuestions: 610,
+            papers: [
+              {
+                paper: 'Unit 5',
+                questions: 610,
+              },
+            ],
+          },
+          {
+            name: 'Practical Skills in Physics 2',
+            slug: 'practical-skills-in-physics-2',
+            totalQuestions: 121,
+            papers: [
+              {
+                paper: 'Unit 6',
+                questions: 121,
+              },
+            ],
+          },
+        ],
+      },
     ],
   },
 }
@@ -2245,7 +2320,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Cambridge (CAIE)',
       header: 'CAIE AS & A Level Physics Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '6,796',
+      questionCount: '5,334',
       topic: '26',
       paper: '1, 2, 3, 4, 5',
       heroImage: 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp',
@@ -2276,6 +2351,15 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       subheader: 'Topic-wise past paper questions with answers and markschemes',
       questionCount: '1,891',
       topic: '20',
+      paper: 'Units 1, 2, 3, 4, 5, 6',
+      heroImage: 'https://dev.mentormatch.com/mentormatch-edexcel-hero-transparent.webp',
+    },
+    physics: {
+      chip: 'Edexcel International',
+      header: 'Edexcel International AS & A Level Physics Past Paper Questions',
+      subheader: 'Topic-wise past paper questions with answers and markschemes',
+      questionCount: '2,863',
+      topic: '6',
       paper: 'Units 1, 2, 3, 4, 5, 6',
       heroImage: 'https://dev.mentormatch.com/mentormatch-edexcel-hero-transparent.webp',
     },
