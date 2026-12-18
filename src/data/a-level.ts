@@ -1,6 +1,6 @@
 // Generated from MentorMatch AS & A Level question banks (Dec 2026)
 // Topic shape matches the IGCSE data: { name, slug, totalQuestions, papers: [{ paper, questions }] }
-// Maths and Further Maths list their topics directly (no component level): /a-level/<board>/maths/<topic>
+// Counts for CAIE Biology, CAIE Maths, CAIE Further Maths and Edexcel Maths are taken from the question files
 
 export const aLevelCurriculumCardData: Record<string, any> = {
   caie: {
@@ -8,354 +8,264 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'maths',
         subjectName: 'Maths',
-        totalQuestions: 5551,
+        totalQuestions: 149,
         papers: ['Paper 1', 'Paper 3', 'Paper 4', 'Paper 5', 'Paper 6'],
-        totalTopics: 29,
+        totalTopics: 23,
         topics: [
+          {
+            name: 'Quadratics',
+            slug: 'quadratics',
+            totalQuestions: 1,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 1,
+              },
+            ],
+          },
           {
             name: 'Trigonometry',
             slug: 'trigonometry',
-            totalQuestions: 314,
+            totalQuestions: 11,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 145,
+                questions: 1,
               },
               {
                 paper: 'Paper 3',
-                questions: 169,
-              },
-            ],
-          },
-          {
-            name: 'Integration',
-            slug: 'integration',
-            totalQuestions: 177,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 120,
-              },
-              {
-                paper: 'Paper 3',
-                questions: 57,
-              },
-            ],
-          },
-          {
-            name: 'Series',
-            slug: 'series',
-            totalQuestions: 244,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 244,
-              },
-            ],
-          },
-          {
-            name: 'Coordinate geometry',
-            slug: 'coordinate-geometry',
-            totalQuestions: 227,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 227,
-              },
-            ],
-          },
-          {
-            name: 'Circular measure',
-            slug: 'circular-measure',
-            totalQuestions: 122,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 122,
+                questions: 10,
               },
             ],
           },
           {
             name: 'Differentiation',
             slug: 'differentiation',
-            totalQuestions: 345,
+            totalQuestions: 16,
             papers: [
-              {
-                paper: 'Paper 1',
-                questions: 170,
-              },
               {
                 paper: 'Paper 3',
-                questions: 175,
+                questions: 16,
               },
             ],
           },
           {
-            name: 'Functions',
-            slug: 'functions',
-            totalQuestions: 189,
+            name: 'Integration',
+            slug: 'integration',
+            totalQuestions: 2,
             papers: [
               {
-                paper: 'Paper 1',
-                questions: 189,
-              },
-            ],
-          },
-          {
-            name: 'Quadratics',
-            slug: 'quadratics',
-            totalQuestions: 79,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 79,
+                paper: 'Paper 3',
+                questions: 2,
               },
             ],
           },
           {
             name: 'Algebra',
             slug: 'algebra',
-            totalQuestions: 260,
+            totalQuestions: 8,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 260,
+                questions: 8,
               },
             ],
           },
           {
-            name: 'Numerical solution of equations',
+            name: 'Logarithmic and Exponential Functions',
+            slug: 'logarithmic-and-exponential-functions',
+            totalQuestions: 16,
+            papers: [
+              {
+                paper: 'Paper 3',
+                questions: 16,
+              },
+            ],
+          },
+          {
+            name: 'Numerical Solution of Equations',
             slug: 'numerical-solution-of-equations',
-            totalQuestions: 112,
+            totalQuestions: 1,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 112,
-              },
-            ],
-          },
-          {
-            name: 'Differential equations',
-            slug: 'differential-equations',
-            totalQuestions: 71,
-            papers: [
-              {
-                paper: 'Paper 3',
-                questions: 71,
+                questions: 1,
               },
             ],
           },
           {
             name: 'Vectors',
             slug: 'vectors',
-            totalQuestions: 104,
+            totalQuestions: 1,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 104,
+                questions: 1,
               },
             ],
           },
           {
-            name: 'Complex numbers',
+            name: 'Differential Equations',
+            slug: 'differential-equations',
+            totalQuestions: 4,
+            papers: [
+              {
+                paper: 'Paper 3',
+                questions: 4,
+              },
+            ],
+          },
+          {
+            name: 'Complex Numbers',
             slug: 'complex-numbers',
-            totalQuestions: 131,
+            totalQuestions: 3,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 131,
+                questions: 3,
               },
             ],
           },
           {
-            name: 'Logarithmic and exponential functions',
-            slug: 'logarithmic-and-exponential-functions',
-            totalQuestions: 107,
-            papers: [
-              {
-                paper: 'Paper 3',
-                questions: 107,
-              },
-            ],
-          },
-          {
-            name: 'Energy, work and power',
-            slug: 'energy-work-and-power',
-            totalQuestions: 230,
-            papers: [
-              {
-                paper: 'Legacy Paper 5',
-                questions: 17,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 213,
-              },
-            ],
-          },
-          {
-            name: 'Forces and equilibrium',
+            name: 'Forces and Equilibrium',
             slug: 'forces-and-equilibrium',
-            totalQuestions: 327,
+            totalQuestions: 16,
             papers: [
               {
-                paper: 'Legacy Paper 5',
-                questions: 153,
-              },
-              {
                 paper: 'Paper 4',
-                questions: 174,
+                questions: 16,
               },
             ],
           },
           {
-            name: 'Newton’s laws of motion',
-            slug: 'newtons-laws-of-motion',
-            totalQuestions: 314,
-            papers: [
-              {
-                paper: 'Legacy Paper 5',
-                questions: 165,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 149,
-              },
-            ],
-          },
-          {
-            name: 'Kinematics of motion in a straight line',
+            name: 'Kinematics of Motion in a Straight Line',
             slug: 'kinematics-of-motion-in-a-straight-line',
-            totalQuestions: 395,
-            papers: [
-              {
-                paper: 'Legacy Paper 5',
-                questions: 177,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 218,
-              },
-            ],
-          },
-          {
-            name: 'Momentum',
-            slug: 'momentum',
-            totalQuestions: 53,
+            totalQuestions: 10,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 53,
+                questions: 10,
               },
             ],
           },
           {
-            name: 'Discrete random variables',
-            slug: 'discrete-random-variables',
-            totalQuestions: 190,
+            name: 'Newton’s Laws of Motion',
+            slug: 'newtons-laws-of-motion',
+            totalQuestions: 11,
             papers: [
               {
-                paper: 'Paper 5',
-                questions: 190,
+                paper: 'Paper 4',
+                questions: 11,
               },
             ],
           },
           {
-            name: 'Representation of data',
+            name: 'Energy, Work and Power',
+            slug: 'energy-work-and-power',
+            totalQuestions: 4,
+            papers: [
+              {
+                paper: 'Paper 4',
+                questions: 4,
+              },
+            ],
+          },
+          {
+            name: 'Representation of Data',
             slug: 'representation-of-data',
-            totalQuestions: 186,
+            totalQuestions: 4,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 186,
+                questions: 4,
+              },
+            ],
+          },
+          {
+            name: 'Permutations and Combinations',
+            slug: 'permutations-and-combinations',
+            totalQuestions: 4,
+            papers: [
+              {
+                paper: 'Paper 5',
+                questions: 4,
               },
             ],
           },
           {
             name: 'Probability',
             slug: 'probability',
-            totalQuestions: 252,
+            totalQuestions: 3,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 252,
+                questions: 3,
               },
             ],
           },
           {
-            name: 'The normal distribution',
+            name: 'Discrete Random Variables',
+            slug: 'discrete-random-variables',
+            totalQuestions: 2,
+            papers: [
+              {
+                paper: 'Paper 5',
+                questions: 2,
+              },
+            ],
+          },
+          {
+            name: 'The Normal Distribution',
             slug: 'the-normal-distribution',
-            totalQuestions: 173,
+            totalQuestions: 4,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 173,
+                questions: 4,
               },
             ],
           },
           {
-            name: 'Permutations and combinations',
-            slug: 'permutations-and-combinations',
-            totalQuestions: 103,
-            papers: [
-              {
-                paper: 'Paper 5',
-                questions: 103,
-              },
-            ],
-          },
-          {
-            name: 'Sampling and estimation',
-            slug: 'sampling-and-estimation',
-            totalQuestions: 203,
-            papers: [
-              {
-                paper: 'Paper 6',
-                questions: 203,
-              },
-            ],
-          },
-          {
-            name: 'Linear combinations of random variables',
-            slug: 'linear-combinations-of-random-variables',
-            totalQuestions: 144,
-            papers: [
-              {
-                paper: 'Paper 6',
-                questions: 144,
-              },
-            ],
-          },
-          {
-            name: 'Hypothesis tests',
-            slug: 'hypothesis-tests',
-            totalQuestions: 240,
-            papers: [
-              {
-                paper: 'Paper 6',
-                questions: 240,
-              },
-            ],
-          },
-          {
-            name: 'The Poisson distribution',
+            name: 'The Poisson Distribution',
             slug: 'the-poisson-distribution',
-            totalQuestions: 129,
+            totalQuestions: 9,
             papers: [
               {
                 paper: 'Paper 6',
-                questions: 129,
+                questions: 9,
               },
             ],
           },
           {
-            name: 'Continuous random variables',
-            slug: 'continuous-random-variables',
-            totalQuestions: 130,
+            name: 'Linear Combinations of Random Variables',
+            slug: 'linear-combinations-of-random-variables',
+            totalQuestions: 6,
             papers: [
               {
                 paper: 'Paper 6',
-                questions: 130,
+                questions: 6,
+              },
+            ],
+          },
+          {
+            name: 'Sampling and Estimation',
+            slug: 'sampling-and-estimation',
+            totalQuestions: 7,
+            papers: [
+              {
+                paper: 'Paper 6',
+                questions: 7,
+              },
+            ],
+          },
+          {
+            name: 'Hypothesis Tests',
+            slug: 'hypothesis-tests',
+            totalQuestions: 6,
+            papers: [
+              {
+                paper: 'Paper 6',
+                questions: 6,
               },
             ],
           },
@@ -364,93 +274,93 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'further-maths',
         subjectName: 'Further Maths',
-        totalQuestions: 728,
+        totalQuestions: 320,
         papers: ['Paper 1', 'Paper 2'],
         totalTopics: 12,
         topics: [
           {
-            name: 'Roots of polynomial equations',
+            name: 'Roots of Polynomial Equations',
             slug: 'roots-of-polynomial-equations',
-            totalQuestions: 65,
+            totalQuestions: 6,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 65,
+                questions: 6,
               },
             ],
           },
           {
-            name: 'Rational functions and graphs',
+            name: 'Rational Functions and Graphs',
             slug: 'rational-functions-and-graphs',
-            totalQuestions: 69,
+            totalQuestions: 6,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 69,
+                questions: 6,
               },
             ],
           },
           {
-            name: 'Summation of series',
+            name: 'Summation of Series',
             slug: 'summation-of-series',
-            totalQuestions: 62,
+            totalQuestions: 9,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 62,
+                questions: 9,
               },
             ],
           },
           {
-            name: 'Matrices',
-            slug: 'matrices',
-            totalQuestions: 92,
+            name: 'Proof by Induction',
+            slug: 'proof-by-induction',
+            totalQuestions: 5,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 34,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 58,
+                questions: 5,
               },
             ],
           },
           {
-            name: 'Polar coordinates',
+            name: 'Polar Coordinates',
             slug: 'polar-coordinates',
-            totalQuestions: 65,
+            totalQuestions: 8,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 65,
+                questions: 8,
               },
             ],
           },
           {
             name: 'Vectors',
             slug: 'vectors',
-            totalQuestions: 65,
+            totalQuestions: 6,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 65,
+                questions: 6,
               },
             ],
           },
           {
-            name: 'Proof by induction',
-            slug: 'proof-by-induction',
-            totalQuestions: 64,
+            name: 'Matrices',
+            slug: 'matrices',
+            totalQuestions: 51,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 64,
+                questions: 3,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 48,
               },
             ],
           },
           {
-            name: 'Hyperbolic functions',
+            name: 'Hyperbolic Functions',
             slug: 'hyperbolic-functions',
             totalQuestions: 14,
             papers: [
@@ -463,38 +373,38 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Differentiation',
             slug: 'differentiation',
-            totalQuestions: 54,
+            totalQuestions: 47,
             papers: [
               {
                 paper: 'Paper 2',
-                questions: 54,
+                questions: 47,
               },
             ],
           },
           {
             name: 'Integration',
             slug: 'integration',
-            totalQuestions: 73,
+            totalQuestions: 65,
             papers: [
               {
                 paper: 'Paper 2',
-                questions: 73,
+                questions: 65,
               },
             ],
           },
           {
-            name: 'Complex numbers',
+            name: 'Complex Numbers',
             slug: 'complex-numbers',
-            totalQuestions: 39,
+            totalQuestions: 37,
             papers: [
               {
                 paper: 'Paper 2',
-                questions: 39,
+                questions: 37,
               },
             ],
           },
           {
-            name: 'Differential equations',
+            name: 'Differential Equations',
             slug: 'differential-equations',
             totalQuestions: 66,
             papers: [
@@ -509,22 +419,22 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'biology',
         subjectName: 'Biology',
-        totalQuestions: 8187,
+        totalQuestions: 5828,
         papers: ['Paper 1', 'Paper 2', 'Paper 4', 'Paper 5'],
         totalTopics: 20,
         topics: [
           {
-            name: 'Cell structure',
+            name: 'Cell Structure',
             slug: 'cell-structure',
-            totalQuestions: 889,
+            totalQuestions: 582,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 543,
+                questions: 494,
               },
               {
                 paper: 'Paper 2',
-                questions: 319,
+                questions: 61,
               },
               {
                 paper: 'Paper 4',
@@ -533,165 +443,17 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Biological molecules',
+            name: 'Biological Molecules',
             slug: 'biological-molecules',
-            totalQuestions: 904,
+            totalQuestions: 653,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 611,
+                questions: 580,
               },
               {
                 paper: 'Paper 2',
-                questions: 275,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 18,
-              },
-            ],
-          },
-          {
-            name: 'Cell membranes and transport',
-            slug: 'cell-membranes-and-transport',
-            totalQuestions: 599,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 375,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 193,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 31,
-              },
-            ],
-          },
-          {
-            name: 'Enzymes',
-            slug: 'enzymes',
-            totalQuestions: 546,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 285,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 229,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 32,
-              },
-            ],
-          },
-          {
-            name: 'Nucleic acids and protein synthesis',
-            slug: 'nucleic-acids-and-protein-synthesis',
-            totalQuestions: 714,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 418,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 281,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 15,
-              },
-            ],
-          },
-          {
-            name: 'The mitotic cell cycle',
-            slug: 'the-mitotic-cell-cycle',
-            totalQuestions: 493,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 289,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 193,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 11,
-              },
-            ],
-          },
-          {
-            name: 'Transport in mammals',
-            slug: 'transport-in-mammals',
-            totalQuestions: 829,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 482,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 337,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 10,
-              },
-            ],
-          },
-          {
-            name: 'Transport in plants',
-            slug: 'transport-in-plants',
-            totalQuestions: 559,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 368,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 191,
-              },
-            ],
-          },
-          {
-            name: 'Gas exchange and smoking',
-            slug: 'gas-exchange-and-smoking',
-            totalQuestions: 460,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 281,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 178,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 1,
-              },
-            ],
-          },
-          {
-            name: 'Infectious disease',
-            slug: 'infectious-disease',
-            totalQuestions: 506,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 229,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 260,
+                questions: 56,
               },
               {
                 paper: 'Paper 4',
@@ -700,17 +462,165 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Immunity',
-            slug: 'immunity',
-            totalQuestions: 566,
+            name: 'Enzymes',
+            slug: 'enzymes',
+            totalQuestions: 361,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 303,
+                questions: 274,
               },
               {
                 paper: 'Paper 2',
-                questions: 245,
+                questions: 56,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 31,
+              },
+            ],
+          },
+          {
+            name: 'Cell Membranes and Transport',
+            slug: 'cell-membranes-and-transport',
+            totalQuestions: 432,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 365,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 37,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 30,
+              },
+            ],
+          },
+          {
+            name: 'The Mitotic Cell Cycle',
+            slug: 'the-mitotic-cell-cycle',
+            totalQuestions: 341,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 283,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 47,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 11,
+              },
+            ],
+          },
+          {
+            name: 'Nucleic Acids and Protein Synthesis',
+            slug: 'nucleic-acids-and-protein-synthesis',
+            totalQuestions: 462,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 385,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 62,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 15,
+              },
+            ],
+          },
+          {
+            name: 'Transport in Plants',
+            slug: 'transport-in-plants',
+            totalQuestions: 409,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 350,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 59,
+              },
+            ],
+          },
+          {
+            name: 'Transport in Mammals',
+            slug: 'transport-in-mammals',
+            totalQuestions: 561,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 465,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 86,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 10,
+              },
+            ],
+          },
+          {
+            name: 'Gas Exchange and Smoking',
+            slug: 'gas-exchange-and-smoking',
+            totalQuestions: 283,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 248,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 34,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 1,
+              },
+            ],
+          },
+          {
+            name: 'Infectious Disease',
+            slug: 'infectious-disease',
+            totalQuestions: 287,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 222,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 51,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 14,
+              },
+            ],
+          },
+          {
+            name: 'Immunity',
+            slug: 'immunity',
+            totalQuestions: 355,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 282,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 55,
               },
               {
                 paper: 'Paper 4',
@@ -719,84 +629,84 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Biodiversity, classification and conservation',
-            slug: 'biodiversity-classification-and-conservation',
-            totalQuestions: 112,
+            name: 'Energy and Respiration',
+            slug: 'energy-and-respiration',
+            totalQuestions: 122,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 112,
-              },
-            ],
-          },
-          {
-            name: 'Homeostasis',
-            slug: 'homeostasis',
-            totalQuestions: 94,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 94,
-              },
-            ],
-          },
-          {
-            name: 'Inherited change',
-            slug: 'inherited-change',
-            totalQuestions: 196,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 196,
-              },
-            ],
-          },
-          {
-            name: 'Control and coordination',
-            slug: 'control-and-coordination',
-            totalQuestions: 119,
-            papers: [
-              {
-                paper: 'Paper 4',
-                questions: 119,
+                questions: 122,
               },
             ],
           },
           {
             name: 'Photosynthesis',
             slug: 'photosynthesis',
-            totalQuestions: 114,
+            totalQuestions: 111,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 114,
+                questions: 111,
               },
             ],
           },
           {
-            name: 'Selection and evolution',
+            name: 'Homeostasis',
+            slug: 'homeostasis',
+            totalQuestions: 92,
+            papers: [
+              {
+                paper: 'Paper 4',
+                questions: 92,
+              },
+            ],
+          },
+          {
+            name: 'Control and Coordination',
+            slug: 'control-and-coordination',
+            totalQuestions: 117,
+            papers: [
+              {
+                paper: 'Paper 4',
+                questions: 117,
+              },
+            ],
+          },
+          {
+            name: 'Inherited Change',
+            slug: 'inherited-change',
+            totalQuestions: 192,
+            papers: [
+              {
+                paper: 'Paper 4',
+                questions: 192,
+              },
+            ],
+          },
+          {
+            name: 'Selection and Evolution',
             slug: 'selection-and-evolution',
-            totalQuestions: 63,
+            totalQuestions: 62,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 63,
+                questions: 62,
               },
             ],
           },
           {
-            name: 'Energy and respiration',
-            slug: 'energy-and-respiration',
-            totalQuestions: 124,
+            name: 'Biodiversity, Classification and Conservation',
+            slug: 'biodiversity-classification-and-conservation',
+            totalQuestions: 108,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 124,
+                questions: 108,
               },
             ],
           },
           {
-            name: 'Genetic technology',
+            name: 'Genetic Technology',
             slug: 'genetic-technology',
             totalQuestions: 87,
             papers: [
@@ -807,13 +717,13 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Planning, analysis and evaluation',
+            name: 'Planning, Analysis and Evaluation',
             slug: 'planning-analysis-and-evaluation',
-            totalQuestions: 213,
+            totalQuestions: 211,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 213,
+                questions: 211,
               },
             ],
           },
@@ -1622,62 +1532,29 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'maths',
         subjectName: 'Maths',
-        totalQuestions: 738,
+        totalQuestions: 3,
         papers: ['Pure 1'],
-        totalTopics: 5,
+        totalTopics: 2,
         topics: [
           {
-            name: 'Algebra and functions',
+            name: 'Algebra and Functions',
             slug: 'algebra-and-functions',
-            totalQuestions: 433,
+            totalQuestions: 2,
             papers: [
               {
-                paper: 'Paper 1',
-                questions: 433,
+                paper: 'Pure 1',
+                questions: 2,
               },
             ],
           },
           {
-            name: 'Integration',
-            slug: 'integration',
-            totalQuestions: 69,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 69,
-              },
-            ],
-          },
-          {
-            name: 'Differentiation',
-            slug: 'differentiation',
-            totalQuestions: 115,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 115,
-              },
-            ],
-          },
-          {
-            name: 'Coordinate geometry in the (x, y) plane',
+            name: 'Coordinate Geometry in the (x, y) Plane',
             slug: 'coordinate-geometry-in-the-x-y-plane',
-            totalQuestions: 42,
+            totalQuestions: 1,
             papers: [
               {
-                paper: 'Paper 1',
-                questions: 42,
-              },
-            ],
-          },
-          {
-            name: 'Trigonometry',
-            slug: 'trigonometry',
-            totalQuestions: 79,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 79,
+                paper: 'Pure 1',
+                questions: 1,
               },
             ],
           },
@@ -2229,8 +2106,8 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Cambridge (CAIE)',
       header: 'CAIE AS & A Level Maths Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '5,551',
-      topic: '29',
+      questionCount: '149',
+      topic: '23',
       paper: '1, 3, 4, 5, 6',
       heroImage: 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp',
     },
@@ -2238,7 +2115,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Cambridge (CAIE)',
       header: 'CAIE AS & A Level Further Maths Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '728',
+      questionCount: '320',
       topic: '12',
       paper: '1, 2',
       heroImage: 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp',
@@ -2247,7 +2124,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Cambridge (CAIE)',
       header: 'CAIE AS & A Level Biology Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '8,187',
+      questionCount: '5,828',
       topic: '20',
       paper: '1, 2, 4, 5',
       heroImage: 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp',
@@ -2276,8 +2153,8 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Edexcel International',
       header: 'Edexcel International AS & A Level Maths Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '738',
-      topic: '5',
+      questionCount: '3',
+      topic: '2',
       paper: 'Pure 1',
       heroImage: 'https://dev.mentormatch.com/mentormatch-edexcel-hero-transparent.webp',
     },
