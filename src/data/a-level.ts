@@ -4,7 +4,7 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'maths',
         subjectName: 'Maths',
-        totalQuestions: 5138,
+        totalQuestions: 5139,
         papers: ['Paper 1', 'Paper 3', 'Paper 4', 'Paper 5', 'Paper 6'],
         totalTopics: 29,
         topics: [
@@ -70,11 +70,11 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Series',
             slug: 'series',
-            totalQuestions: 240,
+            totalQuestions: 241,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 240,
+                questions: 241,
               },
             ],
           },
@@ -1602,18 +1602,18 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'maths',
         subjectName: 'Maths',
-        totalQuestions: 3,
+        totalQuestions: 11,
         papers: ['Pure 1'],
-        totalTopics: 2,
+        totalTopics: 5,
         topics: [
           {
             name: 'Algebra and Functions',
             slug: 'algebra-and-functions',
-            totalQuestions: 2,
+            totalQuestions: 4,
             papers: [
               {
                 paper: 'Pure 1',
-                questions: 2,
+                questions: 4,
               },
             ],
           },
@@ -1625,6 +1625,39 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               {
                 paper: 'Pure 1',
                 questions: 1,
+              },
+            ],
+          },
+          {
+            name: 'Trigonometry',
+            slug: 'trigonometry',
+            totalQuestions: 2,
+            papers: [
+              {
+                paper: 'Pure 1',
+                questions: 2,
+              },
+            ],
+          },
+          {
+            name: 'Differentiation',
+            slug: 'differentiation',
+            totalQuestions: 2,
+            papers: [
+              {
+                paper: 'Pure 1',
+                questions: 2,
+              },
+            ],
+          },
+          {
+            name: 'Integration',
+            slug: 'integration',
+            totalQuestions: 2,
+            papers: [
+              {
+                paper: 'Pure 1',
+                questions: 2,
               },
             ],
           },
@@ -2176,7 +2209,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Cambridge (CAIE)',
       header: 'CAIE AS & A Level Maths Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '5,138',
+      questionCount: '5,139',
       topic: '29',
       paper: '1, 3, 4, 5, 6',
       heroImage: 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp',
@@ -2223,8 +2256,8 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Edexcel International',
       header: 'Edexcel International AS & A Level Maths Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '3',
-      topic: '2',
+      questionCount: '11',
+      topic: '5',
       paper: 'Pure 1',
       heroImage: 'https://dev.mentormatch.com/mentormatch-edexcel-hero-transparent.webp',
     },
@@ -2248,4 +2281,3 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
     },
   },
 }
-
