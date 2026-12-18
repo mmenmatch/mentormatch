@@ -489,18 +489,113 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'biology',
         subjectName: 'Biology',
-        totalQuestions: 5828,
+        totalQuestions: 5224,
         papers: ['Paper 1', 'Paper 2', 'Paper 4', 'Paper 5'],
         totalTopics: 20,
         topics: [
           {
             name: 'Cell Structure',
             slug: 'cell-structure',
-            totalQuestions: 582,
+            totalQuestions: 525,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 494,
+                questions: 443,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 60,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 22,
+              },
+            ],
+          },
+          {
+            name: 'Biological Molecules',
+            slug: 'biological-molecules',
+            totalQuestions: 600,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 535,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 53,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 12,
+              },
+            ],
+          },
+          {
+            name: 'Enzymes',
+            slug: 'enzymes',
+            totalQuestions: 333,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 254,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 54,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 25,
+              },
+            ],
+          },
+          {
+            name: 'Cell Membranes and Transport',
+            slug: 'cell-membranes-and-transport',
+            totalQuestions: 388,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 329,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 35,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 24,
+              },
+            ],
+          },
+          {
+            name: 'The Mitotic Cell Cycle',
+            slug: 'the-mitotic-cell-cycle',
+            totalQuestions: 317,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 262,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 46,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 9,
+              },
+            ],
+          },
+          {
+            name: 'Nucleic Acids and Protein Synthesis',
+            slug: 'nucleic-acids-and-protein-synthesis',
+            totalQuestions: 413,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 338,
               },
               {
                 paper: 'Paper 2',
@@ -508,113 +603,18 @@ export const aLevelCurriculumCardData: Record<string, any> = {
               },
               {
                 paper: 'Paper 4',
-                questions: 27,
-              },
-            ],
-          },
-          {
-            name: 'Biological Molecules',
-            slug: 'biological-molecules',
-            totalQuestions: 653,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 580,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 56,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 17,
-              },
-            ],
-          },
-          {
-            name: 'Enzymes',
-            slug: 'enzymes',
-            totalQuestions: 361,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 274,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 56,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 31,
-              },
-            ],
-          },
-          {
-            name: 'Cell Membranes and Transport',
-            slug: 'cell-membranes-and-transport',
-            totalQuestions: 432,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 365,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 37,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 30,
-              },
-            ],
-          },
-          {
-            name: 'The Mitotic Cell Cycle',
-            slug: 'the-mitotic-cell-cycle',
-            totalQuestions: 341,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 283,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 47,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 11,
-              },
-            ],
-          },
-          {
-            name: 'Nucleic Acids and Protein Synthesis',
-            slug: 'nucleic-acids-and-protein-synthesis',
-            totalQuestions: 462,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 385,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 62,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 15,
+                questions: 14,
               },
             ],
           },
           {
             name: 'Transport in Plants',
             slug: 'transport-in-plants',
-            totalQuestions: 409,
+            totalQuestions: 377,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 350,
+                questions: 318,
               },
               {
                 paper: 'Paper 2',
@@ -625,30 +625,30 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Transport in Mammals',
             slug: 'transport-in-mammals',
-            totalQuestions: 561,
+            totalQuestions: 515,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 465,
+                questions: 423,
               },
               {
                 paper: 'Paper 2',
-                questions: 86,
+                questions: 84,
               },
               {
                 paper: 'Paper 4',
-                questions: 10,
+                questions: 8,
               },
             ],
           },
           {
             name: 'Gas Exchange and Smoking',
             slug: 'gas-exchange-and-smoking',
-            totalQuestions: 283,
+            totalQuestions: 253,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 248,
+                questions: 218,
               },
               {
                 paper: 'Paper 2',
@@ -663,15 +663,34 @@ export const aLevelCurriculumCardData: Record<string, any> = {
           {
             name: 'Infectious Disease',
             slug: 'infectious-disease',
-            totalQuestions: 287,
+            totalQuestions: 263,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 222,
+                questions: 200,
               },
               {
                 paper: 'Paper 2',
-                questions: 51,
+                questions: 50,
+              },
+              {
+                paper: 'Paper 4',
+                questions: 13,
+              },
+            ],
+          },
+          {
+            name: 'Immunity',
+            slug: 'immunity',
+            totalQuestions: 317,
+            papers: [
+              {
+                paper: 'Paper 1',
+                questions: 248,
+              },
+              {
+                paper: 'Paper 2',
+                questions: 55,
               },
               {
                 paper: 'Paper 4',
@@ -680,120 +699,101 @@ export const aLevelCurriculumCardData: Record<string, any> = {
             ],
           },
           {
-            name: 'Immunity',
-            slug: 'immunity',
-            totalQuestions: 355,
-            papers: [
-              {
-                paper: 'Paper 1',
-                questions: 282,
-              },
-              {
-                paper: 'Paper 2',
-                questions: 55,
-              },
-              {
-                paper: 'Paper 4',
-                questions: 18,
-              },
-            ],
-          },
-          {
             name: 'Energy and Respiration',
             slug: 'energy-and-respiration',
-            totalQuestions: 122,
+            totalQuestions: 101,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 122,
+                questions: 101,
               },
             ],
           },
           {
             name: 'Photosynthesis',
             slug: 'photosynthesis',
-            totalQuestions: 111,
+            totalQuestions: 95,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 111,
+                questions: 95,
               },
             ],
           },
           {
             name: 'Homeostasis',
             slug: 'homeostasis',
-            totalQuestions: 92,
+            totalQuestions: 78,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 92,
+                questions: 78,
               },
             ],
           },
           {
             name: 'Control and Coordination',
             slug: 'control-and-coordination',
-            totalQuestions: 117,
+            totalQuestions: 100,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 117,
+                questions: 100,
               },
             ],
           },
           {
             name: 'Inherited Change',
             slug: 'inherited-change',
-            totalQuestions: 192,
+            totalQuestions: 159,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 192,
+                questions: 159,
               },
             ],
           },
           {
             name: 'Selection and Evolution',
             slug: 'selection-and-evolution',
-            totalQuestions: 62,
+            totalQuestions: 53,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 62,
+                questions: 53,
               },
             ],
           },
           {
             name: 'Biodiversity, Classification and Conservation',
             slug: 'biodiversity-classification-and-conservation',
-            totalQuestions: 108,
+            totalQuestions: 90,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 108,
+                questions: 90,
               },
             ],
           },
           {
             name: 'Genetic Technology',
             slug: 'genetic-technology',
-            totalQuestions: 87,
+            totalQuestions: 72,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 87,
+                questions: 72,
               },
             ],
           },
           {
             name: 'Planning, Analysis and Evaluation',
             slug: 'planning-analysis-and-evaluation',
-            totalQuestions: 211,
+            totalQuestions: 175,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 211,
+                questions: 175,
               },
             ],
           },
@@ -1666,73 +1666,73 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'biology',
         subjectName: 'Biology',
-        totalQuestions: 1657,
+        totalQuestions: 1486,
         papers: ['Unit 1', 'Unit 2', 'Unit 3', 'Unit 4', 'Unit 5', 'Unit 6'],
         totalTopics: 6,
         topics: [
           {
             name: 'Molecules, Diet, Transport and Health',
             slug: 'molecules-diet-transport-and-health',
-            totalQuestions: 393,
+            totalQuestions: 362,
             papers: [
               {
                 paper: 'Unit 1',
-                questions: 393,
+                questions: 362,
               },
             ],
           },
           {
             name: 'Cells, Development, Biodiversity and Conservation',
             slug: 'cells-development-biodiversity-and-conservation',
-            totalQuestions: 385,
+            totalQuestions: 356,
             papers: [
               {
                 paper: 'Unit 2',
-                questions: 385,
+                questions: 356,
               },
             ],
           },
           {
             name: 'Practical Skills in Biology 1',
             slug: 'practical-skills-in-biology-1',
-            totalQuestions: 99,
+            totalQuestions: 93,
             papers: [
               {
                 paper: 'Unit 3',
-                questions: 99,
+                questions: 93,
               },
             ],
           },
           {
             name: 'Energy, Environment, Microbiology and Immunity',
             slug: 'energy-environment-microbiology-and-immunity',
-            totalQuestions: 352,
+            totalQuestions: 312,
             papers: [
               {
                 paper: 'Unit 4',
-                questions: 352,
+                questions: 312,
               },
             ],
           },
           {
             name: 'Respiration, Internal Environment, Coordination and Gene Technology',
             slug: 'respiration-internal-environment-coordination-and-gene-technology',
-            totalQuestions: 310,
+            totalQuestions: 259,
             papers: [
               {
                 paper: 'Unit 5',
-                questions: 310,
+                questions: 259,
               },
             ],
           },
           {
             name: 'Practical Skills in Biology 2',
             slug: 'practical-skills-in-biology-2',
-            totalQuestions: 118,
+            totalQuestions: 104,
             papers: [
               {
                 paper: 'Unit 6',
-                questions: 118,
+                questions: 104,
               },
             ],
           },
@@ -2227,7 +2227,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Cambridge (CAIE)',
       header: 'CAIE AS & A Level Biology Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '5,828',
+      questionCount: '5,224',
       topic: '20',
       paper: '1, 2, 4, 5',
       heroImage: 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp',
@@ -2265,7 +2265,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Edexcel International',
       header: 'Edexcel International AS & A Level Biology Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '1,657',
+      questionCount: '1,486',
       topic: '6',
       paper: 'Units 1, 2, 3, 4, 5, 6',
       heroImage: 'https://dev.mentormatch.com/mentormatch-edexcel-hero-transparent.webp',

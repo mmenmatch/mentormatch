@@ -1,5 +1,3 @@
-// Edexcel International A Level Biology (WBI / 6BI) past-paper questions
-// /previous-year-question-papers/a-level/edexcel/biology/<topic>
 export const EDEXCEL_BIOLOGY_PYQ = {
   total: 1487,
   topics: [
