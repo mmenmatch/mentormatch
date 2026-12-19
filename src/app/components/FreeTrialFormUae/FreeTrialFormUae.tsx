@@ -384,7 +384,7 @@ function FreeTrialForm() {
                     <div className="flex flex-wrap gap-4">
                       <input
                         {...register('email')}
-                        placeholder="Enter student's name"
+                        placeholder="Enter email address"
                         className={`w-full px-4 py-3 border border-[#A3A3C7] rounded-lg outline-none transition`}
                       />
                       {errors.email && (

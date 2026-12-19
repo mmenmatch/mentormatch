@@ -4,6 +4,14 @@ import TopicsHero from '@/app/components/TopicsHero/TopicsHero'
 import { MMFooter } from '@/app/components/MMFooter/MMFooter'
 import { usePathname } from 'next/navigation'
 import Link from 'next/link'
+import { aLevelCurriculumCardData } from '../../../data/a-level'
+
+// Totals worked out from the data file, so they stay in step with the question banks
+const boards = Object.values(aLevelCurriculumCardData) as any[]
+const allSubjects = boards.flatMap((b) => b?.subjectDetails ?? [])
+const TOTAL_QUESTIONS = allSubjects.reduce((sum, s) => sum + (s?.totalQuestions ?? 0), 0)
+const TOTAL_TOPICS = allSubjects.reduce((sum, s) => sum + (s?.totalTopics ?? 0), 0)
+const TOTAL_SUBJECTS = new Set(allSubjects.map((s) => s?.slug)).size
 
 export default function page() {
   const pathname = usePathname()
@@ -12,16 +20,16 @@ export default function page() {
     chip: 'AS & A Level Past Papers',
     header: 'AS & A Level Past Paper Questions',
     subheader: 'Topic-wise exam questions with answers and markschemes for Cambridge and Edexcel',
-    questionCount: '25927',
-    topic: '152',
-    paper: '2',
+    questionCount: TOTAL_QUESTIONS.toLocaleString('en-US'),
+    topic: String(TOTAL_TOPICS),
+    paper: String(boards.length),
     // TODO: replace with an A Level hero image once uploaded
     heroImage: 'https://dev.mentormatch.com/A%20Level%20subjects%20hero.webp',
     isCountsAvailable: true,
     countData: [
-      { id: 1, count: '25,927', name: 'Total Questions' },
-      { id: 2, count: '2', name: 'Exam boards' },
-      { id: 3, count: '5', name: 'Subjects' },
+      { id: 1, count: TOTAL_QUESTIONS.toLocaleString('en-US'), name: 'Total Questions' },
+      { id: 2, count: String(boards.length), name: 'Exam boards' },
+      { id: 3, count: String(TOTAL_SUBJECTS), name: 'Subjects' },
     ],
   }
 

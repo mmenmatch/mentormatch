@@ -4,338 +4,338 @@ export const aLevelCurriculumCardData: Record<string, any> = {
       {
         slug: 'maths',
         subjectName: 'Maths',
-        totalQuestions: 5139,
+        totalQuestions: 701,
         papers: ['Paper 1', 'Paper 3', 'Paper 4', 'Paper 5', 'Paper 6'],
         totalTopics: 29,
         topics: [
           {
             name: 'Quadratics',
             slug: 'quadratics',
-            totalQuestions: 78,
+            totalQuestions: 20,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 78,
+                questions: 20,
               },
             ],
           },
           {
             name: 'Functions',
             slug: 'functions',
-            totalQuestions: 184,
+            totalQuestions: 17,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 184,
+                questions: 17,
               },
             ],
           },
           {
             name: 'Coordinate Geometry',
             slug: 'coordinate-geometry',
-            totalQuestions: 227,
+            totalQuestions: 24,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 227,
+                questions: 24,
               },
             ],
           },
           {
             name: 'Circular Measure',
             slug: 'circular-measure',
-            totalQuestions: 121,
+            totalQuestions: 6,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 121,
+                questions: 6,
               },
             ],
           },
           {
             name: 'Trigonometry',
             slug: 'trigonometry',
-            totalQuestions: 303,
+            totalQuestions: 26,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 145,
+                questions: 16,
               },
               {
                 paper: 'Paper 3',
-                questions: 158,
+                questions: 10,
               },
             ],
           },
           {
             name: 'Series',
             slug: 'series',
-            totalQuestions: 241,
+            totalQuestions: 21,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 241,
+                questions: 21,
               },
             ],
           },
           {
             name: 'Differentiation',
             slug: 'differentiation',
-            totalQuestions: 328,
+            totalQuestions: 27,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 169,
+                questions: 14,
               },
               {
                 paper: 'Paper 3',
-                questions: 159,
+                questions: 13,
               },
             ],
           },
           {
             name: 'Integration',
             slug: 'integration',
-            totalQuestions: 171,
+            totalQuestions: 9,
             papers: [
               {
                 paper: 'Paper 1',
-                questions: 119,
+                questions: 4,
               },
               {
                 paper: 'Paper 3',
-                questions: 52,
+                questions: 5,
               },
             ],
           },
           {
             name: 'Algebra',
             slug: 'algebra',
-            totalQuestions: 238,
+            totalQuestions: 13,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 238,
+                questions: 13,
               },
             ],
           },
           {
             name: 'Logarithmic and Exponential Functions',
             slug: 'logarithmic-and-exponential-functions',
-            totalQuestions: 98,
+            totalQuestions: 11,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 98,
+                questions: 11,
               },
             ],
           },
           {
             name: 'Numerical Solution of Equations',
             slug: 'numerical-solution-of-equations',
-            totalQuestions: 103,
+            totalQuestions: 1,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 103,
+                questions: 1,
               },
             ],
           },
           {
             name: 'Vectors',
             slug: 'vectors',
-            totalQuestions: 94,
+            totalQuestions: 10,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 94,
+                questions: 10,
               },
             ],
           },
           {
             name: 'Differential Equations',
             slug: 'differential-equations',
-            totalQuestions: 65,
+            totalQuestions: 10,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 65,
+                questions: 10,
               },
             ],
           },
           {
             name: 'Complex Numbers',
             slug: 'complex-numbers',
-            totalQuestions: 121,
+            totalQuestions: 13,
             papers: [
               {
                 paper: 'Paper 3',
-                questions: 121,
+                questions: 13,
               },
             ],
           },
           {
             name: 'Forces and Equilibrium',
             slug: 'forces-and-equilibrium',
-            totalQuestions: 296,
+            totalQuestions: 19,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 296,
+                questions: 19,
               },
             ],
           },
           {
             name: 'Kinematics of Motion in a Straight Line',
             slug: 'kinematics-of-motion-in-a-straight-line',
-            totalQuestions: 365,
+            totalQuestions: 16,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 365,
+                questions: 16,
               },
             ],
           },
           {
             name: 'Momentum',
             slug: 'momentum',
-            totalQuestions: 53,
+            totalQuestions: 20,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 53,
+                questions: 20,
               },
             ],
           },
           {
             name: 'Newton’s Laws of Motion',
             slug: 'newtons-laws-of-motion',
-            totalQuestions: 283,
+            totalQuestions: 23,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 283,
+                questions: 23,
               },
             ],
           },
           {
             name: 'Energy, Work and Power',
             slug: 'energy-work-and-power',
-            totalQuestions: 226,
+            totalQuestions: 19,
             papers: [
               {
                 paper: 'Paper 4',
-                questions: 226,
+                questions: 19,
               },
             ],
           },
           {
             name: 'Representation of Data',
             slug: 'representation-of-data',
-            totalQuestions: 172,
+            totalQuestions: 27,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 172,
+                questions: 27,
               },
             ],
           },
           {
             name: 'Permutations and Combinations',
             slug: 'permutations-and-combinations',
-            totalQuestions: 90,
+            totalQuestions: 109,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 90,
+                questions: 109,
               },
             ],
           },
           {
             name: 'Probability',
             slug: 'probability',
-            totalQuestions: 238,
+            totalQuestions: 33,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 238,
+                questions: 33,
               },
             ],
           },
           {
             name: 'Discrete Random Variables',
             slug: 'discrete-random-variables',
-            totalQuestions: 162,
+            totalQuestions: 39,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 162,
+                questions: 39,
               },
             ],
           },
           {
             name: 'The Normal Distribution',
             slug: 'the-normal-distribution',
-            totalQuestions: 159,
+            totalQuestions: 51,
             papers: [
               {
                 paper: 'Paper 5',
-                questions: 159,
+                questions: 51,
               },
             ],
           },
           {
             name: 'The Poisson Distribution',
             slug: 'the-poisson-distribution',
-            totalQuestions: 110,
+            totalQuestions: 24,
             papers: [
               {
                 paper: 'Paper 6',
-                questions: 110,
+                questions: 24,
               },
             ],
           },
           {
             name: 'Linear Combinations of Random Variables',
             slug: 'linear-combinations-of-random-variables',
-            totalQuestions: 127,
+            totalQuestions: 25,
             papers: [
               {
                 paper: 'Paper 6',
-                questions: 127,
+                questions: 25,
               },
             ],
           },
           {
             name: 'Continuous Random Variables',
             slug: 'continuous-random-variables',
-            totalQuestions: 111,
+            totalQuestions: 17,
             papers: [
               {
                 paper: 'Paper 6',
-                questions: 111,
+                questions: 17,
               },
             ],
           },
           {
             name: 'Sampling and Estimation',
             slug: 'sampling-and-estimation',
-            totalQuestions: 171,
+            totalQuestions: 30,
             papers: [
               {
                 paper: 'Paper 6',
-                questions: 171,
+                questions: 30,
               },
             ],
           },
           {
             name: 'Hypothesis Tests',
             slug: 'hypothesis-tests',
-            totalQuestions: 204,
+            totalQuestions: 41,
             papers: [
               {
                 paper: 'Paper 6',
-                questions: 204,
+                questions: 41,
               },
             ],
           },
@@ -2280,7 +2280,7 @@ export const aLevelSubjectHeroData: Record<string, Record<string, any>> = {
       chip: 'Cambridge (CAIE)',
       header: 'CAIE AS & A Level Maths Past Paper Questions',
       subheader: 'Topic-wise past paper questions with answers and markschemes',
-      questionCount: '5,139',
+      questionCount: '701',
       topic: '29',
       paper: '1, 3, 4, 5, 6',
       heroImage: 'https://dev.mentormatch.com/mentormatch-caie-hero-transparent.webp',

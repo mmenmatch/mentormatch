@@ -37,12 +37,19 @@ export default async function page({ params }: PageProps) {
   // Hide topics with no questions yet (if the index can't be read, show everything)
   const live = await getLiveSlugs(curriculum, subject)
   const data = (subjectData?.topics ?? []).filter((t: any) => !live || live.has(t?.slug))
+  const shownQuestions = data.reduce((sum: number, t: any) => sum + (t?.totalQuestions ?? 0), 0)
 
   return (
     <div className="w-full min-h-screen flex flex-col overflow-x-hidden">
       <NavBar whatsapp />
       <main className="w-full flex flex-col flex-1 overflow-x-clip">
-        <TopicsHero data={{ ...mainPageHeader, topic: String(data.length) }} />
+        <TopicsHero
+          data={{
+            ...mainPageHeader,
+            questionCount: shownQuestions.toLocaleString('en-US'),
+            topic: String(data.length),
+          }}
+        />
 
         <div className="w-full py-12">
           <div className="w-full flex-col gap-4 lg:max-w-[80rem] mx-auto lg:px-4 2xl:px-4 px-4 text-white">
