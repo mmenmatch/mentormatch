@@ -227,26 +227,22 @@ export default function RootLayout({
           </Script>
 
           {/* ======================== */}
-          {/* Google tag: GA4 + Ads    */}
-          {/* PERF: was two separate   */}
-          {/* gtag.js downloads (~170  */}
-          {/* KB each). One gtag.js    */}
-          {/* serves both IDs.         */}
+          {/* Google tag (GA4 + Ads)   */}
+          {/* PERF: no separate gtag.js */}
+          {/* here. GA4 G-QRV66J4E1V   */}
+          {/* and Ads AW-11284198205   */}
+          {/* already fire from GTM,   */}
+          {/* so loading them here too */}
+          {/* downloaded GA4 twice.    */}
+          {/* This stub keeps any      */}
+          {/* gtag('event', ...) calls */}
+          {/* in the app working: they */}
+          {/* queue into dataLayer,    */}
+          {/* which GTM's Google tag   */}
+          {/* reads.                   */}
           {/* ======================== */}
-          <Script
-            src="https://www.googletagmanager.com/gtag/js?id=G-QRV66J4E1V"
-            strategy="lazyOnload"
-          />
-          <Script id="google-tag" strategy="lazyOnload">
-            {`
-              function gtag(){dataLayer.push(arguments);}
-              window.gtag = window.gtag || gtag;
-              gtag('js', new Date());
-              gtag('config', 'G-QRV66J4E1V', {
-                page_path: window.location.pathname,
-              });
-              gtag('config', 'AW-11284198205');
-            `}
+          <Script id="gtag-stub" strategy="beforeInteractive">
+            {`window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};`}
           </Script>
 
           {/* ======================== */}
