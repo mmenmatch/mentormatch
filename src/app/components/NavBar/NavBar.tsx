@@ -5,12 +5,14 @@ import { useRouter } from 'next/navigation'
 import Whatsapp from '../../../../public/assets/Images/whatsapp.webp'
 import Image from '@/app/components/img'
 
-const NavBar = ({ whatsapp = false, width = '' }) => {
+const NavBar = ({ whatsapp = false, width = '', height = '' }) => {
   const isMobile = useMediaQuery({ maxWidth: 640 })
   const router = useRouter()
 
   return (
-    <div className="w-full xl:px-16 px-4 py-4 flex items-center  border-b border-b-[#e1e1e1] min-h-20 bg-white">
+    <div
+      className={`w-full xl:px-16 px-4 py-4 flex items-center  border-b border-b-[#e1e1e1] ${height ? height : 'min-h-20'}  bg-white`}
+    >
       <div className="w-full mx-auto flex items-center xl:px-8">
         <div className="max-w-360 w-full mx-auto flex flex-row items-center justify-between">
           <div

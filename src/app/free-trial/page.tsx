@@ -2,7 +2,7 @@ import React from 'react'
 import NavBar from '../components/NavBar/NavBar'
 import FreeTrialForm from '../components/FreeTrialForm/FreeTrialForm'
 import Image from '@/app/components/img'
-import RatingsBadge from '../../../public/assets/Images/group-banner-img.png'
+import RatingsBadge from '../../../public/assets/Images/results-badge.webp'
 import HeroImage from '../../../public/assets/Images/Home-Hero.webp'
 
 import { Metadata } from 'next'
@@ -42,25 +42,21 @@ const freeTrialPage = () => {
               </span>
               For Your Child!
             </h1>
-            <Image
-              src={HeroImage}
-              alt="Mentor Match"
-              // width={400}
-              className="w-full hidden md:flex"
-            />
+            <Image src={HeroImage} alt="Mentor Match" className="w-full hidden md:flex" />
           </div>
           <div className="free-trial-form-section md:py-8   md:w-[50%] w-full flex flex-col  gap-8 justify-center items-center">
             <FreeTrialForm />
-            <Image src={RatingsBadge} alt={'mentor match'} width={300} />
+            <Image
+              src={RatingsBadge}
+              alt="600K+ hours, 4.9 rating, 5500+ parents"
+              width={300}
+              priority
+            />{' '}
             <p className="text-white md:text-[1rem] text-[4vw] font-semibold">
               © 2026 Mentor Match. All rights reserved.
             </p>
           </div>
         </div>
-        {/* <div className="w-full flex flex-col gap-4 justify-center items-center  relative bottom-5">
-          {/* <Image src={RatingsBadge} alt={'mentor match'} width={300} /> */}
-        {/* <p className="text-white text-[1rem]">© 2026 Mentor Match. All rights reserved.</p> */}
-        {/* </div> */}
       </div>
     </div>
   )
